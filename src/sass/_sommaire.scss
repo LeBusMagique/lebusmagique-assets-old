@@ -1,0 +1,17 @@
+#som1 {
+  position: relative;
+  padding: 10px;
+  z-index: 0;
+  display: block;
+  box-shadow: 0px 0px 1px 1px rgba(0, 0, 0, 0.41) inset;
+  background-repeat: no-repeat !important;
+  background-position: center center;
+  background-size: cover;
+  z-index: 999!important;
+}
+
+#main-area .sidebar #som1 {
+  position: fixed;
+  top: 10px;
+  font-size: 90%;
+}
