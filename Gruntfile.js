@@ -41,7 +41,12 @@ module.exports = function(grunt) {
           sourcemap: 'none'
         },
         files: {
-          'dist/lebusmagique.min.css': 'src/sass/main.scss'
+          'dist/lebusmagique.min.css': 'src/sass/main.scss',
+          'dist/lebusmagique.theme-pof.min.css': 'src/sass/theme-pof.scss',
+          'dist/lebusmagique.theme-halloween.min.css': 'src/sass/theme-halloween.scss',
+          'dist/lebusmagique.theme-hivernel.min.css': 'src/sass/theme-hivernel.scss',
+          'dist/lebusmagique.theme-sab.min.css': 'src/sass/theme-sab.scss',
+          'dist/lebusmagique.theme-paques.min.css': 'src/sass/theme-paques.scss',
         }
       }
     },

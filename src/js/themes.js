@@ -1,0 +1,60 @@
+  var now = new Date(),
+  /* Halloween*/
+      starth = new Date("2019-10-17 18:00:00"),
+      endh = new Date("2019-11-07 17:59:59");
+  /* Hivernel */
+      startn = new Date("2018-12-11 18:00:00"),
+      endn = new Date("2019-01-08 17:59:59");
+      startc = new Date("2018-12-01 00:05:00"),
+      endc = new Date("2018-12-26 23:59:59");
+      startf = new Date("2018-12-01 00:05:00"),
+      endf = new Date("2019-01-03 17:59:59");
+      startm = new Date("2018-12-24 00:05:00"),
+      endm = new Date("2019-01-02 17:59:59");
+  /* Avril */
+      starta = new Date("2019-04-01 00:00:01"),
+      enda = new Date("2019-04-01 23:59:59");
+      startp = new Date("2019-03-31 00:00:01"),
+      endp = new Date("2019-04-02 23:59:59");
+  /* PoF */
+      startpof = new Date("2017-09-22 00:00:01"),
+      endpof = new Date("2019-12-31 23:59:59");
+
+    if(now >= startpof && now <= endpof) {
+      document.write('<link rel="stylesheet" type="text/css" href="/medias/files/lebusmagique.theme-pof.min.css" />');
+      /* Footer PoF
+          $( function() {
+              $('#footer').prepend('<img src="https://waldolf.fr/Bottom_Graphics_3.png?" id="footer-pof" />');
+          }); */
+    }
+
+    if(now >= starth && now <= endh) {
+      document.write('<link rel="stylesheet" type="text/css" href="/medias/files/lebusmagique.theme-halloween.min.css" />');
+    }
+
+    if(now >= startn && now <= endn) {
+      document.write('<link rel="stylesheet" type="text/css" href="/medias/files/lebusmagique.theme-hivernel.min.css" />');
+      /* Footer PoFnoel */
+      $( function() {
+          $('#footer').prepend('<img src="https://waldolf.fr/Bottom_Graphics_3_noelok2.png" id="footer-pof" />');
+      });
+    }
+
+    if(now >= startc && now <= endc)  {
+      var year = now.getFullYear();
+      document.write('<script type="text/javascript" src="https://data.gw2.fr/winter-event-'+year+'/assets/calendar.js"></script>');
+    }
+
+    if(now >= startm && now <= endm) {
+      document.write('<style>#header {background-image: url("/medias/images/bannierenoel2018.jpg");}</style>');
+    }
+
+    if(now >= starta && now <= enda) {
+      console.log('theme:avril');
+      document.write('<link rel="stylesheet" type="text/css" href="/medias/files/lebusmagique.theme-sab.min.css" />');
+    }
+
+    if(now >= startp && now <= endp) {
+      console.log('theme:avril2');
+      document.write('<link rel="stylesheet" type="text/css" href="/medias/files/lebusmagique.theme-sab.min.css" />');
+    }

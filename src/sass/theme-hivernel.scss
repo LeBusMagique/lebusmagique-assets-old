@@ -1,0 +1,194 @@
+
+$color0: rgba(168, 199, 204, 1)!important;
+$color1: rgba(148, 171, 179, 1)!important;
+$color2: rgba(255, 255, 255, 1)!important;
+$color3: rgba(201, 226, 233, 1)!important;
+$color4: rgba(45, 64, 76, 1)!important;
+$color5: rgba(137, 61, 51, 1)!important;
+$color6: rgba(200, 192, 181, 1)!important;
+$color7: rgb(120, 147, 156)!important;
+$color8: rgba(81, 103, 114, 0.7)!important;
+$color9: rgba(136, 129, 129, 1)!important;
+$color10: rgba(102,102,102,1)!important;
+
+/* hivernel */
+#header {
+  background-image: url("/medias/images/bannierehivernellbm2017-2.jpg");
+}
+body {
+  background: url("/medias/images/fondnowel.jpg") no-repeat bottom fixed;
+  background-size: cover;
+}
+/* menu h plus clair lors du passage de la souris */
+.navbar .nav > li > a,
+.navbar .nav > li > a:hover,
+.navbar .dropdown-menu > li:hover,
+.navbar .nav > li > a:focus,
+.navbar .nav > li > a:hover,
+.navbar .nav > li:hover > a,
+.navbar .dropdown-menu > li.active,
+.navbar .dropdown-menu > li:hover,
+.navbar .dropdown-menu > li:focus,
+.navbar .dropdown-submenu:hover,
+.navbar .dropdown-submenu:focus {
+  background-color: $color0;
+}
+/*
+.navbar .nav li.dropdown.open > .dropdown-toggle, .navbar .nav li.dropdown.active > .dropdown-toggle, .navbar .nav li.dropdown.open.active > .dropdown-toggle, .navbar .nav > .active > a, .navbar .nav > .active > a:hover, .navbar .nav > .active > a:focus{
+background-color: rgba(61, 6, 63, 1) !important;
+} */
+/* */
+.navbar .nav > li > a,
+.navbar .btn-navbar,
+.navbar .btn-navbar:visited,
+.navbar,
+.navbar .dropdown-menu {
+  background-color: $color1; /* couleur foncé de surlignement du menu h */
+}
+/* */
+.btn:hover {
+  background-color: $color0;
+}
+
+.btn, .btn-link,
+.btn.disabled,
+.btn.disabled:hover,
+.btn[disabled],
+.btn[disabled]:hover,
+.input-append .add-on,
+.input-prepend .add-on,
+.btn-primary,
+.btn-primary.disabled:hover,
+.btn-primary[disabled],
+.btn-primary[disabled]:hover,
+.sidebar .widget-title {
+  background-color: $color1; /* couleur foncé de surlignement du menu h */
+}
+/* retiré car inutile
+.sidebar .widget-content {
+background-color: rgba(81, 103, 114, 0.8) !important;
+} */
+.thumbnail .item-infos,
+.view-blog .items-container .item-blog .item-infos,
+.blog-items .item-blog .item-infos,
+.view-pages .widget-blog-bloc .item-infos {
+  background-color: $color1; /* couleur foncé de haut de news */
+}
+
+/* Titres news et agenda normal et hover */
+.content .thumbnail-title a,
+.content .thumbnail-title a:visited,
+.view-blog > .items-container .item-blog .media-heading a,
+.view-blog > .items-container .item-blog .media-heading a:visited,
+.blog-items .item-blog .media-heading a,
+.blog-items .item-blog .media-heading a:visited,
+.view-pages .widget-blog-bloc .item-blog .media-heading a,
+.view-pages .widget-blog-bloc .item-blog .media-heading a:visited {
+  color:$color0; /* couleur texte clair de titre news page accueil */
+}
+
+.content .thumbnail-title a:hover,
+.view-blog > .items-container .item-blog .media-heading a:hover,
+.blog-items .item-blog .media-heading a:hover,
+.view-pages .widget-blog-bloc .item-blog .media-heading a:hover {
+  color:$color1; /* couleur texte clair de titre news page accueil */
+}
+
+.sidebar .media-heading a,
+.sidebar .media-heading a:visited {
+  color:$color0; /* orange clair */
+}
+
+.sidebar .media-heading a:hover {
+  color:$color1;
+}
+/* OK */
+.content h1,
+.content h1 a {
+  color: $color0; /* couleur texte clair de titre news et page h1 */ /* ok (255, 0, 127, 1) */
+}
+
+.content h1 a:hover,
+.content h2 a:hover {
+  color: $color2; /* ok (255, 0, 127, 1) */
+}
+
+#footer {
+  background-color: $color4; /* PAS ok */
+/* color: rgba(175,174,174,1); A VOIR */
+}
+
+.content h2 {
+  color: $color3; /* couleur texte clair de titre hx */ /* (255, 55, 203, 1) OK*/
+}
+.content h3 {
+  color: $color5; /* ok (137, 51, 127, 1) */
+}
+
+.content h4 {
+  color: $color6; /* ok rgba(188, 50, 153, 1) */
+}
+
+.content h5 a,
+.content h5 a:visited,
+.content h6 a,
+.content h6 a:visited {
+  color: $color1; /* ok */
+}
+
+.content h5,
+.content h6 {
+color: $color1; /* ok rgba(188, 50, 153, 1) */
+}
+
+.carousel-control {
+  background-color: $color1; /* couleur foncé caroussel */ /* PAS ok */
+}
+
+.carousel-control:hover {
+  background-color: $color0; /* couleur clair caroussel */ /* PAS ok */
+}
+
+table tr > th {
+/* color: rgba(188, 50, 153, 1) !important; A VOIR */
+  background-color: $color6;
+}
+
+table,
+table td,
+.table td {
+  border: 1px solid $color1;
+}
+
+.content {
+  background-color: $color7; /* ok (125, 105, 120, 0.8) */
+  padding: 5px;
+}
+/******************************************
+DB GW2
+******************************************/
+.rarity_basic,
+a.rarity_basic {
+  color: $color2; /* ok */
+}
+/* nouveautés 2016 */
+.widget_tags a {
+  color: $color9;
+}
+
+.widget_tags a:hover{
+  background-color: $color1;
+}
+
+a:hover,
+a:focus,
+.dropdown-inverse li > a:active {
+  color: $color10;
+	font-weight: bold !important;
+}
+/* .nav-list > .active > a, .nav-list > .active > a:hover, .nav-list > .active > a:focus {
+    background-color: rgba(61, 6, 63, 1) !important;
+}*/
+.sidebar .nav-list > li:hover > a {
+  color: $color10;
+}
