@@ -1,0 +1,35 @@
+.sidebar .widget {
+  .widget-raidplanner {
+    margin:1em 0;
+
+    .widget-title {
+      img {
+        float:left;
+        margin-right:10px;
+      }
+    }
+
+    .items-container {
+      background-color: rgba(68, 68, 68, 1);
+      border-right: 1px solid rgba(255,255,255,1);
+      border-left: 1px solid rgba(255,255,255,1);
+      border-bottom: 1px solid rgba(255,255,255,1);
+
+      .item {
+        .item-infos {
+          img {
+            float:left;
+            margin-right:5px;
+            margin-top:5px;
+            margin-left:5px;
+            height:32px !important;
+          }
+
+          strong a {
+            color: #000000;
+          }
+        }
+      }
+    }
+  }
+}

@@ -8,3 +8,4 @@
 @import "themes.js"
 @import "hotpofbreadcrumb.js";
 @import "quantcast.js";
+@import "raidplanner.js";
