@@ -2,6 +2,15 @@ module.exports = function(grunt) {
 
   grunt.initConfig({
     pkg: grunt.file.readJSON('package.json'),
+
+    import: {
+      dist: {
+        src: 'src/js/main.js',
+        dest: 'stage/main.js',
+        tasks: ['uglify:dist'],
+      },
+    },
+
     uglify: {
       options: {
         compress: {
@@ -19,7 +28,7 @@ module.exports = function(grunt) {
       dist: {
         files: {
           'dist/lebusmagique.min.js': [
-            'src/js/main.js'
+            'stage/main.js'
           ]
         }
       }
@@ -39,15 +48,19 @@ module.exports = function(grunt) {
 
     watch: {
       css: {
-        files: 'sass/*',
+        files: 'src/sass/*',
         tasks: ['sass'],
         options: {
           livereload: true,
         },
       },
       scripts: {
-        files: 'js/*',
-        tasks: ['uglify']
+        files: 'stage/*.js',
+        tasks: ['uglify:dist']
+      },
+      import: {
+        files: 'src/js/*',
+        tasks: ['import:dist']
       }
     },
   });
@@ -55,8 +68,9 @@ module.exports = function(grunt) {
   grunt.loadNpmTasks('grunt-contrib-uglify');
   grunt.loadNpmTasks('grunt-contrib-sass');
   grunt.loadNpmTasks('grunt-contrib-watch');
+  grunt.loadNpmTasks('grunt-import');
 
   grunt.registerTask('default', ['watch']);
-  grunt.registerTask('build', ['sass', 'uglify']);
+  grunt.registerTask('build', ['sass', 'import', 'uglify']);
 
 };
