@@ -68,14 +68,24 @@ module.exports = function(grunt) {
         tasks: ['import:dist']
       }
     },
+
+    copy: {
+      main: {
+        files: [
+          // includes files within path
+          {expand: false, src: ['src/index.html'], dest: 'dist/index.html', filter: 'isFile'},
+        ],
+      },
+    },
   });
 
   grunt.loadNpmTasks('grunt-contrib-uglify');
   grunt.loadNpmTasks('grunt-contrib-sass');
   grunt.loadNpmTasks('grunt-contrib-watch');
   grunt.loadNpmTasks('grunt-import');
+  grunt.loadNpmTasks('grunt-contrib-copy');
 
   grunt.registerTask('default', ['watch']);
-  grunt.registerTask('build', ['sass', 'import', 'uglify']);
+  grunt.registerTask('build', ['sass', 'import', 'uglify', 'copy']);
 
 };
