@@ -21,7 +21,7 @@
       endpof = new Date("2019-12-31 23:59:59");
 
     if(now >= startpof && now <= endpof) {
-      document.write('<link rel="stylesheet" type="text/css" href="/medias/files/lebusmagique.theme-pof.min.css" />');
+      document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-pof.min.css" />');
       /* Footer PoF
           $( function() {
               $('#footer').prepend('<img src="https://waldolf.fr/Bottom_Graphics_3.png?" id="footer-pof" />');
@@ -29,11 +29,11 @@
     }
 
     if(now >= starth && now <= endh) {
-      document.write('<link rel="stylesheet" type="text/css" href="/medias/files/lebusmagique.theme-halloween.min.css" />');
+      document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-halloween.min.css" />');
     }
 
     if(now >= startn && now <= endn) {
-      document.write('<link rel="stylesheet" type="text/css" href="/medias/files/lebusmagique.theme-hivernel.min.css" />');
+      document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-hivernel.min.css" />');
       /* Footer PoFnoel */
       $( function() {
           $('#footer').prepend('<img src="https://waldolf.fr/Bottom_Graphics_3_noelok2.png" id="footer-pof" />');
@@ -46,15 +46,15 @@
     }
 
     if(now >= startm && now <= endm) {
-      document.write('<style>#header {background-image: url("/medias/images/bannierenoel2018.jpg");}</style>');
+      document.write('<style>#header {background-image: url("https://www.lebusmagique.fr/medias/images/bannierenoel2018.jpg");}</style>');
     }
 
     if(now >= starta && now <= enda) {
       console.log('theme:avril');
-      document.write('<link rel="stylesheet" type="text/css" href="/medias/files/lebusmagique.theme-sab.min.css" />');
+      document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-sab.min.css" />');
     }
 
     if(now >= startp && now <= endp) {
       console.log('theme:avril2');
-      document.write('<link rel="stylesheet" type="text/css" href="/medias/files/lebusmagique.theme-sab.min.css" />');
+      document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-sab.min.css" />');
     }
