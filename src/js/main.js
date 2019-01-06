@@ -10,3 +10,4 @@
 @import "quantcast.js";
 @import "raidplanner.js";
 @import "lity.js";
+@import "gw2tooltip.js";
