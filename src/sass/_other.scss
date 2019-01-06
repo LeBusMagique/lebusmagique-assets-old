@@ -1,0 +1,607 @@
+/************************************************
+QUOTE QUOTER
+************************************************/
+.quote {
+-moz-border-radius: 5px;
+-webkit-border-radius: 5px;
+border-radius: 5px;
+margin: auto;
+padding: 5px 10px 5px 10px;
+display: block;
+width: 90%;
+font: italic normal 13px Tahoma,Calibri,Verdana,Geneva,sans-serif;
+color: #9e9e9e;
+background: #223640 none;
+border: 1px solid #000;
+}
+.quoter {
+background-image: url(/medias/images/quote1.png);
+background-repeat: no-repeat;
+background-position: left center;
+background-size: 15px 15px;
+padding-left: 16px;
+font: normal 13px Tahoma,Calibri,Verdana,Geneva,sans-serif;
+color: #c4c4c4;
+}
+/* quote arenanet */
+.quotea {
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    border-radius: 5px;
+    margin: auto;
+    padding: 5px 10px 5px 10px;
+    display: block;
+    width: 90%;
+    font: italic normal 13px Tahoma,Calibri,Verdana,Geneva,sans-serif;
+    color: #9e9e9e;
+    border: 1px solid #000;
+    background: rgb(101, 22, 22) url(/medias/images/54cf9898a1c9894900bcd537.png) 98% 0% no-repeat;
+    background-size: 70px;
+    margin-bottom: 10px;
+}
+.quotea p {
+    margin: 10px 0px 10px 0px;
+}
+.quote {
+    margin-bottom: 10px;
+}
+.quote p {
+    margin: 10px 0px 10px 0px;
+}
+blockquote {
+    margin:0 10px;
+    margin-bottom:10px;
+    -moz-border-radius:5px;
+    -webkit-border-radius:5px;
+    background:#223640 none;
+    border-radius:5px;
+    border:1px solid #000;
+    position:relative;
+    color:#9e9e9e;
+    padding-left:30px;
+    background-image:url(/medias/images/quote1.png);
+    background-repeat:no-repeat;
+}
+/************************************************
+DB GW2 FR
+************************************************/
+.rarity_exotic, a.rarity_exotic { color: #cb8b00; }
+.back_rarity_exotic { background: rgba(203, 139, 0, 0.6); }
+hr.rarity_exotic { border: 1px solid #cb8b00; }
+
+.rarity_rare, a.rarity_rare { color: #cab900; }
+.back_rarity_rare { background: rgba(202, 185, 0, 0.5); }
+hr.rarity_rare { border: 1px solid #cab900; }
+
+.rarity_masterwork, a.rarity_masterwork { color: #20a800; }
+.back_rarity_masterwork { background: rgba(32, 168, 0, 0.5); }
+hr.rarity_masterwork { border: 1px solid #20a800; }
+
+.rarity_fine, a.rarity_fine { color: #217fff; }
+.back_rarity_fine { background: rgba(33, 127, 255, 0.3); }
+hr.rarity_fine { border: 1px solid #217fff; }
+
+.rarity_legendary, a.rarity_legendary { color: #8f00fe; }
+.back_rarity_legendary { background: rgba(143, 0, 254, 0.2); }
+hr.rarity_legendary { border: 1px solid #8f00fe; }
+
+.rarity_junk, a.rarity_junk { color: #787878; }
+.back_rarity_junk { background: none; }
+hr.rarity_junk { border: 1px solid #787878; }
+
+.rarity_basic, a.rarity_basic { color: #6E6E6E; } /* white */
+.back_rarity_basic { background: rgba(100, 100, 100, 0.4); }
+hr.rarity_basic { border: 1px solid #3a3a3a; }
+
+.rarity_ascended, a.rarity_ascended { color: #f52176; }
+.back_rarity_ascended { background: rgba(245, 33, 118, 0.5); }
+hr.rarity_ascended { border: 1px solid #f52176; }
+/************************************************
+AUTRE
+************************************************/
+/* Empeche le soulignement des liens */
+a:-webkit-any-link {
+text-decoration: none;
+}
+/* Taille texte menus déroulants */
+.dropdown-menu {
+font-size: 12px;
+}
+/* Inconnu */
+.content h3.media-heading a:hover {
+ text-decoration: none;
+}
+/* Fond des boites de pages similaires et liste de page sur le contenu */
+.content .items-container .item {
+    background-color: #333333;
+}
+/* Fond du site */
+body {
+  background: url(/medias/images/fondsitepossiblegris-cmp.jpg) no-repeat bottom fixed;
+  -webkit-background-size: cover; /* pour Chrome et Safari */
+  -moz-background-size: cover; /* pour Firefox */
+  -o-background-size: cover; /* pour Opera */
+  background-size: cover; /* version standardisée */
+}
+/* Bannière en haut du site
+header {
+   height:288px;
+   width: 1170px;
+	background-image: url(/medias/images/site.lbm.1300x320.jpg);
+	background-size: 1170px 288px;
+	background-repeat: no-repeat;
+	background-position: center center;
+	margin: 0 auto;
+} */
+/************************************************
+Tableau
+************************************************/
+/* Tableau : Ajout couleur ligne pair
+table tr:nth-child(even) > td {
+    background-color: #8f8f8f;
+}
+.table tr:nth-child(even) > td {
+    background-color: #8f8f8f;
+} */
+/* Tableau : Ajout couleur ligne pair */
+table tr:nth-child(even) > td {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.table tr:nth-child(even) > td {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+table tr:nth-child(odd) > td {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.table tr:nth-child(odd) > td {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+/* Retrait texte sous les evènements */
+#sidebar-two .clearfix {
+    font-size:0px;
+}
+#sidebar-two .media-body {
+  line-height: 0px;
+}
+/* taille texte menu déroulant */
+.nav-collapse {
+    font-size: 13px;
+}
+/* World boss rouge et jaune et fractale instabilités */
+table#wbTable tr:nth-child(even) > td {
+  background-color: transparent;
+}
+table#wbTable tr:nth-child(odd) > td {
+  background-color: transparent;
+}
+table#instabilite tr:nth-child(even) > td {
+  background-color: transparent;
+}
+table#instabilite tr:nth-child(odd) > td {
+  background-color: transparent;
+}
+/* Espacement titre vignettes news */
+.view-pages .widget-blog-bloc .item-blog .media-heading a {
+    letter-spacing: 0.04em;
+}
+/************************************************
+Tip
+************************************************/
+.tipelementaliste {
+    background-image:url(/medias/images/elementaliste.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipingenieur {
+    background-image:url(/medias/images/ingenieur.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipgardien {
+    background-image:url(/medias/images/gardien.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipenvouteur {
+    background-image:url(/medias/images/envouteur.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipnecromant {
+    background-image:url(/medias/images/necromant.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tiprodeur {
+    background-image:url(/medias/images/rodeur.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipvoleur {
+    background-image:url(/medias/images/voleur.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipguerrier {
+    background-image:url(/medias/images/guerrier.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipartificier {
+    background-image:url(/medias/images/artificier.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipasura {
+    background-image:url(/medias/images/envouteur.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipcharr {
+    background-image:url(/medias/images/charr.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tiphumain {
+    background-image:url(/medias/images/humain.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipnorn {
+    background-image:url(/medias/images/norn.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipsylvari {
+    background-image:url(/medias/images/sylvari.png);
+	background-repeat: no-repeat;
+	background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+	padding-left: 40px;
+    min-height:25px;
+}
+.tipsucces {
+    background-image:url(/medias/images/ic.ne-succ.s.png) !important;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipraid {
+    background-image:url(/medias/images/iconeraid.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipmcm {
+    background-image:url(/medias/images/keep.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipjcj {
+    background-image:url(/medias/images/20px-pvp-menu-bar-icon.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipccln {
+    background-image:url(/medias/images/cclncompagnoecommerciale2.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tiprevenant {
+    background-image:url(/medias/images/user-chieftain-alex-revenant-icon-option-c.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipchronomancien {
+    background-image:url(/medias/images/chronomancer-tango-icon-48px.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipheraut {
+    background-image:url(/medias/images/48px-user-mora-herald.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipfracasseur {
+    background-image:url(/medias/images/daredevil-tango-icon-48px.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipfaucheur {
+    background-image:url(/medias/images/48px-user-mora-reaper.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipdraconnier {
+    background-image:url(/medias/images/48px-user-mora-dragonhunter.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipcataclyste {
+    background-image:url(/medias/images/48px-user-mora-tempest.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipmecatronicien {
+    background-image:url(/medias/images/48px-user-mora-scrapper.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipdruide {
+    background-image:url(/medias/images/48px-user-mora-druid.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+.tipberserker {
+    background-image:url(/medias/images/48px-user-mora-berserker.png) !important;
+    background-size:32px 32px;
+    background-repeat:no-repeat !important;
+    background-position:left;
+    border-left:3px double rgb(225, 225, 225);
+    margin-left:20px;
+    padding-left:40px;
+    min-height:25px;
+}
+/************************************************
+ONGLETS DONJONS
+************************************************/
+/* vieux        .onglet
+        {
+                display:inline-block;
+                margin-left:3px;
+                margin-right:3px;
+                padding:3px;
+                border:1px solid black;
+                cursor:pointer;
+        }
+        .onglet_0
+        {
+                background:#27261B;
+                border-bottom:1px solid black;
+        }
+        .onglet_1
+        {
+                background:#333333;
+                border-bottom:0px solid black;
+                padding-bottom:4px;
+        }
+        .contenu_onglet
+        {
+                background-color:#333333;
+                border:1px solid black;
+                margin-top:-1px;
+                padding:5px;
+                display:none;
+        } */
+		.onglet
+        {
+                display:inline-block;
+                margin-left:6px;
+                margin-right:6px;
+                padding:6px;
+                border:1px solid black;
+                cursor:pointer;
+        }
+        .onglet_0
+        {
+                background:rgba(41, 41, 34, 0.5); /* rgba(111, 111, 110, 0.5); */
+                border-bottom:1px solid black;
+				box-shadow: -1px 2px 10px 3px rgba(0, 0, 0, 0.3) inset;
+        }
+        .onglet_1
+        {
+                background:rgba(234, 234, 234, 0.5); /* rgba(170, 170, 170, 0.5); */
+                border-bottom:0px solid black;
+                padding-bottom:7px;
+				box-shadow: -1px 2px 5px 1px rgba(0, 0, 0, 0.7);
+        }
+        .contenu_onglet
+        {
+                background-color:rgba(136, 136, 136, 0.5);
+                border:1px solid black;
+                margin-top:-1px;
+                padding:5px;
+                display:none;
+				box-shadow: -1px 2px 5px 1px rgba(0, 0, 0, 0.7), -1px 2px 20px rgba(255, 255, 255, 0.6) inset;
+        }
+/************************************************
+Forum
+************************************************/
+#forum_table th {
+background:url("/medias/images/sponsorbg-v2.png");
+color:black;
+padding:3px;
+}
+#forum_introduction table {
+ border-width:0px;
+}
+p.forum_response small {
+color:black;
+}
+/************************************************
+style connexion
+************************************************/
+.membre {
+color: #ffffff;
+display:none;
+margin: auto;
+width: 1300px; /* taille */
+position: relative;
+background-color: transparent;
+z-index: 100;
+margin-bottom: -32px;
+}
+.membre table {
+width:100%;
+background-size: 100% 0px;
+background-repeat: no-repeat;
+text-align: right;
+}
+.membre a {
+color: white;
+}
+.membre form input[type="text"], .membre form input[type="password"] {
+background-color:#ffffff;
+color: #0b0b0d;
+width:110px;
+height: 18px;
+padding: 0px;
+}
+#hautvpro tbody{
+height: 32px;
+}
+#info_membre {
+display: none;
+}
+/************************************************
+Tableaux
+************************************************/
+#contenu table {
+/* max-width: 95%; */
+border-collapse: collapse;
+border: 2px solid #a9a9a9;
+margin : auto auto auto auto;
+}
+#contenu table th {
+color:black;
+border: 1px solid #6E6E6E;
+padding:3px;
+text-align:center;
+}
+#contenu table td {
+border: 1px solid #a9a9a9;
+padding:3px;
+}
+/* #contenu table tbody tr:hover td {
+    background: #24445C repeat-x;
+    color: #FFFFFF;
+} Ce qui met la surbrillance sur la ligne qu'on sÃ©lectionne */
+/* retire les contours sur les images dans les tableaux */
+#contenu table img {
+-webkit-border-radius: none;
+-moz-border-radius: none;
+border-radius: none;
+-webkit-box-shadow: none;
+-moz-box-shadow: none;
+box-shadow: none;
+}
