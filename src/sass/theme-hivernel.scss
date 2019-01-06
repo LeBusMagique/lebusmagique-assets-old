@@ -4,12 +4,13 @@ $color1: rgba(148, 171, 179, 1)!important;
 $color2: rgba(255, 255, 255, 1)!important;
 $color3: rgba(201, 226, 233, 1)!important;
 $color4: rgba(45, 64, 76, 1)!important;
-$color5: rgba(137, 61, 51, 1)!important;
+$color5: rgba(159, 202, 214, 1)!important;
 $color6: rgba(200, 192, 181, 1)!important;
 $color7: rgb(120, 147, 156)!important;
 $color8: rgba(81, 103, 114, 0.7)!important;
 $color9: rgba(136, 129, 129, 1)!important;
-$color10: rgba(102,102,102,1)!important;
+$color10: rgba(102, 102, 102, 1)!important;
+$color11: rgba(41, 83, 95, 1)!important;
 
 /* hivernel */
 #header {
@@ -118,10 +119,10 @@ background-color: rgba(81, 103, 114, 0.8) !important;
 /* color: rgba(175,174,174,1); A VOIR */
 }
 
-.content h2 {
+.content h2, .content h2 a, .content h2 a:visited {
   color: $color3; /* couleur texte clair de titre hx */ /* (255, 55, 203, 1) OK*/
 }
-.content h3 {
+.content h3, .content h3 a, .content h3.media-heading a {
   color: $color5; /* ok (137, 51, 127, 1) */
 }
 
@@ -151,7 +152,8 @@ color: $color1; /* ok rgba(188, 50, 153, 1) */
 
 table tr > th {
 /* color: rgba(188, 50, 153, 1) !important; A VOIR */
-  background-color: $color6;
+  color: $color11;
+  background-color: $color7;
 }
 
 table,
@@ -161,7 +163,7 @@ table td,
 }
 
 .content {
-  background-color: $color7; /* ok (125, 105, 120, 0.8) */
+  background-color: $color8; /* ok (125, 105, 120, 0.8) */
   padding: 5px;
 }
 /******************************************
