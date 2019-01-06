@@ -50,11 +50,9 @@
     }
 
     if(now >= starta && now <= enda) {
-      console.log('theme:avril');
       document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-sab.min.css" />');
     }
 
     if(now >= startp && now <= endp) {
-      console.log('theme:avril2');
-      document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-sab.min.css" />');
+      document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-paques.min.css" />');
     }
