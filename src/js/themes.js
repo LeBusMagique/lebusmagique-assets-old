@@ -10,7 +10,7 @@
       startf = new Date("2018-12-01 00:05:00"),
       endf = new Date("2019-01-03 17:59:59");
       startm = new Date("2018-12-24 00:05:00"),
-      endm = new Date("2019-01-02 17:59:59");
+      endm = new Date("2019-01-10 17:59:59");
   /* Avril */
       starta = new Date("2019-04-01 00:00:01"),
       enda = new Date("2019-04-01 23:59:59");
