@@ -1,0 +1,156 @@
+#today-content {
+  .achievement.level-show.checked {
+    dt {
+      text-decoration: line-through;
+    }
+    dd {
+      display: none;
+    }
+  }
+
+  dl.level-show {
+    dt {
+      cursor: pointer;
+      display: inline-block;
+    }
+  }
+}
+
+#today-menu,
+#tomorrow-menu {
+  margin: 0 0 1em;
+  padding:.25em;
+  list-style:none;
+  float: left;
+  width: 100%;
+  background: rgba(0, 0, 0, .5);
+
+  li {
+    display: block;
+    float: left;
+    width: 25%;
+    padding: .25em;
+    box-sizing: border-box;
+
+    a {
+      display: block;
+      font-weight:bold;
+      padding: .5em .75em;
+      margin: 0;
+      width: 100%;
+      box-sizing: border-box;
+      border: 1px solid black;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      text-align: center;
+
+      img {
+        height: 28px;
+        width: auto;
+        vertical-align:middle;
+        margin-right:.5em;
+      }
+    }
+
+    &.active {
+      a {
+        background: #f6a828;
+      }
+    }
+  }
+}
+
+#tomorrow-content dl.achievement.level-hide,
+#today-content dl.achievement.level-hide,
+#tomorrow-content dl.achievement.level-duplicate,
+#today-content dl.achievement.level-duplicate {
+  display: none;
+}
+
+#today-content {
+  dl {
+    &.level-show dt:before {
+      content:'\f096';
+      display: inline-block;
+      font-family: FontAwesome;
+      font-weight: normal;
+      font-size: 1.4em;
+      vertical-align: middle;
+      font-style: normal;
+      margin-right: .5em;
+    }
+
+    &.checked dt:before {
+    content:'\f046';
+    }
+  }
+}
+
+#today-content {
+  dl {
+    &.achievement-500,
+    &.achievement-1838,
+    &.achievement-1839,
+    &.achievement-1852,
+    &.achievement-1873,
+    &.achievement-1873,
+    &.achievement-1881,
+    &.achievement-1882,
+    &.achievement-1931,
+    &.achievement-1932,
+    &.achievement-1936,
+    &.achievement-1937,
+    &.achievement-1938,
+    &.achievement-1939,
+    &.achievement-1968,
+    &.achievement-1970,
+    &.achievement-1972,
+    &.achievement-1974,
+    &.achievement-1975,
+    &.achievement-1976,
+    &.achievement-1979,
+    &.achievement-1980,
+    &.achievement-1984,
+    &.achievement-2937,
+    &.achievement-2983,
+    &.achievement-3880 {
+      dt:after {
+        content:'\f005';
+        display: inline-block;
+        font-family: FontAwesome;
+        font-weight: normal;
+        font-size: 1.4em;
+        vertical-align: middle;
+        font-style: normal;
+        margin-right: .5em;
+        color: gold;
+      }
+    }
+  }
+}
+
+#today-content dl.level-show.checked dt {
+text-decoration: line-through;
+font-style: italic;
+}
+#today-content dl.level-show.checked dd {
+display: none;
+}
+
+#today-content dl dt,
+#tomorrow-content dl dt {
+margin-bottom: 0;
+}
+
+#today-content dl dd,
+#tomorrow-content dl dd {
+  margin-left: 2em;
+}
+
+@media screen and (max-width: 800px) {
+  #today-menu li,
+  #tomorrow-menu li {
+    width: 50%;
+  }
+}

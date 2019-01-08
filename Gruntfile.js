@@ -29,6 +29,10 @@ module.exports = function(grunt) {
         files: {
           'dist/lebusmagique.min.js': [
             'stage/main.js'
+          ],
+          'dist/lebusmagique.achievementsdaily.min.js': [
+            'src/js/achievementsdaily.tips.js',
+            'src/js/achievementsdaily.js'
           ]
         }
       }
@@ -47,6 +51,7 @@ module.exports = function(grunt) {
           'dist/lebusmagique.theme-hivernel.min.css': 'src/sass/theme-hivernel.scss',
           'dist/lebusmagique.theme-sab.min.css': 'src/sass/theme-sab.scss',
           'dist/lebusmagique.theme-paques.min.css': 'src/sass/theme-paques.scss',
+          'dist/lebusmagique.achievementsdaily.min.css': 'src/sass/achievementsdaily.scss',
         }
       }
     },
