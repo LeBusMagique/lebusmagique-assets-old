@@ -22,10 +22,10 @@
 
     if(now >= startpof && now <= endpof) {
       document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-pof.min.css" />');
-      /* Footer PoF
+       Footer PoF
           $( function() {
               $('#footer').prepend('<img src="https://waldolf.fr/Bottom_Graphics_3.png?" id="footer-pof" />');
-          }); */
+          });
     }
 
     if(now >= starth && now <= endh) {
@@ -34,10 +34,10 @@
 
     if(now >= startn && now <= endn) {
       document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-hivernel.min.css" />');
-      /* Footer PoFnoel */
+      /* Footer PoFnoel
       $( function() {
           $('#footer').prepend('<img src="https://waldolf.fr/Bottom_Graphics_3_noelok2.png" id="footer-pof" />');
-      });
+      });*/
     }
 
     if(now >= startc && now <= endc)  {
