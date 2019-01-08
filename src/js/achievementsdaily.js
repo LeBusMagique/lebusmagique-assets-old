@@ -102,7 +102,7 @@ function loadAchievementsDaily( type ) {
 
           }
 
-          data[i][k]['tip'] = tips[id];
+          data[i][k]['tip'] = achievementsdailytips[id];
 
           if(duplicates.indexOf(id) >= 0) {
             var lvlDuplicate = ' level-duplicate';
@@ -257,7 +257,7 @@ function loadAchievementsTomorrow( type ) {
             });
 
           }
-          data[i][k]['tip'] = tips[id];
+          data[i][k]['tip'] = achievementsdailytips[id];
 
           if(duplicates.indexOf(id) >= 0) {
             var lvlDuplicate = ' level-duplicate';
@@ -337,7 +337,7 @@ function loadAchievementsCategory(catid) {
         }
 
           data[m] = { "id":  n.id, "name": n.name, "icon": icon, "requirement": n.requirement };
-          data[m]['tip'] = tips[n.id];
+          data[m]['tip'] = achievementsdailytips[n.id];
       });
 
       data = {"category": data, "id": catid, "title": title, "icon": icon};
@@ -364,72 +364,72 @@ function loadCustomsDaily() {
       {
         id: 900001,
         name: "(Farm) Caches des Lanciers du Soleil",
-        tip: tips[900001]
+        tip: achievementsdailytips[900001]
       },
       {
         id: 900002,
         name: "(Farm) Tas de graines de lin de l'Orée d'émeraude, des Profondeurs verdoyantes et du Mont Draconis",
-        tip: tips[900002]
+        tip: achievementsdailytips[900002]
       },
       {
         id: 900005,
         name: "(Craft) Morceau de mithrillium",
-        tip: tips[900005]
+        tip: achievementsdailytips[900005]
       },
       {
         id: 900006,
         name: "(Craft) Bobine de fil épais de cuir élonien",
-        tip: tips[900006]
+        tip: achievementsdailytips[900006]
       },
       {
         id: 900007,
         name: "(Craft) Cristal de quartz chargé",
-        tip: tips[900007]
+        tip: achievementsdailytips[900007]
       },
       {
         id: 900008,
         name: "(Craft) Boule de résidu d'esprit ancestral",
-        tip: tips[900008]
+        tip: achievementsdailytips[900008]
       },
       {
         id: 900009,
         name: "(Craft) Bobine de fil de soie à tisser",
-        tip: tips[900009]
+        tip: achievementsdailytips[900009]
       },
       {
         id: 900010,
         name: "(Récolte) Instance personnelle",
-        tip: tips[900010]
+        tip: achievementsdailytips[900010]
       },
       {
         id: 900011,
         name: "(Récolte) Hall de guilde : Précipice perdu, Caverne dorée et Refuge de Chassevent",
-        tip: tips[900011]
+        tip: achievementsdailytips[900011]
       },
       {
         id: 900014,
         name: "(Farm) Réseau des agents du Pacte",
-        tip: tips[900014]
+        tip: achievementsdailytips[900014]
       },
       {
         id: 900015,
         name: "Utilisez tous vos convertisseurs de matériaux",
-        tip: tips[900015]
+        tip: achievementsdailytips[900015]
       },
       {
         id: 900016,
         name: "Tuez l'Œil de Zhaïtan au Détroit de la dévastation",
-        tip: tips[900016]
+        tip: achievementsdailytips[900016]
       },
       {
         id: 900017,
         name: "Tuez la chef d'Oursefol aux Champs de Ruine",
-        tip: tips[900017]
+        tip: achievementsdailytips[900017]
       },
       {
         id: 900018,
         name: "Tuez Rendhak le Fou au Plateau de Diessa",
-        tip: tips[900018]
+        tip: achievementsdailytips[900018]
       },
     ]
 

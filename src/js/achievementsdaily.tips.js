@@ -1,4 +1,4 @@
-var tips = {
+var achievementsdailytips = {
 	500: "Trouvez des idées de recettes dans <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/guides/la-forge-mystique/\">notre dossier spécial sur la Forge Mystique</a>.",
 	1262: "Découvrez notre guide complet du pays des merveilles d\'Hivernel : <a target=\"_blank\" rel=\"nofollow\" href=\"https://goo.gl/1tru5W\">https://goo.gl/1tru5W</a>.",
 	1837: "Dans les Champs de ruine, au point de passage de la mine d\'Hellion <copy-button id=\"copy-button\" target-text=\"[&BEsBAAA=]\">[&BEsBAAA=]</copy-button>, sortez de la mine et grimper sur la colline.<br />Vous pouvez aussi récolter dans votre <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/guides/home/l-instance-personnelle.html\">instance personnelle</a> charr <copy-button id=\"copy-button\" target-text=\"[&BKsDAAA=]\">[&BKsDAAA=]</copy-button>.",
