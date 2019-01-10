@@ -71,6 +71,10 @@ module.exports = function(grunt) {
       import: {
         files: 'src/js/*',
         tasks: ['import:dist']
+      },
+      doc: {
+        files: 'documentation/*.html',
+        tasks: ['copy']
       }
     },
 
