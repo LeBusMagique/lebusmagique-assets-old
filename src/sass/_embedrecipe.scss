@@ -1,6 +1,8 @@
+$color: #ca953b;
+
 .recipe {
   // background: url("https://upload.wikimedia.org/wikipedia/commons/8/84/Parchment.00.jpg") no-repeat center center;
-  background: url("https://www.lebusmagique.fr/medias/images/parchment.jpg") no-repeat center center;
+  // background: url("https://www.lebusmagique.fr/medias/images/parchment.jpg") no-repeat center center;
   background-size: cover;
   padding: 1em;
   border-radius: 4px;
@@ -8,12 +10,13 @@
   box-sizing: border-box;
   margin-left: 0;
   margin-right: 0;
-  border: 2px solid #888;
+  border: 2px solid $color;
+  background: rgba(0, 0, 0, .5);
 
   .recipe-disciplines li {
     display: inline-block;
     margin: 0 .75em 0 0;
-    font-size: .8em;
+    font-size: .9em;
 
     span {
       font-weight: bold;
@@ -42,19 +45,24 @@
 
   ul {
     padding: 0;
+    margin: 1em 0;
     list-style: none;
   }
 
   .recipe-ingredients {
     padding: .75em 1em 0;
-    border-top: 2px solid rgba(0, 0, 0, .25);
+    border-top: 2px solid $color;
+
+    a.rarity_basic {
+      color: #fff;
+    }
 
     > ul:before {
       content: '';
       display: block;
       height: .75em;
       position: absolute;
-      border-left: 2px solid rgba(0, 0, 0, .25);
+      border-left: 2px solid $color;
       top: -.75em;
     }
 
@@ -94,7 +102,7 @@
        margin: 0;
        padding: 0 .5em;
        font-weight: bold;
-       border-left:2px solid rgba(0, 0, 0, .25);
+       border-left:2px solid $color;
        position: relative;
 
 
@@ -107,7 +115,7 @@
           height:1.25em;
           width:1em;
           color:white;
-          border-bottom:2px solid rgba(0, 0, 0, .25);
+          border-bottom:2px solid $color;
           content:"";
           display:inline-block;
           left:0;
@@ -115,7 +123,7 @@
        }
 
        &:last-child:before {
-          border-left:2px solid rgba(0, 0, 0, .25);
+          border-left:2px solid $color;
        }
      }
   }
