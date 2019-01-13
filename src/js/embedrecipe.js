@@ -10,7 +10,7 @@ function _init_embed_recipe() {
       if(typeof(recipe.data('id')) !== 'undefined' && !isNaN(parseInt(recipe.data('id')))) {
         var rid = parseInt(recipe.data('id'));
 
-        $.get(LBM_TOOLS_API + '/recipe', {'id': rid}, function(res) {
+        $.get(LBM_TOOLS_API + '/recipe.php', {'id': rid}, function(res) {
           if(res.length > 0) {
             recipe.html(res);
           }
