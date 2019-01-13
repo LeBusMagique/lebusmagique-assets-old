@@ -1,0 +1,122 @@
+.recipe {
+  // background: url("https://upload.wikimedia.org/wikipedia/commons/8/84/Parchment.00.jpg") no-repeat center center;
+  background: url("https://www.lebusmagique.fr/medias/images/parchment.jpg") no-repeat center center;
+  background-size: cover;
+  padding: 1em;
+  border-radius: 4px;
+  max-width: 600px;
+  box-sizing: border-box;
+  margin-left: 0;
+  margin-right: 0;
+  border: 2px solid #888;
+
+  .recipe-disciplines li {
+    display: inline-block;
+    margin: 0 .75em 0 0;
+    font-size: .8em;
+
+    span {
+      font-weight: bold;
+    }
+  }
+
+  .recipe-header {
+    display:flex;
+    align-items: center;
+
+    .recipe-icon {
+      margin-right: 1em;
+
+      img {
+        border-radius: 4px;
+      }
+    }
+  }
+
+  .recipe-name {
+    font-size: 2em;
+    font-style: italic;
+    color: #ffe0a7 !important;
+    text-shadow: 1px 1px 0 #000;
+  }
+
+  ul {
+    padding: 0;
+    list-style: none;
+  }
+
+  .recipe-ingredients {
+    padding: .75em 1em 0;
+    border-top: 2px solid rgba(0, 0, 0, .25);
+
+    > ul:before {
+      content: '';
+      display: block;
+      height: .75em;
+      position: absolute;
+      border-left: 2px solid rgba(0, 0, 0, .25);
+      top: -.75em;
+    }
+
+    li {
+      a {
+        text-decoration: none;
+      }
+
+      span {
+        display: block;
+        width: 100%;
+        padding: .5em 1em;
+        box-sizing: border-box;
+      }
+
+      img {
+        width: 1.5em;
+        vertical-align: middle;
+        margin-right: .5em;
+        border-radius: 3px;
+      }
+    }
+
+    ul, ul ul {
+      list-style: none;
+       margin: 0;
+       padding: 0;
+       position: relative;
+     }
+
+     ul ul {
+       margin-left: 1.75em;
+     }
+
+
+     ul li {
+       margin: 0;
+       padding: 0 .5em;
+       font-weight: bold;
+       border-left:2px solid rgba(0, 0, 0, .25);
+       position: relative;
+
+
+       &:last-child {
+           border-left:none;
+       }
+
+       &:before {
+          top:0;
+          height:1.25em;
+          width:1em;
+          color:white;
+          border-bottom:2px solid rgba(0, 0, 0, .25);
+          content:"";
+          display:inline-block;
+          left:0;
+          position: absolute;
+       }
+
+       &:last-child:before {
+          border-left:2px solid rgba(0, 0, 0, .25);
+       }
+     }
+  }
+}
