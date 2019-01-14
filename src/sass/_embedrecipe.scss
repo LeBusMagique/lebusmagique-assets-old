@@ -8,8 +8,7 @@ $color: #ca953b;
   border-radius: 4px;
   max-width: 600px;
   box-sizing: border-box;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 2em auto;
   border: 2px solid $color;
   background: rgba(0, 0, 0, .5);
 
@@ -41,6 +40,7 @@ $color: #ca953b;
     font-style: italic;
     color: #ffe0a7 !important;
     text-shadow: 1px 1px 0 #000;
+    line-height: 1.2;
   }
 
   ul {
