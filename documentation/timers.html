@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>timers</title>
+    <link rel="stylesheet" href="../lebusmagique.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="../lebusmagique.min.js" charset="utf-8"></script>
+
+    <style media="screen">
+      ul.ids {
+        padding: 0;
+        margin: 1em 0;
+        list-style: none;
+      }
+      ul.ids li {
+        white-space: nowrap;
+        border: 1px solid #fff;
+        border-radius: 4px;
+        display: inline-block;
+        height: 1.5em;
+        line-height: 1.5em;
+        padding-right: .25em;
+        margin: 0 .25em .5em 0;
+        color: #fff;
+        text-shadow: 0 0 3px #000;
+      }
+
+      ul.ids li strong {
+        background: #fff;
+        display: inline-block;
+        padding: 0 .25em;
+        color: #000;
+        text-shadow: none;
+      }
+    </style>
+  </head>
+  <body>
+
+    <p><strong>IDs disponibles :</strong></p>
+    <ul class="ids">
+      <li><strong>vb</strong> Orée d'émeraude</li>
+      <li><strong>ab</strong> Bassin aurique</li>
+      <li><strong>td</strong> Profondeurs verdoyantes</li>
+      <li><strong>ds</strong> Repli du Dragon</li>
+      <li><strong>dt</strong> Cimesèche</li>
+      <li><strong>nd</strong> Cycle Jour-Nuit</li>
+      <li><strong>awb</strong> Événements actuels</li>
+      <li><strong>la</strong> Arche du Lion (ombre du roi dément)</li>
+      <li><strong>ld</strong> Lac Doric</li>
+      <li><strong>pofoc</strong> Oasis de cristal</li>
+      <li><strong>pofht</strong> Hautes-terres du désert</li>
+      <li><strong>pofdi</strong> Domaine d'Istan</li>
+      <li><strong>zeghai</strong> Zeghai des égarés</li>
+      <li><strong>f4v</strong> Falaises labyrinthiques</li>
+      <li><strong>pofpj</strong> Promontoire de Jahai</li>
+      <li><strong>pofpct</strong> Pics de Chef-Tonnerre</li>
+      <li><strong>wb</strong> World boss</li>
+      <li><strong>hwb</strong> World boss (difficiles)</li>
+      <li><strong>ean</strong> Histoires secondaires - Occurrences d'anomalie</li>
+      <li><strong>pofdv</strong> Domaine de Vabbi</li>
+      <li><strong>awbs</strong> Événements actuels</li>
+    </ul>
+
+    <p><strong>Code :</strong></p>
+    <code>&lt;div data-timers data-id="pofpct"&gt;...&lt;/div&gt;</code>
+    <p><strong>Résultat :</strong></p>
+
+    <div id="content-area">
+      <div data-timer data-id="pofpct"></div>
+    </div>
+
+    <div style="height: 100px; width: 100%;"></div>
+
+    <p><strong>Code :</strong></p>
+    <code>&lt;div data-timers data-id="wb, hwb, awb, pofpct, pofpj, pofdi, pofoc, pofht, pofdv, vb, ab, td, ds, ld, ean, zeghai, dt, nd" data-toolbar&gt;...&lt;/div&gt;</code>
+    <p><strong>Résultat :</strong></p>
+
+    <div id="content-area">
+      <div data-timer data-id="wb, hwb, awb, pofpct, pofpj, pofdi, pofoc, pofht, pofdv, vb, ab, td, ds, ld, ean, zeghai, dt, nd" data-toolbar></div>
+    </div>
+
+  </body>
+</html>

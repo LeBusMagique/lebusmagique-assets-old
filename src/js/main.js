@@ -1,5 +1,7 @@
 var LBM_TOOLS_API = 'https://outils.lebusmagique.fr/api';
 
+@import "../../node_modules/moment/moment.js";
+
 @import "topbottom.js";
 @import "cclnprix.js";
 @import "mailwebmaster.js";
@@ -15,3 +17,4 @@ var LBM_TOOLS_API = 'https://outils.lebusmagique.fr/api';
 @import "gw2tooltip.js";
 
 @import "embedrecipe.js";
+@import "timers.js";

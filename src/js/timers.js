@@ -1,0 +1,1482 @@
+var startHour = new Date();
+startHour = Math.floor(startHour.getUTCHours()/2)*2;
+
+/**
+ * DONNÉES
+ */
+
+var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4'};
+
+ var vb = {
+   name: "Orée d'émeraude (VB)",
+   img: "/medias/images/verdant-brink.png",
+   link: "gw2-heart-of-thorns/oree-d-emeraude/",
+   type: 'hot',
+   phases: [
+     { duration:  10, bgcolor: "#84C147", name: "" },
+     { duration:  20, bgcolor: "#6DAC2F", name: "Canopée de nuit" },
+     { duration:  75, bgcolor: "#C4E2A5", name: "Jour" },
+     { duration:  15, bgcolor: "#84C147", name: "Nuit" },
+ 		{ duration:  10, bgcolor: "rgba(132,193,71,0.3)", name: "Nuit", class: "future" },
+     { duration:   5, bgcolor: "rgba(109,172,47,0.3)", name: "", class: "future" }
+   ]
+ };
+
+ var ab = {
+   name: "Bassin aurique (AB)",
+   img: "/medias/images/auric-basin.png",
+   link: "gw2-heart-of-thorns/bassin-aurique/",
+   type: 'hot',
+   phases: [
+     { duration:  45, bgcolor: "#FFE37F", name: "" },
+     { duration:  15, bgcolor: "#FFD53D", name: "Défis" },
+     { duration:  20, bgcolor: "#EAB700", name: "Octoliane" },
+     { duration:  10, bgcolor: "#FFF1C1", name: "Pause" },
+     { duration:  30, bgcolor: "#FFE37F", name: "Pilliers" },
+ 		{ duration:  15, bgcolor: "rgba(255,227,127,0.3)", name: "Pilliers", class: "future" }
+   ]
+ };
+
+ var td = {
+   name: "Profondeurs verdoyantes (TD)",
+   img: "/medias/images/tangled-depths.png",
+   link: "gw2-heart-of-thorns/profondeurs-verdoyantes/",
+   type: 'hot',
+   phases: [
+     { duration:  25, bgcolor: "#FFD7D7", name: "" },
+     { duration:   5, bgcolor: "#ffbdbd", name: "Prep" },
+     { duration:  20, bgcolor: "#f99", name: "Régents Chaks" },
+     { duration:  70, bgcolor: "#FFD7D7", name: "Aidez les avant-poste" },
+ 		{ duration:  15, bgcolor: "rgba(255,215,215,0.3)", name: "Aidez les avant-poste", class: "future" }
+   ]
+ };
+
+ var ds = {
+   name: "Repli du Dragon (DS)",
+   img: "/medias/images/dragon-s-stand.png",
+   link: "gw2-heart-of-thorns/repli-du-dragon/",
+   type: 'hot',
+   phases: [
+     { duration:  90, bgcolor: "linear-gradient(90deg, #bfbbdd, #cfcce6)", name: "" },
+     { duration:  30, bgcolor: "linear-gradient(90deg, #9f99cc, #afaad5)", name: "Début" },
+ 		{ duration:  15, bgcolor: "linear-gradient(90deg, rgba(175,170,213,0.3), rgba(191,187,221,0.3))", name: "", class: "future" }
+   ]
+ };
+
+ var dt = {
+   name: "Cimesèche (DT)",
+   img: "/medias/images/dry-top.png",
+   link: "mises-a-jour-passees/col-aride/",
+   phases: [
+     { duration:  40, bgcolor: "#FCFADC", name: "Site de crash" },
+     { duration:  20, bgcolor: "#DED98A", name: "Tempête" },
+     { duration:  40, bgcolor: "#FCFADC", name: "Site de crash" },
+     { duration:  20, bgcolor: "#DED98A", name: "Tempête" },
+ 		{ duration:  15, bgcolor: "rgba(252,250,220,0.3)", name: "Site de crash", class: "future" }
+   ]
+ };
+
+ var nd = {
+   name: "Cycle Jour-Nuit",
+   img: "/medias/images/20px-mastery-point.png",
+   link: "",
+   phases: [
+     { duration:  25, bgcolor: "#1998B6", name: "Nuit", checkbox: false},
+     { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Aube", checkbox: false },
+     { duration:  70, bgcolor: "#BFEFFF", name: "Jour" },
+     { duration:  5, bgcolor: "linear-gradient( 90deg, #BFEFFF, #1998B6 )", name: "Soir" },
+ 		{ duration:  15, bgcolor: "#1998B6", name: "Nuit" },
+     { duration:  15, bgcolor: "rgba(25,152,182,0.3)", name: "Nuit", class: "future" }
+   ]
+ };
+
+ var awb = {
+   name : "Événements actuels",
+   img: "/medias/images/current-events.png",
+   link: "succes/histoires-annexes/",
+   type: 's4',
+   phases: [
+ 	{ duration:  30, bgcolor: "rgb(113,134,135)", name: "" },	{ duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes)", link:"succes/histoires-annexes/hspof-menace-en-eveil.html#timer" },	{ duration:  30, bgcolor: "rgb(113,134,135)", name: "" },	{ duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes)", link:"succes/histoires-annexes/hspof-menace-en-eveil.html#timer" },	{ duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+   ]
+ };
+ var la = {
+   name: "Arche du Lion",
+   img: "/medias/images/ombre-du-roi-dement.png",
+ 	link: "succes/festivals/succes-ombre-du-roi-dement.html",
+   phases: [
+     { duration: 120, bgcolor: "linear-gradient(90deg, #ED9F4F, #efb981)", name: "Roi dément" },
+     { duration:  15, bgcolor: "rgba(237,159,79,0.3)", name: "Roi dément", class: "future" }
+   ]
+ };
+
+ var ld = {
+   name: "Lac Doric",
+   img: "/medias/images/1635142.png",
+   link: "gw2-heart-of-thorns/lac-doric/",
+   type: 's3',
+   phases: [
+     { duration:  30, bgcolor: "rgb(240,156, 86)", name: "" },
+     { duration:  30, bgcolor: "rgb(227,119, 30)", name: "Demeure de Noran", chatlink: "[&BK8JAAA=]" },
+     { duration:  45, bgcolor: "rgb(239,172,116)", name: "Refuge de Saidra", chatlink: "[&BK0JAAA=]" },
+     { duration:  15, bgcolor: "rgb(240,156, 86)", name: "Sylveglèbe-la-neuve", chatlink: "[&BLQJAAA=]" },
+     { duration:  15, bgcolor: "rgba(240,156, 86,0.3)", name: "", class: "future" }
+   ]
+ };
+
+  var pofoc = {
+   name: "Oasis de cristal",
+   img: "/medias/images/pofoasisdecrystal.png",
+   link: "gw2-pof/oasis-de-cristal/",
+   type: 'pof',
+   phases: [
+     { duration:  5, bgcolor: "rgb(61,86,110)", name: "" },
+     { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino : Manches & Piñata", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html" },
+     { duration:  95, bgcolor: "rgb(61,86,110)", name: "" },
+     { duration:  5, bgcolor: "rgba(61,86,110,0.3)", name: "", class: "future" },
+     { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
+   ]
+ };
+
+ var pofht = {
+   name: "Hautes-terres du désert",
+   img: "/medias/images/1769810.png",
+   link: "gw2-pof/hautes-terres-du-desert/",
+   type: 'pof',
+   phases: [
+     { duration:  60, bgcolor: "rgb(203,208,211)", name: "" },
+     { duration:  20, bgcolor: "rgb(127,140,141)", name: "Trésor enfoui", link: "gw2-pof/hautes-terres-du-desert/metapof-tresor-enfoui.html" },
+     { duration:  40, bgcolor: "rgb(203,208,211)", name: "" },
+     { duration:  15, bgcolor: "rgba(203,208,211,0.3)", name: "", class: "future" }
+   ]
+ };
+
+ var pofdi = {
+   name: "Domaine d'Istan",
+   img: "/medias/images/pofdomainedistan.png",
+   link: "gw2-pof/domaine-d-istan/",
+   type: 's4',
+   phases: [
+     { duration:  10, bgcolor: "#6b5a2a", name: "Palawadan", checkbox: false},
+     { duration:  15, bgcolor: "#b3a16d", name: "Nuit", checkbox: false},
+     { duration:  5, bgcolor: "linear-gradient( 90deg, #b3a16d, #bfa324 )", name: "Aube", checkbox: false },
+     { duration:  70, bgcolor: "#bfa324", name: "Grand-salle (toutes les 15 minutes après complétion)", link: "gw2-pof/domaine-d-istan/meta-grand-salle-du-croissant-mordant.html" },
+     { duration:  20, bgcolor: "#6b5a2a", name: "Palawadan", link: "gw2-pof/domaine-d-istan/meta-palawadan.html" },
+     { duration:  10, bgcolor: "rgba(107,90,42,0.3)", name: "Palawadan", class: "future" },
+     { duration:  5, bgcolor: "rgba(179,161,109,0.3)", name: "Nuit", class: "future" }
+   ]
+ };
+ var zeghai = {
+ 	name: "Zeghai des égarés",
+ 	img: "/medias/images/40px-zeghai-of-the-lost.png",
+ 	link: "guides/equipement-hl/armes-des-brumes.html",
+ 	phases: [
+ 		{ duration:  15, bgcolor: "rgb(217,188,222)", name: "" },
+ 		{ duration:  25, bgcolor: "rgb(117,106,119)", name: "Zeghai (emplacement)", link: "guides/equipement-hl/armes-des-brumes.html#timer" },
+ 		{ duration:  35, bgcolor: "rgb(217,188,222)", name: "" },
+ 		{ duration:  25, bgcolor: "rgb(117,106,119)", name: "Zeghai (emplacement)", link: "guides/equipement-hl/armes-des-brumes.html#timer" },
+ 		{ duration:  20, bgcolor: "rgb(217,188,222)", name: "" },    { duration:  15, bgcolor: "rgba(217,188,222,0.3)", name: "", class: "future" }
+ 	]
+ };
+ var f4v = {
+     name: "Falaises labyrinthiques",
+     img: "/medias/images/bazaar-of-the-four-winds.png",
+     link: "succes/festivals/festival-des-quatre-vents/",
+       phases: [
+            { duration:  10, bgcolor: "rgb(224,54,255)", name: "Course Dolyak" },
+            { duration:  20, bgcolor: "rgb(246,194,255)", name: "" },
+            { duration:  30, bgcolor: "rgb(224,54,255)", name: "Chasse au trésor" },
+            { duration:  30, bgcolor: "rgb(246,194,255)", name: "" },
+            { duration:  10, bgcolor: "rgb(224,54,255)", name: "Course Voldécume" },
+            { duration:  20, bgcolor: "rgb(246,194,255)", name: "" },
+            { duration:  15, bgcolor: "rgba(224,54,255,0.3)", name: "Course Dolyak", class: "future" }
+        ]
+ };
+ var pofpj = {
+     name: "Promontoire de Jahai",
+     img: "/medias/images/guideparuneetoile.png",
+     link: "gw2-pof/promontoire-de-jahai/",
+ 	type: 's4',
+       phases: [
+            { duration:  60, bgcolor: "rgb(166,107,190)", name: "" },
+            { duration:  15, bgcolor: "rgb(155,80,186)", name: "Pré-événement", link: "gw2-pof/promontoire-de-jahai/metapof-proie-dangereuse.html#vrad" },
+            { duration:  15, bgcolor: "rgb(142,68,173)", name: "Destructeur stigmatisé", link: "gw2-pof/promontoire-de-jahai/metapof-proie-dangereuse.html#destructeur" },
+            { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+            { duration:  15, bgcolor: "rgba(166,107,190,0.3)", name: "", class: "future" }
+        ]
+ };
+
+ var pofpct = {
+     name: "Pics de Chef-Tonnerre",
+     img: "/medias/images/ep5picsdecheftonnerre.png",
+     link: "gw2-pof/pics-de-chef-tonnerre/",
+ 	type: 's4',
+       phases: [
+            { duration:  45, bgcolor: "rgb(202,202,202)", name: "Faille temporelle" },
+ 		   { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Flaques d'huiles", link: "gw2-pof/pics-de-chef-tonnerre/flaques-d-huiles.html" },
+            { duration:  45, bgcolor: "rgb(202,202,202)", name: "Faille temporelle" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Donjon de Chef-Tonnerre", link: "gw2-pof/pics-de-chef-tonnerre/donjon-de-chef-tonnerre.html" },
+            { duration:  15, bgcolor: "rgba(202,202,202,0.3)", name: "Faille temporelle", class: "future" }
+        ]
+ };
+
+
+ switch (startHour) {
+   case 0:
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "expeditions/world-boss/le-megadestructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:"[&BLEAAAA=]", link: "expeditions/world-boss/ulgoth-le-modniir.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+ 		    { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html", class: "future" }
+        ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "expeditions/world-boss/tequatl-le-sans-soleil.html" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "expeditions/world-boss/triple-terreur/" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+ 		    { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "expeditions/world-boss/reine-karka.html", class: "future" }
+       ]
+     };
+
+     var ean = {
+ 			name : "Histoires secondaires - Occurrences d'anomalie",
+ 		  img: "/medias/images/current-events.png",
+ 		  link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "V & M & D" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
+ 		    { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
+ 		  ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  15, bgcolor: "rgba(166,107,190,0.3)", name: "", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+   break;
+
+   case 2:
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "expeditions/world-boss/griffe-de-jormag.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "expeditions/world-boss/le-megadestructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html", class: "future" }
+ 		  ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "expeditions/world-boss/reine-karka.html" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "expeditions/world-boss/tequatl-le-sans-soleil.html" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "expeditions/world-boss/triple-terreur/", class: "future" }
+       ]
+     };
+
+     var ean = {
+       name : "Histoires secondaires - Occurrences d'anomalie",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D & V", class: "future" }
+       ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Plaine d'Ashford / Champs de Gendarran" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Champs de Gendarran / Province de metrica" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+     break;
+
+   case 4:
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "expeditions/world-boss/ulgoth-le-modniir.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "expeditions/world-boss/griffe-de-jormag.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html", class: "future" }
+       ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "expeditions/world-boss/triple-terreur/" },
+         { duration: 105, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "expeditions/world-boss/reine-karka.html", class: "future" }
+       ]
+     };
+
+     var ean = {
+       name : "Histoires secondaires - Occurrences d'anomalie",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R & V", class: "future" }
+       ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+     break;
+
+   case 6:
+
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "expeditions/world-boss/le-megadestructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "expeditions/world-boss/ulgoth-le-modniir.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html", class: "future" }
+       ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "expeditions/world-boss/reine-karka.html" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "expeditions/world-boss/tequatl-le-sans-soleil.html" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "expeditions/world-boss/triple-terreur/", class: "future" }
+       ]
+     };
+
+     var ean = {
+       name : "Histoires secondaires - Occurrences d'anomalie",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
+       ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  15, bgcolor: "rgba(166,107,190,0.3)", name: "", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+     break;
+
+   case 8:
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "expeditions/world-boss/griffe-de-jormag.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "expeditions/world-boss/le-megadestructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html", class: "future" }
+       ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "expeditions/world-boss/triple-terreur/" },
+         { duration: 105, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+       ]
+     };
+
+     var ean = {
+       name : "Histoires secondaires - Occurrences d'anomalie",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
+       ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Plaine d'Ashford / Champs de Gendarran" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Champs de Gendarran / Province de metrica" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+     break;
+
+   case 10:
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "expeditions/world-boss/ulgoth-le-modniir.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "expeditions/world-boss/griffe-de-jormag.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html", class: "future" }
+       ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  30, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "expeditions/world-boss/reine-karka.html" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "expeditions/world-boss/tequatl-le-sans-soleil.html" },
+         { duration:  15, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+       ]
+     };
+
+     var ean = {
+       name : "Histoires secondaires - Occurrences d'anomalie",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
+       ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+     break;
+
+   case 12:
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "expeditions/world-boss/le-megadestructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "expeditions/world-boss/ulgoth-le-modniir.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html", class: "future" }
+       ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  30, bgcolor: "#E99AB8",  name: "" },
+         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "expeditions/world-boss/triple-terreur/" },
+         { duration:  75, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+       ]
+     };
+
+     var ean = {
+       name : "Histoires secondaires - Occurrences d'anomalie",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
+       ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  15, bgcolor: "rgba(166,107,190,0.3)", name: "", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+     break;
+
+   case 14:
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "expeditions/world-boss/griffe-de-jormag.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "expeditions/world-boss/le-megadestructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html", class: "future" }
+       ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  60, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "expeditions/world-boss/reine-karka.html" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "expeditions/world-boss/tequatl-le-sans-soleil.html", class: "future" } /* verifier */
+       ]
+     };
+
+     var ean = {
+       name : "Histoires secondaires - Occurrences d'anomalie",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
+       ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+     break;
+
+   case 16:
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "expeditions/world-boss/ulgoth-le-modniir.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "expeditions/world-boss/griffe-de-jormag.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html", class: "future" }
+       ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "expeditions/world-boss/tequatl-le-sans-soleil.html" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "expeditions/world-boss/triple-terreur/" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "expeditions/world-boss/reine-karka.html", class: "future" }
+       ]
+     };
+
+     var ean = {
+       name : "Histoires secondaires - Occurrences d'anomalie",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
+       ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+     break;
+
+   case 18:
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "expeditions/world-boss/le-megadestructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "expeditions/world-boss/ulgoth-le-modniir.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html", class: "future" }
+       ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "expeditions/world-boss/reine-karka.html" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "expeditions/world-boss/tequatl-le-sans-soleil.html" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "expeditions/world-boss/triple-terreur/", class: "future" }
+       ]
+     };
+
+     var ean = {
+       name : "Histoires secondaires - Occurrences d'anomalie",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
+       ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  15, bgcolor: "rgba(166,107,190,0.3)", name: "", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+     break;
+
+   case 20:
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "expeditions/world-boss/griffe-de-jormag.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "expeditions/world-boss/le-megadestructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html", class: "future" }
+       ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "expeditions/world-boss/triple-terreur/" },
+         { duration: 105, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+       ]
+     };
+
+     var ean = {
+       name : "Histoires secondaires - Occurrences d'anomalie",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
+       ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Plaine d'Ashford / Champs de Gendarran" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Champs de Gendarran / Province de metrica" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+     break;
+
+   case 22:
+     var wb = {
+       name: "World boss",
+       img: "/medias/images/succ.s-de-boss.png",
+       link: "expeditions/world-boss/",
+       type: 'wb',
+       phases: [
+         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "expeditions/world-boss/le-destructeur.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Chamane de Svanir", chatlink:"[&BH4BAAA=]", link: "expeditions/world-boss/gouffre-gele.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "expeditions/world-boss/ulgoth-le-modniir.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
+         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "expeditions/world-boss/griffe-de-jormag.html" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
+         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "expeditions/world-boss/taidha-covington.html", class: "future" }
+       ]
+     };
+
+     var hwb = {
+       type: 'wb',
+       phases: [
+         { duration:  60, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "expeditions/world-boss/reine-karka.html" },
+         { duration:  45, bgcolor: "#E99AB8", name: "" },
+         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "expeditions/world-boss/tequatl-le-sans-soleil.html", class: "future" }
+       ]
+     };
+
+     var ean = {
+       name : "Histoires secondaires - Occurrences d'anomalie",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/occurrences-d-anomalie.html",
+       type: 's3',
+       phases: [
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
+       ]
+     };
+
+     var pofdv = {
+       name: "Domaine de Vabbi",
+       img: "/medias/images/1769812.png",
+       link: "gw2-pof/domaine-de-vabbi/",
+       type: 'pof',
+       phases: [
+         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
+         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
+       ]
+     };
+
+     var awbs = {
+       name : "Événements actuels",
+       img: "/medias/images/current-events.png",
+       link: "succes/histoires-annexes/",
+       type: 's4',
+       phases: [
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
+         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
+         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+       ]
+     };
+     break;
+ }
+
+
+
+
+
+
+
+
+
+
+/**
+ * DONNÉES AGENTS DU PACTE
+ */
+
+ var reset_UTC_hour = 8;
+
+ var pact_agents = [
+   {
+     day: 'Dimanche',
+     loc: 'Mehem@[&BIsHAAA=] Fox@[&BDoBAAA=] Derwena@[&BC0AAAA=] Yana@[&BP8DAAA=] Katyn@[&BIUCAAA=] Verma@[&BCECAAA=]'
+   },
+   {
+     day: 'Lundi',
+     loc: 'Mehem@[&BIcHAAA=] Fox@[&BEwDAAA=] Derwena@[&BKYBAAA=] Yana@[&BNIEAAA=] Katyn@[&BIMCAAA=] Verma@[&BA8CAAA=]'
+   },
+   {
+     day: 'Mardi',
+     loc: 'Mehem@[&BH8HAAA=] Fox@[&BEgAAAA=] Derwena@[&BBkAAAA=] Yana@[&BKgCAAA=] Katyn@[&BGQCAAA=] Verma@[&BIMBAAA=]'
+   },
+   {
+     day: 'Mercredi',
+     loc: 'Mehem@[&BH4HAAA=] Fox@[&BMIBAAA=] Derwena@[&BKEAAAA=] Yana@[&BP0CAAA=] Katyn@[&BDgDAAA=] Verma@[&BPEBAAA=]'
+   },
+   {
+     day: 'Jeudi',
+     loc: 'Mehem@[&BKsHAAA=] Fox@[&BF0AAAA=] Derwena@[&BIMAAAA=] Yana@[&BO4CAAA=] Katyn@[&BF0GAAA=] Verma@[&BOQBAAA=]'
+   },
+   {
+     day: 'Vendredi',
+     loc: 'Mehem@[&BJQHAAA=] Fox@[&BMMCAAA=] Derwena@[&BNUGAAA=] Yana@[&BJsCAAA=] Katyn@[&BHsBAAA=] Verma@[&BNMAAAA=]'
+   },
+   {
+     day: 'Samedi',
+     loc: 'Mehem@[&BH8HAAA=] Fox@[&BNMCAAA=] Derwena@[&BJIBAAA=] Yana@[&BBEDAAA=] Katyn@[&BEICAAA=] Verma@[&BBABAAA=]'
+   }
+ ];
+
+
+
+
+
+
+
+
+
+
+
+/**
+ * SCRIPT TIMERS
+ */
+
+ function autoConvertUTC2 (document) {
+   function pad (s) {
+     return (s < 10 ? '0' : '') + s;
+   }
+   [].forEach.call(document.querySelectorAll('.utc-auto-convert2'), function(v, i) {
+     var time = v.innerHTML.match(/(\d?\d):(\d\d)/);
+     if (!time) {
+       return;
+     }
+
+     var date = new Date();
+     date.setUTCHours(time[1], time[2], 0, 0);
+
+     if (date.getTimezoneOffset() != 0) {
+       var offset = (-1 * date.getTimezoneOffset() / 60);
+       v.innerHTML = ' <span style="cursor:help; border-bottom:1px dotted #6E6E6E;" title="C\'est votre fuseau horaire (UTC' + (offset < 0 ? offset : '+' + offset) + ')">' + pad(date.getHours()) + ':' + pad(date.getMinutes()) + '</span>';
+     }
+   });
+ }
+
+ function updateTimes() {
+   $('.event-bar-segment').each(function () {
+     var offset = $(this).data('offset');
+     var now2 = new Date();
+     var startHour = Math.floor(now2.getUTCHours()/2)*2;
+     var offsetHours = 0;
+
+     if (offset > 119){
+         offsetHours = 2;
+     } else if (offset > 59){
+         offsetHours = 1;
+     }
+     var correctedTime = ""+(startHour + offsetHours);
+
+     var hour = ("00" + correctedTime).slice(-2);
+     var minute = ("00" + (offset%60)).slice(-2);
+
+     $(this).find('.event-time').text(hour + ":" + minute);
+   });
+ }
+
+ function movePointer(document,showLocalTime) {
+   var now = new Date();
+   var hour = ("00" + now.getUTCHours()).slice(-2);
+   var minute = ("00" + now.getUTCMinutes()).slice(-2);
+   var currentLocalTime = moment();
+   var localHour = ("00" + currentLocalTime.hour()).slice(-2);
+   var localMinute = ("00" + currentLocalTime.minute()).slice(-2);
+   var percentOfTwoHours = (((hour % 2) + (minute / 60)) * 50 ) * (120/135);
+
+   $('.event-pointer .server span').text(hour + ":" + minute);
+ 	 $('.event-pointer .local span').text(localHour + ":" + localMinute);
+   $('.event-pointer').css('left', percentOfTwoHours + "%");
+
+   var currentStartHour = Math.floor(now.getUTCHours()/2)*2;
+   if (currentStartHour != startHour){
+     window.location.reload(true);
+   }
+ }
+
+function _init_timers_toolbar() {
+  $(document).on('click', '#timers-toggle a.toggle', function(e) {
+    e.preventDefault();
+
+    var type = $(this).data('type'),
+        checked = $(this).hasClass('toggled'),
+        timersTypes = localStorage.getItem("timersTypes"),
+        arr = [],
+        ipts = $('#timers-toggle a.toggle');
+
+    if(!checked) {
+      $('.type-'+type).removeClass('type-hidden');
+      $(this).addClass('toggled');
+    } else {
+      $('.type-'+type).addClass('type-hidden');
+      $(this).removeClass('toggled');
+    }
+
+    $.each( ipts, function( k, ipt ) {
+      var type = $(ipt).data('type');
+      if( $(ipt).hasClass('toggled') ) {
+        arr.push(type);
+      }
+    });
+
+    localStorage.setItem("timersTypes", arr);
+  });
+
+}
+
+/**
+ * SCRIPT AGENTS DU PACTE
+ */
+
+function refreshAtUTC(hours, minutes, seconds) {
+  var now = new Date();
+  var then = new Date();
+  var dayUTC = new Date();
+
+  if(now.getUTCHours() > hours || (now.getUTCHours() == hours && now.getUTCMinutes() > minutes) || now.getUTCHours() == hours && now.getUTCMinutes() == minutes && now.getUTCSeconds() >= seconds) {
+    then.setUTCDate(now.getUTCDate() + 1);
+  }
+
+  then.setUTCHours(hours);
+  then.setUTCMinutes(minutes);
+  then.setUTCSeconds(seconds);
+
+  var timeout = (then.getTime() - now.getTime());
+  setTimeout(function() { window.location.reload(true); }, timeout);
+}
+
+/**
+ * INIT
+ */
+
+function _init_timers_toolbar_hide_bars() {
+
+  var timersTypes = localStorage.getItem("timersTypes");
+
+  if(timersTypes) {
+    timersTypes = timersTypes.split(',');
+
+    $('.timers-wrapper div[class*=type-], .timers-wrapper h2[class*=type-]').addClass('type-hidden');
+
+    $.each(timersTypes, function(i, k) {
+      $('.timers-wrapper .type-'+k).removeClass('type-hidden');
+    });
+  }
+
+}
+
+ function _init_timer() {
+
+   var $timer = $('#content-area').find('div[data-timer]');
+
+   if($timer.length > 0) {
+     $('#content-area div[data-timer]').each(function() {
+       var $timer = $(this);
+
+       if(typeof($timer.data('id')) !== 'undefined') {
+         var tid = $timer.data('id'),
+             inner = $timer.html(),
+             ids = tid.split(','),
+             html = '';
+
+
+        if(typeof($timer.data('toolbar')) !== 'undefined') {
+
+          var karma_d = new Date(),
+              karma_n = karma_d.getUTCDay();
+
+          if( karma_d.getUTCHours() < reset_UTC_hour){
+           if( karma_n == 0 ){
+             karma_n = 6;
+           }
+           else{
+             karma_n = karma_n - 1;
+           }
+          }
+
+          var karma_s = (typeof(pact_agents[karma_n]) !== 'undefined') ? pact_agents[karma_n].day : 'Erreur',
+              karma_t = (typeof(pact_agents[karma_n]) !== 'undefined') ? pact_agents[karma_n].loc : 'Positions inconnues';
+
+          html += '<div class="timers-toolbar">'+
+                    '<div id="pact-div" title="Positions du ' + karma_s.toLowerCase() + ' - Reset à '+ reset_UTC_hour + 'h UTC (autorefresh de la page), l\'inventaire change au reset quotidien.">'+
+                      '<span id="pact-span"><b><a href="https://www.lebusmagique.fr/pages/gw2-hearth-of-thorns/maitrises/le-reseau-des-agents-du-pacte.html">Réseau d\'agents du Pacte </a></b></span>'+
+                      '<copy-button id="copy-button" target-text="' +karma_s+' # '+karma_t + '">'+
+                        '<img  src="https://www.lebusmagique.fr/medias/images/waypointicon.png" valign="bottom" width="15px" height="15px"/>'+
+                        'Copier les points de passage'+
+                      '</copy-button>'+
+                      '</div><!-- #pact-div -->';
+
+                html += '<ul id="timers-toggle">';
+
+                var timersTypes = localStorage.getItem("timersTypes");
+                if(timersTypes) {
+                  timersTypes = timersTypes.split(',');
+                }
+
+                $.each(types, function(k, v) {
+                  if(timersTypes) {
+                    var toggled = (timersTypes.indexOf(k) >= 0) ? 'toggled' : '';
+                  } else {
+                    var toggled = 'toggled';
+                  }
+
+                  html += '<li><a href="#!" data-type="'+k+'" class="toggle '+toggled+'">'+v+'</a></li>';
+                });
+                html += '</ul><!-- #timers-toggle -->';
+
+          html += '</div><!-- .timers-toolbar -->';
+
+          refreshAtUTC(reset_UTC_hour,0,0);
+          _init_timers_toolbar();
+        }
+
+        html += '<div class="timers-wrapper" id="event-wrapper">' +
+                 '<div class="event-limit">' +
+                   '<span class="event-limit-text">Heure suivante</span>' +
+                 '</div>' +
+                 '<div class="event-pointer">' +
+                   '<span class="server event-pointer-time utc-auto-convert"><strong>Heure serveur</strong><span>00:00</span></span>' +
+                   '<span class="local event-pointer-time utc-auto-convert"><strong>Votre heure</strong><span>00:00</span></span>' +
+                 '</div>' +
+                 '<div class="spacer"></div>';
+
+        $.each(ids, function(i, k) {
+
+          k = k.trim();
+
+          if(typeof(window[k]) !== 'undefined') {
+
+            var metaEvent = window[k];
+
+            if(metaEvent.phases) {
+
+              var offset = 0;
+              var type = (typeof(metaEvent.type) !== 'undefined') ? 'type-' + metaEvent.type : '' ;
+
+              if (typeof(metaEvent.name) !== 'undefined') {
+                html += '<h2 class="'+type+'">'+
+                          '<span class="mw-headline" id="' + metaEvent.name + '">'+
+                            '<a href="https://www.lebusmagique.fr/pages/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>'+
+                          '</span>'+
+                          '<img src="https://www.lebusmagique.fr' + metaEvent.img + '" width="24px"/>'+
+                        '</h2>';
+              } else {
+                html += '<div class="spacer"></div>';
+              }
+
+              html += '<div class="event-bar '+type+'">';
+
+              $.each(metaEvent.phases, function(i, metaPhase) {
+
+
+                var segmentClass = (typeof(metaPhase.class) !== 'undefined' ? metaPhase.class : '');
+                var segmentLabel = (typeof(metaPhase.link) !== 'undefined' ? '<a href="/pages/' + metaPhase.link + '" title="' + metaPhase.name + '">' + metaPhase.name + '</a>' : metaPhase.name);
+                var segmentLink = (typeof(metaPhase.chatlink) !== 'undefined' ? '<copy-button target-text="' + metaPhase.name + ' - ' + metaPhase.chatlink + '" id="copy-button"><img src="https://www.lebusmagique.fr/medias/images/waypointicon.png" width="15px" height="15px" valign="bottom" ></copy-button>' : '');
+
+                html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
+                        '<span class="event-time utc-auto-convert2"></span>'+
+                        '<span class="event-name">'+ segmentLabel + segmentLink +'</span>';
+
+                html += '</div><!-- .event-bar-segment -->';
+
+
+                offset += metaPhase.duration;
+              });
+
+              html += '</div><!-- .event-bar -->';
+
+            }
+
+          }
+
+        });
+
+         html += '</div><!-- .event-wrapper -->';
+
+         $timer.html(html);
+
+         if(typeof($timer.data('toolbar')) !== 'undefined') {
+           _init_timers_toolbar_hide_bars();
+         }
+
+       }
+     });
+
+     movePointer(document,0);
+     updateTimes();
+     autoConvertUTC2(document);
+     setInterval(movePointer,10000,document,1);
+
+   }
+
+ }
+
+
+ $(document).ready(function() {
+   _init_timer();
+ });

@@ -1,0 +1,219 @@
+div[data-timer] {
+
+
+  .timers-toolbar {
+    background: url('https://www.lebusmagique.fr/medias/images/ban-courte-timer.jpg') no-repeat center center;
+    background-size: cover;
+    position: relative;
+    padding: 20px;
+    margin-bottom: 20px;
+
+    #timers-toggle {
+      /* position: absolute; */
+      /* top: 20px; */
+      /* left: 20px; */
+      background: rgba(0, 0, 0, .25);
+      padding: .5em 1em;
+      border-radius: 4px;
+      max-width: 175px;
+      list-style: none;
+      margin: 0;
+    }
+
+    #timers-toggle a {
+      display: block;
+      width: 100%;
+      text-align: left;
+      color: #fff;
+      font-weight: bold;
+      margin: .25em 0;
+      cursor: pointer;
+      color: #fff;
+      text-decoration: none;
+      outline: none;
+    }
+
+    #timers-toggle a:active,
+    #timers-toggle a:hover,
+    #timers-toggle a:focus {
+      color: #fff !important;
+    }
+
+    #timers-toggle a:before {
+      content: '\f070';
+      display:inline-block;
+      font-family: FontAwesome;
+      font-weight: normal;
+      margin-right: .5em;
+    }
+
+    #timers-toggle a.toggled:before {
+      content: '\f06e';
+    }
+
+    #pact-div {
+      text-align:center;
+      float: right;
+    }
+  }
+
+
+  .timers-wrapper {
+    padding-top: 2em;
+    position: relative;
+    margin-bottom: 20px;
+
+
+    .spacer {
+      height: 10px;
+      width: 100%;
+    }
+
+    .type-hidden {
+      display:none !important;
+    }
+
+    span.event-name a {
+        color: Black;
+    }
+
+    .event-pointer {
+        position: absolute;
+        height: 102%;
+        border-left: 2px solid red;
+        z-index:400;
+        top: 0;
+        transition: left 1s ease-in-out;
+    }
+    .event-pointer .local {
+        position: absolute;
+        left: 0;
+        background: red;
+        color: white;
+        font-size: 0.8em;
+        font-weight: bold;
+        padding: 4px 6px;
+        margin-left: -2px;
+    }
+    .event-pointer .server {
+        position: absolute;
+        right: 2px;
+        background: #B6B6B6;
+        color: white;
+        font-size: 0.8em;
+        font-weight: bold;
+        padding: 4px 6px;
+        margin-left: 0px;
+    }
+    .event-pointer .local strong {
+        position: absolute;
+        top: 2.1em;
+        color: #B9B9B9;
+        left: 6px;
+        width: 10em;
+    }
+    .event-pointer .server strong {
+        position: absolute;
+        top: 2.1em;
+        color: #B9B9B9;
+        right: 6px;
+        width: 10em;
+        text-align: right;
+    }
+    .event-pointer-time {
+        position: absolute;
+        background: red;
+        color: white;
+        font-weight: bold;
+        padding: 2px 6px;
+        margin-left: -2px;
+        white-space: nowrap;
+    }
+    .event-limit {
+        position: absolute;
+        height: 102%;
+        border-left: 2px solid #AAA;
+        margin-left: -1px;
+        top: 0;
+        left: 88.88%;
+        transition: left 1s ease-in-out;
+    }
+    .event-limit-text {
+        position: absolute;
+        background: #AAA;
+        color: white;
+        font-weight: bold;
+        padding: 2px 6px;
+        margin-left: -2px;
+        white-space: nowrap;
+      font-size: 0.8em;
+    }
+    .event-bar {
+        display: flex;
+        flex-wrap: nowrap;
+        /* border: 1px solid black; */
+        border-width: 1px 1px 1px 1px;
+    }
+    .event-bar-segment {
+        box-sizing: border-box;
+        padding: 0.5em;
+        font-size: 0.8em;
+        position: relative;
+        font-weight: bold;
+      color: black;
+    }
+    .event-bar-segment.future {
+        color: #AAA;
+    }
+    .event-time {
+        display: inline-block;
+        padding: 0px 0 2px 0;
+        margin: 2px;
+        color: rgba(0,0,0,0.6);
+        font-weight: normal;
+    }
+    .event-name {
+        display: block;
+    }
+
+    .event-bar-segment.future .event-name a {
+        color: #AAA;
+    }
+    h2 {
+    text-align: left;
+    }
+    h2 > img {
+      vertical-align: middle;
+            width: 24px;
+    }
+
+    .event-name {
+      /* white-space: nowrap;
+      text-overflow: ellipsis;
+      overflow: hidden;
+      display: block; */
+    }
+
+    .event-name copy-button {
+      display: block;
+    }
+
+    .event-name copy-button button {
+      cursor: pointer;
+      padding-left: .5em !important;
+      padding-right: .5em !important;
+    }
+  }
+
+
+  @media screen and (max-width: 650px) {
+    #pact-div {
+      float:none;
+      margin-bottom: 20px;
+    }
+
+    #timers-toggle {
+      max-width: 100%;
+    }
+  }
+}
