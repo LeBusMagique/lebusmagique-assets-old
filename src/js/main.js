@@ -3,6 +3,11 @@ var LBM_TOOLS_API = 'https://outils.lebusmagique.fr/api';
 @import "../../node_modules/moment/moment.js";
 
 @import "topbottom.js";
+
+$('input:checkbox').bind('ifToggled', function() {
+  $(this).click();
+});
+
 @import "cclnprix.js";
 @import "mailwebmaster.js";
 @import "sommaire.js";
