@@ -1,6 +1,8 @@
 var achievementsdailytips = {
 	500: "Trouvez des idées de recettes dans <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/guides/la-forge-mystique/\">notre dossier spécial sur la Forge Mystique</a>.",
 	1262: "Découvrez notre guide complet du pays des merveilles d\'Hivernel : <a target=\"_blank\" rel=\"nofollow\" href=\"https://goo.gl/1tru5W\">https://goo.gl/1tru5W</a>.",
+	1263: "<p>Voir guide :&nbsp;<a href=\"http://www.lebusmagique.fr/pages/mises-a-jour-passees/hivernel-2014/activite-orchestre-de-sonneur.html\" title=\"Activité : Orchestre de sonneurs\">Activit&eacute; : Orchestre de sonneurs</a>"
+	1264: "<a href=\"http://www.lebusmagique.fr/medias/images/gw100-2.jpg\" rel=\"iframe\" title=\"Gw100 2\"><img alt=\"Gw100 2\" class=\"img-left\" src=\"http://www.lebusmagique.fr/medias/images/gw100-2.jpg?fx=r_350_196\" style=\"width: 250px; height: 141px;\" /></a>Donnez une pi&egrave;ces &agrave; Ho-Ho-Tron au Promontoire Divin, ce dernier se trouve de l&#39;autre c&ocirc;t&eacute; de la coupole lorsque l&#39;escorte de dolyak n&#39;est pas active. En arrivant du Point de Passage du Pavillon de la Couronne&nbsp;<img alt=\"waypoint-map-icon.png\" height=\"20\" src=\"http://www.lebusmagique.fr/medias/images/waypoint-map-icon.png\" width=\"20\" /><strong>[&amp;BCwDAAA=]</strong><strong>,</strong> faites le tour par la gauche. L&#39;escorte de dolyak ne dure que quelque minutes, si Ho-Ho-Tron n&#39;est pas l&agrave; attendez la fin de l&#39;escorte.&nbsp;Ce succ&egrave;s ne peux &ecirc;tre accompli qu&#39;une seule fois par an."
 	1837: "Dans les Champs de ruine, au point de passage de la mine d\'Hellion <copy-button id=\"copy-button\" target-text=\"[&BEsBAAA=]\">[&BEsBAAA=]</copy-button>, sortez de la mine et grimper sur la colline.<br />Vous pouvez aussi récolter dans votre <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/guides/home/l-instance-personnelle.html\">instance personnelle</a> charr <copy-button id=\"copy-button\" target-text=\"[&BKsDAAA=]\">[&BKsDAAA=]</copy-button>.",
 	1838: "Récoltez des pommes de terre au sud du Point de passage de Fablegriffe <copy-button id=\"copy-button\" target-text=\"[&BMcDAAA=]\">[&BMcDAAA=]</copy-button>.",
 	1839: "Rendez-vous au Point de passage de la Garnison <strong><copy-button id=\"copy-button\" target-text=\"[&BPEAAAA=]\">[&BPEAAAA=]</copy-button></strong> et montez les escaliers derrière le Soldat séraphin Diedra (cœur).",
@@ -125,6 +127,7 @@ var achievementsdailytips = {
 	2591: "<a target=\"_blank\" rel=\"nofollow\" href=\"/pages/expeditions/fractales-des-brumes/fractale-de-l-alliance-de-la-fournaise.html\">Fournaise de la Fusion</a>. RA = 42.",
 	2597: "<a target=\"_blank\" rel=\"nofollow\" href=\"/pages/expeditions/fractales-des-brumes/non-classee.html\">Non classé</a>. RA = 0.",
 	2598: "<a target=\"_blank\" rel=\"nofollow\" href=\"/pages/expeditions/fractales-des-brumes/fractale-oasis-du-crepuscule.html\">Oasis du crépuscule</a>. RA = 45.",
+	2789: "<p>Optenez les pr&eacute;sents emball&eacute;s aupr&egrave;s du marchand d&#39;Hivernel et offrez-les aux&nbsp;orphelins du Promontoire divin tous les jours pour obtenir des augmentations de karma et d&#39;exp&eacute;rience. Utilisez les nourritures d&#39;hivernel ainsi que le buff de votre hall de guilde pour augmenter ces r&eacute;compenses. Voici une carte&nbsp;pour localiser les orphelins (carte en cours de mise &agrave; jour pour 2017) :&nbsp;</p><p style=\"text-align: center;\"><a href=\"http://www.lebusmagique.fr/medias/images/gw2-donation-drive-orphan-location-guide-23.jpg\" rel=\"iframe\" title=\"Gw2 donation drive orphan location guide 23\"><img alt=\"Gw2 donation drive orphan location guide 23\" height=\"336\" src=\"http://www.lebusmagique.fr/medias/images/gw2-donation-drive-orphan-location-guide-23.jpg?fx=r_600_337\" width=\"390\" /></a></p>",
 	2870: "Terminer trois des cinq succès quotidiens disponibles dans la Super Adventure Box.",
 	2872: "Terminer trois des cinq succès quotidiens disponibles dans la Super Adventure Box.",
 	2876: "Terminer trois des cinq succès quotidiens disponibles dans la Super Adventure Box.",
@@ -207,6 +210,7 @@ var achievementsdailytips = {
 	2988: "Ouvrez le coffre bronze de cette aventure. Nos astuces : <a target=\"_blank\" rel=\"nofollow\" href=\"https://goo.gl/VUZ3fV\">https://goo.gl/VUZ3fV</a>.",
 	2989: "RA : Niv. 92 = 136.",
 	2991: "RA : Niv. 34 = 33 ; 48 = 58.",
+	3085: "Terminez l'ensemble des succès suivants.",
 	3038: "RA : Niv. 88 = 129 ; 98 = 146.",
 	3044: "RA : Niv. 30 = 26 ; 38 = 40.",
 	3045: "RA : Niv. 54 = 68 ; 63 = 85.",
@@ -241,6 +245,7 @@ var achievementsdailytips = {
 	3238: "<a target=\"_blank\" rel=\"nofollow\" href=\"/pages/expeditions/fractales-des-brumes/fractale-de-l-observatoire-detruit.html\">Observatoire détruit</a>. RA = 106.",
 	3237: "<strong>Complexe souterrain</strong> (<a target=\"_blank\" rel=\"nofollow\" href=\"https://an-d.me/2q35EVN\">https://an-d.me/2q35EVN</a>). RA = 66.",
 	3245: "Retrouvez toutes les informations utiles dans notre guide du <a target=\"_blank\" rel=\"nofollow\" href=\"https://goo.gl/nDNp3v\">Chaos des neiges</a>.",
+	3253: "Voir <a href=\"http://www.lebusmagique.fr/pages/mises-a-jour-passees/hivernel-2014/guide-infinirarium-de-tixx.html\" title=\"Guide : Infinirarium de Tixx\">Guide : Infinirarium de Tixx</a>"
 	3458: "RA : Niv. 100 = 150.",
 	3464: "RA : Niv. 75 = 105.",
 	3478: "RA : Niv. 50 = 61.",
