@@ -22,7 +22,7 @@ function _init_itemstats() {
 
   var $itemstats = $('#content-area').find('[data-itemstats]');
 
-  console.log($itemstats.length);
+  // console.log($itemstats.length);
 
   if($itemstats.length > 0) {
 
@@ -49,7 +49,7 @@ function _init_itemstats() {
           } else if(typeof(res.details.stat_choices) !== 'undefined') {
             var ids = res.details.stat_choices.join(',');
             var stats_name = new Array();
-            console.log(ids);
+            // console.log(ids);
             $.get('https://api.guildwars2.com/v2/itemstats?ids=' + ids + '&lang=fr').done(function(res) {
               if(res) {
 
