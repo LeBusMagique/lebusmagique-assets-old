@@ -1,11 +1,11 @@
 div[id^="itemstats-details-"] {
 
   $columns: 2;
-  $column-gap: 2em;
+  $column-gap: 4em;
 
   background: #fff;
-  padding: 1em 2em;
-  max-width: 360px;
+  padding: 1.5em 2em 1em;
+  color: #555;
 
   ul {
     columns: $columns;
@@ -16,6 +16,8 @@ div[id^="itemstats-details-"] {
     -moz-column-gap: $column-gap;
     column-gap: $column-gap;
 
-    padding-left: 1em;
+    padding-left: 1.5em;
+    margin-left: 0;
+    white-space: nowrap;
   }
 }
