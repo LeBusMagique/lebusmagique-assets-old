@@ -23,3 +23,5 @@ $('input:checkbox').bind('ifToggled', function() {
 
 @import "embedrecipe.js";
 @import "timers.js";
+
+@import "itemstats.js";
