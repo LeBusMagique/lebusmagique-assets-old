@@ -1,0 +1,31 @@
+table#wbTable {
+
+  th, td {
+    white-space: nowrap;
+  }
+
+
+    tr {
+
+      td {
+        text-align: center;
+
+        &.tar {
+          text-align: right;
+        }
+      }
+
+      &.current {
+        background: rgba(210,30,30,0.9);
+      }
+
+      &.next {
+        background: rgba(240,170,30,0.9);
+      }
+
+      &.done {
+        background: rgba(100, 150, 0, 0.9);
+      }
+    }
+
+}
