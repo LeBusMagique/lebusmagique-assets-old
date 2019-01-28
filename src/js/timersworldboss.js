@@ -61,7 +61,7 @@ function twb_init_checkbox(){
 
       $.each(types, function(k, type) {
         // $('table#wbTable input[id^='+type+']').prop('checked', true).parents('tr').css('background', 'rgba(100, 150, 0, 0.9)');
-        $('table#wbTable input[id^='+type+']').prop('checked', true).parents('tr').addClass('done');
+        $('table#wbTable a[id^='+type+']').parents('tr').addClass('done');
       });
     }
 
@@ -75,10 +75,11 @@ function twb_save_checkbox(id){
   var key = 'LBM_WB_SAVED',
       now = new Date().toISOString().substr(0, 10),
       saved = localStorage.getItem(key),
-      checked = $('table#wbTable input#'+id).prop('checked'),
       type = id.substring(0, 8);
 
-  $('table#wbTable input[id^='+type+']').prop('checked', checked).parents('tr').toggleClass('done');
+  $('table#wbTable a[id^='+type+']').parents('tr').toggleClass('done');
+
+  var checked = $('table#wbTable a#'+id).parents('tr').hasClass('done');
 
   if(saved) {
 
@@ -147,7 +148,8 @@ function _init_timersworldboss() {
     twb_highlight_row();
     twb_init_checkbox();
 
-    $(document).on('click', 'table#wbTable input[type="checkbox"]', function(e) {
+    $(document).on('click', 'table#wbTable a.checkbox', function(e) {
+      e.preventDefault();
       var id = $(this).attr('id');
       twb_save_checkbox(id);
     });
