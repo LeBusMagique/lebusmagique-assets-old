@@ -158,7 +158,7 @@ var timers_worldboss_data = [
     ],
     rewards: {
       items: '1',
-      dragonite: '12-25',
+      dragonite: '15-25',
     },
     link: ''
   },
