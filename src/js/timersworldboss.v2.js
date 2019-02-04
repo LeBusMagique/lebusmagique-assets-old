@@ -1,5 +1,5 @@
 /**
- * Penser à mettre les heures de spawns en UTC !!!
+ * Penser à mettre les heures de spawns en UTC ;)
  */
 
 var timers_worldboss_data = [
@@ -236,7 +236,6 @@ var timers_worldboss_data = [
      h = '0' + h;
    }
 
-   // construct id of row to highlight
    var id = h + "" + m,
        $table = $('table#wbTable');
 
@@ -264,8 +263,6 @@ var timers_worldboss_data = [
 
  function twb_init_checkbox(){
 
-   // localStorage : https://developer.mozilla.org/fr/docs/Web/API/Storage/LocalStorage
-
    var key = 'LBM_WB_SAVED',
        now = new Date().toISOString().substr(0, 10),
        saved = localStorage.getItem(key);
@@ -277,10 +274,9 @@ var timers_worldboss_data = [
        localStorage.removeItem(key);
      } else {
        var types = choices;
-       types.splice(0, 1); // Retirer la date
+       types.splice(0, 1);
 
        $.each(types, function(k, type) {
-         // $('table#wbTable input[id^='+type+']').prop('checked', true).parents('tr').css('background', 'rgba(100, 150, 0, 0.9)');
          $('table#wbTable a[id^='+type+']').parents('tr').addClass('done');
        });
      }
@@ -329,18 +325,18 @@ var timers_worldboss_data = [
 function twb_countdown(i) {
 
   var object = $('table#wbTable tr td#cd' + i);
- 	// var innerHTML = object.html().split(' ');
 
   var spawn = object.parents('tr').data('spawn');
+  spawn = convert_to_local_time(spawn);
 
  	if (object.parents('tr').index() !== 0){
- 		var currentDate = new Date();
- 		var eventDate = new Date();
-    var hours = spawn.split(':');
+ 		var currentDate = new Date(),
+        eventDate = new Date(),
+        hours = spawn.split(':');
 
-     eventDate.setHours(hours[0], hours[1], 0);
+    eventDate.setHours(hours[0], hours[1], 0);
 
-     if (eventDate < currentDate) {
+    if (eventDate < currentDate) {
  			eventDate.setTime(eventDate.getTime() + (24*60*60*1000));
  		}
 
@@ -352,12 +348,10 @@ function twb_countdown(i) {
  		minutesCD = parseInt(secondsToEvent / 60);
  		secondsCD = parseInt(secondsToEvent % 60);
 
-    // @todo : afficher le bon décompte !!
-
-     object.html( convert_to_local_time(spawn) + ' (dans ' + (hoursCD > 0 ? hoursCD + 'h ' : '') + (minutesCD > 0 ? minutesCD + 'min ' : '') + secondsCD + 's)' );
+    object.html( spawn + ' (dans ' + (hoursCD > 0 ? hoursCD + 'h ' : '') + (minutesCD > 0 ? minutesCD + 'min ' : '') + secondsCD + 's)' );
 
  	} else {
-     object.html( convert_to_local_time(spawn) + ' (en cours)' );
+    object.html( spawn + ' (en cours)' );
  	}
 
  	setTimeout(twb_countdown, 1000, i);
@@ -367,7 +361,6 @@ function convert_to_local_time(time) {
   function pad (s) {
     return (s < 10 ? '0' : '') + s;
   }
-
 
   if (typeof(time) == 'undefined') {
     return;
@@ -464,7 +457,6 @@ function _init_timers_worldboss() {
           twb_countdown(i);
         }
 
-
     });
   }
 
@@ -472,7 +464,5 @@ function _init_timers_worldboss() {
 
 
 $(document).ready(function() {
-
   _init_timers_worldboss();
-
 });
