@@ -204,13 +204,182 @@ var timers_worldboss_data = [
   // },
 ];
 
-var startHour = new Date();
-startHourUTC = startHour.getUTCHours();
-startMinUTC = startHour.getUTCMinutes();
 
-console.log('hourUTC', startHourUTC + ':' + startMinUTC);
-console.log('hourLocal', startHour.getHours() + ':' + startHour.getMinutes());
 
+
+
+
+
+
+
+
+/*
+    DO NOT EDIT AFTER THIS LINE !!
+ */
+
+ function twb_highlight_row(idPreviousRow){
+   var date = new Date();
+   var h = date.getUTCHours();
+   var m = date.getUTCMinutes();
+
+   if (m<15) {
+     m = "00";
+   } else if (m<30) {
+     m = "15";
+   } else if (m<45) {
+     m = "30";
+   } else {
+     m = "45"
+   }
+
+   if(h < 10) {
+     h = '0' + h;
+   }
+
+   // construct id of row to highlight
+   var id = h + "" + m,
+       $table = $('table#wbTable');
+
+   if (idPreviousRow == null || idPreviousRow != id) {
+
+     var $tr = $table.find('tr#'+id),
+         rowIndex = $tr.index();
+
+     $('table#wbTable tr').removeClass('current').removeClass('next');
+
+     $tr.addClass('current');
+     $tr.next().addClass('next');
+
+     for (var i = 0; i<rowIndex; i++) {
+       var nodeToShift = $table.find('tr').get(1);
+       nodeToShift.remove();
+       $table.append(nodeToShift);
+     }
+   }
+
+   setTimeout('twb_highlight_row("'+id+'");','1000');
+   return true;
+ }
+
+
+ function twb_init_checkbox(){
+
+   // localStorage : https://developer.mozilla.org/fr/docs/Web/API/Storage/LocalStorage
+
+   var key = 'LBM_WB_SAVED',
+       now = new Date().toISOString().substr(0, 10),
+       saved = localStorage.getItem(key);
+
+   if(saved) {
+     var choices = saved.split('|');
+
+     if(choices.indexOf(now) < 0) {
+       localStorage.removeItem(key);
+     } else {
+       var types = choices;
+       types.splice(0, 1); // Retirer la date
+
+       $.each(types, function(k, type) {
+         // $('table#wbTable input[id^='+type+']').prop('checked', true).parents('tr').css('background', 'rgba(100, 150, 0, 0.9)');
+         $('table#wbTable a[id^='+type+']').parents('tr').addClass('done');
+       });
+     }
+
+   }
+
+ }
+
+ function twb_save_checkbox(id){
+
+   var key = 'LBM_WB_SAVED',
+       now = new Date().toISOString().substr(0, 10),
+       saved = localStorage.getItem(key),
+       type = id.substring(0, 8);
+
+   $('table#wbTable a[id^='+type+']').parents('tr').toggleClass('done');
+
+   var checked = $('table#wbTable a#'+id).parents('tr').hasClass('done');
+
+   if(saved) {
+
+     var choices = saved.split('|');
+
+     if(checked) {
+       choices.push(type);
+     } else {
+       var found = choices.indexOf(type);
+       if(found >= 0) {
+         choices.splice(found, 1);
+       }
+     }
+
+   } else {
+
+     var choices = new Array();
+     choices.push(now);
+     choices.push(type);
+
+   }
+
+   var saved_choices = choices.join('|');
+   localStorage.setItem(key, saved_choices);
+
+ }
+
+function twb_countdown(i) {
+
+  var object = $('table#wbTable tr td#cd' + i);
+ 	// var innerHTML = object.html().split(' ');
+
+  var spawn = object.parents('tr').data('spawn');
+
+ 	if (object.parents('tr').index() !== 0){
+ 		var currentDate = new Date();
+ 		var eventDate = new Date();
+    var hours = spawn.split(':');
+
+     eventDate.setHours(hours[0], hours[1], 0);
+
+     if (eventDate < currentDate) {
+ 			eventDate.setTime(eventDate.getTime() + (24*60*60*1000));
+ 		}
+
+    var hoursCD, minutesCD, secondsCD;
+ 		var secondsToEvent = (eventDate.getTime() - currentDate.getTime()) / 1000;
+
+    hoursCD = parseInt(secondsToEvent / 3600);
+ 		secondsToEvent = secondsToEvent % 3600;
+ 		minutesCD = parseInt(secondsToEvent / 60);
+ 		secondsCD = parseInt(secondsToEvent % 60);
+
+    // @todo : afficher le bon décompte !!
+
+     object.html( convert_to_local_time(spawn) + ' (dans ' + (hoursCD > 0 ? hoursCD + 'h ' : '') + (minutesCD > 0 ? minutesCD + 'min ' : '') + secondsCD + 's)' );
+
+ 	} else {
+     object.html( convert_to_local_time(spawn) + ' (en cours)' );
+ 	}
+
+ 	setTimeout(twb_countdown, 1000, i);
+}
+
+function convert_to_local_time(time) {
+  function pad (s) {
+    return (s < 10 ? '0' : '') + s;
+  }
+
+
+  if (typeof(time) == 'undefined') {
+    return;
+  }
+
+  var time = time.split(':'),
+      date = new Date();
+
+  date.setUTCHours(time[0], time[1], 0, 0);
+
+  return pad(date.getHours()) + ':' + pad(date.getMinutes());
+}
 
 function _init_timers_worldboss() {
 
@@ -268,7 +437,7 @@ function _init_timers_worldboss() {
               chests = (wb.rewards.chests) ? '<td class="tar">' + wb.rewards.chests + ' <img src="/medias/images/gilded-coffer.png?fx=r_16_16" width="16" height="16" alt="Coffre de champion" /></td>' : '<td class="tac">&times;</td>';
 
 
-          table +=  '<tr id="' + wb.start + '"><th>' + wb.name + '</th>'+
+          table +=  '<tr id="' + wb.start + '" data-spawn="' + wb.spawn + '"><th>' + wb.name + '</th>'+
                     ' <td><copy-button id="copy-button" target-text="' + wb.waypoint + '">' + wb.waypoint + '</copy-button></td>'+
                     ' <td id="cd' + i + '">' + wb.spawn + '</td>'+
                     items +
@@ -281,6 +450,20 @@ function _init_timers_worldboss() {
         table += '</tbody></table>';
 
         timersworldboss.html(table);
+
+        twb_highlight_row();
+        twb_init_checkbox();
+
+        $(document).on('click', 'table#wbTable a.checkbox', function(e) {
+          e.preventDefault();
+          var id = $(this).attr('id');
+          twb_save_checkbox(id);
+        });
+
+        for (var i=1; i<=114; i++){
+          twb_countdown(i);
+        }
+
 
     });
   }
