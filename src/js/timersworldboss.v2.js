@@ -427,7 +427,7 @@ function _init_timers_worldboss() {
             return x < y ? -1 : x > y ? 1 : 0;
         });
 
-        var table = '<table id="wbTable"><thead><tr><th>&nbsp;</th><th>Point de passage</th><th>Horaire (Europe Centrale)</th><th colspan="3">Récompenses</th><th>Fait</th></tr></thead><tbody>';
+        var table = '<table id="wbTable"><thead><tr><th>&nbsp;</th><th>Point de passage</th><th>Horaire</th><th colspan="3">Récompenses</th><th>Fait</th></tr></thead><tbody>';
 
         $.each(dataSort, function(k, wb) {
 
