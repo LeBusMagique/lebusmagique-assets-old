@@ -15,7 +15,7 @@ var timers_worldboss_data = [
       dragonite: '15-25',
       chests: '2'
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/golem-marque-ii.html'
   },
   {
     id: 'Gui',
@@ -29,7 +29,7 @@ var timers_worldboss_data = [
       items: '1',
       dragonite: '3-5'
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/guivre-de-la-jungle.html'
   },
   {
     id: 'Jor',
@@ -43,7 +43,7 @@ var timers_worldboss_data = [
       dragonite: '15-25',
       chests: '2'
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/griffe-de-jormag.html'
   },
   {
     id: 'Beh',
@@ -57,7 +57,7 @@ var timers_worldboss_data = [
       items: '1',
       dragonite: '3-5',
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/behemoth-des-ombres.html'
   },
   {
     id: 'Teq',
@@ -69,7 +69,7 @@ var timers_worldboss_data = [
       dragonite: '20',
       chests: '2'
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/tequatl-le-sans-soleil.html'
   },
   {
     id: 'Teq',
@@ -81,7 +81,7 @@ var timers_worldboss_data = [
       dragonite: '20',
       chests: '2'
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/tequatl-le-sans-soleil.html'
   },
   {
     id: 'Tai',
@@ -92,7 +92,7 @@ var timers_worldboss_data = [
       items: '1',
       dragonite: '3-5',
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/taidha-covington.html'
   },
   {
     id: 'Cha',
@@ -106,7 +106,7 @@ var timers_worldboss_data = [
       items: '1',
       dragonite: '3-5'
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/gouffre-gele.html'
   },
   {
     id: 'Meg',
@@ -118,7 +118,7 @@ var timers_worldboss_data = [
     rewards: {
       items: '1'
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/le-megadestructeur.html'
   },
   {
     id: 'Ele',
@@ -133,7 +133,7 @@ var timers_worldboss_data = [
       dragonite: '3-5',
       chests: '2'
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html'
   },
   {
     id: 'Gra',
@@ -147,7 +147,7 @@ var timers_worldboss_data = [
       dragonite: '40',
       chests: '2'
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/triple-terreur/'
   },
   {
     id: 'Des',
@@ -160,7 +160,7 @@ var timers_worldboss_data = [
       items: '1',
       dragonite: '15-25',
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/le-destructeur.html'
   },
   {
     id: 'Ulg',
@@ -174,7 +174,7 @@ var timers_worldboss_data = [
       dragonite: '3-5',
       chests: '2'
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/ulgoth-le-modniir.html'
   },
   {
     id: 'Kar',
@@ -188,7 +188,7 @@ var timers_worldboss_data = [
       dragonite: '30',
       chests: '2'
     },
-    link: ''
+    link: '/pages/expeditions/world-boss/reine-karka.html'
   },
   // {
   //   id: '',
@@ -427,10 +427,14 @@ function _init_timers_worldboss() {
           var i = k + 1,
               items = (wb.rewards.items) ? '<td class="tar">' + wb.rewards.items + ' <img src="/medias/images/35px-tarnished-chain-armor.png?fx=r_16_16" width="16" height="16" alt="Objet Gold" /></td>' : '<td class="tac">&times;</td>',
               dragonite = (wb.rewards.dragonite) ? '<td class="tar">' + wb.rewards.dragonite + ' <img src="/medias/images/dragonite-ore.png?fx=r_16_16" width="16" height="16" alt="Minerai de dragonite" /></td>' : '<td class="tac">&times;</td>',
-              chests = (wb.rewards.chests) ? '<td class="tar">' + wb.rewards.chests + ' <img src="/medias/images/gilded-coffer.png?fx=r_16_16" width="16" height="16" alt="Coffre de champion" /></td>' : '<td class="tac">&times;</td>';
+              chests = (wb.rewards.chests) ? '<td class="tar">' + wb.rewards.chests + ' <img src="/medias/images/gilded-coffer.png?fx=r_16_16" width="16" height="16" alt="Coffre de champion" /></td>' : '<td class="tac">&times;</td>',
+              name = wb.name
 
+          if(typeof(wb.link) !== 'undefined' && wb.link.length > 0) {
+            name = ['<a href="', wb.link, '" target="_blank">', wb.name, '</a>'].join('');
+          }
 
-          table +=  '<tr id="' + wb.start + '" data-spawn="' + wb.spawn + '"><th>' + wb.name + '</th>'+
+          table +=  '<tr id="' + wb.start + '" data-spawn="' + wb.spawn + '"><th>' + name + '</th>'+
                     ' <td><copy-button id="copy-button" target-text="' + wb.waypoint + '">' + wb.waypoint + '</copy-button></td>'+
                     ' <td id="cd' + i + '">' + wb.spawn + '</td>'+
                     items +

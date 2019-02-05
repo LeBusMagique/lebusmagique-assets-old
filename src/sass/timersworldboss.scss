@@ -4,42 +4,54 @@ table#wbTable {
     white-space: nowrap;
   }
 
+  th {
+    a {
+      color: #fff;
+      border-bottom: 1px dotted rgba(255, 255, 255, .75);
 
-    tr {
-
-      td {
-        text-align: center;
-
-        &.tar {
-          text-align: right;
-        }
-
-        a.checkbox:before {
-          content: '\f0c8';
-          font-family: 'Font Awesome 5 Pro';
-          color: #fff;
-          display: inline;
-          font-weight: bold;
-          font-size: 1.2em;
-        }
-      }
-
-      &.current {
-        background: rgba(210,30,30,0.9);
-      }
-
-      &.next {
-        background: rgba(240,170,30,0.9);
-      }
-
-      &.done {
-        background: rgba(100, 150, 0, 0.9);
-
-        a.checkbox:before {
-          content: '\f14a';
-        }
+      &:hover, &:active, &:focus {
+        color: rgba(255, 255, 255, .5) !important;
+        border-bottom: 1px dotted rgba(255, 255, 255, .25);
       }
     }
+  }
+
+
+  tr {
+
+    td {
+      text-align: center;
+
+      &.tar {
+        text-align: right;
+      }
+
+      a.checkbox:before {
+        content: '\f0c8';
+        font-family: 'Font Awesome 5 Pro';
+        color: #fff;
+        display: inline;
+        font-weight: bold;
+        font-size: 1.2em;
+      }
+    }
+
+    &.current {
+      background: rgba(210,30,30,0.9);
+    }
+
+    &.next {
+      background: rgba(240,170,30,0.9);
+    }
+
+    &.done {
+      background: rgba(100, 150, 0, 0.9);
+
+      a.checkbox:before {
+        content: '\f14a';
+      }
+    }
+  }
 
 
 
