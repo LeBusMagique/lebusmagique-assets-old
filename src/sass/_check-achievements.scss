@@ -1,0 +1,31 @@
+.check[class*="achievement_"] {
+
+  .fa-lock {
+    color: orange !important;
+  }
+
+  .fa-check {
+    color: lightgreen !important;
+  }
+
+  .fa-times {
+    color: red !important;
+
+    &.pending {
+      color: orange !important;
+    }
+  }
+
+  .fa-info-circle {
+    font-size: .8em;
+    color: #fff !important;
+  }
+
+  span {
+    &.inpr {
+      color: orange !important;
+      font-weight:bold;
+    }
+  }
+
+}

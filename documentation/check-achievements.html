@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>check-achievements</title>
+    <link rel="stylesheet" href="../lebusmagique.min.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.1/css/all.css" integrity="sha384-fnmOCqbTlWIlj8LyTjo7mOUStjsKC4pOpQbqyi7RrhN7udi9RwhKkMHpvLbHG9Sr" crossorigin="anonymous">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="../lebusmagique.min.js" charset="utf-8"></script>
+    <script src="../lebusmagique.check-achievements.min.js" charset="utf-8"></script>
+    <base href="https://www.lebusmagique.fr" target="_blank">
+  </head>
+  <body>
+
+
+    <hr />
+    <hr />
+    <hr />
+
+    <p>Formulaire temporaire</p>
+    <div style="background-color: #444444;border: 1px solid #fefefe;border-top: 0px;margin: -5px;padding: 8px;">
+      <label for="achievements_api_key">
+        <a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître votre avancement des succès suivants.<br/>
+        Les données sont mises à jour toutes les 5 minutes.<br/><br/>
+        <strong>Légende :</strong> <i class="fa fa-key"></i> Clé d'API requise <i class="fa fa-lock"></i> À déverrouiller <i class="fa fa-times" style="color:red;"></i> À faire <i class="fa fa-check" style="color:lightgreen;"></i> Terminé
+      </label>
+      <input type="text" id="achievements_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level">
+      <button id="achievements_send" class="btn btn-primary">Valider</button>
+      <button id="achivements_reset" class="btn btn-error pull-right">Réinitialiser</button>
+    </div>
+
+    <hr />
+    <hr />
+    <hr />
+
+
+
+    <h2>Succès terminé/non terminé</h2>
+    <p><strong>Code :</strong></p>
+    <code>&lt;span class="gw2ccln" data-id="89379"&gt;...&lt;/span&gt;</code>
+    <p><strong>Résultat :</strong></p>
+    <p>Ancrage au sol : <span class="check achievement_4221">Ancrage au sol</span></p>
+
+    <h2>Succès avec nombre d'objectifs</h2>
+    <p><strong>Code :</strong></p>
+    <code>&lt;span class="check achievement_2217"&gt;&nbsp;&lt;/span&gt;</code>
+    <p><strong>Résultat :</strong></p>
+    <p>Expert des fractales : <span class="check achievement_2217">Expert des fractales</span></p>
+    <p>Collection de mini-petits raptors : <span class="check achievement_3914">&nbsp;</span></p>
+
+    <h2>Succès en pointant un objectif</h2>
+    <p><strong>Code :</strong></p>
+    <code>&lt;span class="check achievement_2217 text_2217_12"&gt;&nbsp;&lt;/span&gt;</code>
+    <p><strong>Résultat :</strong></p>
+    <p>Niveau de la fractale : 51 (text) : <span class="check achievement_2217 text_2217_0">Niveau de la fractale : 51</span></p>
+    <p>Niveau de la fractale : 60 (text) : <span class="check achievement_2217 text_2217_9">Niveau de la fractale : 60</span></p>
+    <p>Niveau de la fractale : 63 (text) : <span class="check achievement_2217 text_2217_12">Niveau de la fractale : 63</span></p>
+    <p>Niveau de la fractale : 88 (text) : <span class="check achievement_2415 text_2415_12">Niveau de la fractale : 88</span></p>
+    <p>Hache de mirage (skin) : <span class="check achievement_3685 skin_7402">&nbsp;</span></p>
+    <p>Mini-petit raptor vert (minipet) : <span class="check achievement_3914 minipet_589">&nbsp;</span></p>
+    <p>Mini-petit raptor doré (minipet) : <span class="check achievement_3914 minipet_588">&nbsp;</span></p>
+    <p>Pétale d'iboga (item) : <span class="check achievement_3685 item_83920">&nbsp;</span></p>
+
+    <h2>Succès de collection</h2>
+    <p><strong>Code :</strong></p>
+    <code>&lt;span class="check achievement_2368"&gt;&nbsp;&lt;/span&gt;</code>
+    <p><strong>Résultat :</strong></p>
+    <p>Ad Infinitum I : Limite finie : <span class="check achievement_2351">Ad Infinitum III : Sans limite</span></p>
+    <p>Ad Infinitum II : Limite supérieure : <span class="check achievement_2557">Ad Infinitum III : Sans limite</span></p>
+    <p>Ad Infinitum III : Sans limite : <span class="check achievement_2368">Ad Infinitum III : Sans limite</span></p>
+
+    <h2>Succès répétable</h2>
+    <p><strong>Code :</strong></p>
+    <code>&lt;span class="check achievement_4070"&gt;&nbsp;&lt;/span&gt;</code>
+    <p><strong>Résultat :</strong></p>
+    <p>Messager céleste : <span class="check achievement_4070">Messager céleste</span></p>
+    <p>Festival de feu d'artifices : <span class="check achievement_4084">Festival de feu d'artifices</span></p>
+
+  </body>
+</html>
