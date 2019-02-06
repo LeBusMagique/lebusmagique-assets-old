@@ -99,7 +99,7 @@ function check_achievements() {
                     icon = icon_times_pending;
                   }
 
-                  $('.check.achievement_' + v.id).html(icon + ' &times;&nbsp;' + v.repeated + ' <i class="fas fa-info-circle" title="'+ info +'"></i>');
+                  $('.check.achievement_' + v.id).html(icon + ' &times;&nbsp;' + v.repeated + ' <i class="fas fa-info-circle" data-ext-tooltip="'+ info +'"></i>');
                 } else if(typeof(v.unlocked) !== 'undefined' && !v.unlocked) {
                   $('.check.achievement_' + v.id).html(icon_lock);
                 } else if(v.done) {
