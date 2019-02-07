@@ -94,7 +94,7 @@ function check_achievements() {
                   if(my_points == achievements[v.id].point_cap) {
                     $('.check.achievement_' + v.id).html(icon_check);
                   } else {
-                    $('.check.achievement_' + v.id).html('<span class="inpr">' + v.current + '<small>/' + v.max + '</small></span> - '+ my_points +'<small>/' + point_cap + '</small>&nbsp;'+icon_anet_points);
+                    $('.check.achievement_' + v.id).html('<span class="inpr">' + icon_times_pending + ' ' + v.current + '<small>/' + v.max + '</small> - '+ my_points +'<small>/' + point_cap + '</small>&nbsp;'+icon_anet_points + '</span>');
                   }
 
                 } else if(typeof(v.unlocked) !== 'undefined' && !v.unlocked) {
