@@ -23,19 +23,23 @@ function check_achievements() {
   var achievements_api_key = $('#achievements_api_key').val();
   var reload_data;
 
-  if(achievements_api_key.length == 0) {
-    clearTimeout(reload_data);
-    return;
-  }
+
 
   var achievements = $('span.check[class*=achievement_]');
   var ids = new Array();
-
   var icon_key = '<i class="fa fa-key"></i>';
   var icon_lock = '<i class="fa fa-lock"></i>';
   var icon_check = '<i class="fa fa-check"></i>';
   var icon_times = '<i class="fa fa-times"></i>';
   var icon_times_pending = '<i class="fa fa-times pending"></i>';
+  var icon_anet_points = '<img alt="20px arenanet points" height="20" src="http://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" width="20">';
+
+  achievements.html(icon_key);
+
+  if(achievements_api_key.length == 0) {
+    clearTimeout(reload_data);
+    return;
+  }
 
   achievements.each(function(k, ach) {
 
@@ -85,21 +89,14 @@ function check_achievements() {
                 if(v.repeated) {
 
                   var my_points = achievements[v.id].tiers[0].points * v.repeated,
-                      tiers_points = achievements[v.id].tiers[0].points,
-                      info, icon;
+                      point_cap = achievements[v.id].point_cap;
 
                   if(my_points == achievements[v.id].point_cap) {
-                    // Vous avez obtenu tous les points
-                    info = 'Tu as obtenu tous les points pour ce succès.';
-                    icon = icon_check;
+                    $('.check.achievement_' + v.id).html(icon_check);
                   } else {
-                    // Vous pouvez le terminer x fois pour obtenir tous les points
-                    var x = (achievements[v.id].point_cap - my_points) / tiers_points;
-                    info = 'Termine ce succès ' + x + ' fois pour obtenir tous les points.';
-                    icon = icon_times_pending;
+                    $('.check.achievement_' + v.id).html('<span class="inpr">' + v.current + '<small>/' + v.max + '</small></span> - '+ my_points +'<small>/' + point_cap + '</small>&nbsp;'+icon_anet_points);
                   }
 
-                  $('.check.achievement_' + v.id).html(icon + ' &times;&nbsp;' + v.repeated + ' <i class="fas fa-info-circle" data-ext-tooltip="'+ info +'"></i>');
                 } else if(typeof(v.unlocked) !== 'undefined' && !v.unlocked) {
                   $('.check.achievement_' + v.id).html(icon_lock);
                 } else if(v.done) {
@@ -110,7 +107,7 @@ function check_achievements() {
                     .not('[class*="item_"]')
                     .not('[class*="minipet_"]')
                     .not('[class*="skin_"]')
-                    .html('<span class="inpr">' + v.current + '</span>/' + v.max);
+                    .html('<span class="inpr">' + v.current + '<small>/' + v.max + '</small></span>');
                 }
 
                 if('undefined' != typeof(v.bits) && 'undefined' != typeof(achievements[v.id].bits)) {

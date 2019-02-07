@@ -1,18 +1,22 @@
 .check[class*="achievement_"] {
 
+  $green: #2ecc71 !important;
+  $red: #e74c3c !important;
+  $orange: #f39c12 !important;
+
   .fa-lock {
-    color: orange !important;
+    color: $orange;
   }
 
   .fa-check {
-    color: lightgreen !important;
+    color: $green;
   }
 
   .fa-times {
-    color: red !important;
+    color: $red;
 
     &.pending {
-      color: orange !important;
+      color: $orange;
     }
   }
 
@@ -23,9 +27,13 @@
 
   span {
     &.inpr {
-      color: orange !important;
+      color: $orange;
       font-weight:bold;
     }
+  }
+
+  img {
+    vertical-align: bottom;
   }
 
 }
