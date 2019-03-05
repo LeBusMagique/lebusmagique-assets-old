@@ -10,20 +10,17 @@ function check_achievements_api_key() {
     check_achievements();
   });
 
-  $('#achivements_reset').on('click', function() {
+  $('#achievements_reset').on('click', function() {
     localStorage.removeItem("achievements_api_key");
     $('#achievements_api_key').val('').focus();
     check_achievements();
   });
-
 
 }
 
 function check_achievements() {
   var achievements_api_key = $('#achievements_api_key').val();
   var reload_data;
-
-
 
   var achievements = $('span.check[class*=achievement_]');
   var ids = new Array();
@@ -137,6 +134,28 @@ function check_achievements() {
 
 }
 
+function init_check_achievements_form() {
+  var target;
+
+  if($(document).find("#sidebar-two").length > 0) {
+    target = $("#sidebar-two > .widget").first();
+  } else {
+    target = $("#content-area #view-page #rows > .row-container").first();
+  }
+
+  target.before(
+    '<div id="check-achievements-form">' +
+      '<h4>Suivez votre progression</h4>' +
+      '<div class="inner">' +
+        '<p><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître votre avancement des succès suivants. Les données sont mises à jour toutes les 5 minutes.</p>' +
+        '<p><strong>Légende :</strong> <i class="fa fa-key"></i> Clé d\'API requise <i class="fa fa-lock"></i> À déverrouiller <i class="fa fa-times" style="color:red;"></i> À faire <i class="fa fa-check" style="color:lightgreen;"></i> Terminé</p>' +
+        '<input type="text" id="achievements_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level">' +
+        '<button id="achievements_send" class="btn btn-primary">Valider</button>' +
+        '<button id="achievements_reset" class="btn btn-error pull-right">Réinitialiser</button>' +
+      '</div>' +
+    '</div>'
+  );
+}
 
 
 function _init_check_achievements() {
@@ -146,6 +165,7 @@ function _init_check_achievements() {
   if($achievements.length > 0) {
 
     // @todo : Chercher s'il existe la sidebar, et ajouter le formulaire, ou l'ajouter dans le corps de la page
+    init_check_achievements_form();
     check_achievements_api_key();
     check_achievements();
 
