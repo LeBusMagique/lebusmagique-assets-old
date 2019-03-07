@@ -35,7 +35,6 @@ module.exports = function(grunt) {
             'src/js/achievementsdaily.js'
           ],
           'dist/lebusmagique.timersworldboss.min.js': 'src/js/timersworldboss.js',
-          'dist/lebusmagique.check-achievements.min.js': 'src/js/check-achievements.js',
         }
       }
     },

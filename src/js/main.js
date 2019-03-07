@@ -26,4 +26,4 @@ $('input:checkbox').bind('ifToggled', function() {
 
 @import "itemstats.js";
 
-// @import "check-achievements.js"
+@import "check-achievements.js"
