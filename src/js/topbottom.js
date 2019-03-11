@@ -7,11 +7,13 @@ $(document).ready(function(){
   $(window).scroll(function(){
     var posScroll = $(document).scrollTop(),
     speed = 300,
-    un = 150,
+    un = 350,
     top = 550;
 
     if (posScroll >= un) {
             $('.brand-logo').css("height","56px");
+    } else {
+      $('.brand-logo').css("height","100px");
     }
 
     if(posScroll >= top) {
