@@ -74,7 +74,7 @@
   background-image: url('https://www.lebusmagique.fr/medias/images/157354.png') !important;
 }
  /* Tutobus */
- .widget_page_category .nav-list a[href*="/tutobus/"]{
+ .widget_page_category .widget-title a[href*="/tutobus/"]{
     background-image: url('https://www.lebusmagique.fr/medias/images/041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png') !important;
     background-repeat: no-repeat !important;
     background-position: left center;
@@ -83,10 +83,12 @@
     padding-left: 30px;
 }
 
-.widget_page_category .dropdown a,
-.nav-collapse .dropdown-menu a,
+.widget_page_category .widget-content .nav-list li > a,
+#navbar .nav .subnav .nav li > a,
+#navbar .nav .subnav > a.subnav-toggle,
 .breadcrumb a,
 .column-content a:not(.pull-left) {
+		@include my-awesome-icon('/gw2-pof/', 'icpofmini.png');
 	/* Mises à jour passées */
 	@include my-awesome-icon('/reconstruction-arche/', 'icone-explorateur.png');
 	@include my-awesome-icon('/supporteur-de-tarrktun-legendaire.html', 'marchand-succes.png');
