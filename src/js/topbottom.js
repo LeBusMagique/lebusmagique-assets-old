@@ -7,7 +7,7 @@ $(document).ready(function(){
   $(window).scroll(function(){
     var posScroll = $(document).scrollTop(),
     speed = 300,
-    un = 350,
+    un = 250,
     top = 550;
 
     if (posScroll >= un) {
