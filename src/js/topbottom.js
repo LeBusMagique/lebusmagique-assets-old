@@ -7,16 +7,21 @@ $(document).ready(function(){
   $(window).scroll(function(){
     var posScroll = $(document).scrollTop(),
     speed = 300,
+    un = 150,
     top = 550;
+
+    if (posScroll >= un) {
+            $('.brand-logo').fadeIn(speed).css("height","56px");
+    } else {
+            $('.brand-logo').fadeOut(speed).css("height","100px");
+    }
 
     if(posScroll >= top) {
       $('.top_link').fadeIn(speed);
       $('.bas_link').fadeIn(speed);
-      $('.brand-logo').fadeIn(speed).css("height","56px");
     } else {
       $('.top_link').fadeOut(speed);
       $('.bas_link').fadeOut(speed);
-      $('.brand-logo').fadeOut(speed).css("height","100px");
     }
   });
 
