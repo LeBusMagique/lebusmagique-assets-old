@@ -45,7 +45,7 @@
 #navbar .nav .subnav .nav li > a,
 #navbar .nav .subnav > a.subnav-toggle,
 .breadcrumb a,
-.column-content a:not(.pull-left):not(.fancybox) {
+.column-content div:not(.media-object) a:not(.pull-left){
 	/* Mises à jour passées */
 	@include my-awesome-icon('/reconstruction-arche/', 'icone-explorateur.png');
 	@include my-awesome-icon('/supporteur-de-tarrktun-legendaire.html', 'marchand-succes.png');
