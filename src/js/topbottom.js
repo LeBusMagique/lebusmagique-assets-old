@@ -12,8 +12,6 @@ $(document).ready(function(){
 
     if (posScroll >= un) {
             $('.brand-logo').fadeIn(speed).css("height","56px");
-    } else {
-            $('.brand-logo').fadeOut(speed).css("height","100px");
     }
 
     if(posScroll >= top) {
