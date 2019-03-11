@@ -3,7 +3,7 @@
 	background-position: left center;
 	background-size: 24px 24px;
 	margin-left: 2px;
-	padding-left: 30px;
+	padding-left: 30px !important;
 }
 
 
@@ -22,42 +22,8 @@
   }
 }
 
-
-.nav-collapse .nav-item-1 .nav-link {
-  @extend %my-awesome-icon;
-  background-image: url('https://www.lebusmagique.fr/medias/images/icane-13.png') !important;
-}
-.nav-collapse .nav-item-1 .nav-link:hover {
-  @extend %my-awesome-icon;
-  background-image: url('https://www.lebusmagique.fr/medias/images/157354.png') !important;
-}
-.nav-collapse .nav-item-2 .nav-link {
-  @extend %my-awesome-icon;
-  background-image: url('https://www.lebusmagique.fr/medias/images/ic.ne-succ.s.png') !important;
-}
-.nav-collapse .nav-item-3 .nav-link {
-  @extend %my-awesome-icon;
-  background-image: url('https://www.lebusmagique.fr/medias/images/panel-shop2.png') !important;
-}
-.nav-collapse .nav-item-4 .nav-link {
-  @extend %my-awesome-icon;
-  background-image: url('https://www.lebusmagique.fr/medias/images/ic.ne-.claireur.png') !important;
-}
-.nav-collapse .nav-item-5 .nav-link {
-  @extend %my-awesome-icon;
-  background-image: url('https://www.lebusmagique.fr/medias/images/258335iconskritt.png') !important;
-}
-.nav-collapse .nav-item-6 .nav-link {
-  @extend %my-awesome-icon;
-  background-image: url('https://www.lebusmagique.fr/medias/images/logohot1-2.png') !important;
-}
-.nav-collapse .nav-item-7 .nav-link {
-  @extend %my-awesome-icon;
-  background-image: url('https://www.lebusmagique.fr/medias/images/icpofmini.png') !important;
-}
-
 	/* Menu vertical droite */
-.widget_page_category .widget-title a{
+.widget .widget-title a{
 	background-image: url('https://www.lebusmagique.fr/medias/images/40px-icone-.toile-histoire-vivante.png');
 	background-repeat: no-repeat;
 	background-position: left center;
@@ -65,16 +31,8 @@
 	padding-left: 25px;
 	padding-bottom: 6px;
 }
-.widget_page_category .dropdown-menu a {
-	@extend %my-awesome-icon;
-  background-image: url('https://www.lebusmagique.fr/medias/images/icane-13.png') !important;
-}
-.widget_page_category .dropdown-menu a:hover {
-	@extend %my-awesome-icon;
-  background-image: url('https://www.lebusmagique.fr/medias/images/157354.png') !important;
-}
  /* Tutobus */
- .widget_page_category .widget-title a[href*="/tutobus/"]{
+ .widget .widget-title a[href*="/tutobus/"]{
     background-image: url('https://www.lebusmagique.fr/medias/images/041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png') !important;
     background-repeat: no-repeat !important;
     background-position: left center;
@@ -83,12 +41,11 @@
     padding-left: 30px;
 }
 
-.widget_page_category .widget-content .nav-list li > a,
+.widget .widget-content .nav-list li > a,
 #navbar .nav .subnav .nav li > a,
 #navbar .nav .subnav > a.subnav-toggle,
 .breadcrumb a,
-.column-content a:not(.pull-left) {
-		@include my-awesome-icon('/gw2-pof/', 'icpofmini.png');
+.column-content a:not(.pull-left):not(.fancybox) {
 	/* Mises à jour passées */
 	@include my-awesome-icon('/reconstruction-arche/', 'icone-explorateur.png');
 	@include my-awesome-icon('/supporteur-de-tarrktun-legendaire.html', 'marchand-succes.png');
@@ -186,6 +143,7 @@
 	@include my-awesome-icon('/hivernel-2014/activite', '20px-event-wintersday.png');
 	@include my-awesome-icon('/hivernel/activites/', '20px-event-wintersday.png');
 	@include my-awesome-icon('/le-merveilleux-atelier-du-fabricant-de-jouets-tixx.html', 'merveilleuxateliertixx.png');
+	@include my-awesome-icon('/repaire-secret-des-bonshommes-de-neige.html', 'minibonhommedeneige.jpg');
 	/* Succès > Festivals > Festival des 4 vents */
 	@include my-awesome-icon('/festival-des-quatre-vents/', 'bazaar-of-the-four-winds.png');
 	@include my-awesome-icon('/boss-en-folie.html', 'event-boss-map-icon--1.png');
@@ -296,6 +254,8 @@
 	/* Guide > Hotobus */
 	@include my-awesome-icon('/hotobus/', 'green-school-bus2.png');
 	@include my-awesome-icon('/localisations-des-champignons-aux-tresors.html', '70862.png');
+	/* Guide > Monde Vivant */
+	@include my-awesome-icon('/monde-vivant/', 'icone-etoile-histoire-vivante.png');
 	/* Guide > Home */
 	@include my-awesome-icon('/home/', '66927.png');
 	@include my-awesome-icon('/chats/', 'chat-miniature.png');
@@ -325,6 +285,7 @@
 	@include my-awesome-icon('/barre-de-defiance.html', '25px-unshakable2.png');
 	@include my-awesome-icon('/les-quotidiennes-vite-fait-bien-fait.html', 'quotidien.png');
 	@include my-awesome-icon('/armes-des-brumes.html', '40px-zeghai-of-the-lost.png');
+	@include my-awesome-icon('/optimiser-ses-achats-a-la-compagnie-commerciale-du-lion-noir.html', 'cclncompagnoecommerciale2.png');
 	/* Guide > Dossier JcJ */
 	@include my-awesome-icon('/jcj/', '20px-tournament-master-map-icon-.png');
 	@include my-awesome-icon('/odd-legendaire-l-ascension.html', 'legendary-backpacks.png');
@@ -547,6 +508,9 @@
 	@include my-awesome-icon('/convergences-des-lamentations-i-elegie.html', 'iconecollectionrefuge.png');
 	@include my-awesome-icon('/convergences-des-lamentations-ii-requiem.html', 'iconecollectionrefuge.png');
 	@include my-awesome-icon('/une-porte-vers-le-passe.html', 'iconecollectionrefuge.png');
+	@include my-awesome-icon('/pics-de-chef-tonnerre/', 'ep5picsdecheftonnerre.png');
+	@include my-awesome-icon('/armes-de-sang-de-dragon.html', 'boucliersangdragon.png');
+	@include my-awesome-icon('/razziafelis-en-monde-contre-monde.html', 'warclicone.png');
 
 	/* Fin */
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
@@ -554,5 +518,6 @@
 	@include my-awesome-icon('/recette', 'forge-miyani-recette-icone-legende.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/cbpof', '1824200.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/crpof', '1824199.png'); // A PLACER EN FIN DE CODE
+	@include my-awesome-icon('/crpof-ciel-ouvert-griffon.html', 'mount-griffon.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/metapof', 'casinoblitz.png'); // A PLACER EN FIN DE CODE
 }
