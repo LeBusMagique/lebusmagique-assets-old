@@ -9,7 +9,14 @@
   background-size: cover;
   z-index: 900!important;
 }
-
+.som2 {
+  position: relative;
+  padding: 10px;
+  border: 1px none rgba(0, 0, 0, 0.41);
+  box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.41) inset;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
 #main-area .sidebar #som1 {
   position: fixed;
   top: 10px;
