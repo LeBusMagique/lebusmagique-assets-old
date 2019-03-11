@@ -12,9 +12,11 @@ $(document).ready(function(){
     if(posScroll >= top) {
       $('.top_link').fadeIn(speed);
       $('.bas_link').fadeIn(speed);
+      $('.brand-logo').fadeIn(speed).css("height","56px");
     } else {
       $('.top_link').fadeOut(speed);
       $('.bas_link').fadeOut(speed);
+      $('.brand-logo').fadeOut(speed).css("height","100px");
     }
   });
 
