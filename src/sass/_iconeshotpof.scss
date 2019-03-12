@@ -52,8 +52,8 @@ $hot-pof: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAcCAYAAAAX4C3rAAA
   }
 }
 
-.widget_page_category .dropdown a,
-.nav-collapse .dropdown-menu a {
+.widget .widget-content .nav-list li > a,
+#menu .nav .subnav > a.subnav-toggle{
   /* HoT */
   @include hot-pof-icon('/gw2-heart-of-thorns/', $hot);
   @include hot-pof-icon('/succes/general/explorateur/esprit-du-tigre.html', $hot);
@@ -142,7 +142,7 @@ $hot-pof: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAcCAYAAAAX4C3rAAA
   @include hot-pof-icon('/guides/farm/farm-tas-de-graines-de-lin.html', $hot);
   @include hot-pof-icon('/m-o-x-pour-votre-instance.html', $hot);
 }
-.column-content {
+.column-content div:not(.media-object) a:not(.pull-left) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
   @include hot-pof-icon-content('/succes/general/explorateur/esprit-du-tigre.html', $hot);
   @include hot-pof-icon-content('/succes/heart-of-thorns/', $hot);
