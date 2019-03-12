@@ -376,11 +376,11 @@ function convert_to_local_time(time) {
 
 function _init_timers_worldboss() {
 
-  var $timersworldboss = $('#content-area').find('[data-timers-wb]');
+  var $timersworldboss = $('#content').find('[data-timers-wb]');
 
   if($timersworldboss.length > 0) {
 
-    $('#content-area [data-timers-wb]').each(function() {
+    $('#content [data-timers-wb]').each(function() {
 
       var timersworldboss = $(this),
           inner = timersworldboss.html(),
