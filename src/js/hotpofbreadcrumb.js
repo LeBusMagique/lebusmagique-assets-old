@@ -104,7 +104,7 @@ var tooltips = {
 
 
 function add_tooltip_to_breadcrumbs(a) {
-  var $target = $('body #main-area #content-area ul.breadcrumb');
+  var $target = $('body #wrapper ol.breadcrumb');
   if($target.find('.hot-pof-icon').length == 0) {
       $target.append('<li class="hot-pof-icon" style="float:right;">'+a+'</li>');
   }

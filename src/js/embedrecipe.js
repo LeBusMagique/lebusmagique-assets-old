@@ -1,11 +1,11 @@
 
 function _init_embed_recipe() {
 
-  var $recipe = $('#content-area').find('div[data-recipe]');
+  var $recipe = $('#content').find('div[data-recipe]');
 
   if($recipe.length > 0) {
-    
-    $('#content-area div[data-recipe]').each(function() {
+
+    $('#content div[data-recipe]').each(function() {
 
       var recipe = $(this);
 
