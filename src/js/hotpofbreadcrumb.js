@@ -81,7 +81,8 @@ var hot_urls = [
   		'/capture-hall-guilde-refuge-de-chassevent.html',
   		'/chasses-a-la-prime/',
       '/raids/salle-des-chaines',
-      '/raids/gambit-de-forgeconte'
+      '/raids/gambit-de-forgeconte',
+      '/razziafelis-en-monde-contre-monde.html'
     ],
     hotpof_urls = [
       '/succes/les-collections/armes-legendaires/',
