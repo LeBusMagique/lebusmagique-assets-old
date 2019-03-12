@@ -20,13 +20,13 @@ function itemstats_uniqid() {
 
 function _init_itemstats() {
 
-  var $itemstats = $('#content-area').find('[data-itemstats]');
+  var $itemstats = $('#content').find('[data-itemstats]');
 
   // console.log($itemstats.length);
 
   if($itemstats.length > 0) {
 
-    $('#content-area [data-itemstats]').each(function() {
+    $('#content [data-itemstats]').each(function() {
 
       var itemstats = $(this);
 
