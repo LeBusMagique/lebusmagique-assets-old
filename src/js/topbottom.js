@@ -6,11 +6,13 @@ $(document).ready(function(){
 
   $(window).scroll(function(){
     var posScroll = $(document).scrollTop(),
+    var mediataille = $(document).clientWidth(),
     speed = 300,
     un = 250,
+    deux = 1200
     top = 550;
 
-    if (posScroll >= un) {
+    if (posScroll >= un & mediataille >= deux) {
             $('.brand-logo').css("height","56px");
     } else {
       $('.brand-logo').css("height","100px");
