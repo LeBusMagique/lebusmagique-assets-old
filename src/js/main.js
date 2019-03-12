@@ -13,7 +13,6 @@ $('input:checkbox').bind('ifToggled', function() {
 @import "sommaire.js";
 @import "copybutton.js";
 @import "aidecapturehall.js";
-@import "bannierecliquable.js";
 @import "themes.js"
 @import "hotpofbreadcrumb.js";
 @import "quantcast.js";
