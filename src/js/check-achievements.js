@@ -137,10 +137,10 @@ function check_achievements() {
 function init_check_achievements_form() {
   var target;
 
-  if($(document).find("#sidebar-two").length > 0) {
-    target = $("#sidebar-two > .widget").first();
+  if($(document).find("aside#sidebar").length > 0) {
+    target = $("aside#sidebar #sidebar-wrapper > .widget").first();
   } else {
-    target = $("#content-area #view-page #rows > .row-container").first();
+    target = $("#content #view-page #rows > .row-container").first();
   }
 
   target.before(
