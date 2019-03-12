@@ -46,8 +46,8 @@ li.rss_item > a.item_title,
 #menu .nav .subnav .nav li > a,
 #menu .nav .subnav > a.subnav-toggle,
 .breadcrumb a,
-.column-content :not(.media-list) a:not(.pull-left),
-.column-content div:not(.media-object) a:not(.pull-left){
+.column-content :not(.media-list) a,
+.column-content div:not(.media-object) a{
 	/* Mises à jour passées */
 	@include my-awesome-icon('/reconstruction-arche/', 'icone-explorateur.png');
 	@include my-awesome-icon('/supporteur-de-tarrktun-legendaire.html', 'marchand-succes.png');
