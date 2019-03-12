@@ -1,4 +1,5 @@
 $(document).ready(function(){
+      var mediataille = $(document).clientWidth(),
 
   $('body')
     .append('<a href="#top" class="top_link" title="Revenir en haut de page"></a>')
@@ -6,7 +7,6 @@ $(document).ready(function(){
 
   $(window).scroll(function(){
     var posScroll = $(document).scrollTop(),
-    var mediataille = $(document).clientWidth(),
     speed = 300,
     un = 250,
     deux = 1200
