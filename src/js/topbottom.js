@@ -1,5 +1,4 @@
 $(document).ready(function(){
-      var mediataille = $(document).clientWidth(),
 
   $('body')
     .append('<a href="#top" class="top_link" title="Revenir en haut de page"></a>')
@@ -9,11 +8,11 @@ $(document).ready(function(){
     var posScroll = $(document).scrollTop(),
     speed = 300,
     un = 250,
-    deux = 1200
     top = 550;
 
-    if (posScroll >= un & mediataille >= deux) {
-            $('.brand-logo').css("height","56px");
+    if (posScroll >= un) {
+      if(window.innerWidth>1199) {
+            $('.brand-logo').css("height","56px"); }
     } else {
       $('.brand-logo').css("height","100px");
     }
