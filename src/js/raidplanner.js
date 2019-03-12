@@ -2,7 +2,7 @@ $(document).ready(function() {
   $.getJSON( "https://waldolf.fr/overlay/?data=raidplanner&days=10", function(data) {
     var lbm_events_index_url = 'https://event.lebusmagique.fr/raidplanner/',
         lbm_events_view_url = lbm_events_index_url + 'events/view/',
-        $target = $('.sidebar .widget').first(),
+        $target = $('#sidebar .widget').first(),
         $widget = '<div class="widget widget-raidplanner"><p class="widget-title"><a href="'+lbm_events_index_url+'" target="_blank"><img src="https://www.lebusmagique.fr/medias/images/meta-26px.png" height="24px"> Événements LBM</a></p><div class="items-container"></div></div>';
 
     if(typeof(data.events)!=='undefined') {
