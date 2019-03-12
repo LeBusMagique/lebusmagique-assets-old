@@ -10,10 +10,11 @@
     }
 
     .items-container {
-      background-color: rgba(68, 68, 68, 1);
-      border-right: 1px solid rgba(255,255,255,1);
-      border-left: 1px solid rgba(255,255,255,1);
-      border-bottom: 1px solid rgba(255,255,255,1);
+      // background-color: rgba(68, 68, 68, 1);
+      // border-right: 1px solid rgba(255,255,255,1);
+      // border-left: 1px solid rgba(255,255,255,1);
+      // border-bottom: 1px solid rgba(255,255,255,1);
+      font-size: .9em;
 
       .item {
         .item-infos {
@@ -28,6 +29,11 @@
           strong a {
             color: #000000;
           }
+        }
+
+        ul {
+          margin-left: 0;
+          list-style: none;
         }
       }
     }
