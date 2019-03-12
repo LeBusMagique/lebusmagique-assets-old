@@ -1332,10 +1332,10 @@ function _init_timers_toolbar_hide_bars() {
 
  function _init_timer() {
 
-   var $timer = $('#content-area').find('div[data-timer]');
+   var $timer = $('#content').find('div[data-timer]');
 
    if($timer.length > 0) {
-     $('#content-area div[data-timer]').each(function() {
+     $('#content div[data-timer]').each(function() {
        var $timer = $(this);
 
        if(typeof($timer.data('id')) !== 'undefined') {
