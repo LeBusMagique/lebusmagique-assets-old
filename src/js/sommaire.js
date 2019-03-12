@@ -15,16 +15,16 @@ $(function() {
 // Sommaire colonne de droite
 function _init_sommaire() {
 	var $link_image_src = $('link[rel="image_src"]');
-	var $sommaire = $('#main-area .content div#som1');
+	var $sommaire = $('#content #main div#som1');
 
-	if($link_image_src.find() && $sommaire.find() && $sommaire.length) {
+	if($link_image_src.find() && $sommaire.find() && $sommaire.length > 0) {
 		var link_image_src = $link_image_src.attr('href');
 		$sommaire.css('background-image', 'url("'+link_image_src+'")');
 	}
 
-	if($sommaire.find() && $sommaire.length) {
+	if($sommaire.find() && $sommaire.length > 0) {
 		var sommaire_html = $sommaire.wrap('<p/>').parent().html();
-		var $sommaire_destination = $('#main-area .sidebar');
+		var $sommaire_destination = $('#content #sidebar');
 
 		$sommaire_destination.prepend(sommaire_html);
 		$sommaire_destination.find('#som1').css('display', 'none').find('.row .column').css('width', '100%').removeClass('column').parent().removeClass('row');
@@ -36,8 +36,8 @@ function _init_sommaire() {
 };
 
 function set_sommaire_position() {
-	var $sommaire = $('#main-area .content div#som1');
-	var $sommaire_destination = $('#main-area .sidebar');
+	var $sommaire = $('#content #main div#som1');
+	var $sommaire_destination = $('#content #sidebar');
 
 	if($sommaire.find() && $sommaire.length) {
 		$sommaire_new = $sommaire_destination.find('#som1');
