@@ -53,6 +53,7 @@ $hot-pof: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAcCAYAAAAX4C3rAAA
 }
 
 .widget .widget-content .nav-list li > a,
+#menu .nav .subnav .nav li > a,
 #menu .nav .subnav > a.subnav-toggle{
   /* HoT */
   @include hot-pof-icon('/gw2-heart-of-thorns/', $hot);
@@ -141,6 +142,7 @@ $hot-pof: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAcCAYAAAAX4C3rAAA
   @include hot-pof-icon('/capture-hall-guilde-refuge-de-chassevent.html', $pof);
   @include hot-pof-icon('/guides/farm/farm-tas-de-graines-de-lin.html', $hot);
   @include hot-pof-icon('/m-o-x-pour-votre-instance.html', $hot);
+  @include hot-pof-icon('/razziafelis-en-monde-contre-monde.html', $pof);
 }
 .column-content div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
@@ -228,4 +230,5 @@ $hot-pof: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAcCAYAAAAX4C3rAAA
   @include hot-pof-icon-content('/capture-hall-guilde-refuge-de-chassevent.html', $pof);
   @include hot-pof-icon-content('/guides/farm/farm-tas-de-graines-de-lin.html', $hot);
   @include hot-pof-icon-content('/m-o-x-pour-votre-instance.html', $hot);
+  @include hot-pof-icon-content('/razziafelis-en-monde-contre-monde.html', $pof);
 }
