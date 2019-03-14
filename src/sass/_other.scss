@@ -1,7 +1,7 @@
 /************************************************
 QUOTE QUOTER
 ************************************************/
-.quote {
+/*.quote {
 -moz-border-radius: 5px;
 -webkit-border-radius: 5px;
 border-radius: 5px;
@@ -23,7 +23,6 @@ padding-left: 16px;
 font: normal 13px Tahoma,Calibri,Verdana,Geneva,sans-serif;
 color: #c4c4c4;
 }
-/* quote arenanet */
 .quotea {
     -moz-border-radius: 5px;
     -webkit-border-radius: 5px;
@@ -61,6 +60,156 @@ blockquote {
     padding-left:30px;
     background-image:url("https://www.lebusmagique.fr/medias/images/quote1.png");
     background-repeat:no-repeat;
+} */
+/*blockquote anet */
+blockquote.anet {
+  font-size: 0.9em;
+  width: 90%;
+  margin:30px auto;
+  font-family:Open Sans;
+  font-style:italic;
+  color: #555555;
+  padding:1.2em 30px 1.2em 75px;
+  border-left:8px solid #ee2d23 ;
+  line-height:1.6;
+  position: relative;
+  background:#EDEDED url(https://www.lebusmagique.fr/medias/images/arenanetlogo.png) 98% 90% no-repeat;
+    background-size: 125px;
+        box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+blockquote.anet::before{
+  font-family:Arial;
+  content: "\201C";
+  color:#ee2d23;
+  font-size:7em;
+  position: absolute;
+  left: 10px;
+  top:-10px;
+}
+
+blockquote.anet::after{
+  content: '';
+}
+
+blockquote.anet span{
+  display:block;
+  color:#333333;
+  font-style: normal;
+  font-weight: bold;
+  margin-top:1em;
+}
+/* Ancienne blockquote anet*/
+.quotea {
+  font-size: 0.9em;
+  width: 90%;
+  margin:30px auto;
+  font-family:Open Sans;
+  font-style:italic;
+  color: #555555;
+  padding:1.2em 30px 1.2em 75px;
+  border-left:8px solid #ee2d23 ;
+  line-height:1.6;
+  position: relative;
+  background:#EDEDED url(https://www.lebusmagique.fr/medias/images/arenanetlogo.png) 98% 5% no-repeat;
+    background-size: 80px;
+        box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+.quotea::before{
+  font-family:Arial;
+  content: "\201C";
+  color:#ee2d23;
+  font-size:7em;
+  position: absolute;
+  left: 10px;
+  top:-10px;
+}
+
+.quotea.anet::after{
+  content: '';
+}
+
+.quoter{
+  display:block;
+  color:#333333;
+  font-style: normal;
+  font-weight: bold;
+  margin-top:1em;
+}
+/* Blockquote normale */
+blockquote{
+  font-size: 0.9em;
+  width:90%;
+  margin:30px auto;
+  font-family:Open Sans;
+  font-style:italic;
+  color: #555555;
+  padding:1.2em 30px 1.2em 75px;
+  border-left:8px solid #78C0A8 ;
+  line-height:1.6;
+  position: relative;
+  background:#EDEDED;
+         box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+blockquote::before{
+  font-family:Arial;
+  content: "\201C";
+  color:#78C0A8;
+  font-size:7em;
+  position: absolute;
+  left: 10px;
+  top:-10px;
+}
+
+blockquote::after{
+  content: '';
+}
+
+blockquote span{
+  display:block;
+  color:#333333;
+  font-style: normal;
+  font-weight: bold;
+  margin-top:1em;
+}
+/* Ancien blockquote normal */
+.quote{
+  font-size: 0.9em;
+  width:90%;
+  margin:50px auto;
+  font-family:Open Sans;
+  font-style:italic;
+  color: #555555;
+  padding:1.2em 30px 1.2em 75px;
+  border-left:8px solid #78C0A8 ;
+  line-height:1.6;
+  position: relative;
+  background:#EDEDED;
+         box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+.quote::before{
+  font-family:Arial;
+  content: "\201C";
+  color:#78C0A8;
+  font-size:7em;
+  position: absolute;
+  left: 10px;
+  top:-10px;
+}
+
+.quote::after{
+  content: '';
+}
+
+.quoter{
+  display:block;
+  color:#333333;
+  font-style: normal;
+  font-weight: bold;
+  margin-top:1em;
 }
 /************************************************
 DB GW2 FR
