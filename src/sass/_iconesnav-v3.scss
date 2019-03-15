@@ -27,7 +27,6 @@ li.rss_item > a.item_title,
 #menu .nav .subnav .nav li > a,
 #menu .nav .subnav > a.subnav-toggle,
 .breadcrumb a,
-#content ul:not(.media-list) a,
 #content div:not(.media-object) a{
 	/* Mises à jour passées */
 	@include my-awesome-icon('/reconstruction-arche/', 'icone-explorateur.png');
