@@ -542,3 +542,10 @@
 	}
 
 }
+
+// Exclure les icones dans les listes de pages de pages, dans la colone de la miniature
+#content #main #view-page .media-list .media-object a {
+  background-image: none !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
