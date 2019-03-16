@@ -10,7 +10,7 @@
 @mixin my-awesome-icon($url, $img) {
   &[href*="#{$url}"] {
     @extend %my-awesome-icon;
-    background-image: url('/medias/images/#{$img}') !important;
+    background-image: url('https://lebusmagique.fr/medias/images/#{$img}') !important;
   }
 }
 
