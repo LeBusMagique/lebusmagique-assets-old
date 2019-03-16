@@ -7,18 +7,10 @@
 }
 
 
-@mixin my-awesome-icon($url, $img, $hover: false) {
-  @if $hover {
-    &:hover[href*="#{$url}"] {
-      @extend %my-awesome-icon;
-      background-image: url('https://www.lebusmagique.fr/medias/images/#{$img}') !important;
-    }
-  }
-  @else {
-    &[href*="#{$url}"] {
-      @extend %my-awesome-icon;
-      background-image: url('https://www.lebusmagique.fr/medias/images/#{$img}') !important;
-    }
+@mixin my-awesome-icon($url, $img) {
+  &[href*="#{$url}"] {
+    @extend %my-awesome-icon;
+    background-image: url('/medias/images/#{$img}') !important;
   }
 }
 
@@ -34,10 +26,10 @@
 
 
 
+#header nav#menu ul.nav a
+{
 
 
-
-/*
 
 
 	// Mises à jour passées
@@ -556,6 +548,7 @@
 
 
 
+	/*
 
 	// :hover
 	@include my-awesome-icon('/infos/', '157354.png');
@@ -564,4 +557,7 @@
 	@include my-awesome-icon('/carte-exploration.html', '1388038196.png');
 	@include my-awesome-icon('/farm/', 'croix-de-pharmaciepleine.png');
 
-*/
+	*/
+
+
+}
