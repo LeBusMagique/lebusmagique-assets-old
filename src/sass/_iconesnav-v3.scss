@@ -27,9 +27,8 @@ li.rss_item > a.item_title,
 #menu .nav .subnav .nav li > a,
 #menu .nav .subnav > a.subnav-toggle,
 .breadcrumb a,
-.column-content ul:not(.media-list) a,
-.column-content p a,
-.column-content div:not(.media-object) a{
+.column-content > :not(.media-list) a,
+div.media-body	.media-heading a{
 	/* Mises à jour passées */
 	@include my-awesome-icon('/reconstruction-arche/', 'icone-explorateur.png');
 	@include my-awesome-icon('/supporteur-de-tarrktun-legendaire.html', 'marchand-succes.png');
