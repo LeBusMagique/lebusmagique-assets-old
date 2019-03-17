@@ -100,6 +100,7 @@ var hot_urls = [
 			'/raids/',
 			'/succes/les-collections/colifichets-legendaires/',
 			'/precurseurs-saison-3.html',
+      '/armes-des-brumes.html',
       'page-test-3'
     ];
 
