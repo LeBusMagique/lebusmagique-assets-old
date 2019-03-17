@@ -71,6 +71,9 @@
 	@include my-awesome-icon('/journal-d-histoire-les-graines-de-la-verite.html', 'seeds-of-truth.png');
 	@include my-awesome-icon('/journal-d-histoire-le-point-de-non-retour.html', 'point-of-no-return.png');
 	@include my-awesome-icon('/hot-actes-1-a-4/', 'heart-of-thorns-act-4.png');
+	@include my-awesome-icon('/s3/', '1677315.png');
+	@include my-awesome-icon('/pof-actes-1-a-3/', 'pofacte3.png');
+  @include my-awesome-icon('/s4/', 'longuevieliche.png');
 
 	// Succès > Général
 	@include my-awesome-icon('/general/', 'ic.ne-succ.s.png');
@@ -250,6 +253,7 @@
 	// Guide > Home
 	@include my-awesome-icon('/home/', '66927.png');
 	@include my-awesome-icon('/chats/', 'chat-miniature.png');
+	@include my-awesome-icon('/m-o-x-pour-votre-instance.html', '24px-m.o.png');
 
 	// Guide > Farm
 	@include my-awesome-icon('/farm/', 'croix-de-pharmacie.png');
@@ -260,6 +264,7 @@
 	@include my-awesome-icon('/sacs-de-bonbons.html', 'candy-corn.png');
 	@include my-awesome-icon('/farm-tas-de-graines-de-lin.html', 'tasgraindelin.png');
 	@include my-awesome-icon('/l-instance-personnelle.html', '66927.png');
+	@include my-awesome-icon('/farm-les-extra-boss-rentables.html', 'event-boss-map-icon--1.png');
 
 	// Guide > Mécaniques
 	@include my-awesome-icon('/mecaniques/', 'mecaniquesdejeu4.png');
@@ -279,6 +284,9 @@
 	@include my-awesome-icon('/les-quotidiennes-vite-fait-bien-fait.html', 'quotidien.png');
 	@include my-awesome-icon('/armes-des-brumes.html', '40px-zeghai-of-the-lost.png');
 	@include my-awesome-icon('/optimiser-ses-achats-a-la-compagnie-commerciale-du-lion-noir.html', 'cclncompagnoecommerciale2.png');
+	@include my-awesome-icon('/les-laissez-passer.html', '2109721.png');
+	@include my-awesome-icon('/les-convertisseurs-de-materiaux.html', '81780.png');
+	@include my-awesome-icon('/obtenir-ses-premieres-pieces-elevees.html', 'equipeleveobtenir.png');
 
 	// Guide > Dossier JcJ
 	@include my-awesome-icon('/jcj/', '20px-tournament-master-map-icon-.png');
