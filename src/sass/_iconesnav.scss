@@ -105,6 +105,9 @@
 	@include my-awesome-icon('/monde-1/', 'suabmonde1.png');
 	@include my-awesome-icon('/monde-2/', 'suabmonde2.png');
 	@include my-awesome-icon('/mode-tribulation/', 'suabtrib.png');
+	@include my-awesome-icon('/armes-sab.html', 'sab-chain-sticks-icon.png');
+	@include my-awesome-icon('/recompenses-de-la-sab.html', 'sab-chest-icon.png');
+	@include my-awesome-icon('/le-sifflet-en-bois.html', 'sab-whistle-icon.png');
 
 	// Succès > Festivals > Nouvel an lunaire
 	@include my-awesome-icon('/nouvel-an-lunaire', '48px-lunar-new-year-dailies.png');
