@@ -1,66 +1,6 @@
 /************************************************
 QUOTE QUOTER
 ************************************************/
-/*.quote {
--moz-border-radius: 5px;
--webkit-border-radius: 5px;
-border-radius: 5px;
-margin: auto;
-padding: 5px 10px 5px 10px;
-display: block;
-width: 90%;
-font: italic normal 13px Tahoma,Calibri,Verdana,Geneva,sans-serif;
-color: #9e9e9e;
-background: #223640 none;
-border: 1px solid #000;
-}
-.quoter {
-background-image: url("https://www.lebusmagique.fr/medias/images/quote1.png");
-background-repeat: no-repeat;
-background-position: left center;
-background-size: 15px 15px;
-padding-left: 16px;
-font: normal 13px Tahoma,Calibri,Verdana,Geneva,sans-serif;
-color: #c4c4c4;
-}
-.quotea {
-    -moz-border-radius: 5px;
-    -webkit-border-radius: 5px;
-    border-radius: 5px;
-    margin: auto;
-    padding: 5px 10px 5px 10px;
-    display: block;
-    width: 90%;
-    font: italic normal 13px Tahoma,Calibri,Verdana,Geneva,sans-serif;
-    color: #9e9e9e;
-    border: 1px solid #000;
-    background: rgb(101, 22, 22) url("https://www.lebusmagique.fr/medias/images/54cf9898a1c9894900bcd537.png") 98% 0% no-repeat;
-    background-size: 70px;
-    margin-bottom: 10px;
-}
-.quotea p {
-    margin: 10px 0px 10px 0px;
-}
-.quote {
-    margin-bottom: 10px;
-}
-.quote p {
-    margin: 10px 0px 10px 0px;
-}
-blockquote {
-    margin:0 10px;
-    margin-bottom:10px;
-    -moz-border-radius:5px;
-    -webkit-border-radius:5px;
-    background:#223640 none;
-    border-radius:5px;
-    border:1px solid #000;
-    position:relative;
-    color:#9e9e9e;
-    padding-left:30px;
-    background-image:url("https://www.lebusmagique.fr/medias/images/quote1.png");
-    background-repeat:no-repeat;
-} */
 /*blockquote anet */
 blockquote.anet {
   font-size: 0.9em;
@@ -230,7 +170,7 @@ hr.rarity_masterwork { border: 1px solid #20a800; }
 .back_rarity_fine { background: rgba(33, 127, 255, 0.3); }
 hr.rarity_fine { border: 1px solid #217fff; }
 
-.rarity_legendary, a.rarity_legendary { color: #8f00fe; }
+.rarity_legendary, a.rarity_legendary { color: #9f51dc; }
 .back_rarity_legendary { background: rgba(143, 0, 254, 0.2); }
 hr.rarity_legendary { border: 1px solid #8f00fe; }
 
@@ -238,7 +178,7 @@ hr.rarity_legendary { border: 1px solid #8f00fe; }
 .back_rarity_junk { background: none; }
 hr.rarity_junk { border: 1px solid #787878; }
 
-.rarity_basic, a.rarity_basic { color: #6E6E6E; } /* white */
+.rarity_basic, a.rarity_basic { color: #aaaaaa; }
 .back_rarity_basic { background: rgba(100, 100, 100, 0.4); }
 hr.rarity_basic { border: 1px solid #3a3a3a; }
 
@@ -264,7 +204,7 @@ font-size: 12px;
 .content .items-container .item {
     background-color: #333333;
 }
-/* Fond du site */
+/* Fond du site thème alpha */
 body {
   background: url("https://www.lebusmagique.fr/medias/images/fondsitepossiblegris-cmp.jpg") no-repeat bottom fixed;
   -webkit-background-size: cover; /* pour Chrome et Safari */
@@ -272,16 +212,6 @@ body {
   -o-background-size: cover; /* pour Opera */
   background-size: cover; /* version standardisée */
 }
-/* Bannière en haut du site
-header {
-   height:288px;
-   width: 1170px;
-	background-image: url("https://www.lebusmagique.fr/medias/images/site.lbm.1300x320.jpg");
-	background-size: 1170px 288px;
-	background-repeat: no-repeat;
-	background-position: center center;
-	margin: 0 auto;
-} */
 /************************************************
 Tableau
 ************************************************/
@@ -292,7 +222,7 @@ table tr:nth-child(even) > td {
 .table tr:nth-child(even) > td {
     background-color: #8f8f8f;
 } */
-/* Tableau : Ajout couleur ligne pair */
+/* Tableau : Ajout couleur ligne pair
 table tr:nth-child(even) > td {
     background-color: rgba(0, 0, 0, 0.5);
 }
@@ -304,19 +234,8 @@ table tr:nth-child(odd) > td {
 }
 .table tr:nth-child(odd) > td {
     background-color: rgba(0, 0, 0, 0.5);
-}
-/* Retrait texte sous les evènements */
-#sidebar-two .clearfix {
-    font-size:0px;
-}
-#sidebar-two .media-body {
-  line-height: 0px;
-}
-/* taille texte menu déroulant */
-.nav-collapse {
-    font-size: 13px;
-}
-/* World boss rouge et jaune et fractale instabilités */
+} */
+/* World boss rouge et jaune et fractale instabilités
 table#wbTable tr:nth-child(even) > td {
   background-color: transparent;
 }
@@ -328,11 +247,7 @@ table#instabilite tr:nth-child(even) > td {
 }
 table#instabilite tr:nth-child(odd) > td {
   background-color: transparent;
-}
-/* Espacement titre vignettes news */
-.view-pages .widget-blog-bloc .item-blog .media-heading a {
-    letter-spacing: 0.04em;
-}
+} */
 /************************************************
 Tip
 ************************************************/
@@ -614,34 +529,6 @@ Tip
 /************************************************
 ONGLETS DONJONS
 ************************************************/
-/* vieux        .onglet
-        {
-                display:inline-block;
-                margin-left:3px;
-                margin-right:3px;
-                padding:3px;
-                border:1px solid black;
-                cursor:pointer;
-        }
-        .onglet_0
-        {
-                background:#27261B;
-                border-bottom:1px solid black;
-        }
-        .onglet_1
-        {
-                background:#333333;
-                border-bottom:0px solid black;
-                padding-bottom:4px;
-        }
-        .contenu_onglet
-        {
-                background-color:#333333;
-                border:1px solid black;
-                margin-top:-1px;
-                padding:5px;
-                display:none;
-        } */
 		.onglet
         {
                 display:inline-block;
@@ -690,11 +577,12 @@ color:black;
 /************************************************
 style connexion
 ************************************************/
+/* Site v1
 .membre {
 color: #ffffff;
 display:none;
 margin: auto;
-width: 1300px; /* taille */
+width: 1300px;
 position: relative;
 background-color: transparent;
 z-index: 100;
@@ -721,7 +609,7 @@ height: 32px;
 }
 #info_membre {
 display: none;
-}
+} */
 /************************************************
 Tableaux
 ************************************************/
