@@ -12,14 +12,7 @@ $(document).ready(function(){
 
     if (posScroll >= un) {
       if(window.innerWidth>1315) {
-            $('.brand-logo').css({
- height: '56px',
--webkit-transition: 'all 1s ease',
--moz-transition: 'all 1s ease',
--ms-transition: 'all 1s ease',
--o-transition: 'all 1s ease',
-transition: 'all 1s ease',
-}); }
+            $('.brand-logo').css({height: '56px',-webkit-transition: 'all 1s ease',-moz-transition: 'all 1s ease',-ms-transition: 'all 1s ease',-o-transition: 'all 1s ease',transition: 'all 1s ease'}); }
     } else {
       $('.brand-logo').css("height","100px");
     }
