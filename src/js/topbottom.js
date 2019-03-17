@@ -12,7 +12,7 @@ $(document).ready(function(){
 
     if (posScroll >= un) {
       if(window.innerWidth>1315) {
-            $('.brand-logo').css("height","56px";"width","800px");
+            $('.brand-logo').css("height","56px");
           }
     } else {
       $('.brand-logo').css("height","100px");
