@@ -17,7 +17,10 @@
 #content #main #view-page a,
 #content #main #view-category .media-body a
 {
-
+  // News
+	@include my-awesome-icon('/blog/', 'iconenews.png');
+	@include my-awesome-icon('/blog/news-gw2-hot/', 'iconehotnews.png');
+	@include my-awesome-icon('/blog/gw2-pof/', 'iconepofnews.png');
 	// Mises à jour passées
 	@include my-awesome-icon('/reconstruction-arche/', 'icone-explorateur.png');
 	@include my-awesome-icon('/supporteur-de-tarrktun-legendaire.html', 'marchand-succes.png');
