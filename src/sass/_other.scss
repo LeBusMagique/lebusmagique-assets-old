@@ -5,12 +5,12 @@ QUOTE QUOTER
 blockquote.anet {
   font-size: 0.9em;
   width: 90%;
-  margin:30px auto;
+  margin:30px auto !important;
   font-family:Open Sans;
   font-style:italic;
   color: #555555;
-  padding:1.2em 30px 1.2em 75px;
-  border-left:8px solid #ee2d23 ;
+  padding:1.2em 30px 1.2em 75px !important;
+  border-left:8px solid #ee2d23 !important;
   line-height:1.6;
   position: relative;
   background:#EDEDED url(https://www.lebusmagique.fr/medias/images/arenanetlogo.png) 98% 90% no-repeat;
@@ -81,12 +81,12 @@ blockquote.anet span{
 blockquote{
   font-size: 0.9em;
   width:90%;
-  margin:30px auto;
+  margin:30px auto !important;
   font-family:Open Sans;
   font-style:italic;
   color: #555555;
-  padding:1.2em 30px 1.2em 75px;
-  border-left:8px solid #78C0A8 ;
+  padding:1.2em 30px 1.2em 75px !important;
+  border-left:8px solid #78C0A8 !important;
   line-height:1.6;
   position: relative;
   background:#EDEDED;
