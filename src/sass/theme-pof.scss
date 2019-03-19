@@ -54,7 +54,7 @@ a:hover, a:focus, .dropdown-inverse li>a:active {
     color: $color9;
 }
 /* Titres */
-h1, h1 a, h1 a:hover, h2 a:hover, h2, h2 a, h2 a:visited {
+h1, h1 a, h1 a:hover, h2 a:hover, h2:not(.name), h2 a, h2 a:visited {
 	color: $color3;
 }
 h3, .h3, h3 a, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus {
@@ -155,7 +155,7 @@ background-color: rgba(81, 103, 114, 0.8) !important;
 	background-color: $color2; /* couleur foncé de haut de news */
 }
 
-/* Titres news et agenda normal et hover */
+/* Titres news et agenda normal et hover
 .content .thumbnail-title a,
 .content .thumbnail-title a:visited,
 .view-blog > .items-container .item-blog .media-heading a,
@@ -181,11 +181,10 @@ background-color: rgba(81, 103, 114, 0.8) !important;
 .sidebar .media-heading a:hover {
 	color:$color2;
 }
-
+*/
 /* DEBUT TABLEAU */
 /* Fond de la ligne de titre du tableau */
 table tr > th {
-/* color: rgba(188, 50, 153, 1) !important; A VOIR */
 	background-color: $color7;
 }
 
