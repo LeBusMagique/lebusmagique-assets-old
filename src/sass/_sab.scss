@@ -1,0 +1,98 @@
+div[data-super-adventure-box] {
+
+  font-family: 'VT323', 'Courier New', monospace;
+  font-weight: normal;
+  font-size: 21px;
+
+  .tac {
+    text-align: center;
+  }
+
+  h1, h2, h3, h4, h5, strong, b, th {
+    font-weight: normal !important;
+  }
+
+  h4{
+    font-size: 41px;
+  }
+
+  #sab-form {
+    h4 {
+      margin-top: 0;
+      font-size: 31px;
+    }
+
+    input[type="text"] {
+      margin-bottom: 1em;
+    }
+
+    #sab_send {
+      margin-right: 1em;
+    }
+  }
+
+  #sab-result {
+    margin-top: 2em;
+    margin-bottom: 2em;
+
+    h4 {
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+
+    table {
+      max-width: 670px;
+      width: 100%;
+    }
+
+    table td, table th {
+      text-align: center;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding: 5px;
+      list-style: none;
+      background: #000;
+      max-width: 660px;
+      color: #fff;
+      font-family: 'VT323', monospace;
+      font-size: 24px;
+    }
+    ul.unlocks li {
+      /* border: 2px solid red; */
+      display: inline-block;
+      margin: 0;
+      opacity: .25;
+    }
+
+    ul.songs li {
+      opacity: .25;
+    }
+
+    ul.unlocks li.unlocked,
+    ul.songs li.unlocked {
+      /* border-color: green; */
+      opacity: 1;
+    }
+
+    ul.unlocks li img,
+    ul.songs li img {
+      max-width: 64px;
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    ul.songs li img {
+      max-width: 40px;
+    }
+
+    .fa-check {
+      color: #2ecc71 !important;
+    }
+
+    .fa-times {
+      color: #e74c3c !important;
+    }
+  }
+}

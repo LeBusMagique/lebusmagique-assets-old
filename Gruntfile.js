@@ -36,6 +36,7 @@ module.exports = function(grunt) {
           ],
           'dist/lebusmagique.timersworldboss.min.js': 'src/js/timersworldboss.js',
           'dist/lebusmagique.guild-upgrades.min.js': 'src/js/guild-upgrades.js',
+          'dist/lebusmagique.sab.min.js': 'src/js/sab.js',
         }
       }
     },
