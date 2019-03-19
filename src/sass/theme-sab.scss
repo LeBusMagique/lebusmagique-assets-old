@@ -6,7 +6,6 @@ $color3: rgba(0, 0, 0, 1)!important;
 $color4: rgba(220, 63, 123, 0.85)!important;
 $color5: rgba(255, 55, 203, 1)!important;
 $color6: rgba(255, 0, 225, 1)!important;
-$color7: rgba(202, 59, 132, 1)!important;
 $color8: rgba(255, 153, 229, 1)!important;
 $color9: rgba(241, 167, 222, 1)!important;
 $color10: rgba(68, 68, 68, 0.5)!important;
@@ -28,7 +27,7 @@ body {
   background: url("https://www.lebusmagique.fr/medias/images/fondaprilfool.jpg") no-repeat bottom fixed;
 }
 .navbar {
-	background-color: $color7;
+	background-color: $color0;
 }
 /* menu h plus clair lors du passage de la souris */
 #header nav#menu ul.nav a:hover,
@@ -39,7 +38,7 @@ body {
 }
 /* couleur foncé de surlignement du menu h */
 div#header-main, #header nav#menu ul.nav {
-  background-color: $color7;
+  background-color: $color0;
 }
 /* Footer okok */
 #footer {
@@ -92,33 +91,6 @@ h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
   background-color: $color1; /* couleur foncé de haut de news */
 }
 
-/* Titres news et agenda normal et hover
-.content .thumbnail-title a,
-.content .thumbnail-title a:visited,
-.view-blog > .items-container .item-blog .media-heading a,
-.view-blog > .items-container .item-blog .media-heading a:visited,
-.blog-items .item-blog .media-heading a,
-.blog-items .item-blog .media-heading a:visited,
-.view-pages .widget-blog-bloc .item-blog .media-heading a,
-.view-pages .widget-blog-bloc .item-blog .media-heading a:visited {
-color:$color0;
-}
-
-.content .thumbnail-title a:hover,
-.view-blog > .items-container .item-blog .media-heading a:hover,
-.blog-items .item-blog .media-heading a:hover,
-.view-pages .widget-blog-bloc .item-blog .media-heading a:hover {
-  color:$color1;
-}
-
-.sidebar .media-heading a,
-.sidebar .media-heading a:visited {
-  color:$color0;
-}
-
-.sidebar .media-heading a:hover {
-  color:$color1;
-} */
 /* TABLEAU */
 table tr > th {
   color: $color1;
@@ -153,5 +125,5 @@ border: 1px solid $color1;
 }
 /* + sur les images */
 .media-object > a > .mask {
-  background-color: rgb(202, 59, 132);
+  background-color: $color0;
 }
