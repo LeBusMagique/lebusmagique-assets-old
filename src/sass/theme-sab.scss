@@ -1,20 +1,20 @@
 
-$color0: rgba(255, 0, 127, 1)!important;
-$color1: rgba(188, 50, 153, 1)!important;
-$color2: rgba(174, 46, 141, 1)!important;
-$color3: rgba(0, 0, 0, 1)!important;
-$color4: rgba(220, 63, 123, 0.85)!important;
+$color0: rgba(255, 0, 127, 1)!important; /* rose flashy */
+$color1: rgba(188, 50, 153, 1)!important; /*violet +clair */
+$color2: rgba(174, 46, 141, 1)!important; /*violet */
+$color3: rgba(0, 0, 0, 1)!important; /* noir */
+$color4: rgba(220, 63, 123, 0.85)!important; /* rose clair*/
 $color5: rgba(255, 55, 203, 1)!important;
 $color6: rgba(255, 0, 225, 1)!important;
 $color7: rgba(255, 5, 118, 1)!important;
 $color8: rgba(255, 153, 229, 1)!important;
 $color9: rgba(241, 167, 222, 1)!important;
 $color10: rgba(68, 68, 68, 0.5)!important;
-$color11: rgba(255, 255, 255, 1)!important;
+$color11: rgba(206, 87, 170, 0.5)!important;
 
 /* Barre tout en haut lebusmagique.theme-sab.min.css */
 #header-buttons {
-  background-image: url("https://www.lebusmagique.fr/medias/images/sitebanner1300x320Avril20152.png");
+  background-image: url("https://www.lebusmagique.fr/medias/images/sitebanner1300x320Avril20152.png") !important;
 }
 
 body {
@@ -25,11 +25,11 @@ body {
 #header nav#menu ul.nav a:visited,
 #header nav#menu ul.nav a.subnav-toggle:visited,
 #header nav#menu ul.nav a.subnav-toggle:hover {
-  background-color: $color0;
+  background-color: $color4;
 }
 /* couleur foncé de surlignement du menu h */
 div#header-main, #header nav#menu ul.nav {
-  background-color: $color1;
+  background-color: $color0;
 }
 /* OK */
 h1, h1 a {
@@ -122,15 +122,15 @@ table td,
 .table td {
   border: 1px solid $color1;
 }
-
+/* fond contenu */
 #content {
   background-color: $color10; /* ok (125, 105, 120, 0.8) */
   padding: 5px;
 }
-/******************************************
-DB GW2
-******************************************/
-.rarity_basic,
-a.rarity_basic {
-  color: $color11; /* ok */
+/*BLoG*/
+.media-stacked > .media, .media-stacked > .media:not(:last-child) {
+border: 1px solid $color1;
 }
+.media-blog li.media {
+    background-color: $color11;
+  }
