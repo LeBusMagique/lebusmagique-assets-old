@@ -5,14 +5,78 @@ $color3: rgba(255, 203, 111, 1)!important;
 $color4: rgba(225, 176, 85, 1)!important;
 $color5: rgba(224, 185, 34, 1)!important;
 $color6: rgba(185, 151, 72, 1)!important;
-$color7: rgb(150, 115, 46)!important;
+$color7: rgba(150, 115, 46, 1)!important;
 $color8: rgba(136, 129, 129, 1)!important;
-$color9: rgba(102,102,102,1)!important;
+$color9: rgba(102, 102, 102, 1)!important;
 $color0: rgba(130, 130, 130, 0.7)!important;
+$color11: rgba(206, 160, 87, 1)!important;
+$color12: rgba(165, 165, 165, 1)!important;
+$color13: rgba(169, 115, 30, 1)!important;
+$color14: rgba(205, 147, 58, 1)!important;
+$color15: rgba(220, 192, 146, 1)!important;
+$color16: rgba(255, 222, 166, 1)!important;
+$color17: rgba(255, 201, 73, 1)!important;
+$color18: rgba(171, 171, 171, 1)!important;
+$color19: rgba(206, 160, 87, 1)!important;
+$color20: rgba(206, 160, 87, 0.5)!important;
 
 body {
 	background: url("https://www.lebusmagique.fr/medias/images/texture-sand-s-compressed4-compressed-1.jpg") no-repeat bottom fixed;
 	background-size: cover;
+}
+
+/* Barre d'icone */
+#header-buttons {
+    background-image: url(https://www.lebusmagique.fr/medias/images/banniereentete.jpg) !important;
+    background-size: cover;
+    background-position: center center;
+		background-color: $color11;
+}
+/* Footer */
+#footer {
+color: $color12;
+}
+/* Barre de lecture */
+#readingprogress > div {
+	background-color: $color13;
+}
+::-webkit-scrollbar-thumb {
+    background: $color14;
+}
+::-webkit-scrollbar-track {
+    background: $color15;
+}
+/* Header */
+.navbar {
+	background-color: $color2;
+}
+/* Couleur des liens visité/hiver/focus */
+a:hover, a:focus, .dropdown-inverse li>a:active {
+    color: $color16;
+}
+/* Titres */
+h3, .h3 {
+    color: $color17;
+}
+h4, .h4, h4 > a, li.rss_item > a.item_title {
+    color: $color2;
+}
+h5, h6, h7 {
+		color: $color18;
+}
+/* BLoG */
+.media-stacked > .media,.media-stacked > .media:not(:last-child) {
+    border: 1px solid $color19;
+}
+.media-blog li.media {
+    background-color:$color20;
+}
+/* Titres accordéons */
+.media-stacked > .media > .media-body > .media-heading a {
+    color: $color3;
+}
+.media-stacked > .media > .media-body > .media-heading a:hover, .media-stacked > .media > .media-body > .media-heading a:focus {
+color: $color14;
 }
 
 /* menu h plus clair lors du passage de la souris */
@@ -98,18 +162,18 @@ background-color: rgba(81, 103, 114, 0.8) !important;
 .blog-items .item-blog .media-heading a:visited,
 .view-pages .widget-blog-bloc .item-blog .media-heading a,
 .view-pages .widget-blog-bloc .item-blog .media-heading a:visited {
-	color: $color3; /* couleur texte clair de titre news page accueil */
+	color: $color3;
 }
 
 .content .thumbnail-title a:hover,
 .view-blog > .items-container .item-blog .media-heading a:hover,
 .blog-items .item-blog .media-heading a:hover,
 .view-pages .widget-blog-bloc .item-blog .media-heading a:hover {
-	color:$color2; /* couleur texte clair de titre news page accueil */
+	color:$color2;
 }
 
 .sidebar .media-heading a, .sidebar .media-heading a:visited {
-	color:$color1; /* orange clair */
+	color:$color1;
 }
 
 .sidebar .media-heading a:hover {
@@ -117,21 +181,19 @@ background-color: rgba(81, 103, 114, 0.8) !important;
 }
 
 /* TITRES */
-.content h1, .content h1 a {
-	color: $color3; /* couleur texte clair de titre news et page h1 */ /* ok (255, 0, 127, 1) */
+h1, h1 a {
+	color: $color3;
 }
 
-.content h1 a:hover, .content h2 a:hover {
+h1 a:hover, h2 a:hover {
 	color: $color3; /* ok (255, 0, 127, 1) */
 }
 
-.content h2, .content h2 a,
-.content h2 a:visited {
+h2, h2 a, h2 a:visited {
 	color: $color3; /* couleur texte clair de titre hx */ /* (255, 55, 203, 1) OK*/
 }
 
-.content h3, .content h3 a,
-.content h3.media-heading a {
+h3, h3 a, h3.media-heading a {
 	color: $color1; /* ok (137, 51, 127, 1) */
 }
 
@@ -139,23 +201,9 @@ h5.media-heading a {
 	color: $color4;
 }
 
-.content h4, .content h4 a {
+h4, h4 a {
 	color: $color5;
 }
-
-a:hover, a:focus {
-  color: $color6;
-}
-
-/* FIN TITRE */
-/* DEBUT CARROUSEL */
-.carousel-control {
-	background-color: $color2; /* couleur foncé caroussel */ /* PAS ok */
-}
-.carousel-control:hover {
-	background-color: $color1; /* couleur clair caroussel */ /* PAS ok */
-}
-/* FIN CARROUSEL */
 /* DEBUT TABLEAU */
 /* Fond de la ligne de titre du tableau */
 table tr > th {
@@ -193,12 +241,4 @@ a:hover, a:focus,
 /* FOND TITRE NEWS */
 #view-item.view-blog .view-title {
 	background-color: $color0;
-}
-
-/** Chech achievements **/
-
-#check-achievements-form {
-  h4 {
-    // background: $color2;
-  }
 }
