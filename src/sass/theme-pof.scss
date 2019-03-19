@@ -51,7 +51,7 @@ color: $color12;
 }
 /* Couleur des liens visité/hiver/focus */
 a:hover, a:focus, .dropdown-inverse li>a:active {
-    color: $color16;
+    color: $color9;
 }
 /* Titres */
 h3, .h3, h3 a, h3.media-heading a {
@@ -214,10 +214,6 @@ color: rgba(255, 255, 255, 1);
 }
 .widget_tags a:hover{
 	background-color: $color1;
-}
-a:hover, a:focus,
-.dropdown-inverse li > a:active {
-  color: $color9;
 }
 /* .nav-list > .active > a, .nav-list > .active > a:hover, .nav-list > .active > a:focus {
     background-color: rgba(61, 6, 63, 1) !important;
