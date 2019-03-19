@@ -19,9 +19,15 @@ $color12: rgba(247, 92, 162, 1)!important;
   background-position: left -25px;
   background-size: cover;
 }
-
+/* LOGO */
+img.brand-logo {
+    content: url(http://www.lebusmagique.fr/medias/images/nuage.png) !important;
+}
 body {
   background: url("https://www.lebusmagique.fr/medias/images/fondaprilfool.jpg") no-repeat bottom fixed;
+}
+.navbar {
+	background-color: $color7;
 }
 /* menu h plus clair lors du passage de la souris */
 #header nav#menu ul.nav a:hover,
@@ -34,44 +40,37 @@ body {
 div#header-main, #header nav#menu ul.nav {
   background-color: $color7;
 }
-/* OK */
-h1, h1 a {
-  color: $color0; /* couleur texte clair de titre news et page h1 */ /* ok (255, 0, 127, 1) */
-}
-
-h1 a:hover,
-h2 a:hover {
-  color: $color2; /* ok (255, 0, 127, 1) */
-}
 /* Footer okok */
 #footer {
   background-color: $color3;
 }
 
-h2, .h2 {
-  color: $color5; /* couleur texte clair de titre hx */ /* (255, 55, 203, 1) OK*/
+/*liens a*/
+a:hover, a:focus, .dropdown-inverse li>a:active {
+    color: $color8;
 }
 
-h3, .h3, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a {
+/* Titres */
+h1, h1 a, h2, h2 a {
+  color: $color0; /* couleur texte clair de titre news et page h1 */ /* ok (255, 0, 127, 1) */
+}
+h1 a:hover, h1 a:visited, h2 a:hover, h2 a:visited {
+  color: $color2; /* ok (255, 0, 127, 1) */
+}
+h3, .h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus {
   color: $color6; /*(137, 51, 127, 1)  ok (137, 51, 127, 1) */
 }
-
 h4, .h4, h4 a, li.rss_item > a.item_title {
   color: $color12; /*$color1; ok $color1 */
 }
-h5, h6, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
+h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
   color: $color8; /* ok */
 }
 
-table tr > th {
-  color: $color1;
-  background-color: $color9;
-}
-/*Boutons OKOK */
+/* BOUTONS */
 .btn:hover {
   background-color: $color0;
 }
-
 .btn,
 .btn-link,
 .btn.disabled,
@@ -119,7 +118,11 @@ color:$color0;
 .sidebar .media-heading a:hover {
   color:$color1;
 } */
-
+/* TABLEAU */
+table tr > th {
+  color: $color1;
+  background-color: $color9;
+}
 table,
 table td,
 .table td {
@@ -145,9 +148,5 @@ border: 1px solid $color1;
     background: $color4;
 }
 #readingprogress > div {
-    background: $color0;
-}
-/*liens a*/
-a:hover, a:focus, .dropdown-inverse li>a:active {
-    color: $color8;
+    background: $color12;
 }
