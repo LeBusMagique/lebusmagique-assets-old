@@ -3,7 +3,6 @@ $color1: rgba(232, 176, 85, 1)!important;
 $color2: rgba(202, 149, 59, 1)!important;
 $color3: rgba(255, 203, 111, 1)!important;
 $color4: rgba(225, 176, 85, 1)!important;
-$color5: rgba(224, 185, 34, 1)!important;
 $color6: rgba(185, 151, 72, 1)!important;
 $color7: rgba(150, 115, 46, 1)!important;
 $color8: rgba(136, 129, 129, 1)!important;
@@ -55,13 +54,13 @@ a:hover, a:focus, .dropdown-inverse li>a:active {
     color: $color16;
 }
 /* Titres */
-h3, .h3 {
+h3, .h3, h3 a, h3.media-heading a {
     color: $color17;
 }
 h4, .h4, h4 > a, li.rss_item > a.item_title {
     color: $color2;
 }
-h5, h6, h7 {
+h5, h6, h7, h5.media-heading a, h5 a {
 		color: $color18;
 }
 /* BLoG */
@@ -73,10 +72,10 @@ h5, h6, h7 {
 }
 /* Titres accordéons */
 .media-stacked > .media > .media-body > .media-heading a {
-    color: $color3;
+    color: $color17;
 }
 .media-stacked > .media > .media-body > .media-heading a:hover, .media-stacked > .media > .media-body > .media-heading a:focus {
-color: $color14;
+color: $color3;
 }
 
 /* menu h plus clair lors du passage de la souris */
@@ -191,18 +190,6 @@ h1 a:hover, h2 a:hover {
 
 h2, h2 a, h2 a:visited {
 	color: $color3; /* couleur texte clair de titre hx */ /* (255, 55, 203, 1) OK*/
-}
-
-h3, h3 a, h3.media-heading a {
-	color: $color1; /* ok (137, 51, 127, 1) */
-}
-
-h5.media-heading a {
-	color: $color4;
-}
-
-h4, h4 a {
-	color: $color5;
 }
 /* DEBUT TABLEAU */
 /* Fond de la ligne de titre du tableau */
