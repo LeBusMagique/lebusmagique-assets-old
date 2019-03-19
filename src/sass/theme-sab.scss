@@ -92,7 +92,7 @@ table tr > th {
   background-color: $color1; /* couleur foncé de haut de news */
 }
 
-/* Titres news et agenda normal et hover */
+/* Titres news et agenda normal et hover
 .content .thumbnail-title a,
 .content .thumbnail-title a:visited,
 .view-blog > .items-container .item-blog .media-heading a,
@@ -101,24 +101,24 @@ table tr > th {
 .blog-items .item-blog .media-heading a:visited,
 .view-pages .widget-blog-bloc .item-blog .media-heading a,
 .view-pages .widget-blog-bloc .item-blog .media-heading a:visited {
-color:$color0; /* couleur texte clair de titre news page accueil */
+color:$color0;
 }
 
 .content .thumbnail-title a:hover,
 .view-blog > .items-container .item-blog .media-heading a:hover,
 .blog-items .item-blog .media-heading a:hover,
 .view-pages .widget-blog-bloc .item-blog .media-heading a:hover {
-  color:$color1; /* couleur texte clair de titre news page accueil */
+  color:$color1;
 }
 
 .sidebar .media-heading a,
 .sidebar .media-heading a:visited {
-  color:$color0; /* orange clair */
+  color:$color0;
 }
 
 .sidebar .media-heading a:hover {
   color:$color1;
-}
+} */
 
 table,
 table td,
