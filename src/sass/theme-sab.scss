@@ -11,6 +11,7 @@ $color8: rgba(255, 153, 229, 1)!important;
 $color9: rgba(241, 167, 222, 1)!important;
 $color10: rgba(68, 68, 68, 0.5)!important;
 $color11: rgba(206, 87, 170, 0.5)!important;
+$color12: rgba(247, 92, 162, 0.5)!important;
 
 /* Barre tout en haut lebusmagique.theme-sab.min.css */
 #header-buttons {
@@ -27,7 +28,7 @@ body {
 #header nav#menu ul.nav a:visited,
 #header nav#menu ul.nav a.subnav-toggle:visited,
 #header nav#menu ul.nav a.subnav-toggle:hover {
-  background-color: $color0;
+  background-color: $color12;
 }
 /* couleur foncé de surlignement du menu h */
 div#header-main, #header nav#menu ul.nav {
@@ -51,14 +52,14 @@ h2, .h2 {
   color: $color5; /* couleur texte clair de titre hx */ /* (255, 55, 203, 1) OK*/
 }
 
-h3, .h3, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, .media-heading a, .modal-body .media-heading a {
+h3, .h3, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a {
   color: $color6; /*(137, 51, 127, 1)  ok (137, 51, 127, 1) */
 }
 
 h4, .h4, h4 a, li.rss_item > a.item_title {
-  color: $color7; /*$color1; ok $color1 */
+  color: $color12; /*$color1; ok $color1 */
 }
-h5, h6, h5 a, h5 a:visited, h6 a, h6 a:visited {
+h5, h6, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
   color: $color8; /* ok */
 }
 
