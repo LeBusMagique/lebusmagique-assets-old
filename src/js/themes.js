@@ -1,21 +1,24 @@
   var now = new Date(),
-  /* Halloween*/
+  /* Theme Halloween*/
       starth = new Date("2019-10-17 18:00:00"),
       endh = new Date("2019-11-07 17:59:59");
-  /* Hivernel */
-      startn = new Date("2018-12-11 18:00:00"),
-      endn = new Date("2019-01-08 17:59:59");
-      startc = new Date("2018-12-01 00:05:00"),
-      endc = new Date("2018-12-26 23:59:59");
+  /* Theme Hivernel */
+      startn = new Date("2019-12-11 18:00:00"),
+      endn = new Date("2020-01-08 17:59:59");
+    /* Calendrier Hivernel */
+      startc = new Date("2019-12-01 00:05:00"),
+      endc = new Date("2019-12-26 23:59:59");
       startf = new Date("2018-12-01 00:05:00"),
       endf = new Date("2019-01-03 17:59:59");
-      startm = new Date("2018-12-24 00:05:00"),
-      endm = new Date("2019-01-10 17:59:59");
-  /* Avril */
-      starta = new Date("2019-04-01 00:00:01"),
-      enda = new Date("2019-04-01 23:59:59");
-      startp = new Date("2019-03-31 00:00:01"),
-      endp = new Date("2019-04-02 23:59:59");
+    /* Banniere bonnes fetes */
+      startm = new Date("2019-12-24 00:05:00"),
+      endm = new Date("2020-01-10 17:59:59");
+  /* Poisson avril*/
+      starta = new Date("2019-04-26 00:00:01"),
+      enda = new Date("2019-05-26 23:59:59");
+      /* Paques */
+      startp = new Date("2019-04-21 00:00:01"),
+      endp = new Date("2019-04-21 23:59:59");
   /* PoF */
       startpof = new Date("2017-09-22 00:00:01"),
       endpof = new Date("2019-12-31 23:59:59");
