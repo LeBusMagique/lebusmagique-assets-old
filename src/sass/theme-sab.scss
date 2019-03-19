@@ -49,11 +49,11 @@ h2, .h2 {
   color: $color5; /* couleur texte clair de titre hx */ /* (255, 55, 203, 1) OK*/
 }
 
-h3, .h3 {
+h3, .h3, .widget-title a, .widget-title a:hover, .widget-title a:focus, .media-heading a, .modal-body .media-heading a {
   color: $color6; /*(137, 51, 127, 1)  ok (137, 51, 127, 1) */
 }
 
-h4, .h4, h4 a {
+h4, .h4, h4 a, li.rss_item > a.item_title {
   color: $color7; /*$color1; ok $color1 */
 }
 h5, h6, h5 a, h5 a:visited, h6 a, h6 a:visited {
@@ -64,7 +64,7 @@ table tr > th {
   color: $color1;
   background-color: $color9;
 }
-/* */
+/*Boutons OKOK */
 .btn:hover {
   background-color: $color0;
 }
@@ -140,6 +140,9 @@ border: 1px solid $color1;
 }
 ::-webkit-scrollbar-track {
     background: $color4;
+}
+#readingprogress > div {
+    background: $color0;
 }
 /*liens a*/
 a:hover, a:focus, .dropdown-inverse li>a:active {
