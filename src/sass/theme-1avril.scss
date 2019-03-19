@@ -1,0 +1,129 @@
+
+$color0: rgba(202, 59, 132, 1)!important;
+$color1: rgba(188, 50, 153, 1)!important;
+$color2: rgba(174, 46, 141, 1)!important;
+$color3: rgba(0, 0, 0, 1)!important;
+$color4: rgba(220, 63, 123, 0.85)!important;
+$color5: rgba(255, 55, 203, 1)!important;
+$color6: rgba(255, 0, 225, 1)!important;
+$color8: rgba(255, 153, 229, 1)!important;
+$color9: rgba(241, 167, 222, 1)!important;
+$color10: rgba(68, 68, 68, 0.5)!important;
+$color11: rgba(206, 87, 170, 0.5)!important;
+$color12: rgba(247, 92, 162, 1)!important;
+
+/* Barre tout en haut lebusmagique.theme-sab.min.css */
+/*0 = 255, 0, 127   7= 255, 5, 118*/
+#header-buttons {
+  background-image: url("https://www.lebusmagique.fr/medias/images/sitebanner1300x320Avril20152.png") !important;
+  background-position: left -25px;
+  background-size: cover;
+}
+/* LOGO */
+img.brand-logo {
+    content: url(http://www.lebusmagique.fr/medias/images/nuage.png) !important;
+}
+body {
+  background: url("https://www.lebusmagique.fr/medias/images/fondaprilfool.jpg") no-repeat bottom fixed;
+}
+.navbar {
+	background-color: $color0;
+}
+/* menu h plus clair lors du passage de la souris */
+#header nav#menu ul.nav a:hover,
+#header nav#menu ul.nav a:visited,
+#header nav#menu ul.nav a.subnav-toggle:visited,
+#header nav#menu ul.nav a.subnav-toggle:hover {
+  background-color: $color12;
+}
+/* couleur foncé de surlignement du menu h */
+div#header-main, #header nav#menu ul.nav {
+  background-color: $color0;
+}
+/* Footer okok */
+#footer {
+  background-color: $color3;
+}
+
+/*liens a*/
+a:hover, a:focus, .dropdown-inverse li>a:active {
+    color: $color8;
+}
+
+/* Titres */
+h1, h1 a, h2, h2 a {
+  color: $color0; /* couleur texte clair de titre news et page h1 */ /* ok (255, 0, 127, 1) */
+}
+h1 a:hover, h1 a:visited, h2 a:hover, h2 a:visited {
+  color: $color2; /* ok (255, 0, 127, 1) */
+}
+h3, .h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus {
+  color: $color6; /*(137, 51, 127, 1)  ok (137, 51, 127, 1) */
+}
+h4, .h4, h4 a, li.rss_item > a.item_title {
+  color: $color12; /*$color1; ok $color1 */
+}
+h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
+  color: $color8; /* ok */
+}
+
+/* BOUTONS */
+.btn:hover {
+  background-color: $color0;
+}
+.btn,
+.btn-link,
+.btn.disabled,
+.btn.disabled:hover,
+.btn[disabled],
+.btn[disabled]:hover,
+.input-append .add-on,
+.input-prepend .add-on,
+.btn-primary,
+.btn-primary.disabled:hover,
+.btn-primary[disabled],
+.btn-primary[disabled]:hover,
+.sidebar .widget-title,
+.thumbnail .item-infos,
+.view-blog .items-container .item-blog .item-infos,
+.blog-items .item-blog .item-infos,
+.view-pages .widget-blog-bloc .item-infos {
+  background-color: $color1; /* couleur foncé de haut de news */
+}
+
+/* TABLEAU */
+table tr > th {
+  color: $color1;
+  background-color: $color9;
+}
+table,
+table td,
+.table td {
+  border: 1px solid $color1;
+}
+/* fond contenu */
+#content {
+  background-color: $color10; /* ok (125, 105, 120, 0.8) */
+  padding: 20px;
+}
+/*BLoG*/
+.media-stacked > .media, .media-stacked > .media:not(:last-child) {
+border: 1px solid $color1;
+}
+.media-blog li.media {
+    background-color: $color11;
+  }
+/*Scrollbar*/
+::-webkit-scrollbar-thumb {
+    background: $color0;
+}
+::-webkit-scrollbar-track {
+    background: $color4;
+}
+#readingprogress > div {
+    background: $color12;
+}
+/* + sur les images */
+.media-object > a > .mask {
+  background-color: $color0;
+}
