@@ -14,8 +14,10 @@
       startm = new Date("2019-12-24 00:05:00"),
       endm = new Date("2020-01-10 17:59:59");
   /* Poisson avril*/
-      starta = new Date("2019-04-26 00:00:01"),
-      enda = new Date("2019-05-26 23:59:59");
+      starta = new Date("2019-04-01 00:00:01"),
+      enda = new Date("2019-04-01 23:59:59");
+      starts = new Date("2019-04-26 00:00:01"),
+      ends = new Date("2019-05-26 23:59:59");
       /* Paques */
       startp = new Date("2019-04-21 00:00:01"),
       endp = new Date("2019-04-21 23:59:59");
@@ -53,6 +55,9 @@
     }
 
     if(now >= starta && now <= enda) {
+      document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-1avril.min.css" />');
+    }
+    if(now >= starts && now <= ends) {
       document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-sab.min.css" />');
     }
 
