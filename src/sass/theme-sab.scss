@@ -134,3 +134,14 @@ border: 1px solid $color1;
 .media-blog li.media {
     background-color: $color11;
   }
+/*Scrollbar*/
+::-webkit-scrollbar-thumb {
+    background: $color0;
+}
+::-webkit-scrollbar-track {
+    background: $color4;
+}
+/*liens a*/
+a:hover, a:focus, .dropdown-inverse li>a:active {
+    color: $color0;
+}
