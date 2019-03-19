@@ -15,6 +15,8 @@ $color11: rgba(206, 87, 170, 0.5)!important;
 /* Barre tout en haut lebusmagique.theme-sab.min.css */
 #header-buttons {
   background-image: url("https://www.lebusmagique.fr/medias/images/sitebanner1300x320Avril20152.png") !important;
+  background-position: left -25px;
+  background-size: cover;
 }
 
 body {
@@ -25,11 +27,11 @@ body {
 #header nav#menu ul.nav a:visited,
 #header nav#menu ul.nav a.subnav-toggle:visited,
 #header nav#menu ul.nav a.subnav-toggle:hover {
-  background-color: $color4;
+  background-color: $color0;
 }
 /* couleur foncé de surlignement du menu h */
 div#header-main, #header nav#menu ul.nav {
-  background-color: $color0;
+  background-color: $color7;
 }
 /* OK */
 h1, h1 a {
@@ -49,7 +51,7 @@ h2, .h2 {
   color: $color5; /* couleur texte clair de titre hx */ /* (255, 55, 203, 1) OK*/
 }
 
-h3, .h3, .widget-title a, .widget-title a:hover, .widget-title a:focus, .media-heading a, .modal-body .media-heading a {
+h3, .h3, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, .media-heading a, .modal-body .media-heading a {
   color: $color6; /*(137, 51, 127, 1)  ok (137, 51, 127, 1) */
 }
 
@@ -125,7 +127,7 @@ table td,
 /* fond contenu */
 #content {
   background-color: $color10; /* ok (125, 105, 120, 0.8) */
-  padding: 5px;
+  padding: 20px;
 }
 /*BLoG*/
 .media-stacked > .media, .media-stacked > .media:not(:last-child) {
@@ -146,5 +148,5 @@ border: 1px solid $color1;
 }
 /*liens a*/
 a:hover, a:focus, .dropdown-inverse li>a:active {
-    color: $color0;
+    color: $color8;
 }
