@@ -72,6 +72,10 @@ function _init_sab() {
     sab_api_key();
     sab();
 
+    tippy(document.body, {
+      target: '[data-tippy-content]'
+    });
+
   }
 
 
