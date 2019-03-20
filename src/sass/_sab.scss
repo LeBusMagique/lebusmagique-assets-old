@@ -1,6 +1,6 @@
 div[data-super-adventure-box] {
 
-  font-family: 'VT323', 'Courier New', monospace;
+  font-family: 'VT323', 'Courier New', monospace !important;
   font-weight: normal;
   font-size: 21px;
 
@@ -10,6 +10,7 @@ div[data-super-adventure-box] {
 
   h1, h2, h3, h4, h5, strong, b, th {
     font-weight: normal !important;
+    font-family: inherit;
   }
 
   h4{
@@ -20,10 +21,21 @@ div[data-super-adventure-box] {
     h4 {
       margin-top: 0;
       font-size: 31px;
+      font-family: inherit;
     }
 
     input[type="text"] {
       margin-bottom: 1em;
+    }
+
+    .nes-input {
+      border-image-slice: 2 !important;
+      border-image-width: 3 !important;
+      border-image-repeat: stretch;
+      border-image-source: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version… v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="rgb(33,37,41)" /></svg>') !important;
+      border-image-outset: 2 !important;
+      padding: .5rem 1rem !important;
+      margin: 4px !important;
     }
 
     #sab_send {
