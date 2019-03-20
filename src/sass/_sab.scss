@@ -26,16 +26,11 @@ div[data-super-adventure-box] {
 
     input[type="text"] {
       margin-bottom: 1em;
-    }
-
-    .nes-input {
-      border-image-slice: 2 !important;
-      border-image-width: 3 !important;
-      border-image-repeat: stretch;
-      border-image-source: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version… v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="rgb(33,37,41)" /></svg>') !important;
-      border-image-outset: 2 !important;
-      padding: .5rem 1rem !important;
-      margin: 4px !important;
+      font-size: 1em;
+      border: 3px solid #000;
+      border-radius: 0;
+      padding: .5em .75em !important;
+      height: auto;
     }
 
     #sab_send {
