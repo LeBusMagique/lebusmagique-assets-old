@@ -9,12 +9,12 @@ $color6: rgba(116, 60, 63, 1)!important;
 $color7: rgba(68, 68, 68, 1)!important;
 $color8: rgba(186, 12, 19, 0.5)!important;
 $color9: rgba(143, 214, 250, 1)!important;
-
+$color10: rgba(255, 255, 255, 1)!important;
 /* Barre tout en haut lebusmagique.theme-sab.min.css */
 /*0 = 255, 0, 127   7= 255, 5, 118*/
 #header-buttons {
-  background-image: url("https://www.lebusmagique.fr/medias/images/superadventureboxgeneral-1.jpg") !important;
-  background-position: left -25px;
+  background-image: url("https://www.lebusmagique.fr/medias/images/0c79e05-hub.jpg") !important;
+  background-position: center top;
   background-size: cover;
 }
 /* LOGO */
@@ -34,7 +34,7 @@ body {
 #header nav#menu ul.nav a.subnav-toggle:visited,
 #header nav#menu ul.nav a.subnav-toggle:hover {
   background-color: $color1;
-  color:$color3;
+  color:$color10;
 }
 /* couleur foncé de surlignement du menu h */
 div#header-main, #header nav#menu ul.nav {
@@ -58,10 +58,10 @@ h1 a:hover, h1 a:visited, h2 a:hover, h2 a:visited {
   color: $color4; /* ok (255, 0, 127, 1) */
 }
 h3, .h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus {
-  color: $color5; /*(137, 51, 127, 1)  ok (137, 51, 127, 1) */
+  color: $color3; /*(137, 51, 127, 1)  ok (137, 51, 127, 1) */
 }
 h4, .h4, h4 a, li.rss_item > a.item_title {
-  color: $color6;
+  color: $color4;
 }
 h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
   color: $color7;
@@ -136,7 +136,7 @@ h1, h1 a, h2, h2 a, h3, h3 a, div.widget-title, .widget-title a, .widget-title a
   }
 #footer, #menu a.subnav-toggle, .navbar-nav li a {
     font-size: 20px !important;
-  }
+}
 #footer {
 font-family: 'VT323' !important;
 letter-spacing: 0.0001em !important;
@@ -145,4 +145,7 @@ letter-spacing: 0.0001em !important;
 font-family: 'VT323' !important;
 letter-spacing: 0.0001em !important;
 text-shadow: 0 0 5px rgba(255, 255, 255, 0.8);
+}
+#footer h4, div.widget-title, .widget-title a {
+  font-size: 1.7rem;
 }
