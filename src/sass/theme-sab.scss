@@ -153,3 +153,6 @@ text-shadow: 0 0 2px rgba(255, 255, 255, 0.4);
 li.rss_item {
     background-color: none !important;
   }
+img {
+      animation: progframe 1.5s forwards steps(1);
+    }
