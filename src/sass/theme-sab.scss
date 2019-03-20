@@ -1,5 +1,5 @@
 
-$color0: rgba(37, 178, 249), 1)!important;
+$color0: rgba(37, 178, 249, 1)!important;
 $color1: rgba(79, 191, 247, 1)!important;
 $color2: rgba(79, 191, 247, 0.5)!important;
 $color3: rgba(186, 12, 19, 1)!important;
@@ -20,7 +20,8 @@ img.brand-logo {
     content: url(https://www.lebusmagique.fr/medias/images/logo-lbm-sab.png) !important;
 }
 body {
-  background: url("https://www.lebusmagique.fr/medias/images/9af34super-adventure-festival.jpg") no-repeat cover fixed;
+  background: url("https://www.lebusmagique.fr/medias/images/9af34super-adventure-festival.jpg") no-repeat bottom fixed;
+  background-size: cover;
 }
 .navbar {
 	background-color: $color0;
