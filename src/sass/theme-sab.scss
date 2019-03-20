@@ -1,12 +1,14 @@
 
 $color0: rgba(37, 178, 249, 1)!important;
 $color1: rgba(79, 191, 247, 1)!important;
-$color2: rgba(79, 191, 247, 0.5)!important;
+$color2: rgba(79, 191, 247, 0.7)!important;
 $color3: rgba(186, 12, 19, 1)!important;
 $color4: rgba(192, 71, 76, 1)!important;
 $color5: rgba(140, 55, 59, 1)!important;
 $color6: rgba(116, 60, 63, 1)!important;
 $color7: rgba(68, 68, 68, 1)!important;
+$color8: rgba(186, 12, 19, 0.5)!important;
+$color9: rgba(143, 214, 250, 1)!important;
 
 /* Barre tout en haut lebusmagique.theme-sab.min.css */
 /*0 = 255, 0, 127   7= 255, 5, 118*/
@@ -20,7 +22,7 @@ img.brand-logo {
     content: url(https://www.lebusmagique.fr/medias/images/logo-lbm-sab.png) !important;
 }
 body {
-  background: url("https://www.lebusmagique.fr/medias/images/9af34super-adventure-festival.jpg") no-repeat bottom fixed;
+  background: url("https://www.lebusmagique.fr/medias/images/0c79e05-hub.jpg") no-repeat bottom fixed;
   background-size: cover;
 }
 .navbar {
@@ -32,6 +34,7 @@ body {
 #header nav#menu ul.nav a.subnav-toggle:visited,
 #header nav#menu ul.nav a.subnav-toggle:hover {
   background-color: $color1;
+  color:$color3;
 }
 /* couleur foncé de surlignement du menu h */
 div#header-main, #header nav#menu ul.nav {
@@ -108,14 +111,14 @@ table td,
 border: 1px solid $color4;
 }
 .media-blog li.media {
-    background-color: $color3;
+    background-color: $color8;
   }
 /*Scrollbar*/
 ::-webkit-scrollbar-thumb {
-    background: $color0;
+    background: $color9;
 }
 ::-webkit-scrollbar-track {
-    background: $color1;
+    background: $color0;
 }
 #readingprogress > div {
     background: $color0;
@@ -125,9 +128,12 @@ border: 1px solid $color4;
   background-color: $color0;
 }
 /* Police + taille texte */
-#footer, #menu a.subnav-toggle, .navbar-nav li a, h1, h1 a, h2, h2 a, h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus {
+#footer, #footer h4, #menu a.subnav-toggle, .navbar-nav li a, h1, h1 a, h2, h2 a, h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus {
     font-family: 'VT323' !important;
+    letter-spacing: 0.0001em !important;
+    font-weight: 900 !important;
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.8);
   }
 #footer, #menu a.subnav-toggle, .navbar-nav li a {
-    font-size: 16px !important;
+    font-size: 18px !important;
   }
