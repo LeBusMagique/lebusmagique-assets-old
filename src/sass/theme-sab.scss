@@ -1,7 +1,7 @@
-
-$color0: rgba(202, 59, 132, 1)!important;
-$color1: rgba(188, 50, 153, 1)!important;
-$color2: rgba(174, 46, 141, 1)!important;
+/* Version rouge
+$color0: rgba(186, 12, 19, 1)!important;
+$color1: rgba(192, 71, 76, 1)!important; OK
+$color2: rgba(0, 0, 0, 0.5)!important;
 $color3: rgba(0, 0, 0, 1)!important;
 $color4: rgba(220, 63, 123, 0.85)!important;
 $color5: rgba(255, 55, 203, 1)!important;
@@ -10,21 +10,30 @@ $color8: rgba(255, 153, 229, 1)!important;
 $color9: rgba(241, 167, 222, 1)!important;
 $color10: rgba(68, 68, 68, 0.5)!important;
 $color11: rgba(206, 87, 170, 0.5)!important;
-$color12: rgba(247, 92, 162, 1)!important;
+$color12: rgba(247, 92, 162, 1)!important;  */
+/*Version bleue*/
+$color0: rgba(37, 178, 249), 1)!important;
+$color1: rgba(79, 191, 247, 1)!important;
+$color2: rgba(79, 191, 247, 0.5)!important;
+$color3: rgba(186, 12, 19, 1)!important;
+$color4: rgba(192, 71, 76, 1)!important;
+$color5: rgba(140, 55, 59, 1)!important;
+$color6: rgba(116, 60, 63, 1)!important;
+$color7: rgba(68, 68, 68, 1)!important;
 
 /* Barre tout en haut lebusmagique.theme-sab.min.css */
 /*0 = 255, 0, 127   7= 255, 5, 118*/
 #header-buttons {
-  background-image: url("https://www.lebusmagique.fr/medias/images/sitebanner1300x320Avril20152.png") !important;
+  background-image: url("https://www.lebusmagique.fr/medias/images/superadventureboxgeneral-1.jpg") !important;
   background-position: left -25px;
   background-size: cover;
 }
 /* LOGO */
 img.brand-logo {
-    content: url(http://www.lebusmagique.fr/medias/images/nuage.png) !important;
+    content: url(https://www.lebusmagique.fr/medias/images/logo-lbm-sab.png) !important;
 }
 body {
-  background: url("https://www.lebusmagique.fr/medias/images/fondaprilfool.jpg") no-repeat bottom fixed;
+  background: url("https://www.lebusmagique.fr/medias/images/9af34super-adventure-festival.jpg") no-repeat cover fixed;
 }
 .navbar {
 	background-color: $color0;
@@ -34,7 +43,7 @@ body {
 #header nav#menu ul.nav a:visited,
 #header nav#menu ul.nav a.subnav-toggle:visited,
 #header nav#menu ul.nav a.subnav-toggle:hover {
-  background-color: $color12;
+  background-color: $color1;
 }
 /* couleur foncé de surlignement du menu h */
 div#header-main, #header nav#menu ul.nav {
@@ -42,29 +51,29 @@ div#header-main, #header nav#menu ul.nav {
 }
 /* Footer okok */
 #footer {
-  background-color: $color3;
+  background-color: $color0;
 }
 
 /*liens a*/
 a:hover, a:focus, .dropdown-inverse li>a:active {
-    color: $color8;
+    color: $color1;
 }
 
 /* Titres */
 h1, h1 a, h2:not(.name), h2 a {
-  color: $color0; /* couleur texte clair de titre news et page h1 */ /* ok (255, 0, 127, 1) */
+  color: $color3; /* couleur texte clair de titre news et page h1 */ /* ok (255, 0, 127, 1) */
 }
 h1 a:hover, h1 a:visited, h2 a:hover, h2 a:visited {
-  color: $color2; /* ok (255, 0, 127, 1) */
+  color: $color4; /* ok (255, 0, 127, 1) */
 }
 h3, .h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus {
-  color: $color6; /*(137, 51, 127, 1)  ok (137, 51, 127, 1) */
+  color: $color5; /*(137, 51, 127, 1)  ok (137, 51, 127, 1) */
 }
 h4, .h4, h4 a, li.rss_item > a.item_title {
-  color: $color12; /*$color1; ok $color1 */
+  color: $color6;
 }
 h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
-  color: $color8; /* ok */
+  color: $color7;
 }
 
 /* BOUTONS */
@@ -94,7 +103,7 @@ h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
 /* TABLEAU */
 table tr > th {
   color: $color1;
-  background-color: $color9;
+  background-color: $color0;
 }
 table,
 table td,
@@ -103,27 +112,34 @@ table td,
 }
 /* fond contenu */
 #content {
-  background-color: $color10; /* ok (125, 105, 120, 0.8) */
+  background-color: $color2;
   padding: 20px;
 }
 /*BLoG*/
 .media-stacked > .media, .media-stacked > .media:not(:last-child) {
-border: 1px solid $color1;
+border: 1px solid $color4;
 }
 .media-blog li.media {
-    background-color: $color11;
+    background-color: $color3;
   }
 /*Scrollbar*/
 ::-webkit-scrollbar-thumb {
     background: $color0;
 }
 ::-webkit-scrollbar-track {
-    background: $color4;
+    background: $color1;
 }
 #readingprogress > div {
-    background: $color12;
+    background: $color0;
 }
 /* + sur les images */
 .media-object > a > .mask {
   background-color: $color0;
 }
+/* Police + taille texte */
+#footer, #menu a.subnav-toggle, .navbar-nav li a, h1, h1 a, h2, h2 a, h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus {
+    font-family: 'VT323' !important;
+  }
+#footer, #menu a.subnav-toggle, .navbar-nav li a {
+    font-size: 16px !important;
+  }
