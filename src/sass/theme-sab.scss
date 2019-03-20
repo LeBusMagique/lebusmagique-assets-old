@@ -156,3 +156,14 @@ li.rss_item {
 img {
       animation: progframe 1.5s forwards steps(1);
     }
+    @keyframes progframes{
+    0%{background-position:0 100%}
+    17%{background-position:0 80%}
+    33%{background-position:0 60%}
+    50%{background-position:0 40%}
+    66%{background-position:0 20%}
+    83%{background-position:0 0}to{background:none}
+    }
+    @keyframes progframe{
+    0%{opacity:0}to{opacity:1}
+  }
