@@ -48,7 +48,7 @@ div#header-main, #header nav#menu ul.nav {
 
 /*liens a*/
 a:hover, a:focus, .dropdown-inverse li>a:active {
-    color: $color1;
+    color: $color10;
 }
 
 /* Titres */
@@ -133,7 +133,7 @@ h1, h1 a, h2, h2 a, h3, h3 a, .h3, div.widget-title, .widget-title a, .widget-ti
     font-family: 'VT323' !important;
     letter-spacing: 0.0001em !important;
     font-weight: 800 !important;
-    text-shadow: 0 0 2px rgba(255, 255, 255, 0.4);
+    text-shadow: 0 0 2px rgba(255, 255, 255, 0.4) !important;
   }
 #footer, #menu a.subnav-toggle, .navbar-nav li a {
     font-size: 20px !important;
@@ -145,14 +145,15 @@ letter-spacing: 0.0001em !important;
 #footer h4, #menu a.subnav-toggle, .navbar-nav li a {
 font-family: 'VT323' !important;
 letter-spacing: 0.0001em !important;
-text-shadow: 0 0 2px rgba(255, 255, 255, 0.4);
+text-shadow: 0 0 2px rgba(255, 255, 255, 0.4) !important;
 }
 #footer h4, div.widget-title, .widget-title a {
-  font-size: 1.7rem;
+  font-size: 1.7rem !important;
 }
 li.rss_item {
-    background-color: none !important;
+    background-color: transparent !important;
   }
+/* BOutons type nes */
 .btn, .btn-default, .btn-group > .btn {
   border-style: solid !important;
 border-width: 4px !important;
@@ -198,44 +199,3 @@ border-width: 4px !important;
 .btn-default::before {
   border:none !important;
 }
-
-/*
-.btn, .btn-default, .btn-group > .btn{
-  border-image-slice:2;
-  border-image-width:2;
-  border-image-repeat:stretch;
-  border-image-source:url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version="1.1" width="5" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2 1 h1 v1 h-1 z M1 2 h1 v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="rgb(33,37,41)" /></svg>');
-  border-image-outset:2;
-  position:relative;
-  display:inline-block;
-  padding:6px 8px;
-  margin:4px;
-  text-align:center;
-  vertical-align:middle;
-  cursor:url(https://lebusmagique.netlify.com/assets/cursor-click.png) 14 0,pointer;
-  -webkit-user-select:none;
-  -moz-user-select:none;
-  -ms-user-select:none;
-  user-select:none;
-  color:#212529;
-  background-color:#fff;
-}
-
-.nes-btn::after{
-  position:absolute;
-  top:-4px;
-  right:-4px;
-  bottom:-4px;
-  left:-4px;
-  content:"";
-  box-shadow:inset -4px -4px #adafbc;
-}
-.nes-btn:focus,.nes-btn:hover{background-color:#e7e7e7}
-.nes-btn:focus::after,.nes-btn:hover::after{box-shadow:inset -6px -6px #adafbc}
-.nes-btn:active:not(.is-disabled)::after{box-shadow:inset 4px 4px #adafbc}
-.nes-btn:focus{outline:0;}
-.nes-btn.is-success{color:#fff;background-color:#92cc41}
-.nes-btn.is-success::after{position:absolute;top:-4px;right:-4px;bottom:-4px;left:-4px;content:"";box-shadow:inset -4px -4px #4aa52e}
-.nes-btn.is-success:focus,.nes-btn.is-success:hover{background-color:#76c442}
-.nes-btn.is-success:focus::after,.nes-btn.is-success:hover::after{box-shadow:inset -6px -6px #4aa52e}
-.nes-btn.is-success:active:not(.is-disabled)::after{box-shadow:inset 4px 4px #4aa52e} */
