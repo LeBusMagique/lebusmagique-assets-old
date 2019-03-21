@@ -282,7 +282,7 @@
 	@include my-awesome-icon('/les-coffres-eleves.html', 'coffreleve-64px.png');
 	@include my-awesome-icon('/les-familliers-du-rodeur.html', 'rodeur.png');
 	@include my-awesome-icon('/optimiser-l-exploration-de-la-citadelle-noire.html', 'charr-tango-icon-16px.png');
-	@include my-awesome-icon('/barre-de-defiance.html', '25px-unshakable2.png');
+	@include my-awesome-icon('/barre-de-defiance.html', 'breakdefiance.png');
 	@include my-awesome-icon('/les-quotidiennes-vite-fait-bien-fait.html', 'quotidien.png');
 	@include my-awesome-icon('/armes-des-brumes.html', '40px-zeghai-of-the-lost.png');
 	@include my-awesome-icon('/optimiser-ses-achats-a-la-compagnie-commerciale-du-lion-noir.html', 'cclncompagnoecommerciale2.png');
@@ -539,6 +539,7 @@
 	@include my-awesome-icon('/crpof', '1824199.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/crpof-ciel-ouvert-griffon.html', 'mount-griffon.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/metapof', 'casinoblitz.png'); // A PLACER EN FIN DE CODE
+  @include my-awesome-icon('#comment-add', 'comentdialogue.png');
 
 
 	// :hover
