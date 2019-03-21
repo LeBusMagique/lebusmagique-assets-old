@@ -223,8 +223,9 @@ li.rss_item {
   }
 }
 select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"], .checkbox .checked, .checkbox-inline .checked {
-    border-radius: 1em;
+    border-radius: 1em!important;
 }
 select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"] {
-  height: 50px;
+  height: 43px!important;
+      margin-top: 4px!important;
 }
