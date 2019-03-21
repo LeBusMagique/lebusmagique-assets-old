@@ -134,7 +134,7 @@ h1, h1 a, h2, h2 a, h3, h3 a, .h3, div.widget-title, .widget-title a, .widget-ti
     text-shadow: 0 0 2px rgba(255, 255, 255, 0.4) !important;
   }
 #footer, #menu a.subnav-toggle, .navbar-nav li a {
-    font-size: 20px !important;
+    font-size: 18px !important;
 }
 #footer {
 font-family: 'VT323' !important;
@@ -151,11 +151,21 @@ text-shadow: 0 0 2px rgba(255, 255, 255, 0.4) !important;
 li.rss_item {
     background-color: transparent !important;
   }
+/* COuleur barre de recherche header */
+#header .dropdown-menu, select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"], .checkbox .checked, .checkbox-inline .checked {
+      background-color: rgb(58, 181, 61) !important;
+      border-style: solid !important;
+      border-width: 4px !important;
+      border-image-slice: 2 !important;
+      border-image-width: 2 !important;
+      border-image-repeat: stretch !important;
+      border-image-source: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version="1.1" width="5" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2 1 h1 v1 h-1 z M1 2 h1 v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="rgb(33,37,41)" /></svg>') !important;
+      border-image-outset: 2 !important;
 /* BOutons type nes */
 .btn, .btn-default, .btn-group > .btn, .btn-primary {
-  border-style: solid !important;
-border-width: 4px !important;
-      border-image-slice: 2 !important;
+    border-style: solid !important;
+    border-width: 4px !important;
+    border-image-slice: 2 !important;
     border-image-width: 2 !important;
     border-image-repeat: stretch !important;
     border-image-source: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version="1.1" width="5" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2 1 h1 v1 h-1 z M1 2 h1 v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="rgb(33,37,41)" /></svg>') !important;
@@ -198,4 +208,15 @@ border-width: 4px !important;
 }
 .btn-default::before, .btn-primary::before {
   border:none !important;
+}
+.btn-primary:before {
+  background-color:none !important;
+}
+.btn-info, .btn-primary, .btn-success, .btn-warning, .btn-error {
+    overflow: inherit !important;
+  }
+  @media only screen and (min-width: 992px){
+  .navbar-toggle {
+      display: none !important;
+  }
 }
