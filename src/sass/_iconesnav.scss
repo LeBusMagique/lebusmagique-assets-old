@@ -15,8 +15,7 @@
 #content #sidebar .widget a,
 #wrapper ol.breadcrumb a,
 #content #main #view-page a,
-#content #main #view-category .media-body a,
-.media-blog a
+#content #main #view-category .media-body a
 {
 	// Mises à jour passées
 	@include my-awesome-icon('/reconstruction-arche/', 'icone-explorateur.png');
@@ -540,7 +539,6 @@
 	@include my-awesome-icon('/crpof', '1824199.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/crpof-ciel-ouvert-griffon.html', 'mount-griffon.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/metapof', 'casinoblitz.png'); // A PLACER EN FIN DE CODE
-  @include my-awesome-icon('#comment-add', 'comentdialogue.png');
 
 
 	// :hover
