@@ -43,7 +43,7 @@ div#header-main, #header nav#menu ul.nav {
 }
 /* Footer okok */
 #footer {
-  background-color: $color3;
+  background-color: $color2;
 }
 /* fond contenu */
 #content {
@@ -97,13 +97,13 @@ h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
 
 /* TABLEAU */
 table tr > th {
-  color: $color1;
-  background-color: $color0;
+  color: $color4;
+  background-color: $color1;
 }
 table,
 table td,
 .table td {
-  border: 1px solid $color1;
+  border: 1px solid $color0;
 }
 /*BLoG*/
 .media-stacked > .media, .media-stacked > .media:not(:last-child) {
@@ -152,7 +152,7 @@ li.rss_item {
     background-color: transparent !important;
   }
 /* BOutons type nes */
-.btn, .btn-default, .btn-group > .btn {
+.btn, .btn-default, .btn-group > .btn, .btn-primary {
   border-style: solid !important;
 border-width: 4px !important;
       border-image-slice: 2 !important;
@@ -173,7 +173,7 @@ border-width: 4px !important;
     color: #fff !important;
     background-color: #92cc41 !important;
   }
-.btn::after, .btn-default::after, .btn-group > .btn::after {
+.btn::after, .btn-default::after, .btn-group > .btn::after, .btn-primary::after {
   position:absolute !important;
   top:-4px !important;
   right:-4px !important;
@@ -182,18 +182,20 @@ border-width: 4px !important;
   content:"" !important;
   box-shadow:inset -4px -4px #4aa52e !important;
 }
-.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn:hover, .btn-default:hover, .btn-group > .btn:hover {
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus,
+.btn:hover, .btn-default:hover, .btn-group > .btn:hover, .btn-primary:hover {
     background-color: #76c442 !important;
 }
-.btn:focus::after, .btn-default:focus::after, .btn-group > .btn:focus::after, .btn:hover::after, .btn-default:hover::after, .btn-group > .btn:hover::after {
+.btn:focus::after, .btn-default:focus::after, .btn-group > .btn:focus::after, .btn-primary:focus::after,
+.btn:hover::after, .btn-default:hover::after, .btn-group > .btn:hover::after, .btn-primary:hover::after {
     box-shadow:inset -6px -6px #4aa52e !important;
 }
-.btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after{
+.btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after, .btn-primary:active::after{
     box-shadow:inset 4px 4px #4aa52e !important;
 }
-.btn:focus, .btn-default:focus, .btn-group > .btn:focus {
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus {
     outline: 0 !important !important;
 }
-.btn-default::before {
+.btn-default::before, .btn-primary::before {
   border:none !important;
 }
