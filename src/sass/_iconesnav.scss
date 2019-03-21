@@ -17,10 +17,6 @@
 #content #main #view-page a,
 #content #main #view-category .media-body a
 {
-  // News
-	@include my-awesome-icon('/blog/', 'iconenews.png');
-	@include my-awesome-icon('/blog/news-gw2-hot/', 'iconehotnews.png');
-	@include my-awesome-icon('/blog/gw2-pof/', 'iconepofnews.png');
 	// Mises à jour passées
 	@include my-awesome-icon('/reconstruction-arche/', 'icone-explorateur.png');
 	@include my-awesome-icon('/supporteur-de-tarrktun-legendaire.html', 'marchand-succes.png');
@@ -442,7 +438,8 @@
 
 	// GW2HoT > Hall de guilde
 	@include my-awesome-icon('/halls-de-guilde/', 'halldeguilde.png');
-	@include my-awesome-icon('/expedition-acquerir-son-hall-de-guilde.html', 'icone1.png');
+	@include my-awesome-icon('/acquerir-son-hall-de-guilde-caverne-doree-precipice-perdu-et-refuge-de-chassevent.html', 'icone1.png');
+  @include my-awesome-icon('/expedition-acquerir-son-hall-de-guilde.html', 'expeditionhothall.png');
 	@include my-awesome-icon('/gagner-de-la-faveur.html', 'faveur.png');
 	@include my-awesome-icon('/gagner-de-l-etherium.html', '20px-aetherium.png');
 	@include my-awesome-icon('/obtenir-les-decorations-de-la-s03e04.html', 'scribe-tango-icon-20px.png');
@@ -494,7 +491,7 @@
 	@include my-awesome-icon('/joueur-legendaire-de-tempete-de-sable.html', 'marchand-succes.png');
 
 	// GW2POF
-	@include my-awesome-icon('/capture-hall-guilde-refuge-de-chassevent.html', 'icone1.png');
+	@include my-awesome-icon('/capture-hall-guilde-refuge-de-chassevent.html', 'expeditionpofhall.png');
 	@include my-awesome-icon('/sac-de-32-emplacements.html', 'sac32empla.png');
 	@include my-awesome-icon('/apparences-d-armes-et-armures-de-path-of-fire.html', 'epeefuneraire.png');
 	@include my-awesome-icon('/liste-des-maitrises-1.html', 'pofmaitrise.png');
