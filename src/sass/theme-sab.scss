@@ -68,7 +68,7 @@ h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
   color: $color7;
 }
 
-/* BOUTONS */
+/* BOUTONS
 .btn:hover {
   background-color: $color3;
 }
@@ -89,8 +89,8 @@ h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
 .view-blog .items-container .item-blog .item-infos,
 .blog-items .item-blog .item-infos,
 .view-pages .widget-blog-bloc .item-infos {
-  background-color: $color4; /* couleur foncé de haut de news */
-}
+  background-color: $color4;
+}*/
 
 /* TABLEAU */
 table tr > th {
@@ -154,29 +154,32 @@ li.rss_item {
     background-color: none !important;
   }
 .btn, .btn-default, .btn-group > .btn {
-  border-style: solid;
-border-width: 4px;
-      border-image-slice: 2;
-    border-image-width: 2;
-    border-image-repeat: stretch;
-    border-image-source: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version="1.1" width="5" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2 1 h1 v1 h-1 z M1 2 h1 v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="rgb(33,37,41)" /></svg>');
-    border-image-outset: 2;
-    position: relative;
-    display: inline-block;
-    padding: 6px 8px;
-    margin: 4px;
-    text-align: center;
-    vertical-align: middle;
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    -ms-user-select: none;
-    user-select: none;
-    color: #fff;
-    background-color: #92cc41;
+  border-style: solid !important;
+border-width: 3px !important;
+      border-image-slice: 2 !important;
+    border-image-width: 2 !important;
+    border-image-repeat: stretch !important;
+    border-image-source: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version="1.1" width="5" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2 1 h1 v1 h-1 z M1 2 h1 v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="rgb(33,37,41)" /></svg>') !important;
+    border-image-outset: 2 !important;
+    position: relative !important;
+    display: inline-block !important;
+    padding: 6px 8px !important;
+    margin: 4px !important;
+    text-align: center !important;
+    vertical-align: middle !important;
+    -webkit-user-select: none !important;
+    -moz-user-select: none !important;
+    -ms-user-select: none !important;
+    user-select: none !important;
+    color: #fff !important;
+    background-color: #92cc41 !important;
   }
 .btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn:hover, .btn-default:hover, .btn-group > .btn:hover {
-    background-color: #76c442;
+    background-color: #76c442 !important;
 }
 .btn:focus, .btn-default:focus, .btn-group > .btn:focus {
-    outline: 0;
+    outline: 0 !important;
+}
+.btn-default:before {
+  border:none !important;
 }
