@@ -2,7 +2,7 @@
   &[#{$href}="#{$url}"] {
 		background-repeat: no-repeat !important;
 		background-position: left center;
-		background-size: 24px 24px;
+		background-size: 20px 20px;
 		margin-left: 2px;
 		padding-left: 25px !important;
     background-image: url('https://lebusmagique.fr/medias/images/#{$img}') !important;
@@ -30,13 +30,15 @@
 @include my-awesome-blogicon('href', 'https://www.lebusmagique.fr/blog/ccln/', 'cclncompagnoecommerciale2.png');
 @include my-awesome-blogicon('href', 'https://www.lebusmagique.fr/blog/news-gw2/', 'gw2-1.png');
 @include my-awesome-blogicon('href', 'https://www.lebusmagique.fr/blog/news-lbm/', 'guildsoundtechnician.png');
-@include my-awesome-blogicon('href$', 'comment-add', 'comentdialogue.png');
+@include my-awesome-blogicon('href$', 'comment-add', 'comentdialogue2.png');
+@include my-awesome-blogicon('href$', 'comments-blog', 'comentdialogue2.png');
 @include my-awesome-blogicon('href*', '/blog/do/author/', 'studyingcadet.png');
 // Annuaire
 @include my-awesome-blogicon('href', 'https://www.lebusmagique.fr/guildes/pve/', '1388038196.png');
 @include my-awesome-blogicon('href', 'https://www.lebusmagique.fr/guildes/pvp/', 'pvplobby.png');
 @include my-awesome-blogicon('href', 'https://www.lebusmagique.fr/guildes/mcm/', 'keep.png');
 @include my-awesome-blogicon('href', 'https://www.lebusmagique.fr/guildes/raid/', 'iconeraid.png');
+@include my-awesome-blogicon('href', 'https://www.lebusmagique.fr/guildes/guildes-communautaires/', 'iconenews2.png');
 // :hover
 &:hover {
   @include my-awesome-blogicon('href', 'https://www.lebusmagique.fr/blog/patchnote/', 'patchnotetrainer.png');
