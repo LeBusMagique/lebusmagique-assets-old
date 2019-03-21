@@ -89,25 +89,15 @@ div[data-super-adventure-box] {
       opacity: .25;
     }
 
-    ul.songs li {
-      opacity: .25;
-    }
-
-    ul.unlocks li.unlocked,
-    ul.songs li.unlocked {
+    ul.unlocks li.unlocked {
       /* border-color: green; */
       opacity: 1;
     }
 
-    ul.unlocks li img,
-    ul.songs li img {
+    ul.unlocks li img {
       max-width: 64px;
       display: inline-block;
       vertical-align: middle;
-    }
-
-    ul.songs li img {
-      max-width: 40px;
     }
 
     .fa-check {
