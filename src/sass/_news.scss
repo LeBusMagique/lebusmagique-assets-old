@@ -2,9 +2,9 @@
   &[href="#{$url}"] {
 		background-repeat: no-repeat !important;
 		background-position: left center;
-		background-size: 14px 14px;
+		background-size: 24px 24px;
 		margin-left: 2px;
-		padding-left: 20px !important;
+		padding-left: 25px !important;
     background-image: url('https://lebusmagique.fr/medias/images/#{$img}') !important;
   }
 }
@@ -16,7 +16,7 @@
 {
 
 // News
-@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/', 'blogecrireregistrar.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog', 'blogecrireregistrar.png');
 @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/do/blogpostcreate', 'blogecrireregistrar.png');
 @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/news-gw2-hot/', 'iconehotnews.png');
 @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/gw2-pof/', 'iconepofnews.png');
@@ -29,48 +29,16 @@
 @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/patchnote/', 'patchnotetrainer2.png');
 @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/communaute-gw2/', 'hotairballoon.png');
 @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/les-astuces-du-bus/', 'mentoringbadge.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/ccln/', 'cclncompagnoecommerciale2.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/news-gw2/', 'gw2-1.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/news-lbm/', 'guildsoundtechnician.png');
+// Annuaire
+@include my-awesome-blogicon('https://www.lebusmagique.fr/guildes/pve/', '1388038196.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/guildes/pvp/', 'pvplobby.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/guildes/mcm/', 'keep.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/guildes/raid/', 'iconeraid.png');
 // :hover
 &:hover {
   @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/patchnote/', 'patchnotetrainer.png');
 }
-}
-li a[href^="/blog/ccln/"] {
-background-image: url("https://www.lebusmagique.fr/medias/images/cclncompagnoecommerciale2.png") !important;
-background-size: 14px;
-  background-position: left center;
-  background-repeat: no-repeat !important;
-  padding-left: 20px;
-}
-li a[href^="/blog/news-gw2/"] {
-background-image: url("https://www.lebusmagique.fr/medias/images/gw2-1.png") !important;
-background-size: 14px;
-  background-position: left center;
-  background-repeat: no-repeat !important;
-  padding-left: 20px;
-}
-li a[href^="/blog/news-lbm/"] {
-background-image: url("https://www.lebusmagique.fr/medias/images/logo-transparent-lbm-16x16.png") !important;
-background-size: 14px;
-  background-position: left center;
-  background-repeat: no-repeat !important;
-  padding-left: 20px;
-}
-/* Annuaire */
-a[href="/guildes/pve/"] {
-background-image: url("https://www.lebusmagique.fr/medias/images/1388038196.png") !important;
-background-size: 20px;
-background-repeat: no-repeat !important;
-background-position: 50px center;
-}
-a[href="/guildes/pvp/"] {
-background-image: url("https://www.lebusmagique.fr/medias/images/pvplobby.png") !important;
-background-size: 20px;
-background-repeat: no-repeat !important;
-background-position: 50px center;
-}
-a[href="/guildes/mcm/"] {
-background-image: url("https://www.lebusmagique.fr/medias/images/keep.png") !important;
-background-size: 20px;
-background-repeat: no-repeat !important;
-background-position: 50px center;
 }
