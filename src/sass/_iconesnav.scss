@@ -211,7 +211,7 @@
 	@include my-awesome-icon('/colifichets-legendaires/', '1730770.png');
 
 	// Succès > HV
-	@include my-awesome-icon('histoire-vivante.html', '40px-icone-.toile-histoire-vivante.png');
+	@include my-awesome-icon('histoire-vivante.html', 'icone-etoile-histoire-vivante.png');
 
 	// Outils GW2
 	@include my-awesome-icon('/outils-gw2/', 'panel-shop2.png');
@@ -539,7 +539,7 @@
 	@include my-awesome-icon('/crpof', '1824199.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/crpof-ciel-ouvert-griffon.html', 'mount-griffon.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/metapof', 'casinoblitz.png'); // A PLACER EN FIN DE CODE
-  @include my-awesome-icon('#comment-add', 'comentdialogue.png');
+  //@include my-awesome-icon('#comment-add', 'comentdialogue.png');
 
 
 	// :hover
