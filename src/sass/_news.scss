@@ -27,11 +27,12 @@
 @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/gw2-pvp/', 'newsjcj.png');
 @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/gw2-wvw/', 'newmcm.png');
 @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/patchnote/', 'patchnotetrainer2.png');
-@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/patchnote/', 'patchnotetrainer2.png');
-
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/communaute-gw2/', 'hotairballoon.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/les-astuces-du-bus/', 'mentoringbadge.png');
 // :hover
 &:hover {
   @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/patchnote/', 'patchnotetrainer.png');
+}
 }
 li a[href^="/blog/ccln/"] {
 background-image: url("https://www.lebusmagique.fr/medias/images/cclncompagnoecommerciale2.png") !important;
@@ -53,13 +54,6 @@ background-size: 14px;
   background-position: left center;
   background-repeat: no-repeat !important;
   padding-left: 20px;
-}
-li a[href^="/blog/les-astuces-du-bus/"] {
-    background-image: url("https://wiki-fr.guildwars2.com/images/f/f0/Affinit%C3%A9_avec_la_lumi%C3%A8re_primaire.png") !important;
-    background-size: 14px;
-    background-position: left center;
-    background-repeat: no-repeat !important;
-    padding-left: 20px;
 }
 /* Annuaire */
 a[href="/guildes/pve/"] {
