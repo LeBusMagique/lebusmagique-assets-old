@@ -153,18 +153,33 @@ text-shadow: 0 0 2px rgba(255, 255, 255, 0.4);
 li.rss_item {
     background-color: none !important;
   }
-  img:before{background:no-repeat 0 100%}
-  img{display:block;opacity:0}
-  img:before{animation:progframes 1.5s steps(1) forwards}
-  img{animation:progframe 1.5s forwards steps(1)}
-    @keyframes progframes{
-    0%{background-position:0 100%}
-    17%{background-position:0 80%}
-    33%{background-position:0 60%}
-    50%{background-position:0 40%}
-    66%{background-position:0 20%}
-    83%{background-position:0 0}to{background:none}
-    }
-    @keyframes progframe{
-    0%{opacity:0}to{opacity:1}
+.btn, .btn-default, .btn-group > .btn {
+  border-style: solid;
+border-width: 4px;
+      border-image-slice: 2;
+    border-image-width: 2;
+    border-image-repeat: stretch;
+    border-image-source: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version="1.1" width="5" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2 1 h1 v1 h-1 z M1 2 h1 v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="rgb(33,37,41)" /></svg>')
+    border-image-outset: 2;
+    position: relative;
+    display: inline-block;
+    padding: 6px 8px;
+    margin: 4px;
+    text-align: center;
+    vertical-align: middle;
+    cursor: url(../assets/cursor-click.png) 14 0,pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    color: #212529;
+    background-color: #fff;
+    color: #fff;
+    background-color: #92cc41;
   }
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn:hover, .btn-default:hover, .btn-group > .btn:hover {
+    background-color: #76c442;
+}
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus {
+    outline: 0;
+}
