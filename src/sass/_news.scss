@@ -1,27 +1,37 @@
-/* News */
-.nav-bar {
-  line-height: 20px;
+@mixin my-awesome-blogicon($url, $img) {
+  &[href="#{$url}"] {
+		background-repeat: no-repeat !important;
+		background-position: left center;
+		background-size: 14px 14px;
+		margin-left: 2px;
+		padding-left: 20px !important;
+    background-image: url('https://lebusmagique.fr/medias/images/#{$img}') !important;
+  }
 }
-li a[href^="/blog"] {
-    background-image: url("https://www.lebusmagique.fr/medias/images/forge-miyani-recette-icone-legende.png") !important;
-    background-size: 14px;
-    background-position: left center;
-    background-repeat: no-repeat !important;
-    padding-left: 20px;
-}
-li a[href^="/blog/gw2-pof/"] {
-    background-image: url("https://www.lebusmagique.fr/medias/images/gw2-pof-lbm-icon-trans.png") !important;
-    background-size: 14px;
-    background-position: left center;
-    background-repeat: no-repeat !important;
-    padding-left: 20px;
-}
-li a[href^="/blog/gw2-outils/"] {
-    background-image: url("https://www.lebusmagique.fr/medias/images/mecaniquesdejeu3.png") !important;
-    background-size: 14px;
-    background-position: left center;
-    background-repeat: no-repeat !important;
-    padding-left: 20px;
+
+#content #sidebar .widget a,
+#wrapper ol.breadcrumb a,
+#content #main #view-page a,
+#content #main #view-category .media-body a
+{
+
+// News
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/', 'blogecrireregistrar.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/do/blogpostcreate', 'blogecrireregistrar.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/news-gw2-hot/', 'iconehotnews.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/gw2-pof/', 'iconepofnews.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/', 'blogecrireregistrar.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/do/blogpostcreate', 'blogecrireregistrar.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/news-gw2-hot/', 'iconehotnews.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/gw2-pof/', 'iconepofnews.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/gw2-pvp/', 'newsjcj.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/gw2-wvw/', 'newmcm.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/patchnote/', 'patchnotetrainer2.png');
+@include my-awesome-blogicon('https://www.lebusmagique.fr/blog/patchnote/', 'patchnotetrainer2.png');
+
+// :hover
+&:hover {
+  @include my-awesome-blogicon('https://www.lebusmagique.fr/blog/patchnote/', 'patchnotetrainer.png');
 }
 li a[href^="/blog/ccln/"] {
 background-image: url("https://www.lebusmagique.fr/medias/images/cclncompagnoecommerciale2.png") !important;
@@ -44,39 +54,8 @@ background-size: 14px;
   background-repeat: no-repeat !important;
   padding-left: 20px;
 }
-li a[href^="/blog/news-gw2-hot/"] {
-background-image: url("https://www.lebusmagique.fr/medias/images/logohot1-2.png") !important;
-background-size: 14px;
-  background-position: left center;
-  background-repeat: no-repeat !important;
-  padding-left: 20px;
-}
 li a[href^="/blog/les-astuces-du-bus/"] {
     background-image: url("https://wiki-fr.guildwars2.com/images/f/f0/Affinit%C3%A9_avec_la_lumi%C3%A8re_primaire.png") !important;
-    background-size: 14px;
-    background-position: left center;
-    background-repeat: no-repeat !important;
-    padding-left: 20px;
-}
-/* news mcm */
-li a[href^="/blog/gw2-wvw/"] {
-    background-image: url("https://www.lebusmagique.fr/medias/images/keep.png") !important;
-    background-size: 14px;
-    background-position: left center;
-    background-repeat: no-repeat !important;
-    padding-left: 20px;
-}
-/* news jcj */
-li a[href^="/blog/gw2-pvp/"] {
-    background-image: url("https://www.lebusmagique.fr/medias/images/20px-pvp-menu-bar-icon.png") !important;
-    background-size: 14px;
-    background-position: left center;
-    background-repeat: no-repeat !important;
-    padding-left: 20px;
-}
-/* news patchnote */
-li a[href^="/blog/patchnote/"] {
-    background-image: url("https://www.lebusmagique.fr/medias/images/halldeguilde.png") !important;
     background-size: 14px;
     background-position: left center;
     background-repeat: no-repeat !important;
