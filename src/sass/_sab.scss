@@ -44,6 +44,26 @@ div[data-super-adventure-box] {
 
     .character {
       margin-bottom: 2em;
+
+      .zones-unlocks-songs {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      .zones, .unlocks-songs {
+        width: 49%;
+      }
+
+      @media screen and (max-width: 1600px) {
+        .zones-unlocks-songs {
+          display: block;
+          justify-content: space-between;
+        }
+
+        .zones, .unlocks-songs {
+          width: 100%;
+        }
+      }
     }
 
     h4 {
@@ -64,12 +84,13 @@ div[data-super-adventure-box] {
     }
 
     table {
-      max-width: 670px;
       width: 100%;
+      font-size: .8em;
     }
 
     table td, table th {
       text-align: center;
+      white-space: nowrap;
     }
 
     ul {
@@ -95,7 +116,7 @@ div[data-super-adventure-box] {
     }
 
     ul.unlocks li img {
-      max-width: 64px;
+      max-width: 56px;
       display: inline-block;
       vertical-align: middle;
     }
