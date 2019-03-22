@@ -30,6 +30,9 @@ body {
 .navbar {
 	background-color: $color3;
 }
+#overlay.loader {
+  background-color: $color1;
+}
 /* menu h plus clair lors du passage de la souris */
 #header nav#menu ul.nav a:hover,
 #header nav#menu ul.nav a:visited,
@@ -164,7 +167,7 @@ li.rss_item {
       border-image-outset: 2 !important;
     }
 /* BOutons type nes */
-.btn, .btn-default, .btn-group > .btn, .btn-primary {
+.btn, .btn-default, .btn-group > .btn, .btn-primary, .header-btn {
     border-style: solid !important;
     border-width: 4px !important;
     border-image-slice: 2 !important;
@@ -185,7 +188,7 @@ li.rss_item {
     color: #fff !important;
     background-color: #92cc41 !important;
   }
-.btn::after, .btn-default::after, .btn-group > .btn::after, .btn-primary::after {
+.btn::after, .btn-default::after, .btn-group > .btn::after, .btn-primary::after, .header-btn::after {
   position:absolute !important;
   top:-4px !important;
   right:-4px !important;
@@ -194,25 +197,25 @@ li.rss_item {
   content:"" !important;
   box-shadow:inset -4px -4px #4aa52e !important;
 }
-.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus,
-.btn:hover, .btn-default:hover, .btn-group > .btn:hover, .btn-primary:hover {
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus,
+.btn:hover, .btn-default:hover, .btn-group > .btn:hover, .btn-primary:hover, .header-btn:hover {
     background-color: #76c442 !important;
 }
-.btn:focus::after, .btn-default:focus::after, .btn-group > .btn:focus::after, .btn-primary:focus::after,
-.btn:hover::after, .btn-default:hover::after, .btn-group > .btn:hover::after, .btn-primary:hover::after {
+.btn:focus::after, .btn-default:focus::after, .btn-group > .btn:focus::after, .btn-primary:focus::after, .header-btn:focus::after,
+.btn:hover::after, .btn-default:hover::after, .btn-group > .btn:hover::after, .btn-primary:hover::after, .header-btn:hover::after {
     box-shadow:inset -6px -6px #4aa52e !important;
 }
-.btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after, .btn-primary:active::after{
+.btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after, .btn-primary:active::after, .header-btn:active::after {
     box-shadow:inset 4px 4px #4aa52e !important;
 }
-.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus {
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus {
     outline: 0 !important !important;
 }
 .btn-default::before, .btn-primary::before {
   border:none !important;
 }
 .btn-primary::before {
-  background-color:none !important;
+  background-color:transparent !important;
 }
 .btn-info, .btn-primary, .btn-success, .btn-warning, .btn-error {
     overflow: inherit !important;
