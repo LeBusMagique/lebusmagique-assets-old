@@ -148,7 +148,12 @@ h1, h1 a, h2, h2 a, h3, h3 a, .h3, div.widget-title, .widget-title a, .widget-ti
 font-family: 'VT323' !important;
 letter-spacing: 0.0001em !important;
 }
-#footer h4, #menu a.subnav-toggle, .navbar-nav li a {
+#footer h4 {
+  font-family: 'VT323' !important;
+  letter-spacing: 0.0001em !important;
+  text-shadow: 0 0 5px rgba(250, 250, 250, 1) !important;
+}
+#menu a.subnav-toggle, .navbar-nav li a {
 font-family: 'VT323' !important;
 letter-spacing: 0.0001em !important;
 text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
