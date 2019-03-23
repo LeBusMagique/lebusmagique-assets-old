@@ -16,8 +16,8 @@
   /* Poisson avril*/
       starta = new Date("2019-04-01 00:00:01"),
       enda = new Date("2019-04-01 23:59:59");
-      starts = new Date("2019-04-26 00:00:01"),
-      ends = new Date("2019-05-26 23:59:59");
+      starts = new Date("2019-03-28 18:00:01"),
+      ends = new Date("2019-04-18 23:59:59");
       /* Paques */
       startp = new Date("2019-04-21 00:00:01"),
       endp = new Date("2019-04-21 23:59:59");
@@ -59,6 +59,10 @@
     }
     if(now >= starts && now <= ends) {
       document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-sab.min.css" />');
+      /* Footer SAB
+      $( function() {
+          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/superadventureboxcarte2.png" id="footer-sab" />');
+      });*/
     }
 
     if(now >= startp && now <= endp) {
