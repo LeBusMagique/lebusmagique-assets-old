@@ -44,8 +44,7 @@ module.exports = function(grunt) {
     sass: {
       dist: {
         options: {
-          style: 'compressed',
-          sourcemap: 'none'
+          style: 'compressed'
         },
         files: {
           'dist/lebusmagique.min.css': 'src/sass/main.scss',
