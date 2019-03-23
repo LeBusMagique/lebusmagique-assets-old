@@ -56,6 +56,7 @@ module.exports = function(grunt) {
           'dist/lebusmagique.theme-paques.min.css': 'src/sass/theme-paques.scss',
           'dist/lebusmagique.achievementsdaily.min.css': 'src/sass/achievementsdaily.scss',
           'dist/lebusmagique.timersworldboss.min.css': 'src/sass/timersworldboss.scss',
+          'dist/lebusmagique.theme-1avril.min.css': 'src/sass/theme-1avril.scss',
         }
       }
     },
