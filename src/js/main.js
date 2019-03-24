@@ -9,7 +9,6 @@ $('input:checkbox').bind('ifToggled', function() {
 });
 
 @import "cclnprix.js";
-@import "mailwebmaster.js";
 @import "sommaire.js";
 @import "copybutton.js";
 @import "aidecapturehall.js";
