@@ -38,10 +38,10 @@ function _init_sommaire() {
 function set_sommaire_position() {
 	var $sommaire = $('#content #main div#som1');
 	var $sommaire_destination = $('#content #sidebar');
+	var $sommaire_new = $sommaire_destination.find('#som1');
 
 	if(window.innerWidth > 1200) {
 		if($sommaire.find() && $sommaire.length) {
-			$sommaire_new = $sommaire_destination.find('#som1');
 			if( ($sommaire.outerHeight(true)) + $sommaire.offset().top < $(document).scrollTop() ) {
 				if($sommaire_new.is(":hidden")) {
 					$sommaire_new.css('display', 'block').css('width', $sommaire_destination.innerWidth());
