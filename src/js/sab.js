@@ -73,7 +73,8 @@ function _init_sab() {
     sab();
 
     tippy(document.body, {
-      target: '[data-tippy-content]'
+      target: '[data-tippy-content]',
+      interactive: true
     });
 
   }
