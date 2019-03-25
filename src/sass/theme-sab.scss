@@ -197,6 +197,7 @@ li.rss_item {
     margin: 4px !important;
     text-align: center !important;
     vertical-align: middle !important;
+    cursor:url(https://unpkg.com/nes.css@2.1.0/assets/cursor-click.png) 14 0,pointer !important;
     -webkit-user-select: none !important;
     -moz-user-select: none !important;
     -ms-user-select: none !important;
@@ -241,10 +242,6 @@ li.rss_item {
       display: none !important;
   }
 }
-/*
-select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"], .checkbox .checked, .checkbox-inline .checked {
-    border-radius: 1em!important;
-} */
 select, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"] {
   height: 43px!important;
       margin-top: 4px!important;
