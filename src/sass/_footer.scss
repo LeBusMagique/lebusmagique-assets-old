@@ -75,3 +75,27 @@ div#colonnebas { display:inline-block; }
                 margin-top: -140px;
             }
         }
+
+
+footer#footer {
+  position: relative;
+
+  #footer-img {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -200px;
+    z-index: 1;
+  }
+
+  #bottom-site .row-container:not(#footer-img) {
+    position: relative;
+    z-index: 3;
+  }
+}
+
+/* Fix background-bottom downside */
+#wrapper {
+  z-index: 3;
+  position: relative;
+}

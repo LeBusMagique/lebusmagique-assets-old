@@ -27,10 +27,6 @@
 
     if(now >= startpof && now <= endpof) {
       document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-pof.min.css" />');
-      /* Footer PoF*/
-          $( function() {
-              $('#footer').prepend('<img src="https://waldolf.fr/Bottom_Graphics_3.png?" id="footer-pof" />');
-          });
     }
 
     if(now >= starth && now <= endh) {
