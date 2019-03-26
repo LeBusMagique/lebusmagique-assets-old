@@ -86,6 +86,14 @@ footer#footer {
     right: 0;
     top: -200px;
     z-index: 1;
+
+    @media screen and (max-width: 855px) {
+      top: -100px;
+    }
+
+    @media screen and (max-width: 450px) {
+      top: -50px;
+    }
   }
 
   #bottom-site .row-container:not(#footer-img) {
