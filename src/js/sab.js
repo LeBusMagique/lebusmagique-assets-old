@@ -51,7 +51,7 @@ function init_sab_form(target) {
     '<section class="nes-container with-title"><div id="sab-form">' +
       '<h4>Suivez votre progression dans la SAB</h4>' +
       '<div class="inner">' +
-        '<p><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "characters") et collez-la dans le champ ci-dessous pour connaître votre avancement dans la <strong>Super Adventure Box</strong>. Les données sont mises à jour toutes les 10 minutes.</p>' +
+        '<p><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "characters" et "progression") et collez-la dans le champ ci-dessous pour connaître votre avancement dans la <strong>Super Adventure Box</strong>. Les données sont mises à jour toutes les 10 minutes.</p>' +
         '<input type="text" id="sab_api_key" placeholder="Copiez votre clé puis validez" class="nes-input" autocomplete="off">' +
         '<button id="sab_send" class="nes-btn is-success">Valider</button>' +
         '<button id="sab_reset" class="nes-btn is-error pull-right">Réinitialiser</button>' +
