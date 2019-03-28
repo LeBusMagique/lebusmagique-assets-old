@@ -33,17 +33,17 @@ body {
 #overlay .loader {
   background-color: $color1;
 }
-/* menu h plus clair lors du passage de la souris */
-#header nav#menu ul.nav a:hover,
-#header nav#menu ul.nav a.subnav-toggle:hover {
-  background-color: $color4;
-  color:$color10;
-}
 /* couleur foncé de surlignement du menu h */
 #header nav#menu ul.nav a:visited,
 #header nav#menu ul.nav a.subnav-toggle:visited,
 div#header-main, #header nav#menu ul.nav {
   background-color: $color3;
+}
+/* menu h plus clair lors du passage de la souris */
+#header nav#menu ul.nav a:hover,
+#header nav#menu ul.nav a.subnav-toggle:hover {
+  background-color: $color4;
+  color:$color10;
 }
 /* Footer okok */
 #footer {
