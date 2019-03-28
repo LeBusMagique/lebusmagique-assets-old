@@ -14,6 +14,21 @@ $color11: rgba(183, 220, 255, 1)!important;
 
 /* Barre tout en haut lebusmagique.theme-sab.min.css */
 /*0 = 255, 0, 127   7= 255, 5, 118*/
+html{
+  cursor:url(https://unpkg.com/nes.css@2.1.0/assets/cursor.png),auto !important;
+}
+body{
+  font-size:16px !important;
+  color:#212529 !important;
+  background-color:#fff !important;
+  -webkit-font-smoothing:antialiased !important;
+}
+label{
+  cursor:inherit !important;
+}
+a,button{
+  cursor:url(https://unpkg.com/nes.css@2.1.0/assets/cursor-click.png) 14 0,pointer !important;
+}
 #header-buttons {
   background-image: url("https://www.lebusmagique.fr/medias/images/0c79e05-hub-tiny.jpg") !important;
   background-position: center top;
@@ -157,6 +172,15 @@ li.rss_item {
 }
 #footer a {
   color: $color1;
+}
+div#header-main, div#content {
+  border-style: solid !important;
+  border-width: 4px !important;
+  border-image-slice: 2 !important;
+  border-image-width: 2 !important;
+  border-image-repeat: stretch !important;
+  border-image-source: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version="1.1" width="5" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2 1 h1 v1 h-1 z M1 2 h1 v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="rgb(33,37,41)" /></svg>') !important;
+  border-image-outset: 2 !important;
 }
 /* COuleur barre de recherche header */
 #header .dropdown-menu, select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"], .checkbox .checked, .checkbox-inline .checked {
