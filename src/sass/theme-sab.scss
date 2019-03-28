@@ -35,8 +35,6 @@ body {
 }
 /* menu h plus clair lors du passage de la souris */
 #header nav#menu ul.nav a:hover,
-#header nav#menu ul.nav a:visited,
-#header nav#menu ul.nav a.subnav-toggle:visited,
 #header nav#menu ul.nav a.subnav-toggle:hover {
   background-color: $color4;
   color:$color10;
@@ -71,7 +69,7 @@ h1 a:hover, h1 a:visited, h2 a:hover, h2 a:visited {
       text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
 }
  /* $color0 */
-h3, .h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus {
+h3, .h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus, p.media-heading a {
   color: $color10;
       text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
 }
@@ -125,7 +123,7 @@ border-image-outset: 2 !important;
   background-color: $color0;
 }
 /* Police + taille texte */
-h1, h1 a, h2, h2 a, h3, h3 a, .h3, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus {
+h1, h1 a, h2, h2 a, h3, h3 a, .h3, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus, p.media-heading a {
     font-family: 'VT323' !important;
     letter-spacing: 0.001em !important;
     font-weight: 800 !important;
