@@ -16,7 +16,7 @@
   /* Poisson avril*/
       starta = new Date("2019-04-01 00:00:01"),
       enda = new Date("2019-04-01 23:59:59");
-      starts = new Date("2019-03-28 7:00:01"),
+      starts = new Date("2019-03-28 07:00:01"),
       ends = new Date("2019-04-16 17:59:59");
       /* Paques */
       startp = new Date("2019-04-21 00:00:01"),
