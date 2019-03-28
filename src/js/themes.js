@@ -58,7 +58,7 @@
       /* Footer SAB */
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-sab" />');
-      });*/
+      });
     }
 
     if(now >= startp && now <= endp) {
