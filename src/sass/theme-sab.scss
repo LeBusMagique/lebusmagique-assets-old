@@ -36,6 +36,7 @@ body {
 /* couleur foncé de surlignement du menu h */
 #header nav#menu ul.nav a:visited,
 #header nav#menu ul.nav a.subnav-toggle:visited,
+.navbar-nav > .active > a, .navbar-nav > .open > [data-toggle="subnav"],
 div#header-main, #header nav#menu ul.nav {
   background-color: $color0;
 }
