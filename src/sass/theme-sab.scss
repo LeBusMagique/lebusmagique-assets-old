@@ -40,6 +40,8 @@ body {
   color:$color10;
 }
 /* couleur foncé de surlignement du menu h */
+#header nav#menu ul.nav a:visited,
+#header nav#menu ul.nav a.subnav-toggle:visited,
 div#header-main, #header nav#menu ul.nav {
   background-color: $color3;
 }
