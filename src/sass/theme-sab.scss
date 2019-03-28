@@ -130,7 +130,6 @@ border-image-outset: 2 !important;
 /* Police + taille texte */
 h1, h1 a, h2, h2 a, h3, h3 a, .h3, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus, p.media-heading a {
     font-family: 'VT323' !important;
-    letter-spacing: 0.001em !important;
     font-weight: 800 !important;
   }
 #footer, #menu a.subnav-toggle, .navbar-nav li a {
@@ -154,7 +153,10 @@ text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
 }
 li.rss_item {
     background-color: transparent !important;
-  }
+}
+#footer a {
+  color: $color1;
+}
 /* COuleur barre de recherche header */
 #header .dropdown-menu, select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"], .checkbox .checked, .checkbox-inline .checked {
       background-color: rgb(58, 181, 61) !important;
