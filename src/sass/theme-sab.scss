@@ -28,7 +28,7 @@ body {
   background-size: cover;
 }
 .navbar {
-	background-color: $color3;
+	background-color: $color0;
 }
 #overlay.loader {
   background-color: $color1;
@@ -37,12 +37,12 @@ body {
 #header nav#menu ul.nav a:visited,
 #header nav#menu ul.nav a.subnav-toggle:visited,
 div#header-main, #header nav#menu ul.nav {
-  background-color: $color3;
+  background-color: $color0;
 }
 /* menu h plus clair lors du passage de la souris */
 #header nav#menu ul.nav a:hover,
 #header nav#menu ul.nav a.subnav-toggle:hover {
-  background-color: $color4;
+  background-color: $color1;
   color:$color10;
 }
 /* Footer okok */
@@ -117,8 +117,11 @@ border-image-outset: 2 !important;
 ::-webkit-scrollbar-track {
     background: $color0;
 }
+#readingprogress {
+    background: $color0;
+}
 #readingprogress > div {
-    background: $color3;
+    background: $color1;
 }
 /* + sur les images */
 .media-object > a > .mask {
