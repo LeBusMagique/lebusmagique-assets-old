@@ -22,7 +22,7 @@
       startp = new Date("2019-04-21 00:00:01"),
       endp = new Date("2019-04-21 23:59:59");
   /* PoF */
-      startpof = new Date("2017-09-22 00:00:01"),
+      startpof = new Date("2019-04-16 18:00:00"),
       endpof = new Date("2019-12-31 23:59:59");
 
     if(now >= startpof && now <= endpof) {
