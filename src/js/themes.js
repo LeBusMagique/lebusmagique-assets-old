@@ -17,12 +17,12 @@
       starta = new Date("2019-04-01 00:00:01"),
       enda = new Date("2019-04-01 23:59:59");
       starts = new Date("2019-03-28 07:00:01"),
-      ends = new Date("2019-04-16 17:59:59");
+      ends = new Date("2019-04-18 21:00:00");
       /* Paques */
       startp = new Date("2019-04-21 00:00:01"),
       endp = new Date("2019-04-21 23:59:59");
   /* PoF */
-      startpof = new Date("2019-04-16 18:00:00"),
+      startpof = new Date("2019-04-18 21:00:01"),
       endpof = new Date("2019-12-31 23:59:59");
 
     if(now >= startpof && now <= endpof) {
