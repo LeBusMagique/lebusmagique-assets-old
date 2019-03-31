@@ -11,6 +11,7 @@ $color8: rgba(186, 12, 19, 0.5)!important;
 $color9: rgba(143, 214, 250, 1)!important;
 $color10: rgba(255, 255, 255, 1)!important;
 $color11: rgba(183, 220, 255, 1)!important;
+$color12: rgba(163, 219, 255, 1)!important;
 
 /* Barre tout en haut lebusmagique.theme-sab.min.css */
 /*0 = 255, 0, 127   7= 255, 5, 118*/
@@ -22,6 +23,9 @@ label{
 }
 a,button{
   cursor:url(https://unpkg.com/nes.css@2.1.0/assets/cursor-click.png) 14 0,pointer !important;
+}
+a{
+  color: $color12;
 }
 #header-buttons {
   background-image: url("https://www.lebusmagique.fr/medias/images/0c79e05-hub-tiny.jpg") !important;
