@@ -87,6 +87,9 @@ $(document).ready(function() {
         else if(n.dungeon == "Festival des quatre vents"){
           icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_bazaar-of-the-four-winds.png";
         }
+        else if(n.dungeon == "Super Adventure Box"){
+          icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_630734.png";
+        }
       $('.widget.widget-raidplanner .items-container').append('<div class="item item-agenda media"><div class="media-body"><h5 class="media-heading"><a href="'+lbm_events_view_url+n.id+'" target="_blank">'+n.start+'</a></h5><ul class="inline item-infos"><li><img src="'+icon+'"> ['+n.dungeon+'] <strong>'+n.title+'</strong><br />Avec <strong>'+n.user+'</strong> - Roster : <strong>'+n.roster+'</strong><br /><strong><a href="'+lbm_events_view_url+n.id+'" target="_blank">S\'INSCRIRE</a></strong></li></ul></div></div>');
       });
     }
