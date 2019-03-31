@@ -161,3 +161,6 @@ box-shadow:inset -6px -6px $color0;
 .btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after, .btn-primary:active::after, .header-btn:active::after {
 box-shadow:inset 4px 4px $color0;
 }
+#header .open [data-toggle="dropdown"]:after {
+    border-bottom: 8px solid $color5;
+}

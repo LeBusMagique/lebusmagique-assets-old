@@ -259,3 +259,7 @@ select, input[type="text"], input[type="date"], input[type="password"], input[ty
 .tag-line .btn-link {
     border-radius: 0px !important;
 }
+/* Petite bordure sous le bouton rechercher */
+#header .open [data-toggle="dropdown"]:after {
+    border-bottom: 8px solid #92cc41 !important;
+}
