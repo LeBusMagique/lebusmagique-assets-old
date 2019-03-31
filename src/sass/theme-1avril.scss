@@ -11,6 +11,7 @@ $color9: rgba(241, 167, 222, 1)!important;
 $color10: rgba(68, 68, 68, 0.5)!important;
 $color11: rgba(206, 87, 170, 0.5)!important;
 $color12: rgba(247, 92, 162, 1)!important;
+$color13: rgba(184, 184, 184, 1)!important;
 
 /* Barre tout en haut lebusmagique.theme-1avril.min.css */
 /*0  255, 0, 127   7 255, 5, 118*/
@@ -46,6 +47,7 @@ div#header-main, #header nav#menu ul.nav {
 /* Footer okok */
 #footer {
   background-color: $color3;
+  color:$color13;
 }
 #overlay.loader {
   background-color: $color12;
@@ -117,7 +119,7 @@ table td,
 }
 /*BLoG*/
 .media-stacked > .media, .media-stacked > .media:not(:last-child) {
-border: 1px solid $color1;
+border-color: $color1;
 }
 .media-blog li.media {
     background-color: $color11;
@@ -129,10 +131,37 @@ border: 1px solid $color1;
 ::-webkit-scrollbar-track {
     background: $color4;
 }
+#readingprogress {
+    background: $color5;
+}
 #readingprogress > div {
     background: $color12;
 }
 /* + sur les images */
 .media-object > a > .mask {
   background-color: $color0;
+}
+#footer h4 {
+  color: $color4;
+}
+#header .dropdown-menu, select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"], .checkbox .checked, .checkbox-inline .checked {
+      background-color: $color0;
+    }
+.btn, .btn-default, .btn-group > .btn, .btn-primary, .header-btn {
+color: #fff !important;
+background-color: $color5;
+}
+.btn::after, .btn-default::after, .btn-group > .btn::after, .btn-primary::after, .header-btn::after {
+box-shadow:inset -4px -4px $color0;
+}
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus,
+.btn:hover, .btn-default:hover, .btn-group > .btn:hover, .btn-primary:hover, .header-btn:hover {
+background-color: $color5;
+}
+.btn:focus::after, .btn-default:focus::after, .btn-group > .btn:focus::after, .btn-primary:focus::after, .header-btn:focus::after,
+.btn:hover::after, .btn-default:hover::after, .btn-group > .btn:hover::after, .btn-primary:hover::after, .header-btn:hover::after {
+box-shadow:inset -6px -6px $color0;
+}
+.btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after, .btn-primary:active::after, .header-btn:active::after {
+box-shadow:inset 4px 4px $color0;
 }
