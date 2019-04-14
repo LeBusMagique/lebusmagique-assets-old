@@ -266,3 +266,7 @@ select, input[type="text"], input[type="date"], input[type="password"], input[ty
 #header .open [data-toggle="dropdown"]:after {
     border-bottom: 8px solid #92cc41 !important;
 }
+/* Ajout marge pour petites pages */
+#main {
+  margin-bottom:200px;
+}
