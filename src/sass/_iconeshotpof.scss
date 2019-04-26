@@ -150,6 +150,7 @@ li.rss_item > a,
   @include hot-pof-icon('/capture-hall-guilde-refuge-de-chassevent.html', $pof);
   @include hot-pof-icon('/guides/farm/farm-tas-de-graines-de-lin.html', $hot);
   @include hot-pof-icon('/m-o-x-pour-votre-instance.html', $hot);
+  @include hot-pof-icon('/montures.html', $pof);
   @include hot-pof-icon('/razziafelis-en-monde-contre-monde.html', $pof);
 }
 .column-content div:not(.media-object) {
@@ -245,5 +246,6 @@ li.rss_item > a,
   @include hot-pof-icon-content('/capture-hall-guilde-refuge-de-chassevent.html', $pof);
   @include hot-pof-icon-content('/guides/farm/farm-tas-de-graines-de-lin.html', $hot);
   @include hot-pof-icon-content('/m-o-x-pour-votre-instance.html', $hot);
+  @include hot-pof-icon-content('/montures.html', $pof);
   @include hot-pof-icon-content('/razziafelis-en-monde-contre-monde.html', $pof);
 }
