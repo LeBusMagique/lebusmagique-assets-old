@@ -88,6 +88,7 @@ var hot_urls = [
   		'/chasses-a-la-prime/',
       '/raids/salle-des-chaines',
       '/raids/gambit-de-forgeconte',
+      '/montures.html',
       '/razziafelis-en-monde-contre-monde.html'
     ],
     hotpof_urls = [
