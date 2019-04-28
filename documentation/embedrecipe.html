@@ -12,12 +12,28 @@
     <p><strong>Code :</strong></p>
     <code>&lt;div data-recipe data-id="7319"&gt;...&lt;/div&gt;</code>
 
-    <div id="content-area">
+    <ul>
+      <li>Attribut (optionnel) :
+        <ul>
+          <li><code>data-style="list"</code></li>
+          <li><code>data-style="inline"</code></li>
+        </ul>
+      </li>
+    </ul>
+
+    <div id="content">
       <p><strong>Résultat :</strong></p>
       <p><div data-id="7319" data-recipe>Nom de ma recette</div></p>
       <p><div data-id="89379" data-recipe>Nom de ma recette</div></p>
       <p><div data-id="azaz" data-recipe>Nom de ma recette</div></p>
       <p><div data-recipe>Nom de ma recette</div></p>
+      <h2>Dans une liste</h2>
+      <ul>
+        <li>Texte de la ligne 1 de la liste</li>
+        <li><div data-id="7319" data-style="list" data-recipe>Nom de ma recette</div></li>
+      </ul>
+      <h2>Sur une ligne</h2>
+      <p><div data-id="7319" data-style="inline" data-recipe>Nom de ma recette</div></p>
     </div>
 
   </body>

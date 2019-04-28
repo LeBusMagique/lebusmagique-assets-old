@@ -2,6 +2,7 @@
 function _init_embed_recipe() {
 
   var $recipe = $('#content').find('div[data-recipe]');
+  var styles = ['list', 'inline'];
 
   if($recipe.length > 0) {
 
@@ -12,11 +13,12 @@ function _init_embed_recipe() {
       if(typeof(recipe.data('id')) !== 'undefined' && !isNaN(parseInt(recipe.data('id')))) {
 
         var rid = parseInt(recipe.data('id'));
+        var style = (typeof(recipe.data('style')) !== 'undefined' && styles.indexOf(recipe.data('style')) >= 0 ) ? recipe.data('style') : 'classic';
         var inner = recipe.html();
 
         recipe.html('Chargement en cours...');
 
-        $.get(LBM_TOOLS_API + '/recipe.php', {'id': rid}).done(function(res) {
+        $.get(LBM_TOOLS_API + '/recipe.php', {'id': rid, 'style': style}).done(function(res) {
 
           if(res.length > 0) {
             recipe.html(res);
