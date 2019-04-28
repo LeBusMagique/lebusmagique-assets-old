@@ -6,7 +6,7 @@ function _init_embed_recipe() {
 
   if($recipe.length > 0) {
 
-    $('#content div[data-recipe]').each(function() {
+    $('#content [data-recipe]').each(function() {
 
       var recipe = $(this);
 
