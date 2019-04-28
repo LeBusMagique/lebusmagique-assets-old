@@ -140,3 +140,13 @@ $color: #ca953b;
      }
   }
 }
+
+[data-recipe][data-style="inline"],
+[data-recipe][data-style="list"] {
+  img {
+    height: 1em;
+    width: auto;
+    margin-right: .25em;
+    border-radius: 3px;
+  }
+}
