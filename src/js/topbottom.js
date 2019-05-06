@@ -15,7 +15,11 @@ $(document).ready(function(){
             $('.brand-logo').css("height","56px");
           }
     } else {
-      $('.brand-logo').css("height","100px");
+      $('.brand-logo').css("height","45px");
+      $('.brand-logo').css("margin-top","25px");
+      $('#header-main').css("height","0em !important");
+      $('.brand-titles').css("Z-index","3");
+      $('.brand-titles').css("margin-top","20px");
     }
 
     if(posScroll >= top) {
