@@ -23,6 +23,7 @@ $(document).ready(function(){
      $('div#header-main').css("height","0em");
    }
  } else {
+   $('.brand-logo').css("height","100px");
    $('div#header-main').css("height","3.5em");
  }
 
