@@ -21,6 +21,7 @@ $(document).ready(function(){
     if (posScroll >= un) {
       if(window.innerWidth<1199) {
     $('.brand-logo').css("height","45px");
+    $('.brand-logo').css("margin-top","25px");
      $('div#header-main').css("height","0em");
    }
  } else {
