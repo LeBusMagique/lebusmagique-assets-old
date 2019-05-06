@@ -10,27 +10,26 @@ $(document).ready(function(){
     un = 250,
     top = 550;
 
+if(window.innerWidth>1315) {
     if (posScroll >= un) {
-      if(window.innerWidth>1315) {
             $('.brand-logo').css("height","56px");
             $('.brand-logo').css("margin-top","0px");
-          }
-    } else {
-      $('.brand-logo').css("height","45px");
+          } else {
+      $('.brand-logo').css("height","100px");
       $('.brand-logo').css("margin-top","0px");
     }
-
+  }
+if(window.innerWidth<1199) {
     if (posScroll >= un) {
-      if(window.innerWidth<1199) {
     $('.brand-logo').css("height","45px");
     $('.brand-logo').css("margin-top","25px");
      $('div#header-main').css("height","0em");
-   }
- } else {
+   } else {
    $('.brand-logo').css("height","100px");
    $('.brand-logo').css("margin-top","45px");
    $('div#header-main').css("height","3.5em");
  }
+}
 
     if(posScroll >= top) {
       $('.top_link').fadeIn(speed);
