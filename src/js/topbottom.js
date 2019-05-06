@@ -13,13 +13,11 @@ $(document).ready(function(){
     if (posScroll >= un) {
       if(window.innerWidth>1315) {
             $('.brand-logo').css("height","56px");
+          } else {
+            $('div#header-main').css("height","0em");
           }
     } else {
       $('.brand-logo').css("height","45px");
-      $('.brand-logo').css("margin-top","25px");
-      $('#header-main').css("height","0em !important");
-      $('.brand-titles').css("Z-index","3");
-      $('.brand-titles').css("margin-top","20px");
     }
 
     if(posScroll >= top) {
