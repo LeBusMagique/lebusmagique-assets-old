@@ -26,6 +26,7 @@ $(document).ready(function(){
    }
  } else {
    $('.brand-logo').css("height","100px");
+   $('.brand-logo').css("margin-top","45px");
    $('div#header-main').css("height","3.5em");
  }
 
