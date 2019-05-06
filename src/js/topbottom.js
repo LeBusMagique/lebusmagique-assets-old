@@ -13,9 +13,11 @@ $(document).ready(function(){
     if (posScroll >= un) {
       if(window.innerWidth>1315) {
             $('.brand-logo').css("height","56px");
+            $('.brand-logo').css("margin-top","0px");
           }
     } else {
       $('.brand-logo').css("height","45px");
+      $('.brand-logo').css("margin-top","0px");
     }
 
     if (posScroll >= un) {
