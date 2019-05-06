@@ -13,12 +13,18 @@ $(document).ready(function(){
     if (posScroll >= un) {
       if(window.innerWidth>1315) {
             $('.brand-logo').css("height","56px");
-          } else {
-            $('div#header-main').css("height","0em");
           }
     } else {
       $('.brand-logo').css("height","45px");
     }
+
+    if (posScroll >= un) {
+      if(window.innerWidth<1199) {
+     $('div#header-main').css("height","0em");
+   }
+ } else {
+   $('div#header-main').css("height","3.5em");
+ }
 
     if(posScroll >= top) {
       $('.top_link').fadeIn(speed);
