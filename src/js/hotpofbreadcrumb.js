@@ -102,6 +102,7 @@ var hot_urls = [
 			'/succes/les-collections/colifichets-legendaires/',
 			'/precurseurs-saison-3.html',
       '/armes-des-brumes.html',
+      '/meta-evenements-rentables/',
       'page-test-3'
     ];
 
