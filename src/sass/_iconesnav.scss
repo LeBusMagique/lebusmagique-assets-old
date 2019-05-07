@@ -225,6 +225,7 @@
   @include my-awesome-icon('/succes-quotidiens.html', 'quotidien.png');
 	@include my-awesome-icon('/tactical-overlay.html', 'markertaco.png');
 	@include my-awesome-icon('/or-par-heure.html', 'piecedor.png');
+	@include my-awesome-icon('/banque-de-materiaux-et-portefeuille.html', 'guildbanker.png');
 
 	// Guides
 	@include my-awesome-icon('/guides/', 'ic.ne-.claireur.png');
@@ -260,14 +261,17 @@
 
 	// Guide > Farm
 	@include my-awesome-icon('/farm/', 'croix-de-pharmacie.png');
+  @include my-awesome-icon('/meta-evenements-rentables/', 'casinoblitz.png');
 	@include my-awesome-icon('/farm-jcj.html', 'pvplobby.png');
 	@include my-awesome-icon('/farm-des-cle-du-lion-noir.html', '797604blacklionkeypromo230x230-1.png');
 	@include my-awesome-icon('/farm-champions-du-detroit-des-gorges-glacees.html', 'georgeglaceesfarmdetroit.png');
 	@include my-awesome-icon('/farm-citronnelles.html', 'citronnelletrans.png');
-	@include my-awesome-icon('/sacs-de-bonbons.html', 'candy-corn.png');
+	@include my-awesome-icon('/sacs-de-bonbons.html', 'sacdebonbon.png');
 	@include my-awesome-icon('/farm-tas-de-graines-de-lin.html', 'tasgraindelin.png');
 	@include my-awesome-icon('/l-instance-personnelle.html', '66927.png');
 	@include my-awesome-icon('/farm-les-extra-boss-rentables.html', 'event-boss-map-icon--1.png');
+	@include my-awesome-icon('/presentation-de-la-farm-assis.html', 'basicdecorations.png');
+	@include my-awesome-icon('/farm-les-extra-boss-rentables.html', 'gatheringmerchant.png');
 
 	// Guide > Mécaniques
 	@include my-awesome-icon('/mecaniques/', 'mecaniquesdejeu4.png');
@@ -457,7 +461,8 @@
 	@include my-awesome-icon('/acte-3-succes.html', 'heart-of-thorns-act-3.png');
 	@include my-awesome-icon('/acte-4-succes.html', 'heart-of-thorns-act-4.png');
 	@include my-awesome-icon('/oree-d-emeraude-guide.html', 'oypf7nw.png');
-	@include my-awesome-icon('/bassin-aurique-guide.html', 'oypf7nw.png');
+	@include my-awesome-icon('/bassin-aurique-guide.html', 'exaltedpylon.png');
+  @include my-awesome-icon('/le-regent-chak.html', 'gerentlocator.png');
 	@include my-awesome-icon('/farm-tarir-multiloot.html', '225px-grand-coffre-exalte.jpg');
 	@include my-awesome-icon('/profondeurs-verdoyantes-guide.html', 'oypf7nw.png');
 	@include my-awesome-icon('/repli-du-dragon-guide.html', 'oypf7nw.png');
