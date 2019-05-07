@@ -152,6 +152,7 @@ li.rss_item > a,
   @include hot-pof-icon('/m-o-x-pour-votre-instance.html', $hot);
   @include hot-pof-icon('/montures.html', $pof);
   @include hot-pof-icon('/razziafelis-en-monde-contre-monde.html', $pof);
+  @include hot-pof-icon('/meta-evenements-rentables/', $hot-pof, 1);
 }
 .column-content div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
@@ -248,4 +249,5 @@ li.rss_item > a,
   @include hot-pof-icon-content('/m-o-x-pour-votre-instance.html', $hot);
   @include hot-pof-icon-content('/montures.html', $pof);
   @include hot-pof-icon-content('/razziafelis-en-monde-contre-monde.html', $pof);
+  @include hot-pof-icon-content('/meta-evenements-rentables/', $hot-pof, 1);
 }
