@@ -25,8 +25,8 @@ if(window.innerWidth<1199) {
     $('.brand-logo').css("margin-top","25px");
      $('div#header-main').css("height","0em");
    } else {
-   $('.brand-logo').css("height","100px");
-   $('.brand-logo').css("margin-top","45px");
+   $('.brand-logo').css("height","90px");
+   $('.brand-logo').css("margin-top","40px");
    $('div#header-main').css("height","3.5em");
  }
 }
