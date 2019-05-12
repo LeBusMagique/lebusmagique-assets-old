@@ -27,9 +27,9 @@
 
     if(now >= startpof && now <= endpof) {
       document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-pof.min.css" />');
-      $( function() {
+      /*$( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-4.png" id="footer-pof" />');
-      });
+      });*/
     }
 
     if(now >= starth && now <= endh) {
@@ -55,10 +55,10 @@
 
     if(now >= starts && now <= ends) {
       document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-sab.min.css" />');
-      /* Footer SAB */
+      /* Footer SAB
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-sab" />');
-      });
+      });*/
     }
     if(now >= starta && now <= enda) {
       document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-1avril.min.css" />');
