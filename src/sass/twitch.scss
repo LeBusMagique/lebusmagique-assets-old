@@ -1,0 +1,75 @@
+.next-twitch {
+  width: 100%;
+  background: rgba(206,160,87,0.5);
+  padding: 10px;
+  display: inline-block;
+  position: relative;
+  border-radius: 4px;
+  color: #fff;
+  border: 1px solid #cea057;
+  max-width: 400px;
+
+  img {
+    width: 100%;
+    display: block;
+    border-radius: 3px;
+  }
+
+  .twitch-date {
+    position: absolute;
+    background: #6441a5;
+    height: 30px;
+    top: 0;
+    right: 0;
+    padding-right: 10px;
+    line-height: 30px;
+    white-space: nowrap;
+    font-size: .75em;
+    letter-spacing: .025em;
+    text-transform: uppercase;
+    border-top-right-radius: 4px;
+
+    &:before {
+      display: block;
+      position: absolute;
+      top: 0;
+      left: -30px;
+      border: 15px solid #6441a5;
+      border-left-color: transparent;
+      border-bottom-color: transparent;
+      content: "";
+    }
+  }
+
+  .twitch-title {
+    display: block;
+    margin-top: 10px;
+    width: 100%;
+    font-weight: bold;
+  }
+
+  .twitch-btn {
+    background: rgba(206, 160, 87, 1);
+    color: inherit;
+    padding: 7px;
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    width: calc(100% / 2 - 5px);
+    box-sizing: border-box;
+    text-align: center;
+    border-radius: 3px;
+    font-size: .8em;
+    font-weight: bold;
+
+    &:first-of-type {
+      margin-right: 5px;
+    }
+
+    i {
+      font-weight: normal;
+      margin-right: .15em;
+    }
+  }
+
+}
