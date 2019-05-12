@@ -1,3 +1,75 @@
+.lebusmagique-raidplanner {
+
+  width: 100%;
+  background: rgba(206,160,87,0.5);
+  padding: 10px;
+  display: inline-block;
+  position: relative;
+  border-radius: 4px;
+  color: #fff;
+  border: 1px solid #cea057;
+  max-width: 400px;
+
+  .raidplanner-title, h5 {
+    font-family: 'Bangers';
+    letter-spacing: .025em !important;
+    padding-left: 0 !important;
+    font-weight: normal;
+  }
+
+  .raidplanner-title {
+    color: #ffc949 !important;
+    font-size: 1.4em;
+  }
+
+
+
+  .raidplanner-event {
+
+    .event-infos {
+      display: flex;
+      justify-content: space-between;
+
+      .event-image {
+        width: 32px;
+
+        img {
+          max-width: 32px;
+          width: auto;
+          height: auto;
+        }
+      }
+
+      .event-details {
+        width: calc(100% - 32px - 10px);
+
+        p {
+          margin: 0;
+        }
+
+        .event-button {
+          background: rgba(206, 160, 87, 1);
+          color: inherit;
+          padding: 7px 14px;
+          display: inline-block;
+          margin-top: 10px;
+          text-decoration: none;
+          box-sizing: border-box;
+          text-align: center;
+          border-radius: 3px;
+          font-size: .8em;
+          font-weight: bold;
+
+        }
+      }
+    }
+  }
+
+}
+
+
+
+
 #sidebar .widget {
   .widget-raidplanner {
     margin:1em 0;
