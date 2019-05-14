@@ -2,7 +2,7 @@
 
 function _init_twitch_next() {
 
-  var $twitchnext = $(window).find('[data-twitch-next]');
+  var $twitchnext = $('body').find('[data-twitch-next]');
 
   if($twitchnext.length > 0) {
 
