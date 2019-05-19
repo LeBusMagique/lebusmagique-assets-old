@@ -82,6 +82,9 @@ function event_get_icon(dungeon) {
   else if(dungeon == "Super Adventure Box"){
     icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_630734.png";
   }
+  else if(dungeon == "Chute draconique"){
+    icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_ep6chutedraconique.png";
+  }
 
   return icon;
 }
