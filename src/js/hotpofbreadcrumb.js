@@ -89,7 +89,11 @@ var hot_urls = [
       '/raids/salle-des-chaines',
       '/raids/gambit-de-forgeconte',
       '/montures.html',
-      '/razziafelis-en-monde-contre-monde.html'
+      '/razziafelis-en-monde-contre-monde.html',
+      '/vision-i-eveil/',
+      '/vision-i-eveil.html',
+      '/vision-ii-prevoyance.html',
+      '/souverrain-ne-des-cieux.html'
     ],
     hotpof_urls = [
       '/succes/les-collections/armes-legendaires/',

@@ -153,6 +153,10 @@ li.rss_item > a,
   @include hot-pof-icon('/montures.html', $pof);
   @include hot-pof-icon('/razziafelis-en-monde-contre-monde.html', $pof);
   @include hot-pof-icon('/meta-evenements-rentables/', $hot-pof, 1);
+  @include hot-pof-icon('/vision-i-eveil/', $pof);
+  @include hot-pof-icon('/vision-i-eveil.html', $pof);
+  @include hot-pof-icon('/vision-ii-prevoyance.html', $pof);
+  @include hot-pof-icon('/souverrain-ne-des-cieux.html', $pof);
 }
 .column-content div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
@@ -250,4 +254,8 @@ li.rss_item > a,
   @include hot-pof-icon-content('/montures.html', $pof);
   @include hot-pof-icon-content('/razziafelis-en-monde-contre-monde.html', $pof);
   @include hot-pof-icon-content('/meta-evenements-rentables/', $hot-pof, 1);
+  @include hot-pof-icon-content('/vision-i-eveil/', $pof);
+  @include hot-pof-icon-content('/vision-i-eveil.html', $pof);
+  @include hot-pof-icon-content('/vision-ii-prevoyance.html', $pof);
+  @include hot-pof-icon-content('/souverrain-ne-des-cieux.html', $pof);
 }
