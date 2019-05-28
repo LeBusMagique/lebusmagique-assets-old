@@ -150,6 +150,45 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
    ]
  };
 
+ var pofre = {
+  name: "Rives de l'Elon",
+  img: "/medias/images/1769813.png",
+  link: "gw2-pof/rives-de-l-elon/",
+  type: 'pof',
+  phases: [
+    { duration:  90, bgcolor: "rgb(240,128,128)", name: "" },
+    { duration:  30, bgcolor: "rgb(205,92,92)", name: "Le chemin de l'Ascension", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
+    { duration:  15, bgcolor: "rgba(240,128,128,0.3)", name: "", class: "future" }
+  ]
+};
+
+var pofd = {
+ name: "La Désolation",
+ img: "/medias/images/1769826.png",
+ link: "gw2-pof/la-desolation/",
+ type: 'pof',
+ phases: [
+   { duration:  30, bgcolor: "rgb(240,178,122)", name: "" },
+   { duration:  30, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html" },
+   { duration:  45, bgcolor: "rgb(120,67,56)", name: "Gueules des tourments", chatlink: "[&BKMKAAA=]", link: "gw2-pof/la-desolation/metapof-les-gueules-du-tourment.html" },
+   { duration:  15, bgcolor: "rgb(240,178,122)", name: "" },
+   { duration:  15, bgcolor: "rgba(240,178,122,0.3)", name: "", class: "future" }
+ ]
+};
+
+var pofdv = {
+  name: "Domaine de Vabbi",
+  img: "/medias/images/1769812.png",
+  link: "gw2-pof/domaine-de-vabbi/",
+  type: 'pof',
+  phases: [
+    { duration:  30, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html" },
+    { duration:  45, bgcolor: "rgb(142,68,173)", name: "Le courroux des serpents", chatlink: "[&BHQKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html" },
+    { duration:  45, bgcolor: "rgb(166,107,190)", name: "" },
+    { duration:  15, bgcolor: "rgba(73,34,88,0.3)", name: "Forgé par le feu", class: "future" }
+  ]
+};
+
  var pofdi = {
    name: "Domaine d'Istan",
    img: "/medias/images/pofdomainedistan.png",
@@ -270,19 +309,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
  		  ]
      };
 
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  15, bgcolor: "rgba(166,107,190,0.3)", name: "", class: "future" }
-       ]
-     };
-
      var awbs = {
        name : "Événements actuels",
        img: "/medias/images/current-events.png",
@@ -347,19 +373,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
        ]
      };
 
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
-       ]
-     };
-
      var awbs = {
        name : "Événements actuels",
        img: "/medias/images/current-events.png",
@@ -419,19 +432,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R & V", class: "future" }
-       ]
-     };
-
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
        ]
      };
 
@@ -500,19 +500,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
        ]
      };
 
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  15, bgcolor: "rgba(166,107,190,0.3)", name: "", class: "future" }
-       ]
-     };
-
      var awbs = {
        name : "Événements actuels",
        img: "/medias/images/current-events.png",
@@ -572,19 +559,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
-       ]
-     };
-
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
        ]
      };
 
@@ -653,19 +627,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
        ]
      };
 
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
-       ]
-     };
-
      var awbs = {
        name : "Événements actuels",
        img: "/medias/images/current-events.png",
@@ -729,19 +690,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
        ]
      };
 
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  15, bgcolor: "rgba(166,107,190,0.3)", name: "", class: "future" }
-       ]
-     };
-
      var awbs = {
        name : "Événements actuels",
        img: "/medias/images/current-events.png",
@@ -802,19 +750,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
-       ]
-     };
-
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
        ]
      };
 
@@ -882,19 +817,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
        ]
      };
 
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
-       ]
-     };
-
      var awbs = {
        name : "Événements actuels",
        img: "/medias/images/current-events.png",
@@ -956,19 +878,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
-       ]
-     };
-
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  15, bgcolor: "rgba(166,107,190,0.3)", name: "", class: "future" }
        ]
      };
 
@@ -1034,19 +943,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
        ]
      };
 
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
-       ]
-     };
-
      var awbs = {
        name : "Événements actuels",
        img: "/medias/images/current-events.png",
@@ -1107,19 +1003,6 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
-       ]
-     };
-
-     var pofdv = {
-       name: "Domaine de Vabbi",
-       img: "/medias/images/1769812.png",
-       link: "gw2-pof/domaine-de-vabbi/",
-       type: 'pof',
-       phases: [
-         { duration:  60, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
-         { duration:  30, bgcolor: "rgb(142,68,173)", name: "Dévot stigmatisé" },
-         { duration:  15, bgcolor: "rgba(142,68,173,0.3)", name: "Dévot stigmatisé", class: "future" }
        ]
      };
 
