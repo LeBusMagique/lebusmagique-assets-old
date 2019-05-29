@@ -185,10 +185,11 @@ var pofdv = {
   link: "gw2-pof/domaine-de-vabbi/",
   type: 'pof',
   phases: [
-    { duration:  30, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html" },
+    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html" },
+    { duration:  15, bgcolor: "rgb(166,107,190)", name: "" },
     { duration:  30, bgcolor: "rgb(142,68,173)", name: "Le courroux des serpents", chatlink: "[&BHQKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html" },
-    { duration:  30, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html" },
-    { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
+    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html" },
+    { duration:  45, bgcolor: "rgb(166,107,190)", name: "" },
     { duration:  15, bgcolor: "rgba(73,34,88,0.3)", name: "Forgé par le feu", class: "future" }
   ]
 };
