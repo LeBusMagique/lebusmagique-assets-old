@@ -1,6 +1,43 @@
 /************************************************
 QUOTE QUOTER
 ************************************************/
+/*blockquote event 1 ligne */
+blockquote.event1l {
+  font-size: 0.9em;
+  width: 90%;
+  margin:30px auto !important;
+  font-family:Open Sans;
+  font-style:italic;
+  color: #ffffff;
+  padding:1.2em 30px 1.2em 75px !important;
+  border-left:8px solid #ff9600 !important;
+  line-height:1.6;
+  position: relative;
+  background:rgba(237, 237, 237, 0.2);
+        box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+blockquote.event1l::before{
+  font-family:Arial;
+  content: url(https://www.lebusmagique.fr/medias/images/icone-1.png);
+  color:#ff9600;
+  font-size:7em;
+  position: absolute;
+  left: 5px;
+  top:-50px;
+}
+
+blockquote.event1l::after{
+  content: '';
+}
+
+blockquote.event1l span{
+  display:block;
+  color:#ff9600;
+  font-style: normal;
+  font-weight: bold;
+  margin-top:1em;
+}
 /*blockquote event */
 blockquote.event {
   font-size: 0.9em;
@@ -23,7 +60,7 @@ blockquote.event::before{
   color:#ff9600;
   font-size:7em;
   position: absolute;
-  left: 10px;
+  left: 5px;
   top:-25px;
 }
 
