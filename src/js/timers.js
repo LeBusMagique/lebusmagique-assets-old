@@ -169,9 +169,12 @@ var pofd = {
  type: 'pof',
  phases: [
    { duration:  30, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  30, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html" },
-   { duration:  45, bgcolor: "rgb(120,67,56)", name: "Gueules des tourments", chatlink: "[&BKMKAAA=]", link: "gw2-pof/la-desolation/metapof-les-gueules-du-tourment.html" },
-   { duration:  15, bgcolor: "rgb(240,178,122)", name: "" },
+   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html" },
+   { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
+   { duration:  20, bgcolor: "rgb(120,67,56)", name: "Gueules des tourments", chatlink: "[&BKMKAAA=]", link: "gw2-pof/la-desolation/metapof-les-gueules-du-tourment.html" },
+   { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
+   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html" },
+   { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
    { duration:  15, bgcolor: "rgba(240,178,122,0.3)", name: "", class: "future" }
  ]
 };
@@ -183,8 +186,9 @@ var pofdv = {
   type: 'pof',
   phases: [
     { duration:  30, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html" },
-    { duration:  45, bgcolor: "rgb(142,68,173)", name: "Le courroux des serpents", chatlink: "[&BHQKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html" },
-    { duration:  45, bgcolor: "rgb(166,107,190)", name: "" },
+    { duration:  30, bgcolor: "rgb(142,68,173)", name: "Le courroux des serpents", chatlink: "[&BHQKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html" },
+    { duration:  30, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html" },
+    { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
     { duration:  15, bgcolor: "rgba(73,34,88,0.3)", name: "Forgé par le feu", class: "future" }
   ]
 };
