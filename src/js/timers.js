@@ -156,12 +156,10 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
   link: "gw2-pof/rives-de-l-elon/",
   type: 'pof',
   phases: [
-    { duration:  5, bgcolor: "rgb(240,128,128)", name: "" },
-    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
+    { duration:  15, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
     { duration:  75, bgcolor: "rgb(240,128,128)", name: "" },
     { duration:  30, bgcolor: "rgb(205,92,92)", name: "Le chemin de l'Ascension", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
-    { duration:  5, bgcolor: "rgba(240,128,128,0.3)", name: "", class: "future" },
-    { duration:  10, bgcolor: "rgba(205,92,92,0.3)", name: "Sosie fou", class: "future" }
+    { duration:  15, bgcolor: "rgba(205,92,92,0.3)", name: "Sosie fou", class: "future" }
   ]
 };
 
