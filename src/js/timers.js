@@ -9,7 +9,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var vb = {
    name: "Orée d'émeraude (VB)",
-   img: "/medias/images/coffreoreeeau-choixduheros.png",
+   img: "/medias/images/coffreoreechoixduheros.png",
    link: "gw2-heart-of-thorns/oree-d-emeraude/",
    type: 'hot',
    phases: [
@@ -24,7 +24,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var ab = {
    name: "Bassin aurique (AB)",
-   img: "/medias/images/auric-basin.png",
+   img: "/medias/images/coffrebassinchoixduheros.png",
    link: "gw2-heart-of-thorns/bassin-aurique/",
    type: 'hot',
    phases: [
@@ -39,7 +39,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var td = {
    name: "Profondeurs verdoyantes (TD)",
-   img: "/medias/images/tangled-depths.png",
+   img: "/medias/images/coffreprofchoixduheros.png",
    link: "gw2-heart-of-thorns/profondeurs-verdoyantes/",
    type: 'hot',
    phases: [
@@ -53,7 +53,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var ds = {
    name: "Repli du Dragon (DS)",
-   img: "/medias/images/dragon-s-stand.png",
+   img: "/medias/images/coffrereplichoixduheros.png",
    link: "gw2-heart-of-thorns/repli-du-dragon/",
    type: 'hot',
    phases: [
@@ -65,7 +65,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var dt = {
    name: "Cimesèche (DT)",
-   img: "/medias/images/dry-top.png",
+   img: "",
    link: "mises-a-jour-passees/col-aride/",
    phases: [
      { duration:  40, bgcolor: "#FCFADC", name: "Site de crash" },
@@ -78,7 +78,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var nd = {
    name: "Cycle Jour-Nuit",
-   img: "/medias/images/20px-mastery-point.png",
+   img: "",
    link: "",
    phases: [
      { duration:  25, bgcolor: "#1998B6", name: "Nuit", checkbox: false},
@@ -92,7 +92,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var awb = {
    name : "Événements actuels",
-   img: "/medias/images/current-events.png",
+   img: "",
    link: "succes/histoires-annexes/",
    type: 's4',
    phases: [
@@ -101,7 +101,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
  };
  var la = {
    name: "Arche du Lion",
-   img: "/medias/images/ombre-du-roi-dement.png",
+   img: "",
  	link: "succes/festivals/succes-ombre-du-roi-dement.html",
    phases: [
      { duration: 120, bgcolor: "linear-gradient(90deg, #ED9F4F, #efb981)", name: "Roi dément" },
@@ -111,7 +111,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var ld = {
    name: "Lac Doric",
-   img: "/medias/images/1635142.png",
+   img: "",
    link: "gw2-heart-of-thorns/lac-doric/",
    type: 's3',
    phases: [
@@ -125,7 +125,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
   var pofoc = {
    name: "Oasis de cristal",
-   img: "/medias/images/pofoasisdecrystal.png",
+   img: "/medias/images/coffreoasischoixduheros.png",
    link: "gw2-pof/oasis-de-cristal/",
    type: 'pof',
    phases: [
@@ -139,7 +139,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var pofht = {
    name: "Hautes-terres du désert",
-   img: "/medias/images/1769810.png",
+   img: "",
    link: "gw2-pof/hautes-terres-du-desert/",
    type: 'pof',
    phases: [
@@ -152,7 +152,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var pofre = {
   name: "Rives de l'Elon",
-  img: "/medias/images/1769813.png",
+  img: "/medias/images/coffreelonchoixduheros.png",
   link: "gw2-pof/rives-de-l-elon/",
   type: 'pof',
   phases: [
@@ -165,7 +165,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
 var pofd = {
  name: "La Désolation",
- img: "/medias/images/1769826.png",
+ img: "/medias/images/coffredesolationchoixduheros.png",
  link: "gw2-pof/la-desolation/",
  type: 'pof',
  phases: [
@@ -182,7 +182,7 @@ var pofd = {
 
 var pofdv = {
   name: "Domaine de Vabbi",
-  img: "/medias/images/1769812.png",
+  img: "/medias/images/coffrevabbichoixduheros.png",
   link: "gw2-pof/domaine-de-vabbi/",
   type: 'pof',
   phases: [
@@ -197,7 +197,7 @@ var pofdv = {
 
  var pofdi = {
    name: "Domaine d'Istan",
-   img: "/medias/images/pofdomainedistan.png",
+   img: "",
    link: "gw2-pof/domaine-d-istan/",
    type: 's4',
    phases: [
@@ -212,7 +212,7 @@ var pofdv = {
  };
  var zeghai = {
  	name: "Zeghai des égarés",
- 	img: "/medias/images/40px-zeghai-of-the-lost.png",
+ 	img: "",
  	link: "guides/equipement-hl/armes-des-brumes.html",
  	phases: [
  		{ duration:  15, bgcolor: "rgb(217,188,222)", name: "" },
@@ -224,7 +224,7 @@ var pofdv = {
  };
  var f4v = {
      name: "Falaises labyrinthiques",
-     img: "/medias/images/bazaar-of-the-four-winds.png",
+     img: "",
      link: "succes/festivals/festival-des-quatre-vents/",
        phases: [
             { duration:  10, bgcolor: "rgb(224,54,255)", name: "Course Dolyak" },
@@ -238,7 +238,7 @@ var pofdv = {
  };
  var pofpj = {
      name: "Promontoire de Jahai",
-     img: "/medias/images/guideparuneetoile.png",
+     img: "",
      link: "gw2-pof/promontoire-de-jahai/",
  	type: 's4',
        phases: [
@@ -252,7 +252,7 @@ var pofdv = {
 
  var pofpct = {
      name: "Pics de Chef-Tonnerre",
-     img: "/medias/images/ep5picsdecheftonnerre.png",
+     img: "",
      link: "gw2-pof/pics-de-chef-tonnerre/",
  	type: 's4',
        phases: [
@@ -269,7 +269,7 @@ var pofdv = {
    case 0:
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -298,7 +298,7 @@ var pofdv = {
 
      var ean = {
  			name : "Histoires secondaires - Occurrences d'anomalie",
- 		  img: "/medias/images/current-events.png",
+ 		  img: "",
  		  link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -317,7 +317,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -333,7 +333,7 @@ var pofdv = {
    case 2:
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -362,7 +362,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -381,7 +381,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -397,7 +397,7 @@ var pofdv = {
    case 4:
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -424,7 +424,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -443,7 +443,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -460,7 +460,7 @@ var pofdv = {
 
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -489,7 +489,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -508,7 +508,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -524,7 +524,7 @@ var pofdv = {
    case 8:
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -551,7 +551,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -570,7 +570,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -586,7 +586,7 @@ var pofdv = {
    case 10:
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -616,7 +616,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -635,7 +635,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -651,7 +651,7 @@ var pofdv = {
    case 12:
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -679,7 +679,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -698,7 +698,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -714,7 +714,7 @@ var pofdv = {
    case 14:
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -742,7 +742,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -761,7 +761,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -777,7 +777,7 @@ var pofdv = {
    case 16:
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -806,7 +806,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -825,7 +825,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -841,7 +841,7 @@ var pofdv = {
    case 18:
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -870,7 +870,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -889,7 +889,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -905,7 +905,7 @@ var pofdv = {
    case 20:
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -932,7 +932,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -951,7 +951,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -967,7 +967,7 @@ var pofdv = {
    case 22:
      var wb = {
        name: "World boss",
-       img: "/medias/images/succ.s-de-boss.png",
+       img: "",
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -995,7 +995,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -1014,7 +1014,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       img: "/medias/images/current-events.png",
+       img: "",
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
