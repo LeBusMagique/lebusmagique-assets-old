@@ -286,7 +286,7 @@ var pofdv = {
 
      var ean = {
  			name : "Histoires secondaires - Occurrences d'anomalie",
- 		  
+
  		  link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -305,7 +305,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -321,7 +321,7 @@ var pofdv = {
    case 2:
      var wb = {
        name: "World boss",
-       
+
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -350,7 +350,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       
+
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -369,7 +369,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -385,7 +385,7 @@ var pofdv = {
    case 4:
      var wb = {
        name: "World boss",
-       
+
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -412,7 +412,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       
+
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -431,7 +431,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -448,7 +448,7 @@ var pofdv = {
 
      var wb = {
        name: "World boss",
-       
+
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -477,7 +477,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       
+
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -496,7 +496,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -512,7 +512,7 @@ var pofdv = {
    case 8:
      var wb = {
        name: "World boss",
-       
+
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -539,7 +539,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       
+
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -558,7 +558,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -574,7 +574,7 @@ var pofdv = {
    case 10:
      var wb = {
        name: "World boss",
-       
+
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -604,7 +604,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       
+
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -623,7 +623,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -639,7 +639,7 @@ var pofdv = {
    case 12:
      var wb = {
        name: "World boss",
-       
+
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -667,7 +667,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       
+
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -686,7 +686,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -702,7 +702,7 @@ var pofdv = {
    case 14:
      var wb = {
        name: "World boss",
-       
+
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -730,7 +730,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       
+
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -749,7 +749,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -765,7 +765,7 @@ var pofdv = {
    case 16:
      var wb = {
        name: "World boss",
-       
+
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -794,7 +794,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       
+
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -813,7 +813,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -829,7 +829,7 @@ var pofdv = {
    case 18:
      var wb = {
        name: "World boss",
-       
+
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -858,7 +858,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       
+
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -877,7 +877,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -893,7 +893,7 @@ var pofdv = {
    case 20:
      var wb = {
        name: "World boss",
-       
+
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -920,7 +920,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       
+
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -939,7 +939,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -955,7 +955,7 @@ var pofdv = {
    case 22:
      var wb = {
        name: "World boss",
-       
+
        link: "expeditions/world-boss/",
        type: 'wb',
        phases: [
@@ -983,7 +983,7 @@ var pofdv = {
 
      var ean = {
        name : "Histoires secondaires - Occurrences d'anomalie",
-       
+
        link: "succes/histoires-annexes/occurrences-d-anomalie.html",
        type: 's3',
        phases: [
@@ -1002,7 +1002,7 @@ var pofdv = {
 
      var awbs = {
        name : "Événements actuels",
-       
+
        link: "succes/histoires-annexes/",
        type: 's4',
        phases: [
@@ -1289,6 +1289,7 @@ function _init_timers_toolbar_hide_bars() {
           if(typeof(window[k]) !== 'undefined') {
 
             var metaEvent = window[k];
+            var segmentimg = (typeof(metaEvent.img) !== 'undefined' ? '<img class="coffreheros" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaEvent.img + '";" src="https://www.lebusmagique.fr' + metaEvent.img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/>' : '');
 
             if(metaEvent.phases) {
 
@@ -1300,8 +1301,7 @@ function _init_timers_toolbar_hide_bars() {
                   html += '<h2 class="'+type+'">'+
                             '<span class="mw-headline" id="' + metaEvent.name + '">'+
                               '<a href="https://www.lebusmagique.fr/pages/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>'+
-                            '</span>'+
-                              '<img class="coffreheros" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaEvent.img + '";" src="https://www.lebusmagique.fr' + metaEvent.img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/>'+
+                            '</span>'+ segmentimg +
                           '</h2>';
                 } else {
                   html += '<div class="spacer"></div>';
