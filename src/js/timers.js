@@ -1289,7 +1289,7 @@ function _init_timers_toolbar_hide_bars() {
           if(typeof(window[k]) !== 'undefined') {
 
             var metaEvent = window[k];
-            var segmentimg = (typeof(metaEvent.img) !== 'undefined' ? '<img class="coffreheros" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaEvent.img + '";" src="https://www.lebusmagique.fr' + metaEvent.img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/>' : '');
+            var segmentimg = (typeof(metaEvent.img) !== 'undefined' ? '<a href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaEvent.img + '";" src="https://www.lebusmagique.fr' + metaEvent.img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
 
             if(metaEvent.phases) {
 
