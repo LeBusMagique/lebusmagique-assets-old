@@ -9,7 +9,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var vb = {
    name: "Orée d'émeraude (VB)",
-   img: "78743",
+   img: "/medias/images/coffreoreeeau-choixduheros.png",
    link: "gw2-heart-of-thorns/oree-d-emeraude/",
    type: 'hot',
    phases: [
@@ -1313,7 +1313,7 @@ function _init_timers_toolbar_hide_bars() {
                             '<span class="mw-headline" id="' + metaEvent.name + '">'+
                               '<a href="https://www.lebusmagique.fr/pages/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>'+
                             '</span>'+
-                            '<a class="rarity_exotic" data-gw2-item="' + metaEvent.img + '" href="https://db.gw2.fr/item/' + metaEvent.img + '" target="_blank" data-placement="top" data-toggle="tooltip" onmouseover="this.href="https://db.gw2.fr/item/' + metaEvent.img + '";" title="Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte">Coffre au choix du H&eacute;ros</a>'+
+                              '<img class="coffreheros" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaEvent.img + '";" src="https://www.lebusmagique.fr' + metaEvent.img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/>'+
                           '</h2>';
                 } else {
                   html += '<div class="spacer"></div>';
