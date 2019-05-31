@@ -38,7 +38,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
  };
 
  var td = {
-   name: "Profondeurs verdoyantes (TD)",
+   name: "Profondeurs verd. (TD)",
    img: "/medias/images/coffrebprofchoixduheros.png",
    link: "gw2-heart-of-thorns/profondeurs-verdoyantes/",
    type: 'hot',
@@ -125,7 +125,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
    type: 'pof',
    phases: [
      { duration:  5, bgcolor: "rgb(61,86,110)", name: "" },
-     { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino : Manches & Piñata", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html" },
+     { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html" },
      { duration:  95, bgcolor: "rgb(61,86,110)", name: "" },
      { duration:  5, bgcolor: "rgba(61,86,110,0.3)", name: "", class: "future" },
      { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
