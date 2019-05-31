@@ -9,7 +9,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var vb = {
    name: "Orée d'émeraude (VB)",
-   img: "/medias/images/coffreoreechoixduheros.png",
+   img: "/medias/images/coffreoreeechoixduheros.png",
    link: "gw2-heart-of-thorns/oree-d-emeraude/",
    type: 'hot',
    phases: [
@@ -39,7 +39,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
  var td = {
    name: "Profondeurs verdoyantes (TD)",
-   img: "/medias/images/coffreprofchoixduheros.png",
+   img: "/medias/images/coffrebprofchoixduheros.png",
    link: "gw2-heart-of-thorns/profondeurs-verdoyantes/",
    type: 'hot',
    phases: [
