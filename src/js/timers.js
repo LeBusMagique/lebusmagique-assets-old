@@ -1313,7 +1313,7 @@ function _init_timers_toolbar_hide_bars() {
                             '<span class="mw-headline" id="' + metaEvent.name + '">'+
                               '<a href="https://www.lebusmagique.fr/pages/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>'+
                             '</span>'+
-                            '<img src="https://www.lebusmagique.fr' + metaEvent.img + '" width="24px"/>'+
+                            '<img data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src='https://www.lebusmagique.fr' + metaEvent.img + '';" src="https://www.lebusmagique.fr' + metaEvent.img + '" title="Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/>'+
                           '</h2>';
                 } else {
                   html += '<div class="spacer"></div>';
