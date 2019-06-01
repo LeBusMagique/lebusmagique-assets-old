@@ -1322,8 +1322,8 @@ function _init_timers_toolbar_hide_bars() {
                 var segmentLink = (typeof(metaPhase.chatlink) !== 'undefined' ? '<copy-button target-text="' + metaPhase.name + ' - ' + metaPhase.chatlink + '" id="copy-button"><img src="https://www.lebusmagique.fr/medias/images/waypointicon.png" width="15px" height="15px" valign="bottom" ></copy-button>' : '');
 
                 html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
-                        '<span class="event-time utc-auto-convert2"></span>'+
-                        '<span class="event-name">'+ segmentLabel + segmentLink +'</span>';
+                        '<span class="event-time utc-auto-convert2"></span>'+ segmentLink +
+                        '<span class="event-name">'+ segmentLabel +'</span>';
 
                 html += '</div><!-- .event-bar-segment -->';
 
