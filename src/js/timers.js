@@ -1142,10 +1142,10 @@ function _init_timers_toolbar() {
 
     var type = $(this).data('type'),
         checked = $(this).hasClass('toggled'),
+        titred = $(titre).hasClass('toggled'),
         timersTypes = localStorage.getItem("timersTypes"),
         arr = [],
         ipts = $('#timers-toggle a.toggle');
-        titred = $(titre).hasClass('toggled'),
 
     if(!checked) {
       $('.type-'+type).removeClass('type-hidden');
