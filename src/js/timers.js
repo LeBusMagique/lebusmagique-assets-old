@@ -1150,11 +1150,11 @@ function _init_timers_toolbar() {
     if(!checked) {
           $('.type-'+type).removeClass('type-hidden');
           $(this).addClass('toggled');
-          if( $('titre').hasClass('toggled') ) {
-              $('.type-'+type).removeClass('type-hiddens');
+          if( $('.type-titre').hasClass('toggled') ) {
+              $('.timers-wrapper h2:not(.type-hidden)').removeClass('type-hiddens');
           }
           if(type == 'titre') {
-              $('.timers-wrapper h2:not(.type-hidden)').removeClass('type-hiddens');
+              $('.timers-wrapper h2').removeClass('type-hiddens');
           }
     } else {
       $('.type-'+type).addClass('type-hidden');
