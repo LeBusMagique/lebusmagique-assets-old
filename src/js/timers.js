@@ -5,7 +5,7 @@ startHour = Math.floor(startHour.getUTCHours()/2)*2;
  * DONNÉES
  */
 
-var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4'};
+var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', titre:'Titres'};
 
  var vb = {
    name: "Orée d'émeraude (VB)",
@@ -1145,6 +1145,7 @@ function _init_timers_toolbar() {
         timersTypes = localStorage.getItem("timersTypes"),
         arr = [],
         ipts = $('#timers-toggle a.toggle');
+        titred = $(titre).hasClass('toggled'),
 
     if(!checked) {
       $('.type-'+type).removeClass('type-hidden');
@@ -1152,6 +1153,16 @@ function _init_timers_toolbar() {
     } else {
       $('.type-'+type).addClass('type-hidden');
       $(this).removeClass('toggled');
+    }
+
+    if(!titred) {
+      $('.mw-headline').removeClass('type-hidden');
+      $('.coffreheros').removeClass('type-hidden');
+      $(titre).addClass('toggled');
+    } else {
+      $('.mw-headline').addClass('type-hidden');
+      $('.coffreheros').addClass('type-hidden');
+      $(titre).removeClass('toggled');
     }
 
     $.each( ipts, function( k, ipt ) {
