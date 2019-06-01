@@ -1141,7 +1141,6 @@ function _init_timers_toolbar() {
     e.preventDefault();
 
     var type = $(this).data('type'),
-        titred = $(titre).data('type'),
         checked = $(this).hasClass('toggled'),
         timersTypes = localStorage.getItem("timersTypes"),
         arr = [],
@@ -1150,17 +1149,9 @@ function _init_timers_toolbar() {
     if(!checked) {
       $('.type-'+type).removeClass('type-hidden');
       $(this).addClass('toggled');
-      if(type = titred) {
-        $('.mw-headline').removeClass('type-hidden');
-        $('.coffreheros').removeClass('type-hidden');
-      }
     } else {
       $('.type-'+type).addClass('type-hidden');
       $(this).removeClass('toggled');
-      if(type = titred) {
-        $('.mw-headline').addClass('type-hidden');
-        $('.coffreheros').addClass('type-hidden');
-      }
     }
 
     $.each( ipts, function( k, ipt ) {
