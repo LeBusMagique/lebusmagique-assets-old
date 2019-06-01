@@ -1149,9 +1149,17 @@ function _init_timers_toolbar() {
     if(!checked) {
       $('.type-'+type).removeClass('type-hidden');
       $(this).addClass('toggled');
+      if(type == 'titre') {
+        $('.timers-wrapper h2').removeClass('type-hidden');
+        $('.coffreheros').removeClass('type-hidden');
+      }
     } else {
       $('.type-'+type).addClass('type-hidden');
       $(this).removeClass('toggled');
+      if(type == 'titre') {
+        $('.timers-wrapper h2').addClass('type-hidden');
+        $('.coffreheros').addClass('type-hidden');
+      }
     }
 
     $.each( ipts, function( k, ipt ) {
