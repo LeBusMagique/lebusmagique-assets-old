@@ -71,7 +71,7 @@ function event_get_icon(dungeon) {
     icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_pofdomainedistan.png";
   }
   else if(dungeon == "Orée d'émeraude"){
-    icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/24xNxdungeon_verdant-brink.png.pagespeed.ic.ni5OFVrAuL.png";
+    icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_verdant-brink.png";
   }
   else if(dungeon == "Boss en folie"){
     icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/24xNxdungeon_event_boss_,P28map_icon,P29.png.pagespeed.ic.y27HPq96Fb.png";
@@ -84,6 +84,9 @@ function event_get_icon(dungeon) {
   }
   else if(dungeon == "Chute draconique"){
     icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_ep6chutedraconique.png";
+  }
+  else if(dungeon == "Méta-événements"){
+    icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_casinoblitz.png";
   }
 
   return icon;
