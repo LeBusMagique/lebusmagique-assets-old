@@ -1,7 +1,6 @@
 var startHour = new Date();
 startHour = Math.floor(startHour.getUTCHours()/2)*2;
 
-
 /**
  * DONNÉES
  */
@@ -11,6 +10,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
  var vb = {
    name: "Orée d'émeraude (VB)",
    img: "/medias/images/coffreoreeechoixduheros.png",
+   chest_key: "verdant_brink_heros_choice_chest",
    link: "gw2-heart-of-thorns/oree-d-emeraude/",
    type: 'hot',
    phases: [
@@ -26,6 +26,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
  var ab = {
    name: "Bassin aurique (AB)",
    img: "/medias/images/coffrebassinchoixduheros.png",
+   chest_key: "auric_basin_heros_choice_chest",
    link: "gw2-heart-of-thorns/bassin-aurique/",
    type: 'hot',
    phases: [
@@ -41,6 +42,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
  var td = {
    name: "Profondeurs verd. (TD)",
    img: "/medias/images/coffrebprofchoixduheros.png",
+   chest_key: "tangled_depths_heros_choice_chest",
    link: "gw2-heart-of-thorns/profondeurs-verdoyantes/",
    type: 'hot',
    phases: [
@@ -55,6 +57,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
  var ds = {
    name: "Repli du Dragon (DS)",
    img: "/medias/images/coffrereplichoixduheros.png",
+   chest_key: "dragons_stand_heros_choice_chest",
    link: "gw2-heart-of-thorns/repli-du-dragon/",
    type: 'hot',
    phases: [
@@ -1299,7 +1302,7 @@ function _init_timers_toolbar_hide_bars() {
           if(typeof(window[k]) !== 'undefined') {
 
             var metaEvent = window[k];
-            var segmentimg = (typeof(metaEvent.img) !== 'undefined' ? '<a href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaEvent.img + '";" src="https://www.lebusmagique.fr' + metaEvent.img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
+            var segmentimg = (typeof(metaEvent.img) !== 'undefined' ? '<a class="coffreheros-wrapper" href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros'+ (metaEvent.chest_key != undefined ? ' '+metaEvent.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaEvent.img + '";" src="https://www.lebusmagique.fr' + metaEvent.img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
 
             if(metaEvent.phases) {
 
@@ -1366,6 +1369,18 @@ function _init_timers_toolbar_hide_bars() {
      setInterval(movePointer,10000,document,1);
 
    }
+
+   var achievements_api_key = localStorage.getItem("achievements_api_key");
+
+   $.ajax({
+       type: 'GET',
+       url:'https://api.guildwars2.com/v2/account/mapchests?access_token=' + achievements_api_key
+   }).done(function(result) {
+       $.each(result, function(index, value) {
+          $('.coffreheros.'+value).parents('.coffreheros-wrapper').addClass('check achievement_');
+          $('.coffreheros.'+value).parent().append('<i class="fa fa-check"></i>');
+       });
+   });
 
  }
 
