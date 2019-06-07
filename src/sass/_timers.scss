@@ -213,7 +213,20 @@ div[data-timer] {
         float: right;
         line-height: 10px !important;
     }
-
+    .coffreheros-wrapper {
+      position: relative;
+      display: inline-block;
+      float: right;
+      margin-right: 12%;
+    }
+    .coffreheros-wrapper > .fa-check {
+      position: absolute;
+      top:-5px;
+      right: -3px;
+      bottom:0;
+      text-align: center;
+      z-index:100;
+    }
     .event-name copy-button {
       display: block;
     }
