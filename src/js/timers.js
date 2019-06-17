@@ -297,7 +297,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "V & M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
  		    { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
@@ -361,7 +361,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
@@ -423,7 +423,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
@@ -488,7 +488,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
@@ -550,7 +550,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
@@ -615,7 +615,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
@@ -678,7 +678,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
@@ -741,7 +741,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
@@ -805,7 +805,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
@@ -869,7 +869,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
@@ -931,7 +931,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
@@ -994,7 +994,7 @@ var pofdv = {
        phases: [
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/general/evenements-actuels.html#accumule" },
+         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
