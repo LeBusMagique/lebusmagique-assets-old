@@ -236,24 +236,15 @@ var pofdv = {
      name: "Foire du Dragon",
      link: "succes/festivals/foire-du-dragon/",
        phases: [
-            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Contreforts du voyageur", chatlink: "[&BH0BAAA=]" },
-            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
-            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Falaises de Hantedraguerre", chatlink: "[&BGMCAAA=]" },
-            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
-            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Passage de Lornar", chatlink: "[&BJkBAAA=]" },
-            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
-            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Congères d'Antreneige", chatlink: "[&BL4AAAA=]" },
-            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
-            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Contreforts du voyageur", chatlink: "[&BH0BAAA=]" },
-            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
-            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Falaises de Hantedraguerre", chatlink: "[&BGMCAAA=]" },
-            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
-            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Passage de Lornar", chatlink: "[&BJkBAAA=]" },
-            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
-            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Congères d'Antreneige", chatlink: "[&BL4AAAA=]" },
-            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
-            { duration:  5, bgcolor: "rgba(85,255,234,0.3)", name: "Contreforts du voyageur", class: "future" },
-            { duration:  10, bgcolor: "rgba(86,154,146,0.3)", name: "", class: "future" }
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Contreforts du voyageur", chatlink: "[&BH0BAAA=]" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Falaises de Hantedraguerre", chatlink: "[&BGMCAAA=]" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Passage de Lornar", chatlink: "[&BJkBAAA=]" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Congères d'Antreneige", chatlink: "[&BL4AAAA=]" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Contreforts du voyageur", chatlink: "[&BH0BAAA=]" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Falaises de Hantedraguerre", chatlink: "[&BGMCAAA=]" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Passage de Lornar", chatlink: "[&BJkBAAA=]" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Congères d'Antreneige", chatlink: "[&BL4AAAA=]" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, rgba(85, 255, 234, 0.3), rgba(86, 154, 146, 0.3) )", name: "Contreforts du voyageur", class: "future" }
         ]
  };
  var pofpj = {
