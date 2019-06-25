@@ -52,6 +52,7 @@
 	@include my-awesome-icon('/le-systeme-des-purges.html', 'coup-de-pied-guerrier-.jpg');
 	@include my-awesome-icon('/le-discord-lbm.html', 'picture-215.png');
 	@include my-awesome-icon('/participer-au-contenu.html', 'kite-basket-supplies.png');
+	@include my-awesome-icon('/twitch-lbm.html', 'twitch.png');
 
 	// Succès
 	@include my-awesome-icon('/succes/', 'ic.ne-succ.s.png');
@@ -95,6 +96,8 @@
 	@include my-awesome-icon('/mode/', '48pxmode.png');
 	@include my-awesome-icon('/pourfendeur.html', '48px-pourfendeur.png');
 	@include my-awesome-icon('/chasseur-de-tresor-englouti.html', 'chasseurtresorenglou.png');
+  @include my-awesome-icon('/bienfaiteur-mystique.html', 'eventforgemystique.png');
+  @include my-awesome-icon('/chercheur-de-la-forge-mystique.html', 'eventforgemystique.png');
 
 	// Succès > Festivals
 	@include my-awesome-icon('/festivals/', 'iconefestivitu00e9site.png');
@@ -138,6 +141,9 @@
 	@include my-awesome-icon('/coutumes-des-quatre-vents.html', '4ventcoutume.png');
 	@include my-awesome-icon('/pavillon-de-la-couronne.html', '4ventspavilloncouronne.png');
 	@include my-awesome-icon('/prosperite-et-decheance-de-kookoochoo.html', 'Mini-Kookoochoo-lincredule.png');
+
+  // Succès > Festivals > Foire du Dragon
+	@include my-awesome-icon('/foire-du-dragon/', 'ffoiredudragon48px.png');
 
 	// Succès > PoF
 	@include my-awesome-icon('/pages/gw2-pof/', 'icpofmini.png');
@@ -272,6 +278,8 @@
 	@include my-awesome-icon('/farm-les-extra-boss-rentables.html', 'event-boss-map-icon--1.png');
 	@include my-awesome-icon('/presentation-de-la-farm-assis.html', 'basicdecorations.png');
 	@include my-awesome-icon('/farm-recolte-de-ressource.html', 'gatheringmerchant.png');
+  @include my-awesome-icon('/farm-de-ressources-t6.html', 'sang.png');
+	@include my-awesome-icon('/les-coeurs-a-farmer.html', '1495572.png');
 
 	// Guide > Mécaniques
 	@include my-awesome-icon('/mecaniques/', 'mecaniquesdejeu4.png');
