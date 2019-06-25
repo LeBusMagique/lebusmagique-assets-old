@@ -64,10 +64,11 @@ var hot_urls = [
     	'/maitrises/liste-des-maitrises.html',
       '/hot-saison-3.html',
       '/m-o-x-pour-votre-instance.html',
-    	'/guides/farm/farm-tas-de-graines-de-lin.html',
       '/guides/guides-jce-avances/guide-jce-avance-le-chronomancien.html',
       '/guides/guides-jce-avances/support-en-raid-druide.html',
     	'/outils-gw2/decorations-de-hall-de-guilde.html',
+      '/maitre-du-nid.html',
+      '/etudiant-prefere-de-zinn.html',
     	'/expedition-acquerir-son-hall-de-guilde.html'
     ],
     pof_urls = [
@@ -107,6 +108,8 @@ var hot_urls = [
 			'/precurseurs-saison-3.html',
       '/armes-des-brumes.html',
       '/meta-evenements-rentables/',
+      '/farm-tas-de-graines-de-lin.html',
+      '/les-coeurs-a-farmer.html',
       'page-test-3'
     ];
 

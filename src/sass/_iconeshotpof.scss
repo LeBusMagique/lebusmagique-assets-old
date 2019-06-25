@@ -148,7 +148,8 @@ li.rss_item > a,
   @include hot-pof-icon('/halls-de-guilde/', $hot-pof, 1);
   @include hot-pof-icon('/expedition-acquerir-son-hall-de-guilde.html', $hot);
   @include hot-pof-icon('/capture-hall-guilde-refuge-de-chassevent.html', $pof);
-  @include hot-pof-icon('/guides/farm/farm-tas-de-graines-de-lin.html', $hot);
+  @include hot-pof-icon('/farm-tas-de-graines-de-lin.html', $hot-pof, 1);
+  @include hot-pof-icon('/les-coeurs-a-farmer.html', $hot-pof, 1);
   @include hot-pof-icon('/m-o-x-pour-votre-instance.html', $hot);
   @include hot-pof-icon('/montures.html', $pof);
   @include hot-pof-icon('/razziafelis-en-monde-contre-monde.html', $pof);
@@ -157,6 +158,8 @@ li.rss_item > a,
   @include hot-pof-icon('/vision-i-eveil.html', $pof);
   @include hot-pof-icon('/vision-ii-prevoyance.html', $pof);
   @include hot-pof-icon('/souverrain-ne-des-cieux.html', $pof);
+  @include hot-pof-icon('/maitre-du-nid.html', $hot);
+  @include hot-pof-icon('/etudiant-prefere-de-zinn.html', $hot);
 }
 .column-content div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
@@ -249,7 +252,8 @@ li.rss_item > a,
   @include hot-pof-icon-content('/halls-de-guilde/', $hot-pof, 1);
   @include hot-pof-icon-content('/expedition-acquerir-son-hall-de-guilde.html', $hot);
   @include hot-pof-icon-content('/capture-hall-guilde-refuge-de-chassevent.html', $pof);
-  @include hot-pof-icon-content('/guides/farm/farm-tas-de-graines-de-lin.html', $hot);
+  @include hot-pof-icon-content('/farm-tas-de-graines-de-lin.html', $hot-pof, 1);
+  @include hot-pof-icon-content('/les-coeurs-a-farmer.html', $hot-pof, 1);
   @include hot-pof-icon-content('/m-o-x-pour-votre-instance.html', $hot);
   @include hot-pof-icon-content('/montures.html', $pof);
   @include hot-pof-icon-content('/razziafelis-en-monde-contre-monde.html', $pof);
@@ -258,4 +262,6 @@ li.rss_item > a,
   @include hot-pof-icon-content('/vision-i-eveil.html', $pof);
   @include hot-pof-icon-content('/vision-ii-prevoyance.html', $pof);
   @include hot-pof-icon-content('/souverrain-ne-des-cieux.html', $pof);
+  @include hot-pof-icon-content('/maitre-du-nid.html', $hot);
+  @include hot-pof-icon-content('/etudiant-prefere-de-zinn.html', $hot);
 }
