@@ -232,6 +232,30 @@ var pofdv = {
             { duration:  15, bgcolor: "rgba(224,54,255,0.3)", name: "Course Dolyak", class: "future" }
         ]
  };
+ var fdr = {
+     name: "Foire du Dragon",
+     link: "succes/festivals/foire-du-dragon/",
+       phases: [
+            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Contreforts du voyageur", chatlink: "[&BH0BAAA=]" },
+            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
+            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Falaises de Hantedraguerre", chatlink: "[&BGMCAAA=]" },
+            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
+            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Passage de Lornar", chatlink: "[&BJkBAAA=]" },
+            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
+            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Congères d'Antreneige", chatlink: "[&BL4AAAA=]" },
+            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
+            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Contreforts du voyageur", chatlink: "[&BH0BAAA=]" },
+            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
+            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Falaises de Hantedraguerre", chatlink: "[&BGMCAAA=]" },
+            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
+            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Passage de Lornar", chatlink: "[&BJkBAAA=]" },
+            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
+            { duration:  5, bgcolor: "rgb(85,255,234)", name: "Congères d'Antreneige", chatlink: "[&BL4AAAA=]" },
+            { duration:  10, bgcolor: "rgb(86,154,146)", name: "" },
+            { duration:  5, bgcolor: "rgba(85,255,234,0.3)", name: "Contreforts du voyageur", class: "future" },
+            { duration:  10, bgcolor: "rgba(86,154,146,0.3)", name: "", class: "future" }
+        ]
+ };
  var pofpj = {
      name: "Promontoire de Jahai",
      link: "gw2-pof/promontoire-de-jahai/",
@@ -251,7 +275,7 @@ var pofdv = {
  	type: 's4',
        phases: [
             { duration:  45, bgcolor: "rgb(202,202,202)", name: "Faille temporelle" },
- 		   { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Flaques d'huiles", link: "gw2-pof/pics-de-chef-tonnerre/flaques-d-huiles.html" },
+ 		        { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Flaques d'huiles", link: "gw2-pof/pics-de-chef-tonnerre/flaques-d-huiles.html" },
             { duration:  45, bgcolor: "rgb(202,202,202)", name: "Faille temporelle" },
             { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Donjon de Chef-Tonnerre", link: "gw2-pof/pics-de-chef-tonnerre/donjon-de-chef-tonnerre.html" },
             { duration:  15, bgcolor: "rgba(202,202,202,0.3)", name: "Faille temporelle", class: "future" }
