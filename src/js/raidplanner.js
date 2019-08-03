@@ -74,7 +74,7 @@ function event_get_icon(dungeon) {
     icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_verdant-brink.png";
   }
   else if(dungeon == "Boss en folie"){
-    icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/24xNxdungeon_event_boss_,P28map_icon,P29.png.pagespeed.ic.y27HPq96Fb.png";
+    icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_event_boss_%28map_icon%29.png";
   }
   else if(dungeon == "Festival des quatre vents"){
     icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_bazaar-of-the-four-winds.png";
