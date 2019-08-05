@@ -246,12 +246,13 @@
 	@include my-awesome-icon('/objets-de-dos-eleves.html', 'lamesdorsaleselevees.png');
 	@include my-awesome-icon('/armure-legendaire.html', '77302.png');
 	@include my-awesome-icon('/les-armes-legendaires.html', '30689.png');
-	@include my-awesome-icon('/les-cachets-d-armes.html', 'cachetexemple.png');
 	@include my-awesome-icon('/liste-des-teintures.html', '64px-teinture-rare.png');
 	@include my-awesome-icon('/les-infusions.html', '48px-infusion-de-pr.cision-polyvalente.png');
 	@include my-awesome-icon('/colifichets-legendaires.html', '81908.png');
 	@include my-awesome-icon('/l-armure-legendaire-en-mcm.html', '81509.png');
 	@include my-awesome-icon('/glyphes-de-recolte.html', 'glyphe.png');
+  @include my-awesome-icon('/runes-et-cachets-legendaires/', 'legendary-rune.png');
+  @include my-awesome-icon('/les-cachets-d-armes.html', 'cachetexemple.png');
 
 	// Guide > Tutobus
 	@include my-awesome-icon('/tutobus/', '041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png');
@@ -283,6 +284,7 @@
 	@include my-awesome-icon('/farm-recolte-de-ressource.html', 'gatheringmerchant.png');
   @include my-awesome-icon('/farm-de-ressources-t6.html', 'sang.png');
 	@include my-awesome-icon('/les-coeurs-a-farmer.html', '1495572.png');
+  @include my-awesome-icon('/farm-de-karma.html', '20px-karma.png');
 
 	// Guide > Mécaniques
 	@include my-awesome-icon('/mecaniques/', 'mecaniquesdejeu4.png');
@@ -304,8 +306,11 @@
 	@include my-awesome-icon('/optimiser-ses-achats-a-la-compagnie-commerciale-du-lion-noir.html', 'cclncompagnoecommerciale2.png');
 	@include my-awesome-icon('/les-laissez-passer.html', '2109721.png');
 	@include my-awesome-icon('/les-convertisseurs-de-materiaux.html', '81780.png');
-	@include my-awesome-icon('/obtenir-ses-premieres-pieces-elevees.html', 'equipeleveobtenir.png');
+	@include my-awesome-icon('/obtenir-ses-premieres-pieces-elevees.html', 'legendary-crafting-map-icon-.png');
   @include my-awesome-icon('/montures.html', 'mount-raptor.png');
+  @include my-awesome-icon('/nourritures-et-utilitaires-que-choisir.html', 'nourishment-food.png');
+  @include my-awesome-icon('/augmenter-son-experience-recue.html', 'gain-d-xp.png');
+  @include my-awesome-icon('/coupons-de-fournisseur.html', 'faction-provisioner.png');
 
 	// Guide > Dossier JcJ
 	@include my-awesome-icon('/jcj/', '20px-tournament-master-map-icon-.png');
@@ -377,6 +382,7 @@
 	@include my-awesome-icon('/les-recompenses-de-fractales.html', 'coffre-1.png');
 	@include my-awesome-icon('/fractales-et-instabilites-par-niveau.html', 'mistlock-instability.png');
 	@include my-awesome-icon('/fractale-des-cauchemars.html', 'fractales-des-brumes-succ.s-.png');
+  @include my-awesome-icon('/le-guide-des-ameliorations-fractales.html', 'infinite-mist-omnipotion.png');
 
 	// Expeditions > Donjons
 	@include my-awesome-icon('/donjons/', 'ic.ne-donjon.png');
@@ -531,7 +537,7 @@
 	@include my-awesome-icon('/meta-tempetes-imminentes.html', 'icone-1.png');
 	@include my-awesome-icon('/liens-durables.html', 'sac32empla.png');
 	@include my-awesome-icon('/domaine-de-kourna/', 'longuevieliche.png');
-	@include my-awesome-icon('/acquisition-du-scaraboule/', 'scaraboule1.png');
+	@include my-awesome-icon('/acquisition-du-scaraboule/', 'roller-beetle-map-icon-.png');
 	@include my-awesome-icon('/tsa.html', 'ftt-type-3-schematic-scrap.png');
 	@include my-awesome-icon('/promontoire-de-jahai/', 'guideparuneetoile.png');
 	@include my-awesome-icon('/refuge-du-soleil/', '83305.png');
