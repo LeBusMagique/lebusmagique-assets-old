@@ -98,6 +98,7 @@
 	@include my-awesome-icon('/chasseur-de-tresor-englouti.html', 'chasseurtresorenglou.png');
   @include my-awesome-icon('/bienfaiteur-mystique.html', 'eventforgemystique.png');
   @include my-awesome-icon('/chercheur-de-la-forge-mystique.html', 'eventforgemystique.png');
+  @include my-awesome-icon('/maitre-d-arme.html', 'maitre-d-arme.png');
 
 	// Succès > Festivals
 	@include my-awesome-icon('/festivals/', 'iconefestivitu00e9site.png');
@@ -314,6 +315,7 @@
 
 	// Guide > Dossier JcJ
 	@include my-awesome-icon('/jcj/', '20px-tournament-master-map-icon-.png');
+  @include my-awesome-icon('/mode-combat-a-mort/', 'jcj.png');
 	@include my-awesome-icon('/odd-legendaire-l-ascension.html', 'legendary-backpacks.png');
 	@include my-awesome-icon('/la-revanche-du-capricorne.html', '1466307.png');
 	@include my-awesome-icon('/amphitheatre-eternel.html', '1494334.png');
@@ -345,22 +347,31 @@
   @include my-awesome-icon('/guides-jce-avances/', 'aptitude1fauchemort.png');
   @include my-awesome-icon('necromant.html', 'necromant.png');
   @include my-awesome-icon('faucheur.html', '48px-user-mora-reaper.png');
+  @include my-awesome-icon('fleau.html', 'scourge-tango-icon-48px.png');
   @include my-awesome-icon('voleur.html', 'voleur.png');
   @include my-awesome-icon('fracasseur.html', 'daredevil-tango-icon-48px.png');
+  @include my-awesome-icon('sniper.html', 'deadeye-tango-icon-48px.png');
   @include my-awesome-icon('envouteur.html', 'envouteur.png');
   @include my-awesome-icon('chronomancien.html', 'chronomancer-tango-icon-48px.png');
+  @include my-awesome-icon('mirage.html', 'mirage-tango-icon-48px.png');
   @include my-awesome-icon('ingenieur.html', 'ingenieur.png');
   @include my-awesome-icon('mecatronicien.html', '48px-user-mora-scrapper.png');
+  @include my-awesome-icon('holographiste.html', 'holosmith-tango-icon-48px.png');
   @include my-awesome-icon('guerrier.html', 'guerrier.png');
   @include my-awesome-icon('berserker.html', '48px-user-mora-berserker.png');
+  @include my-awesome-icon('brisesort.html', 'spellbreaker-tango-icon-48px.png');
   @include my-awesome-icon('gardien.html', 'gardien.png');
   @include my-awesome-icon('draconnier.html', '48px-user-mora-dragonhunter.png');
+  @include my-awesome-icon('incendiaire.html', 'firebrand-tango-icon-48px.png');
   @include my-awesome-icon('elementaliste.html', 'elementaliste.png');
   @include my-awesome-icon('cataclyste.html', '48px-user-mora-tempest.png');
+  @include my-awesome-icon('tissesort.html', 'weaver-tango-icon-48px.png');
   @include my-awesome-icon('rodeur.html', 'rodeur.png');
   @include my-awesome-icon('druide.html', '48px-user-mora-druid.png');
+  @include my-awesome-icon('animorphe.html', 'soulbeast-tango-icon-48px-1.png');
   @include my-awesome-icon('revenant.html', 'revenant-tango-icon-20px.png');
   @include my-awesome-icon('heraut.html', '48px-user-mora-herald.png');
+  @include my-awesome-icon('renegat.html', 'renegade-tango-icon-48px.png');
 
 	// Guides > Forge mystique
 	@include my-awesome-icon('/la-forge-mystique/', '40px-mystic-forge.png');
@@ -471,6 +482,7 @@
 	@include my-awesome-icon('/maitrises/', '20px-mastery-point.png');
 	@include my-awesome-icon('/liste-des-maitrises.html', '20px-mastery-maguuma.png');
 	@include my-awesome-icon('/le-reseau-des-agents-du-pacte.html', '20px-mastery-tyrie.png');
+  @include my-awesome-icon('/liste-des-maitrises-tyrie-centrale.html', '20px-mastery-tyrie.png');
 
 	// GW2HoT > Cartes
 	@include my-awesome-icon('/acte-1-succes.html', 'heart-of-thorns-act-1.png');

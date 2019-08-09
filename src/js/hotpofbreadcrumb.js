@@ -94,7 +94,8 @@ var hot_urls = [
       '/vision-i-eveil/',
       '/vision-i-eveil.html',
       '/vision-ii-prevoyance.html',
-      '/souverrain-ne-des-cieux.html'
+      '/souverrain-ne-des-cieux.html',
+      '/le-tissesort.html'
     ],
     hotpof_urls = [
       '/succes/les-collections/armes-legendaires/',
