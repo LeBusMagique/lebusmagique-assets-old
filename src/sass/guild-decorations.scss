@@ -1,0 +1,91 @@
+[data-guild-decorations] {
+  display: flex;
+  justify-content: space-between;
+
+  ul.decorations, .preview {
+    width: calc(50% - .5em);
+  }
+
+  .preview {
+    // background: rgba(255, 255, 255, .25);
+
+    h2 {
+      // margin-top: 0;
+
+      small {
+        display:block;
+      }
+    }
+
+    img.thumbnail {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+
+    .total {
+      img {
+        vertical-align: bottom;
+      }
+    }
+
+  }
+
+  ul.decorations {
+    list-style: none;
+    padding: 0;
+
+    li {
+      display: inline-block;
+      border-radius: 3px;
+      padding: 3px;
+      margin: 3px;
+      background: #ca953b;
+      color: #fff;
+
+      img {
+        display: block;
+        width: 54px;
+        height: 54px;
+        border-radius: 3px
+      }
+    }
+
+    &.icons .name {
+      display: none;
+    }
+
+    &.list {
+      li {
+        display: inline-block;
+        box-sizing: border-box;
+        width: calc(50% - 6px);
+
+        img {
+          display: block;
+          width: 24px;
+          height: 24px
+        }
+
+        a {
+          display: flex;
+          text-decoration: none;
+          color: inherit;
+
+          span {
+            display: block
+          }
+
+          .Name {
+            line-height: 24px;
+            padding-left: .5em;
+            padding-right: .5em;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+          }
+        }
+      }
+    }
+  }
+}

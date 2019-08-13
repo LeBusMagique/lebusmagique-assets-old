@@ -37,6 +37,7 @@ module.exports = function(grunt) {
           'dist/lebusmagique.timersworldboss.min.js': 'src/js/timersworldboss.js',
           'dist/lebusmagique.guild-upgrades.min.js': 'src/js/guild-upgrades.js',
           'dist/lebusmagique.sab.min.js': 'src/js/sab.js',
+          'dist/lebusmagique.guild-decorations.min.js': 'src/js/guild-decorations.js',
         }
       }
     },
@@ -56,6 +57,7 @@ module.exports = function(grunt) {
           'dist/lebusmagique.achievementsdaily.min.css': 'src/sass/achievementsdaily.scss',
           'dist/lebusmagique.timersworldboss.min.css': 'src/sass/timersworldboss.scss',
           'dist/lebusmagique.theme-1avril.min.css': 'src/sass/theme-1avril.scss',
+          'dist/lebusmagique.guild-decorations.min.css': 'src/sass/guild-decorations.scss',
         }
       }
     },
