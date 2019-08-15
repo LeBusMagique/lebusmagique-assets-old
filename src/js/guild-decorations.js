@@ -7,7 +7,7 @@ function _init_guild_decorations() {
   if($guilddecorations.length > 0) {
     // console.log('[data-guild-decorations]');
 
-    $.get(LBM_TOOLS_API + '/guilds/decorations.json').done(function(res) {
+    $.get(NETLIFY + '/assets/json/decorations.json').done(function(res) {
 
       // console.log(res);
 
