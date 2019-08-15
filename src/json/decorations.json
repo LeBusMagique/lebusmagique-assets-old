@@ -420,9 +420,10 @@
   {"id":79956,"name":{"fr":"Grand pav\u00e9 de neige","en":"Large Cuboid of Snow","de":"Gro\u00dfer Quader aus Schnee","es":"Ortoedro de nieve grande"},"recipe":11897},
   {"id":80043,"name":{"fr":"Grande demi-sph\u00e8re de neige","en":"Large Hemisphere of Snow","de":"Gro\u00dfe Halbkugel aus Schnee","es":"Semiesfera de nieve grande"},"recipe":11891},
   {"id":91321,"name":{"fr":"G\u00e9n\u00e9rateur d'hologrammes de dragon","en":"Dragon Hologram Generator","de":"Drachenhologramm-Generator","es":"Generador de hologramas drac\u00f3nicos"},"recipe":13235},
-
-
-
+  {"id":91362,"name":{"fr":"Lanterne Dent du dragon","en":"Dragon's Tooth Lantern","de":"Drachenzahn-Laterne","es":"Dragon's Tooth Lantern"},"recipe":13240},
+  {"id":88186,"name":{"fr":"Lanterne du Ph\u00e9nix","en":"Phoenix Lantern","de":"Ph\u00f6nix-Laterne","es":"L\u00e1mpara del F\u00e9nix"},"recipe":12756},
+  {"id":88191,"name":{"fr":"Lanterne du Z\u00e9phyr","en":"Zephyr Lantern","de":"Zephyr-Laterne","es":"L\u00e1mpara del c\u00e9firo"}},
+  {"id":91450,"name":{"fr":"Lanterne koi du z\u00e9phyr","en":"Zephyr Koi Lantern","de":"Zephyr-Koi-Laterne","es":"L\u00e1mpara koi del c\u00e9firo"},"recipe":13244},
   {"id":77763,"name":{"fr":"Lanterne rouge","en":"Red Lantern","de":"Rote Laterne","es":"L\u00e1mpara roja"}},
   {"id":91290,"name":{"fr":"Lanterne Souffle de dragon","en":"Dragon's Breath Lantern","de":"Dragon's Breath Lantern","es":"Dragon's Breath Lantern"},"recipe":13241},
   {"id":89290,"name":{"fr":"Ligne droite de piste de course","en":"Racetrack Straightaway","de":"Rennstrecke: Gerade","es":"Recta de circuito de carreras"}},
