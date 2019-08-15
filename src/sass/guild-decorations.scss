@@ -1,91 +1,95 @@
 [data-guild-decorations] {
-  display: flex;
-  justify-content: space-between;
 
-  ul.decorations, .preview {
-    width: calc(50% - .5em);
-  }
+  #decorations {
+    display: flex;
+    justify-content: space-between;
 
-  .preview {
-    // background: rgba(255, 255, 255, .25);
+    ul, .preview {
+      width: calc(50% - .5em);
+    }
 
-    h2 {
-      // margin-top: 0;
+    .preview {
+      // background: rgba(255, 255, 255, .25);
 
-      small {
-        display:block;
+      h2 {
+        // margin-top: 0;
+
+        small {
+          display:block;
+        }
       }
-    }
 
-    img.thumbnail {
-      max-width: 100%;
-      height: auto;
-      border-radius: 4px;
-    }
-
-    .total {
-      img {
-        vertical-align: bottom;
+      img.thumbnail {
+        max-width: 100%;
+        height: auto;
+        border-radius: 4px;
       }
-    }
 
-  }
-
-  ul.decorations {
-    list-style: none;
-    padding: 0;
-
-    li {
-      display: inline-block;
-      border-radius: 3px;
-      padding: 3px;
-      margin: 3px;
-      background: #ca953b;
-      color: #fff;
-
-      img {
-        display: block;
-        width: 54px;
-        height: 54px;
-        border-radius: 3px
+      .total {
+        img {
+          vertical-align: bottom;
+        }
       }
+
     }
 
-    &.icons .name {
-      display: none;
-    }
+    ul {
+      list-style: none;
+      padding: 0;
 
-    &.list {
       li {
         display: inline-block;
-        box-sizing: border-box;
-        width: calc(50% - 6px);
+        border-radius: 3px;
+        padding: 3px;
+        margin: 3px;
+        background: #ca953b;
+        color: #fff;
 
         img {
           display: block;
-          width: 24px;
-          height: 24px
+          width: 54px;
+          height: 54px;
+          border-radius: 3px
         }
+      }
 
-        a {
-          display: flex;
-          text-decoration: none;
-          color: inherit;
+      &.icons .name {
+        display: none;
+      }
 
-          span {
-            display: block
+      &.list {
+        li {
+          display: inline-block;
+          box-sizing: border-box;
+          width: calc(50% - 6px);
+
+          img {
+            display: block;
+            width: 24px;
+            height: 24px
           }
 
-          .Name {
-            line-height: 24px;
-            padding-left: .5em;
-            padding-right: .5em;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
+          a {
+            display: flex;
+            text-decoration: none;
+            color: inherit;
+
+            span {
+              display: block
+            }
+
+            .name {
+              line-height: 24px;
+              padding-left: .5em;
+              padding-right: .5em;
+              white-space: nowrap;
+              overflow: hidden;
+              text-overflow: ellipsis;
+            }
           }
         }
       }
     }
   }
+
 }
