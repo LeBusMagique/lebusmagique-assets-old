@@ -458,5 +458,7 @@
 	{"id":80408,"name":{"fr":"Troph\u00e9e de bronze du surveillant mursaat","en":"Bronze Mursaat Overseer Trophy","de":"Mursaat-Aufseher-Bronzetroph\u00e4e","es":"Trofeo de dirigente mursaat de bronce"},"recipe":11901},
 	{"id":77490,"name":{"fr":"Trophée de platine de la Ligue des guildes-challengers de la saison 1","en":"Season 1: Platinum Guild Challenger Trophy","de":"Season 1: Platinum Guild Challenger Trophy","es":"Season 1: Platinum Guild Challenger Trophy"}},
 	{"id":72687,"name":{"fr":"Troph\u00e9e de vouivre de luxe","en":"Deluxe Wyvern Trophy","de":"Luxus-Wyvern-Troph\u00e4e","es":"Trofeo de guiverno deluxe"}},
-	{"id":77773,"name":{"fr":"\u0152il de r\u00e9gent chak","en":"Chak Gerent Eye","de":"Chak-Potentaten-Auge","es":"Ojo de regente chak"}}
+	{"id":77773,"name":{"fr":"\u0152il de r\u00e9gent chak","en":"Chak Gerent Eye","de":"Chak-Potentaten-Auge","es":"Ojo de regente chak"}},
+  {"id":81306,"name":{"fr":"D\u00e9coration\u00a0: mortier","en":"Decoration: Mortar","de":"Dekoration: M\u00f6rser","es":"Decoraci\u00f3n: Mortero"}},
+  {"id":91321,"name":{"fr":"G\u00e9n\u00e9rateur d'hologrammes de dragon","en":"Dragon Hologram Generator","de":"Drachenhologramm-Generator","es":"Generador de hologramas drac\u00f3nicos"},"recipe":13235}
 ]
