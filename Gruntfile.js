@@ -89,6 +89,7 @@ module.exports = function(grunt) {
         files: [
           // includes files within path
           {expand: true, src: ['documentation/*'], dest: 'dist/'},
+          {expand: true, cwd: 'src', src: ['img/guilds/decorations/icons/*', 'img/guilds/decorations/thumbs/*'], dest: 'dist/assets/'},
           {expand: false, src: ['src/index.html'], dest: 'dist/index.html', filter: 'isFile'},
         ],
       },

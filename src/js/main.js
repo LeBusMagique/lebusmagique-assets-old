@@ -1,4 +1,5 @@
 var LBM_TOOLS_API = 'https://outils.lebusmagique.fr/api';
+var NETLIFY = 'https://lebusmagique.netlify.com';
 
 @import "../../node_modules/moment/moment.js";
 
