@@ -18,7 +18,7 @@ function _init_guild_decorations() {
       items.push('<ul class="icons">');
 
       $.each(res, function(i, deco) {
-        items.push('<li><a href="#!" data-decoration-id="'+deco.id+'" data-recipe-id="'+deco.recipe+'" data-decoration-name="'+deco.name[$lang]+'"><span class="icon"><img src="'+NETLIFY+'/assets/img/guilds/decorations/icons/'+deco.id+'.png" onerror="this.src=\''+NETLIFY+'/assets/img/guilds/decorations/icons/40px-none.png\'" alt="'+deco.name[$lang]+'" /></span><span class="name">'+deco.name[$lang]+'</a></li></span>');
+        items.push('<li><a href="#!" data-decoration-id="'+deco.id+'" data-recipe-id="'+deco.recipe+'" data-decoration-name="'+deco.name[$lang]+'" title="'+deco.name[$lang]+'"><span class="icon"><img src="'+NETLIFY+'/assets/img/guilds/decorations/icons/'+deco.id+'.png" onerror="this.src=\''+NETLIFY+'/assets/img/guilds/decorations/icons/40px-none.png\'" alt="'+deco.name[$lang]+'" /></span><span class="name">'+deco.name[$lang]+'</a></li></span>');
       });
 
       items.push('</ul>');
