@@ -17,8 +17,8 @@ function _init_guild_decorations() {
 
     $guilddecorations.html('<div id="toolbar"><h1>Décorations</h1><div class="tools"><input type="text" id="search" placeholder="Rechercher un objet"><ul class="display list-inline"><li><a href="#!" data-display="icons">Icons</a></li><li><a href="#!" data-display="list">List</a></li></ul></div></div><div id="decorations"><i class="fas fa-spinner fa-pulse"></i></div>');
 
-    // $.get(NETLIFY + '/assets/json/decorations.json').done(function(res) {
-    $.get('http://lbm-assets.local/assets/json/decorations.json').done(function(res) {
+    $.get(NETLIFY + '/assets/json/decorations.json').done(function(res) {
+    // $.get('http://lbm-assets.local/assets/json/decorations.json').done(function(res) {
 
       // console.log(res);
 
