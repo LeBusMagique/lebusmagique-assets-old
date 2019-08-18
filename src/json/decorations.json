@@ -543,5 +543,6 @@
   {"id":89316,"name":{"fr":"Virage \u00e0 gauche en mont\u00e9e de piste de course","en":"Racetrack Upward Left Curve","de":"Rennstrecke: Linke Aufw\u00e4rtskurve","es":"Curva a la izquierda ascendiente de circuito de carreras"}},
   {"id":88134,"name":{"fr":"Voile du Z\u00e9phyr","en":"Zephyr Sail","de":"Zephyr-Segel","es":"Vela del c\u00e9firo"},"recipe":12758},
   {"id":91418,"name":{"fr":"Voilier du z\u00e9phyr","en":"Zephyr Sailboat","de":"Zephyr-Segelboot","es":"Velero del c\u00e9firo"},"recipe":13245},
-  {"id":77041,"name":{"fr":"\u00c9pouvantail","en":"Scarecrow","de":"Vogelscheuche","es":"Espantap\u00e1jaros"},"recipe":10038}
+  {"id":77041,"name":{"fr":"\u00c9pouvantail","en":"Scarecrow","de":"Vogelscheuche","es":"Espantap\u00e1jaros"},"recipe":10038},
+  {"id":9000000001,"name":{"fr":"Test","en":"Test","de":"Test","es":"Test"},"note":"Cet objet s'achète à untel contre 5:po:."}
 ]
