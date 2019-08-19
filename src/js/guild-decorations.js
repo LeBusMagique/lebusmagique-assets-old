@@ -1,7 +1,13 @@
-function currencyPoPaPc(str) {
-  str = str.replace(':po:', '<img src="https://www.lebusmagique.fr/medias/images/piecedor.png" />');
-  str = str.replace(':pa:', '<img src="https://www.lebusmagique.fr/medias/images/20px-piece-d-argent.png" />');
-  str = str.replace(':pc:', '<img src="https://www.lebusmagique.fr/medias/images/20px-piece-de-bronze.png" />');
+function doubleDotsToHTMLcurrencies(str) {
+  str = str.replace(/:po:/g, '<img src="https://www.lebusmagique.fr/medias/images/piecedor.png" />');
+  str = str.replace(/:pa:/g, '<img src="https://www.lebusmagique.fr/medias/images/20px-piece-d-argent.png" />');
+  str = str.replace(/:pc:/g, '<img src="https://www.lebusmagique.fr/medias/images/20px-piece-de-bronze.png" />');
+  str = str.replace(/:magievolatile:/g, '<img src="https://www.lebusmagique.fr/medias/images/20px-volatile-magic.png" />');
+  str = str.replace(/:magiedeliee:/g, '<img src="https://www.lebusmagique.fr/medias/images/20px-unbound-magic.png" />');
+  str = str.replace(/:cristaldegaets:/g, '<img src="https://www.lebusmagique.fr/medias/images/cristal-de-gaets.png?fx=r_20" />');
+  str = str.replace(/:medaillondecourse:/g, '<img src="https://www.lebusmagique.fr/medias/images/medaillonscourse.png?fx=r_20" />');
+  str = str.replace(/:coupondufestival:/g, '<img src="https://www.lebusmagique.fr/medias/images/coupon-du-festival.png?fx=r_20" />');
+  str = str.replace(/:reliquefractale:/g, '<img src="https://www.lebusmagique.fr/medias/images/20px-relique-fractale.png" />');
 
   return str;
 }
@@ -67,7 +73,7 @@ function _init_guild_decorations() {
       }
 
       if(typeof(note) !== 'undefined' && note.length > 0) {
-        note = currencyPoPaPc(note);
+        note = doubleDotsToHTMLcurrencies(note);
         $preview.append('<p class="note">'+note+'</p>');
       }
       // $preview.append('<h3>Ingrédients basiques</h3><div class="ingredients"><i class="fas fa-spinner fa-pulse"></i></div>');
@@ -88,7 +94,7 @@ function _init_guild_decorations() {
       $.get(LBM_TOOLS_API + '/guilds/decorations.php?id='+recipe+'&lang='+$lang).done(function(res) {
         // console.log(res);
 
-        var total = currencyPoPaPc(res.total);
+        var total = doubleDotsToHTMLcurrencies(res.total);
 
         $preview.find('h2 small').html('Niveau : ' + res.recipe.min_rating);
         $preview.find('.total span').html(total);
