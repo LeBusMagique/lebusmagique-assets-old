@@ -7,6 +7,25 @@ startHour = Math.floor(startHour.getUTCHours()/2)*2;
 
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', titre: 'Noms des cartes'};
 
+var pa = {
+  name: "Pierres amalgamées",
+  link: "guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre",
+  phases: [
+    { duration:  5, bgcolor: "rgb(61,86,110)", name: "" },
+    { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html" },
+    { duration:   5, bgcolor: "#ffbdbd", name: "Prep" },
+    { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html" },
+    { duration:  10, bgcolor: "rgb(166,107,190)", name: "" },
+    { duration:  10, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html" },
+    { duration:  10, bgcolor: "#EAB700", name: "Octoliane", chatlink: "[&BMYHAAA=]", link: "gw2-heart-of-thorns/bassin-aurique/bassin-aurique-guide.html" },
+    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
+    { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html" },
+    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
+    { duration:  5, bgcolor: "rgba(61,86,110,0.3)", name: "", class: "future" },
+    { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
+  ]
+};
+
  var vb = {
    name: "Orée d'émeraude (VB)",
    img: "/medias/images/coffreoreeechoixduheros.png",
@@ -31,8 +50,8 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
    type: 'hot',
    phases: [
      { duration:  45, bgcolor: "#FFE37F", name: "" },
-     { duration:  15, bgcolor: "#FFD53D", name: "Défis" },
-     { duration:  20, bgcolor: "#EAB700", name: "Octoliane" },
+     { duration:  15, bgcolor: "#FFD53D", name: "Défis", chatlink: "[&BMYHAAA=]" },
+     { duration:  20, bgcolor: "#EAB700", name: "Octoliane", chatlink: "[&BMYHAAA=]", link: "gw2-heart-of-thorns/bassin-aurique/bassin-aurique-guide.html" },
      { duration:  10, bgcolor: "#FFF1C1", name: "Pause" },
      { duration:  30, bgcolor: "#FFE37F", name: "Pilliers" },
  		{ duration:  15, bgcolor: "rgba(255,227,127,0.3)", name: "Pilliers", class: "future" }
@@ -47,8 +66,8 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
    type: 'hot',
    phases: [
      { duration:  25, bgcolor: "#FFD7D7", name: "" },
-     { duration:   5, bgcolor: "#ffbdbd", name: "Prep" },
-     { duration:  20, bgcolor: "#f99", name: "Régents Chaks" },
+     { duration:   5, bgcolor: "#ffbdbd", name: "Prep", chatlink: "[&BPUHAAA=]" },
+     { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html" },
      { duration:  70, bgcolor: "#FFD7D7", name: "Aidez les avant-poste" },
  		{ duration:  15, bgcolor: "rgba(255,215,215,0.3)", name: "Aidez les avant-poste", class: "future" }
    ]
