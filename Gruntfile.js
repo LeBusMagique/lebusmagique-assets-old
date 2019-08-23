@@ -107,10 +107,18 @@ module.exports = function(grunt) {
         cssTemplate: 'src/tpl/guilds-decorations-icons.handlebars',
         imgPath: '/assets/img/guilds/decorations/icons.png',
         padding: 3
-      }
+      },
+      navigation: {
+        src: 'src/img/navigation/*.png',
+        dest: 'dist/assets/img/navigation.png',
+        destCss: 'src/sass/_navigation.scss',
+        cssTemplate: 'src/tpl/navigation.handlebars',
+        imgPath: '/assets/img/navigation.png',
+        padding: 3
+      },
     },
 
-    clean: ['dist']
+    clean: ['dist/*']
   });
 
   grunt.loadNpmTasks('grunt-contrib-uglify');
@@ -123,6 +131,7 @@ module.exports = function(grunt) {
 
   grunt.registerTask('default', ['watch']);
   grunt.registerTask('build', ['clean', 'sprite', 'sass', 'import', 'uglify', 'copy']);
+  grunt.registerTask('test', ['sprite', 'sass', 'import', 'uglify', 'copy']);
   // grunt.registerTask('build', ['sass', 'import', 'uglify', 'copy', 'sprites']);
 
 };
