@@ -10,7 +10,7 @@
     "grunt-contrib-uglify": "^4.0.1",
     "grunt-contrib-watch": "^1.1.0",
     "grunt-import": "^1.0.3",
-    "grunt-sprity": "^1.0.0"
+    "grunt-spritesmith": "^6.7.1"
   },
   "dependencies": {
     "clipboard": "^2.0.4",

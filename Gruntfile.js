@@ -91,13 +91,24 @@ module.exports = function(grunt) {
         files: [
           // includes files within path
           {expand: true, src: ['documentation/*'], dest: 'dist/'},
-          {expand: true, cwd: 'src', src: ['img/guilds/decorations/icons/*', 'img/guilds/decorations/thumbs/*'], dest: 'dist/assets/'},
+          {expand: true, cwd: 'src', src: ['img/guilds/decorations/no-icon.png', 'img/guilds/decorations/thumbs/*'], dest: 'dist/assets/'},
           {expand: true, cwd: 'src', src: ['json/*', 'json/*'], dest: 'dist/assets/'},
           {expand: false, src: ['src/index.html'], dest: 'dist/index.html', filter: 'isFile'},
           {expand: false, src: ['src/twitch-credits.html'], dest: 'dist/twitch-credits.html', filter: 'isFile'},
         ],
       },
     },
+
+    sprite:{
+      decosicons: {
+        src: 'src/img/guilds/decorations/icons/*.png',
+        dest: 'dist/assets/img/guilds/decorations/icons.png',
+        destCss: 'src/sass/_guilds-decorations-icons.scss',
+        cssTemplate: 'src/tpl/guilds-decorations-icons.handlebars',
+        imgPath: '/assets/img/guilds/decorations/icons.png',
+        padding: 3
+      }
+    }
   });
 
   grunt.loadNpmTasks('grunt-contrib-uglify');
@@ -105,8 +116,10 @@ module.exports = function(grunt) {
   grunt.loadNpmTasks('grunt-contrib-watch');
   grunt.loadNpmTasks('grunt-import');
   grunt.loadNpmTasks('grunt-contrib-copy');
+  grunt.loadNpmTasks('grunt-spritesmith');
 
   grunt.registerTask('default', ['watch']);
-  grunt.registerTask('build', ['sass', 'import', 'uglify', 'copy']);
+  grunt.registerTask('build', ['sprite', 'sass', 'import', 'uglify', 'copy']);
+  // grunt.registerTask('build', ['sass', 'import', 'uglify', 'copy', 'sprites']);
 
 };

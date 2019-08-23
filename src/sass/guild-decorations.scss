@@ -45,11 +45,10 @@
         background: #ca953b;
         color: #fff;
 
-        img {
+        span.icon {
+          width: 64px;
+          height: 64px;
           display: block;
-          width: 54px;
-          height: 54px;
-          border-radius: 3px
         }
       }
 
@@ -63,12 +62,6 @@
           box-sizing: border-box;
           width: calc(50% - 6px);
 
-          img {
-            display: block;
-            width: 24px;
-            height: 24px
-          }
-
           a {
             display: flex;
             text-decoration: none;
@@ -78,8 +71,12 @@
               display: block
             }
 
+            .icon {
+              zoom: .5;
+            }
+
             .name {
-              line-height: 24px;
+              line-height: 32px;
               padding-left: .5em;
               padding-right: .5em;
               white-space: nowrap;
@@ -92,4 +89,12 @@
     }
   }
 
+  .icon {
+    background-image: url(/assets/img/guilds/decorations/no-icon.png);
+  }
+
 }
+
+
+
+@import "guilds-decorations-icons";
