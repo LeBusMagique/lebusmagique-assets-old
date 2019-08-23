@@ -108,7 +108,9 @@ module.exports = function(grunt) {
         imgPath: '/assets/img/guilds/decorations/icons.png',
         padding: 3
       }
-    }
+    },
+
+    clean: ['dist']
   });
 
   grunt.loadNpmTasks('grunt-contrib-uglify');
@@ -117,9 +119,10 @@ module.exports = function(grunt) {
   grunt.loadNpmTasks('grunt-import');
   grunt.loadNpmTasks('grunt-contrib-copy');
   grunt.loadNpmTasks('grunt-spritesmith');
+  grunt.loadNpmTasks('grunt-contrib-clean');
 
   grunt.registerTask('default', ['watch']);
-  grunt.registerTask('build', ['sprite', 'sass', 'import', 'uglify', 'copy']);
+  grunt.registerTask('build', ['clean', 'sprite', 'sass', 'import', 'uglify', 'copy']);
   // grunt.registerTask('build', ['sass', 'import', 'uglify', 'copy', 'sprites']);
 
 };
