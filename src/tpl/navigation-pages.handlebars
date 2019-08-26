@@ -7,13 +7,20 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href*="/{{name}}"] {
+  &[href$="/{{name}}.html"]:before {
 		background-position: {{px.offset_x}} {{px.offset_y}};
-		margin-left: 2px;
-		padding-left: 30px !important;
     background-image: url({{{escaped_image}}});
-    width: {{px.width}};
-    height: {{px.height}};
+    width: {{px.width}} !important;
+    height: {{px.height}} !important;
+    margin-right: .25em;
+    content: '';
+    display: inline-block;
+    opacity: 1;
+    -webkit-transform: scaleX(1);
+    transform: scaleX(1);
+    background-color: transparent;
+    vertical-align: middle;
+    position: relative;
   }
 }
 

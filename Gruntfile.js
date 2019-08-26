@@ -108,12 +108,20 @@ module.exports = function(grunt) {
         imgPath: '/assets/img/guilds/decorations/icons.png',
         padding: 3
       },
-      navigation: {
-        src: 'src/img/navigation/*.png',
-        dest: 'dist/assets/img/navigation.png',
-        destCss: 'src/sass/_navigation.scss',
-        cssTemplate: 'src/tpl/navigation.handlebars',
-        imgPath: '/assets/img/navigation.png',
+      navigationfolders: {
+        src: 'src/img/navigation/folders/*.png',
+        dest: 'dist/assets/img/navigation-folders.png',
+        destCss: 'src/sass/_navigation-folders.scss',
+        cssTemplate: 'src/tpl/navigation-folders.handlebars',
+        imgPath: '/assets/img/navigation-folders.png',
+        padding: 3
+      },
+      navigationpages: {
+        src: 'src/img/navigation/pages/*.png',
+        dest: 'dist/assets/img/navigation-pages.png',
+        destCss: 'src/sass/_navigation-pages.scss',
+        cssTemplate: 'src/tpl/navigation-pages.handlebars',
+        imgPath: '/assets/img/navigation-pages.png',
         padding: 3
       },
     },
