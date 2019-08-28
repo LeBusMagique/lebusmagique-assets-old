@@ -66,7 +66,7 @@ var pa = {
    type: 'hot',
    phases: [
      { duration:  25, bgcolor: "#FFD7D7", name: "" },
-     { duration:   5, bgcolor: "#ffbdbd", name: "Prep", chatlink: "[&BPUHAAA=]" },
+     { duration:   5, bgcolor: "#ffbdbd", name: "Prep" },
      { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html" },
      { duration:  70, bgcolor: "#FFD7D7", name: "Aidez les avant-poste" },
  		{ duration:  15, bgcolor: "rgba(255,215,215,0.3)", name: "Aidez les avant-poste", class: "future" }
@@ -81,7 +81,7 @@ var pa = {
    type: 'hot',
    phases: [
      { duration:  90, bgcolor: "linear-gradient(90deg, #bfbbdd, #cfcce6)", name: "" },
-     { duration:  30, bgcolor: "linear-gradient(90deg, #9f99cc, #afaad5)", name: "Début" },
+     { duration:  30, bgcolor: "linear-gradient(90deg, #9f99cc, #afaad5)", name: "Début", chatlink: "[&BBAIAAA=]" },
  		{ duration:  15, bgcolor: "linear-gradient(90deg, rgba(175,170,213,0.3), rgba(191,187,221,0.3))", name: "", class: "future" }
    ]
  };
