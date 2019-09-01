@@ -12,16 +12,101 @@ function doubleDotsToHTMLcurrencies(str) {
   return str;
 }
 
+function _guild_decorations_i18n(lang) {
+
+  var i18n = {
+    'fr': {
+      'title': 'Décorations de hall de guilde',
+      'search': 'Rechercher un objet',
+      'level': 'Niveau :',
+      'up': 'Prix unitaire :',
+      'unknown': 'inconnu'
+    },
+    'en': {
+      'title': 'Guild hall decorations',
+      'search': 'Looking for an item',
+      'level': 'Level:',
+      'up': 'Unit price:',
+      'unknown': 'unknown'
+    },
+    'de': {
+      'title': 'Zunfthalle Dekorationen',
+      'search': 'Suchobjekt eingeben',
+      'level': 'Level:',
+      'up': 'Stückpreis:',
+      'unknown': 'unbekannte'
+    },
+    'es': {
+      'title': 'Decoraciones de la sala del gremio',
+      'search': 'Buscar objeto',
+      'level': 'Nivel :',
+      'up': 'Precio unitario :',
+      'unknown': 'desconocido'
+    }
+  };
+
+  return i18n[lang];
+}
+
+function _guild_decorations_langs(langs, lang) {
+  var langsList = [];
+
+  langsList.push('<ul class="lang list-inline">');
+  $.each(langs, function(k, v) {
+    langsList.push('<li><a href="#!" class="'+((v === lang) ? "current" : "")+'" data-lang="'+v+'">'+v+'</a></li>');
+  });
+  langsList.push('</ul>');
+  langsList = langsList.join('');
+
+  return langsList;
+}
+
+function _guild_decorations_displays(displays, display) {
+  var displaysList = [];
+
+  displaysList.push('<ul class="display list-inline">');
+  $.each(displays, function(k, v) {
+    displaysList.push('<li><a href="#!" class="'+((v === display) ? "current" : "")+'" data-display="'+v+'">'+v+'</a></li>');
+  });
+  displaysList.push('</ul>');
+  displaysList = displaysList.join('');
+
+  return displaysList;
+}
 
 function _init_guild_decorations() {
 
   var $guilddecorations = $('#content-area').find('div[data-guild-decorations]');
-  var $lang = 'fr';
+  var $lang = localStorage.getItem("lbm_guild_decorations_lang");
+  var langs = [
+    'fr',
+    'en',
+    'de',
+    'es',
+  ];
+
+  if(!$lang || langs.indexOf($lang) < 0) {
+    $lang = 'fr';
+  }
+
+  var $display = localStorage.getItem("lbm_guild_decorations_display");
+  var displays = [
+    'icons',
+    'list',
+  ];
+
+  if(!$display || displays.indexOf($display) < 0) {
+    $display = 'icons';
+  }
+
+  var i18n = _guild_decorations_i18n($lang);
 
   if($guilddecorations.length > 0) {
-    // console.log('[data-guild-decorations]');
 
-    $guilddecorations.html('<div id="toolbar"><h1>Décorations</h1><div class="tools"><input type="text" id="search" placeholder="Rechercher un objet"><ul class="display list-inline"><li><a href="#!" data-display="icons">Icons</a></li><li><a href="#!" data-display="list">List</a></li></ul></div></div><div id="decorations"><i class="fas fa-spinner fa-pulse"></i></div>');
+    var langsList = _guild_decorations_langs(langs, $lang);
+    var displaysList = _guild_decorations_displays(displays, $display);
+
+    $guilddecorations.html('<div id="toolbar"><h1>'+i18n.title+'</h1><div class="tools"><input type="text" id="search" placeholder="'+i18n.search+'">'+displaysList+langsList+'</div></div><div id="decorations"><i class="fas fa-spinner fa-pulse"></i></div>');
 
     $.get(NETLIFY + '/assets/json/decorations.json').done(function(res) {
     // $.get('http://lbm-assets.local/assets/json/decorations.json').done(function(res) {
@@ -39,6 +124,10 @@ function _init_guild_decorations() {
       items.push('</ul>');
 
       $guilddecorations.find('#decorations').html(items.join('') + '<div class="preview"><div class="sticky"></div></div>');
+
+      if($display !== displays[0]) {
+        $('[data-guild-decorations] .tools a[data-display="'+$display+'"]').trigger('click');
+      }
 
     });
 
@@ -69,7 +158,7 @@ function _init_guild_decorations() {
       $preview.append('<img src="'+NETLIFY+'/assets/img/guilds/decorations/thumbs/'+id+'.jpg" class="thumbnail" onerror="this.src=\''+NETLIFY+'/assets/img/guilds/decorations/thumbs/defaut.jpg\'" />');
 
       if(!norecipe) {
-        $preview.append('<p class="total"><strong>Prix unitaire :</strong> <span><i class="fas fa-spinner fa-pulse"></i></span></p>');
+        $preview.append('<p class="total"><strong>'+i18n.up+'</strong> <span><i class="fas fa-spinner fa-pulse"></i></span></p>');
       }
 
       if(typeof(note) !== 'undefined' && note.length > 0) {
@@ -80,7 +169,7 @@ function _init_guild_decorations() {
       // $preview.append('<h3>Détails du prix</h3><div class="prices"><i class="fas fa-spinner fa-pulse"></i></a>');
 
       if(recipe == 'undefined') {
-        $preview.find('h2 small').html('Niveau : inconnu');
+        $preview.find('h2 small').html(i18n.level + ' ' + i18n.unknown);
         $preview.find('.total span').html('inconnu');
         $preview.data('requestRunning', false);
         return;
@@ -96,7 +185,7 @@ function _init_guild_decorations() {
 
         var total = doubleDotsToHTMLcurrencies(res.total);
 
-        $preview.find('h2 small').html('Niveau : ' + res.recipe.min_rating);
+        $preview.find('h2 small').html(i18n.level + ' ' + res.recipe.min_rating);
         $preview.find('.total span').html(total);
 
         $preview.data('requestRunning', false);
@@ -133,6 +222,16 @@ function _init_guild_decorations() {
 
       var display = $(this).data('display');
       $guilddecorations.find('#decorations ul').removeClass().addClass(display);
+      localStorage.setItem('lbm_guild_decorations_display', display);
+
+    });
+
+    $(document).on('click', '[data-guild-decorations] .tools a[data-lang]', function(e) {
+      e.preventDefault();
+
+      var lang = $(this).data('lang');
+      localStorage.setItem('lbm_guild_decorations_lang', lang);
+      _init_guild_decorations();
 
     });
 

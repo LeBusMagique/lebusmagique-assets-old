@@ -10,6 +10,7 @@
 
     .preview {
       // background: rgba(255, 255, 255, .25);
+      position: relative;
 
       h2 {
         // margin-top: 0;
@@ -31,6 +32,11 @@
         }
       }
 
+      .sticky {
+        top: 1em;
+        position: sticky;
+      }
+
     }
 
     ul {
@@ -44,6 +50,10 @@
         margin: 3px;
         background: #ca953b;
         color: #fff;
+
+        a, a:hover, a:visited, a:focus {
+          color: #fff !important;
+        }
 
         span.icon {
           width: 64px;
