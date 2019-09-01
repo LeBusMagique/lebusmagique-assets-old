@@ -76,7 +76,7 @@ function _guild_decorations_displays(displays, display) {
 
 function _init_guild_decorations() {
 
-  var $guilddecorations = $('#content-area').find('div[data-guild-decorations]');
+  var $guilddecorations = $('#content').find('div[data-guild-decorations]');
   var $lang = localStorage.getItem("lbm_guild_decorations_lang");
   var langs = [
     'fr',
