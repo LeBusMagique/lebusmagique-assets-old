@@ -123,7 +123,7 @@ function _init_guild_decorations() {
 
       items.push('</ul>');
 
-      $guilddecorations.find('#decorations').html(items.join('') + '<div class="preview"><div class="sticky"></div></div>');
+      $guilddecorations.find('#decorations').html(items.join('') + '<div class="preview"><div class="sticked"></div></div>');
 
       if($display !== displays[0]) {
         $('[data-guild-decorations] .tools a[data-display="'+$display+'"]').trigger('click');
@@ -137,7 +137,7 @@ function _init_guild_decorations() {
       e.preventDefault();
 
       var $item = $(this)
-          $preview = $guilddecorations.find('.preview .sticky'),
+          $preview = $guilddecorations.find('.preview .sticked'),
           recipe = $item.data('recipe-id'),
           name = $item.data('decoration-name'),
           id = $item.data('decoration-id'),
