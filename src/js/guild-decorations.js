@@ -64,9 +64,18 @@ function _guild_decorations_langs(langs, lang) {
 function _guild_decorations_displays(displays, display) {
   var displaysList = [];
 
+  var icons = {
+    'list': '<i class="fas fa-list"></i>',
+    'icons': '<i class="fas fa-th"></i>'
+  };
+
   displaysList.push('<ul class="display list-inline">');
   $.each(displays, function(k, v) {
-    displaysList.push('<li><a href="#!" class="'+((v === display) ? "current" : "")+'" data-display="'+v+'">'+v+'</a></li>');
+    if(typeof(icons[v]) !== 'undefined') {
+      displaysList.push('<li><a href="#!" class="'+((v === display) ? "current" : "")+'" data-display="'+v+'">'+icons[v]+'</a></li>');
+    } else {
+      displaysList.push('<li><a href="#!" class="'+((v === display) ? "current" : "")+'" data-display="'+v+'">'+v+'</a></li>');
+    }
   });
   displaysList.push('</ul>');
   displaysList = displaysList.join('');
@@ -222,6 +231,8 @@ function _init_guild_decorations() {
 
       var display = $(this).data('display');
       $guilddecorations.find('#decorations ul').removeClass().addClass(display);
+      $guilddecorations.find('ul.display li a').removeClass('current');
+      $(this).addClass('current');
       localStorage.setItem('lbm_guild_decorations_display', display);
 
     });

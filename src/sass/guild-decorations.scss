@@ -82,7 +82,10 @@
 
             span {
               display: block;
-              width: calc(100% - 1em);
+
+              &.name {
+                width: calc(100% - 1em);
+              }
             }
 
             .icon {
@@ -129,30 +132,35 @@
     color: #000;
   }
 
+  #toolbar {
+    margin-bottom: 1em;
+    padding: 0 3px;
+  }
+
   ul.list-inline {
     white-space: nowrap;
     list-style: none;
-    margin: 0;
+    margin: 0 1rem !important;
     padding: 0;
 
     border: 1px solid #a5792d;
     border-radius: 4px;
-    overflow: hidden;
 
     li {
       display: inline-block;
+      padding: 0;
 
       a {
         background: #ca953b;
         border-left: 1px solid #a5792d;
-        height: 32px;
-        line-height: 32px;
-        padding: .25em .5em;
+        height: 35px;
+        line-height: 35px;
+        padding: 0 .75em;
         display:inline-block;
         color: #fff;
 
         &:focus, &:hover, &:visited {
-          color: #fff;
+          color: #fff !important;
         }
 
         &.current {
@@ -167,8 +175,11 @@
     }
 
     &.display {
-      margin-left: 1em;
-      margin-right: 1em;
+
+      a {
+        width: 35px;
+        text-align: center;
+      }
     }
 
     &.lang {
