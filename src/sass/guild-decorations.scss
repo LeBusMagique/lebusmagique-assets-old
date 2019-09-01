@@ -15,6 +15,7 @@
       h2 {
         // margin-top: 0;
         text-align: left !important;
+        margin-top: 0;
 
         small {
           display:block;
@@ -34,7 +35,7 @@
       }
 
       .sticked {
-        top: 1em;
+        top: 5em;
         position: sticky;
       }
 
@@ -80,7 +81,8 @@
             color: inherit;
 
             span {
-              display: block
+              display: block;
+              width: calc(100% - 1em);
             }
 
             .icon {
@@ -103,6 +105,75 @@
 
   .icon {
     background-image: url(/assets/img/guilds/decorations/no-icon.png);
+  }
+
+  .tools {
+    display: flex;
+  }
+
+  input#search {
+    &::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+      color: #888;
+      opacity: 1; /* Firefox */
+    }
+
+    &:-ms-input-placeholder { /* Internet Explorer 10-11 */
+      color: #888;
+    }
+
+    &::-ms-input-placeholder { /* Microsoft Edge */
+      color: #888;
+    }
+
+    background: #fff;
+    color: #000;
+  }
+
+  ul.list-inline {
+    white-space: nowrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    border: 1px solid #a5792d;
+    border-radius: 4px;
+    overflow: hidden;
+
+    li {
+      display: inline-block;
+
+      a {
+        background: #ca953b;
+        border-left: 1px solid #a5792d;
+        height: 32px;
+        line-height: 32px;
+        padding: .25em .5em;
+        display:inline-block;
+        color: #fff;
+
+        &:focus, &:hover, &:visited {
+          color: #fff;
+        }
+
+        &.current {
+          background: #a5792d;
+        }
+      }
+
+      &:first-child a {
+        border-left: 0;
+      }
+
+    }
+
+    &.display {
+      margin-left: 1em;
+      margin-right: 1em;
+    }
+
+    &.lang {
+      text-transform: uppercase;
+    }
   }
 
 }
