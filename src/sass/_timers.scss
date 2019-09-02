@@ -194,11 +194,6 @@ div[data-timer] {
             width: 24px;
     }
 
-    /*img.coffreheros {
-    float: right;
-    margin-right: 12%;
-  } */
-
     .event-name {
       /* white-space: nowrap;
       text-overflow: ellipsis;
@@ -219,13 +214,18 @@ div[data-timer] {
       float: right;
       margin-right: 12%;
     }
+    .coffreheros-wrapper.event { margin-right: 3% !important; }
     .coffreheros-wrapper > .fa-check {
       position: absolute;
-      top:-2px;
-      right: 2px;
+      top:-5px;
+      right: -3px;
       bottom:0;
       text-align: center;
       z-index:100;
+    }
+    .coffreheros.event {
+      height: 22px;
+      width: 100%;
     }
     .event-name copy-button {
       display: block;

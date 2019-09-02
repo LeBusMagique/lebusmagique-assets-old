@@ -5,7 +5,7 @@ startHour = Math.floor(startHour.getUTCHours()/2)*2;
  * DONNÉES
  */
 
-var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', titre: 'Noms des cartes'};
+var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4'};
 
 var pa = {
   name: "Pierres amalgamées",
@@ -28,13 +28,11 @@ var pa = {
 
  var vb = {
    name: "Orée d'émeraude (VB)",
-   img: "/medias/images/coffreoreeechoixduheros.png",
-   chest_key: "verdant_brink_heros_choice_chest",
    link: "gw2-heart-of-thorns/oree-d-emeraude/",
    type: 'hot',
    phases: [
      { duration:  10, bgcolor: "#84C147", name: "" },
-     { duration:  20, bgcolor: "#6DAC2F", name: "Canopée de nuit" },
+     { duration:  20, bgcolor: "#6DAC2F", name: "Canopée de nuit", chest_key: "verdant_brink_heros_choice_chest", chest_img: "/medias/images/coffreoreeechoixduheros.png" },
      { duration:  75, bgcolor: "#C4E2A5", name: "Jour" },
      { duration:  15, bgcolor: "#84C147", name: "Nuit" },
  		{ duration:  10, bgcolor: "rgba(132,193,71,0.3)", name: "Nuit", class: "future" },
@@ -44,14 +42,12 @@ var pa = {
 
  var ab = {
    name: "Bassin aurique (AB)",
-   img: "/medias/images/coffrebassinchoixduheros.png",
-   chest_key: "auric_basin_heros_choice_chest",
    link: "gw2-heart-of-thorns/bassin-aurique/",
    type: 'hot',
    phases: [
      { duration:  45, bgcolor: "#FFE37F", name: "" },
      { duration:  15, bgcolor: "#FFD53D", name: "Défis", chatlink: "[&BMYHAAA=]" },
-     { duration:  20, bgcolor: "#EAB700", name: "Octoliane", chatlink: "[&BMYHAAA=]", link: "gw2-heart-of-thorns/bassin-aurique/bassin-aurique-guide.html" },
+     { duration:  20, bgcolor: "#EAB700", name: "Octoliane", chatlink: "[&BMYHAAA=]", link: "gw2-heart-of-thorns/bassin-aurique/bassin-aurique-guide.html", chest_key: "auric_basin_heros_choice_chest", chest_img: "/medias/images/coffrebassinchoixduheros.png" },
      { duration:  10, bgcolor: "#FFF1C1", name: "Pause" },
      { duration:  30, bgcolor: "#FFE37F", name: "Pilliers" },
  		{ duration:  15, bgcolor: "rgba(255,227,127,0.3)", name: "Pilliers", class: "future" }
@@ -1294,7 +1290,8 @@ function _init_timers_toolbar_hide_bars() {
                         '<img  src="https://www.lebusmagique.fr/medias/images/waypointicon.png" valign="bottom" width="15px" height="15px"/>'+
                         'Copier les points de passage'+
                       '</copy-button>'+
-                      '</div><!-- #pact-div -->';
+                      '</div><!-- #pact-div -->'+
+                      '<div id="pact-div"><input type="button" value="Afficher les titres" class="title-toggle btn btn-small"></div><!-- #titres-div -->';
 
                 html += '<ul id="timers-toggle">';
 
@@ -1368,6 +1365,8 @@ function _init_timers_toolbar_hide_bars() {
                 var segmentClass = (typeof(metaPhase.class) !== 'undefined' ? metaPhase.class : '');
                 var segmentLabel = (typeof(metaPhase.link) !== 'undefined' ? '<a href="/pages/' + metaPhase.link + '" title="' + metaPhase.name + '">' + metaPhase.name + '</a>' : metaPhase.name);
                 var segmentLink = (typeof(metaPhase.chatlink) !== 'undefined' ? '<copy-button target-text="' + metaPhase.name + ' - ' + metaPhase.chatlink + '" id="copy-button"><img src="https://www.lebusmagique.fr/medias/images/waypointicon.png" width="15px" height="15px" valign="bottom" ></copy-button>' : '');
+                var phaseSegmentimg = (typeof(metaPhase.chest_img) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
+
 
                 html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
                         '<span class="event-time utc-auto-convert2"></span>'+ segmentLink +
@@ -1405,20 +1404,19 @@ function _init_timers_toolbar_hide_bars() {
 
    }
 
-   var achievements_api_key = localStorage.getItem("achievements_api_key");
+ var achievements_api_key = localStorage.getItem("achievements_api_key");
 
-   $.ajax({
-       type: 'GET',
-       url:'https://api.guildwars2.com/v2/account/mapchests?access_token=' + achievements_api_key
-   }).done(function(result) {
-       $.each(result, function(index, value) {
-          $('.coffreheros.'+value).parents('.coffreheros-wrapper').addClass('check achievement_');
-          $('.coffreheros.'+value).parent().append('<i class="fa fa-check"></i>');
-       });
-   });
+ $.ajax({
+     type: 'GET',
+     url:'https://api.guildwars2.com/v2/account/mapchests?access_token=' + achievements_api_key
+ }).done(function(result) {
+     $.each(result, function(index, value) {
+        $('.coffreheros.'+value).parents('.coffreheros-wrapper').addClass('check achievement_');
+        $('.coffreheros.'+value).parent().append('<i class="fa fa-check"></i>');
+     });
+ });
 
- }
-
+}
 
  $(document).ready(function() {
    _init_timer();
