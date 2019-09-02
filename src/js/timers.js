@@ -1426,10 +1426,10 @@ function _init_timers_toolbar_hide_bars() {
       	var thisElem = $(this);
       	var btnText = "Masquer les titres";
       	if(thisElem.hasClass('no-titles')) {
-      		$('.timers-wrapper .mw-headline').fadeIn('fast');
+      		$('.timers-wrapper h2 .mw-headline').fadeIn('fast');
       		thisElem.removeClass('no-titles')
       	} else {
-      		$('.timers-wrapper .mw-headline').fadeOut('fast');
+      		$('.timers-wrapper h2 .mw-headline').fadeOut('fast');
       		thisElem.addClass('no-titles')
       		btnText = "Afficher les titres";
       	}
