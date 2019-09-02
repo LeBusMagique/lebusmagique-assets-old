@@ -12,15 +12,15 @@ var pa = {
   link: "guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre",
   phases: [
     { duration:  5, bgcolor: "rgb(61,86,110)", name: "" },
-    { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html" },
+    { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_img: "/medias/images/coffreoasischoixduheros.png" },
     { duration:   5, bgcolor: "#ffbdbd", name: "Prep" },
-    { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html" },
+    { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html", chest_key: "tangled_depths_heros_choice_chest", chest_img: "/medias/images/coffrebprofchoixduheros.png" },
     { duration:  10, bgcolor: "rgb(166,107,190)", name: "" },
-    { duration:  10, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html" },
-    { duration:  10, bgcolor: "#EAB700", name: "Octoliane", chatlink: "[&BMYHAAA=]", link: "gw2-heart-of-thorns/bassin-aurique/bassin-aurique-guide.html" },
+    { duration:  10, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  10, bgcolor: "#EAB700", name: "Octoliane", chatlink: "[&BMYHAAA=]", link: "gw2-heart-of-thorns/bassin-aurique/bassin-aurique-guide.html", chest_key: "auric_basin_heros_choice_chest", chest_img: "/medias/images/coffrebassinchoixduheros.png" },
     { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-    { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html" },
-    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
+    { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_img: "/medias/images/coffreelonchoixduheros.png" },
     { duration:  5, bgcolor: "rgba(61,86,110,0.3)", name: "", class: "future" },
     { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
   ]
@@ -56,14 +56,12 @@ var pa = {
 
  var td = {
    name: "Profondeurs verd. (TD)",
-   img: "/medias/images/coffrebprofchoixduheros.png",
-   chest_key: "tangled_depths_heros_choice_chest",
    link: "gw2-heart-of-thorns/profondeurs-verdoyantes/",
    type: 'hot',
    phases: [
      { duration:  25, bgcolor: "#FFD7D7", name: "" },
      { duration:   5, bgcolor: "#ffbdbd", name: "Prep" },
-     { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html" },
+     { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html", chest_key: "tangled_depths_heros_choice_chest", chest_img: "/medias/images/coffrebprofchoixduheros.png" },
      { duration:  70, bgcolor: "#FFD7D7", name: "Aidez les avant-poste" },
  		{ duration:  15, bgcolor: "rgba(255,215,215,0.3)", name: "Aidez les avant-poste", class: "future" }
    ]
@@ -71,13 +69,11 @@ var pa = {
 
  var ds = {
    name: "Repli du Dragon (DS)",
-   img: "/medias/images/coffrereplichoixduheros.png",
-   chest_key: "dragons_stand_heros_choice_chest",
    link: "gw2-heart-of-thorns/repli-du-dragon/",
    type: 'hot',
    phases: [
      { duration:  90, bgcolor: "linear-gradient(90deg, #bfbbdd, #cfcce6)", name: "" },
-     { duration:  30, bgcolor: "linear-gradient(90deg, #9f99cc, #afaad5)", name: "Début", chatlink: "[&BBAIAAA=]" },
+     { duration:  30, bgcolor: "linear-gradient(90deg, #9f99cc, #afaad5)", name: "Début", chatlink: "[&BBAIAAA=]", chest_key: "dragons_stand_heros_choice_chest", chest_img: "/medias/images/coffrereplichoixduheros.png" },
  		{ duration:  15, bgcolor: "linear-gradient(90deg, rgba(175,170,213,0.3), rgba(191,187,221,0.3))", name: "", class: "future" }
    ]
  };
@@ -112,7 +108,11 @@ var pa = {
    link: "succes/histoires-annexes/",
    type: 's4',
    phases: [
- 	{ duration:  30, bgcolor: "rgb(113,134,135)", name: "" },	{ duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes)", link:"succes/histoires-annexes/hspof-menace-en-eveil.html#timer" },	{ duration:  30, bgcolor: "rgb(113,134,135)", name: "" },	{ duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes)", link:"succes/histoires-annexes/hspof-menace-en-eveil.html#timer" },	{ duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+ 	{ duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+	{ duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes)", link:"succes/histoires-annexes/hspof-menace-en-eveil.html#timer" },
+	{ duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+	{ duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes)", link:"succes/histoires-annexes/hspof-menace-en-eveil.html#timer" },
+	{ duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
    ]
  };
  var la = {
@@ -144,7 +144,7 @@ var pa = {
    type: 'pof',
    phases: [
      { duration:  5, bgcolor: "rgb(61,86,110)", name: "" },
-     { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html" },
+     { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_img: "/medias/images/coffreoasischoixduheros.png" },
      { duration:  95, bgcolor: "rgb(61,86,110)", name: "" },
      { duration:  5, bgcolor: "rgba(61,86,110,0.3)", name: "", class: "future" },
      { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
@@ -172,7 +172,7 @@ var pa = {
     { duration:  90, bgcolor: "rgb(240,128,128)", name: "" },
     { duration:  10, bgcolor: "rgb(205,92,92)", name: "Ch. de Ascension", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
     { duration:  10, bgcolor: "rgb(240,128,128)", name: "" },
-    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
+    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_img: "/medias/images/coffreelonchoixduheros.png" },
     { duration:  15, bgcolor: "rgba(240,128,128,0.3)", name: "", class: "future" }
   ]
 };
@@ -184,11 +184,11 @@ var pofd = {
  type: 'pof',
  phases: [
    { duration:  30, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html" },
+   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(120,67,56)", name: "Gueules des tourments", chatlink: "[&BKMKAAA=]", link: "gw2-pof/la-desolation/metapof-les-gueules-du-tourment.html" },
+   { duration:  20, bgcolor: "rgb(120,67,56)", name: "Gueules des tourments", chatlink: "[&BKMKAAA=]", link: "gw2-pof/la-desolation/metapof-les-gueules-du-tourment.html", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html" },
+   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
    { duration:  15, bgcolor: "rgba(240,178,122,0.3)", name: "", class: "future" }
  ]
@@ -200,10 +200,10 @@ var pofdv = {
   link: "gw2-pof/domaine-de-vabbi/",
   type: 'pof',
   phases: [
-    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html" },
+    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
     { duration:  15, bgcolor: "rgb(166,107,190)", name: "" },
-    { duration:  30, bgcolor: "rgb(142,68,173)", name: "Le courroux des serpents", chatlink: "[&BHQKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html" },
-    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html" },
+    { duration:  30, bgcolor: "rgb(142,68,173)", name: "Le courroux des serpents", chatlink: "[&BHQKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
     { duration:  45, bgcolor: "rgb(166,107,190)", name: "" },
     { duration:  15, bgcolor: "rgba(73,34,88,0.3)", name: "Forgé par le feu", class: "future" }
   ]
@@ -231,7 +231,8 @@ var pofdv = {
  		{ duration:  25, bgcolor: "rgb(117,106,119)", name: "Zeghai (emplacement)", link: "guides/equipement-hl/armes-des-brumes.html#timer" },
  		{ duration:  35, bgcolor: "rgb(217,188,222)", name: "" },
  		{ duration:  25, bgcolor: "rgb(117,106,119)", name: "Zeghai (emplacement)", link: "guides/equipement-hl/armes-des-brumes.html#timer" },
- 		{ duration:  20, bgcolor: "rgb(217,188,222)", name: "" },    { duration:  15, bgcolor: "rgba(217,188,222,0.3)", name: "", class: "future" }
+ 		{ duration:  20, bgcolor: "rgb(217,188,222)", name: "" },
+		{ duration:  15, bgcolor: "rgba(217,188,222,0.3)", name: "", class: "future" }
  	]
  };
  var f4v = {
@@ -304,7 +305,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "expeditions/world-boss/guivre-de-la-jungle.html" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:"[&BLEAAAA=]", link: "expeditions/world-boss/ulgoth-le-modniir.html" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "expeditions/world-boss/behemoth-des-ombres.html" },
- 		    { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html", class: "future" }
+ 		 { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "expeditions/world-boss/golem-marque-ii.html", class: "future" }
         ]
      };
 
@@ -315,7 +316,7 @@ var pofdv = {
          { duration:  45, bgcolor: "#E99AB8", name: "" },
          { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "expeditions/world-boss/triple-terreur/" },
          { duration:  45, bgcolor: "#E99AB8", name: "" },
- 		    { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "expeditions/world-boss/reine-karka.html", class: "future" }
+ 		 { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "expeditions/world-boss/reine-karka.html", class: "future" }
        ]
      };
 
@@ -329,7 +330,7 @@ var pofdv = {
          { duration:  5, bgcolor: "rgb(113,134,135)", name: "V & M & D" },
          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
- 		    { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+ 		 { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
@@ -1184,18 +1185,18 @@ function _init_timers_toolbar() {
     if(!checked) {
           $('.type-'+type).removeClass('type-hidden');
           $(this).addClass('toggled');
-          if( $('.type-titre').hasClass('toggled') ) {
+          /* if( $('.type-titre').hasClass('toggled') ) {
               $('.timers-wrapper h2:not(.type-hidden)').removeClass('type-hiddens');
           }
           if(type == 'titre') {
               $('.timers-wrapper h2').removeClass('type-hiddens');
-          }
+          } */
     } else {
       $('.type-'+type).addClass('type-hidden');
       $(this).removeClass('toggled');
-      if(type == 'titre') {
+      /* if(type == 'titre') {
         $('.timers-wrapper h2').addClass('type-hiddens');
-      }
+      }*/
     }
 
     $.each( ipts, function( k, ipt ) {
@@ -1291,7 +1292,7 @@ function _init_timers_toolbar_hide_bars() {
                         'Copier les points de passage'+
                       '</copy-button>'+
                       '</div><!-- #pact-div -->'+
-                      '<div id="pact-div"><input type="button" value="Afficher les titres" class="title-toggle btn btn-small"></div><!-- #titres-div -->';
+                      '<div class="titre-div clearfix"><input type="button" value="Afficher les titres" class="title-toggle btn btn-small"></div><!-- #titres-div -->';
 
                 html += '<ul id="timers-toggle">';
 
@@ -1334,7 +1335,8 @@ function _init_timers_toolbar_hide_bars() {
           if(typeof(window[k]) !== 'undefined') {
 
             var metaEvent = window[k];
-            var segmentimg = (typeof(metaEvent.img) !== 'undefined' ? '<a class="coffreheros-wrapper" href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros'+ (metaEvent.chest_key != undefined ? ' '+metaEvent.chest_key : '') +'" data-placement="top" data-toggle="tooltip" onmouseover="this.src="https://www.lebusmagique.fr' + metaEvent.img + '";" src="https://www.lebusmagique.fr' + metaEvent.img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="32px"/></a>' : '');
+            // var segmentimg = (typeof(metaEvent.img) !== 'undefined' ? '<a class="coffreheros-wrapper" href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros'+ (metaEvent.chest_key != undefined ? ' '+metaEvent.chest_key : '') +'" data-placement="top" data-toggle="tooltip" onmouseover="this.src="https://www.lebusmagique.fr' + metaEvent.img + '";" src="https://www.lebusmagique.fr' + metaEvent.img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="32px"/></a>' : '');
+            var segmentimg = '';
 
             if(metaEvent.phases) {
 
@@ -1369,7 +1371,7 @@ function _init_timers_toolbar_hide_bars() {
 
 
                 html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
-                        '<span class="event-time utc-auto-convert2"></span>'+ segmentLink +
+                        '<span class="event-time utc-auto-convert2"></span>'+ segmentLink + phaseSegmentimg +
                         '<span class="event-name">'+ segmentLabel +'</span>';
 
                 html += '</div><!-- .event-bar-segment -->';
