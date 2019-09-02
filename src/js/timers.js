@@ -1422,4 +1422,17 @@ function _init_timers_toolbar_hide_bars() {
 
  $(document).ready(function() {
    _init_timer();
+   $('.title-toggle').click(function() {
+      	var thisElem = $(this);
+      	var btnText = "Masquer les titres";
+      	if(thisElem.hasClass('no-titles')) {
+      		$('.timers-wrapper .mw-headline').fadeIn('fast');
+      		thisElem.removeClass('no-titles')
+      	} else {
+      		$('.timers-wrapper .mw-headline').fadeOut('fast');
+      		thisElem.addClass('no-titles')
+      		btnText = "Afficher les titres";
+      	}
+      	thisElem.val(btnText);
+    });
  });
