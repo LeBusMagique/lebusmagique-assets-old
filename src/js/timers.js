@@ -1423,16 +1423,17 @@ function _init_timers_toolbar_hide_bars() {
  $(document).ready(function() {
    _init_timer();
    $('.title-toggle').click(function() {
-      	var thisElem = $(this);
-      	var btnText = "Masquer les titres";
-      	if(thisElem.hasClass('no-titles')) {
-      		$('.timers-wrapper h2 .mw-headline').fadeIn('fast');
-      		thisElem.removeClass('no-titles')
-      	} else {
-      		$('.timers-wrapper h2 .mw-headline').fadeOut('fast');
-      		thisElem.addClass('no-titles')
-      		btnText = "Afficher les titres";
-      	}
-      	thisElem.val(btnText);
-    });
+   	var thisElem = $(this);
+   	var titleElem = $('.timers-wrapper .mw-headline').parent();
+   	var btnText = "Masquer les titres";
+   	if(thisElem.hasClass('no-titles')) {
+   		titleElem.fadeIn('fast');
+   		thisElem.removeClass('no-titles')
+   	} else {
+   		titleElem.fadeOut('fast');
+   		thisElem.addClass('no-titles')
+   		btnText = "Afficher les titres";
+   	}
+   	thisElem.val(btnText);
+   });
  });
