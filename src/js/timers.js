@@ -12,15 +12,15 @@ var pa = {
   link: "guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre",
   phases: [
     { duration:  5, bgcolor: "rgb(61,86,110)", name: "" },
-    { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_img: "/medias/images/coffreoasischoixduheros.png" },
+    { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_key: "crystal_oasis_heros_choice_chest", chest_img: "/medias/images/coffreoasischoixduheros.png" },
     { duration:   5, bgcolor: "#ffbdbd", name: "Prep" },
     { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html", chest_key: "tangled_depths_heros_choice_chest", chest_img: "/medias/images/coffrebprofchoixduheros.png" },
     { duration:  10, bgcolor: "rgb(166,107,190)", name: "" },
-    { duration:  10, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  10, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
     { duration:  10, bgcolor: "#EAB700", name: "Octoliane", chatlink: "[&BMYHAAA=]", link: "gw2-heart-of-thorns/bassin-aurique/bassin-aurique-guide.html", chest_key: "auric_basin_heros_choice_chest", chest_img: "/medias/images/coffrebassinchoixduheros.png" },
     { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-    { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
-    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_img: "/medias/images/coffreelonchoixduheros.png" },
+    { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_key: "elon_riverlands_heros_choice_chest", chest_img: "/medias/images/coffreelonchoixduheros.png" },
     { duration:  5, bgcolor: "rgba(61,86,110,0.3)", name: "", class: "future" },
     { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
   ]
@@ -139,12 +139,12 @@ var pa = {
 
   var pofoc = {
    name: "Oasis de cristal",
-   img: "/medias/images/coffreoasischoixduheros.png",
+   img: "",
    link: "gw2-pof/oasis-de-cristal/",
    type: 'pof',
    phases: [
      { duration:  5, bgcolor: "rgb(61,86,110)", name: "" },
-     { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_img: "/medias/images/coffreoasischoixduheros.png" },
+     { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_key: "crystal_oasis_heros_choice_chest", chest_img: "/medias/images/coffreoasischoixduheros.png" },
      { duration:  95, bgcolor: "rgb(61,86,110)", name: "" },
      { duration:  5, bgcolor: "rgba(61,86,110,0.3)", name: "", class: "future" },
      { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
@@ -172,7 +172,7 @@ var pa = {
     { duration:  90, bgcolor: "rgb(240,128,128)", name: "" },
     { duration:  10, bgcolor: "rgb(205,92,92)", name: "Ch. de Ascension", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
     { duration:  10, bgcolor: "rgb(240,128,128)", name: "" },
-    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_img: "/medias/images/coffreelonchoixduheros.png" },
+    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_key: "elon_riverlands_heros_choice_chest", chest_img: "/medias/images/coffreelonchoixduheros.png" },
     { duration:  15, bgcolor: "rgba(240,128,128,0.3)", name: "", class: "future" }
   ]
 };
@@ -184,11 +184,11 @@ var pofd = {
  type: 'pof',
  phases: [
    { duration:  30, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(120,67,56)", name: "Gueules des tourments", chatlink: "[&BKMKAAA=]", link: "gw2-pof/la-desolation/metapof-les-gueules-du-tourment.html", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+   { duration:  20, bgcolor: "rgb(120,67,56)", name: "Gueules des tourments", chatlink: "[&BKMKAAA=]", link: "gw2-pof/la-desolation/metapof-les-gueules-du-tourment.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
    { duration:  15, bgcolor: "rgba(240,178,122,0.3)", name: "", class: "future" }
  ]
@@ -200,10 +200,10 @@ var pofdv = {
   link: "gw2-pof/domaine-de-vabbi/",
   type: 'pof',
   phases: [
-    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
     { duration:  15, bgcolor: "rgb(166,107,190)", name: "" },
-    { duration:  30, bgcolor: "rgb(142,68,173)", name: "Le courroux des serpents", chatlink: "[&BHQKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
-    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  30, bgcolor: "rgb(142,68,173)", name: "Le courroux des serpents", chatlink: "[&BHQKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
     { duration:  45, bgcolor: "rgb(166,107,190)", name: "" },
     { duration:  15, bgcolor: "rgba(73,34,88,0.3)", name: "Forgé par le feu", class: "future" }
   ]
@@ -1292,7 +1292,7 @@ function _init_timers_toolbar_hide_bars() {
                         'Copier les points de passage'+
                       '</copy-button>'+
                       '</div><!-- #pact-div -->'+
-                      '<div class="titre-div clearfix"><input type="button" value="Afficher les titres" class="title-toggle btn btn-small"></div><!-- #titres-div -->';
+                      '<div class="titre-div clearfix"><input type="button" value="Masquer les titres" class="title-toggle btn btn-small"></div><!-- #titres-div -->';
 
                 html += '<ul id="timers-toggle">';
 
