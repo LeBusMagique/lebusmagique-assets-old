@@ -213,17 +213,19 @@ div[data-timer] {
     .coffreheros-wrapper.event { margin-right: 3% !important; }
     .coffreheros-wrapper > .fa-check {
       position: absolute;
-      top:-5px;
-      right: -3px;
+      top:0;
+      left: -5px;
+      right: 0;
       bottom:0;
       text-align: center;
       z-index:100;
+      font-size: 22px;
     }
     .coffreheros.event {
       height: 22px;
-      width: auto;
+      width: 22px;
     }
-    .titre-div {
+    .pact-div {
       text-align: center;
       float: right;
       background: rgba(0,0,0,0.5);
