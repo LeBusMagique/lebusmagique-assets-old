@@ -5,6 +5,7 @@
 var timers_worldboss_data = [
   {
     id: 'Gol',
+    code: 'inquest_golem_mark_ii',
     name: 'Golem Marque II',
     waypoint: '[&amp;BNQCAAA=]',
     spawns: [
@@ -19,6 +20,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Gui',
+    code: 'great_jungle_wurm',
     name: 'Guivre de la jungle',
     waypoint: '[&amp;BEEFAAA=]',
     spawns: [
@@ -33,6 +35,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Jor',
+    code: 'claw_of_jormag',
     name: 'Griffe de Jormag',
     waypoint: '[&amp;BHoCAAA=]',
     spawns: [
@@ -47,6 +50,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Beh',
+    code: 'shadow_behemoth',
     name: 'Béhémoth des ombres',
     waypoint: '[&amp;BPwAAAA=]',
     spawns: [
@@ -61,6 +65,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Teq',
+    code: 'tequatl_the_sunless',
     name: 'Tequatl le Sans-soleil',
     waypoint: '[&amp;BNABAAA=]',
     spawns: [ '23:55', '02:55', '06:55', '11:25', '18:55' ],
@@ -73,6 +78,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Teq',
+    code: 'tequatl_the_sunless',
     name: 'Tequatl l\'auto-bronzant',
     waypoint: '[&amp;BNABAAA=]',
     spawns: [ '15:55' ],
@@ -85,6 +91,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Tai',
+    code: 'admiral_taidha_covington',
     name: 'Taidha Covington',
     waypoint: '[&amp;BKgBAAA=]',
     spawns: [ '00:00', '03:00', '06:00', '09:00', '12:00', '15:00', '18:00', '21:00' ],
@@ -96,6 +103,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Cha',
+    code: 'svanir_shaman_chief',
     name: 'Chamane de Svanir',
     waypoint: '[&amp;BH4BAAA=]',
     spawns: [
@@ -110,6 +118,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Meg',
+    code: 'megadestroyer',
     name: 'Mégadestructeur',
     waypoint: '[&amp;BM0CAAA=]',
     spawns: [
@@ -122,6 +131,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Ele',
+    code: 'fire_elemental',
     name: 'Élémentaire de feu',
     waypoint: '[&amp;BEYAAAA=]',
     spawns: [
@@ -137,6 +147,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Gra',
+    code: 'triple_trouble_wurm',
     name: 'Triple terreur',
     waypoint: '[&amp;BKoBAAA=]',
     spawns: [
@@ -151,6 +162,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Des',
+    code: 'the_shatterer',
     name: 'Le Destructeur',
     waypoint: '[&amp;BE4DAAA=]',
     spawns: [
@@ -164,6 +176,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Ulg',
+    code: 'modniir_ulgoth',
     name: 'Ulgoth le Modniir',
     waypoint: '[&amp;BLEAAAA=]',
     spawns: [
@@ -178,6 +191,7 @@ var timers_worldboss_data = [
   },
   {
     id: 'Kar',
+    code: 'karka_queen',
     name: 'Reine karka',
     waypoint: '[&amp;BNcGAAA=]',
     spawns: [
@@ -396,6 +410,7 @@ function _init_timers_worldboss() {
 
             ndata = {
               id: wb.id + uid,
+              code: wb.code,
               name: wb.name,
               waypoint: wb.waypoint,
               start: uid,
@@ -428,19 +443,20 @@ function _init_timers_worldboss() {
               items = (wb.rewards.items) ? '<td class="tar">' + wb.rewards.items + ' <img src="/medias/images/35px-tarnished-chain-armor.png?fx=r_16_16" width="16" height="16" alt="Objet Gold" /></td>' : '<td class="tac">&times;</td>',
               dragonite = (wb.rewards.dragonite) ? '<td class="tar">' + wb.rewards.dragonite + ' <img src="/medias/images/dragonite-ore.png?fx=r_16_16" width="16" height="16" alt="Minerai de dragonite" /></td>' : '<td class="tac">&times;</td>',
               chests = (wb.rewards.chests) ? '<td class="tar">' + wb.rewards.chests + ' <img src="/medias/images/gilded-coffer.png?fx=r_16_16" width="16" height="16" alt="Coffre de champion" /></td>' : '<td class="tac">&times;</td>',
-              name = wb.name
+              name = wb.name,
+              code = wb.code
 
           if(typeof(wb.link) !== 'undefined' && wb.link.length > 0) {
             name = ['<a href="', wb.link, '" target="_blank">', wb.name, '</a>'].join('');
           }
 
-          table +=  '<tr id="' + wb.start + '" data-spawn="' + wb.spawn + '"><th>' + name + '</th>'+
+          table +=  '<tr id="' + wb.start + '" data-spawn="' + wb.spawn + '" class="row-wb ' + code + '"><th>' + name + '</th>'+
                     ' <td><copy-button id="copy-button" target-text="' + wb.waypoint + '">' + wb.waypoint + '</copy-button></td>'+
                     ' <td id="cd' + i + '">' + wb.spawn + '</td>'+
                     items +
                     dragonite +
                     chests +
-                    ' <td><a href="#!" class="checkbox" id="check' + wb.id +'"></a></td>'+
+                    ' <td><a href="#!" class="done-check checkbox" id="check' + wb.id +'"></a></td>'+
                     '</tr>';
         });
 
@@ -469,4 +485,14 @@ function _init_timers_worldboss() {
 
 $(document).ready(function() {
   _init_timers_worldboss();
+
+  // get worldbosses achievements
+  $.ajax({
+    type: 'GET',
+    url:'https://api.guildwars2.com/v2/account/worldbosses?access_token=' + localStorage.getItem("achievements_api_key")
+  }).done(function(result) {
+    $.each(result, function(index, value) {
+      $('.row-wb.'+value).addClass('done');
+    });
+  });
 });

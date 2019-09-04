@@ -284,7 +284,7 @@ var pofdv = {
             { duration:  45, bgcolor: "rgb(202,202,202)", name: "Faille temporelle" },
  		        { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Flaques d'huiles", link: "gw2-pof/pics-de-chef-tonnerre/flaques-d-huiles.html" },
             { duration:  45, bgcolor: "rgb(202,202,202)", name: "Faille temporelle" },
-            { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Donjon de Chef-Tonnerre", link: "gw2-pof/pics-de-chef-tonnerre/donjon-de-chef-tonnerre.html" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Donjon de C-T", link: "gw2-pof/pics-de-chef-tonnerre/donjon-de-chef-tonnerre.html" },
             { duration:  15, bgcolor: "rgba(202,202,202,0.3)", name: "Faille temporelle", class: "future" }
         ]
  };
