@@ -332,7 +332,7 @@
 #content #main #view-page a,
 #content #main #view-category .media-body a {
   &[href$="/chroniques/"]:before {
-		background-position: -81px -270px;
+		background-position: -108px -270px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 20px !important;
     height: 20px !important;
@@ -856,7 +856,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/dossier/"]:before {
+  &[href$="/dossier-pof/"]:before {
 		background-position: -108px -135px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -881,7 +881,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/equipement-hl/"]:before {
+  &[href$="/dossier/"]:before {
 		background-position: -135px -135px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -906,7 +906,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/etreinte-des-lamentations/"]:before {
+  &[href$="/equipement-hl/"]:before {
 		background-position: -162px 0px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -931,7 +931,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/expeditions/"]:before {
+  &[href$="/etreinte-des-lamentations/"]:before {
 		background-position: -162px -27px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -956,7 +956,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/explorateur/"]:before {
+  &[href$="/expeditions/"]:before {
 		background-position: -162px -54px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -981,7 +981,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/farm/"]:before {
+  &[href$="/explorateur/"]:before {
 		background-position: -162px -81px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1006,7 +1006,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/festival-des-quatre-vents/"]:before {
+  &[href$="/farm/"]:before {
 		background-position: -162px -108px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1031,7 +1031,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/festivals/"]:before {
+  &[href$="/festival-des-quatre-vents/"]:before {
 		background-position: -162px -135px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1056,7 +1056,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/fissure-dans-la-glace/"]:before {
+  &[href$="/festivals/"]:before {
 		background-position: 0px -162px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1081,7 +1081,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/foire-du-dragon/"]:before {
+  &[href$="/fissure-dans-la-glace/"]:before {
 		background-position: -27px -162px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1106,7 +1106,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/forteresse-des-fideles/"]:before {
+  &[href$="/foire-du-dragon/"]:before {
 		background-position: -54px -162px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1131,7 +1131,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/fractales-des-brumes/"]:before {
+  &[href$="/forteresse-des-fideles/"]:before {
 		background-position: -81px -162px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1156,7 +1156,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/gambit-de-forgeconte/"]:before {
+  &[href$="/fractales-des-brumes/"]:before {
 		background-position: -108px -162px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1181,7 +1181,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/garde-robe/"]:before {
+  &[href$="/gambit-de-forgeconte/"]:before {
 		background-position: -135px -162px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1206,7 +1206,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/general/"]:before {
+  &[href$="/garde-robe/"]:before {
 		background-position: -162px -162px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1231,7 +1231,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/guide-lvl-80/"]:before {
+  &[href$="/general/"]:before {
 		background-position: -189px 0px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1256,7 +1256,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/guides-jce-avances/"]:before {
+  &[href$="/guide-lvl-80/"]:before {
 		background-position: -189px -27px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1281,7 +1281,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/guides/"]:before {
+  &[href$="/guides-jce-avances/"]:before {
 		background-position: -189px -54px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1306,7 +1306,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/gw2-heart-of-thorns/"]:before {
+  &[href$="/guides/"]:before {
 		background-position: -189px -81px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1331,7 +1331,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/gw2-pof/"]:before {
+  &[href$="/gw2-heart-of-thorns/"]:before {
 		background-position: -189px -108px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1356,7 +1356,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/halloween/"]:before {
+  &[href$="/gw2-pof/"]:before {
 		background-position: -189px -135px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1381,7 +1381,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/halls-de-guilde/"]:before {
+  &[href$="/halloween/"]:before {
 		background-position: -189px -162px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1406,7 +1406,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/hautes-terres-du-desert/"]:before {
+  &[href$="/halls-de-guilde/"]:before {
 		background-position: 0px -189px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1431,7 +1431,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/heart-of-thorns/"]:before {
+  &[href$="/hautes-terres-du-desert/"]:before {
 		background-position: 0px 0px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1456,7 +1456,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/histoires-annexes/"]:before {
+  &[href$="/heart-of-thorns/"]:before {
 		background-position: -54px -189px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1481,7 +1481,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/hivernel/"]:before {
+  &[href$="/histoires-annexes/"]:before {
 		background-position: -81px -189px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1506,7 +1506,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/home/"]:before {
+  &[href$="/hivernel/"]:before {
 		background-position: -108px -189px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1531,7 +1531,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/honneur-des-vagues/"]:before {
+  &[href$="/home/"]:before {
 		background-position: -135px -189px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1556,7 +1556,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/hot-actes-1-a-4/"]:before {
+  &[href$="/honneur-des-vagues/"]:before {
 		background-position: -162px -189px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1581,7 +1581,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/iles-de-ventesable/"]:before {
+  &[href$="/hot-actes-1-a-4/"]:before {
 		background-position: -189px -189px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1606,7 +1606,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/infos/"]:before {
+  &[href$="/iles-de-ventesable/"]:before {
 		background-position: -216px 0px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1631,7 +1631,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/jcj/"]:before {
+  &[href$="/infos/"]:before {
 		background-position: -216px -27px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1656,7 +1656,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/la-desolation/"]:before {
+  &[href$="/jcj/"]:before {
 		background-position: -216px -54px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1681,7 +1681,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/la-forge-mystique/"]:before {
+  &[href$="/la-desolation/"]:before {
 		background-position: -216px -81px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1706,7 +1706,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/lac-doric/"]:before {
+  &[href$="/la-forge-mystique/"]:before {
 		background-position: -216px -108px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1731,7 +1731,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/les-collections/"]:before {
+  &[href$="/lac-doric/"]:before {
 		background-position: -216px -135px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1756,7 +1756,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/les-consommables/"]:before {
+  &[href$="/les-collections/"]:before {
 		background-position: -216px -162px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1781,7 +1781,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/maitrises/"]:before {
+  &[href$="/les-consommables/"]:before {
 		background-position: -216px -189px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1806,7 +1806,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/marais-de-la-pierre-de-sang/"]:before {
+  &[href$="/maitrises/"]:before {
 		background-position: 0px -216px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1831,7 +1831,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/marchand/"]:before {
+  &[href$="/marais-de-la-pierre-de-sang/"]:before {
 		background-position: -27px -216px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1856,7 +1856,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/mcm/"]:before {
+  &[href$="/marchand/"]:before {
 		background-position: -54px -216px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1881,7 +1881,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/mecaniques/"]:before {
+  &[href$="/mcm/"]:before {
 		background-position: -81px -216px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1906,7 +1906,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/meta-evenements-rentables/"]:before {
+  &[href$="/mecaniques/"]:before {
 		background-position: -108px -216px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1931,7 +1931,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/miniatures/"]:before {
+  &[href$="/meta-evenements-rentables/"]:before {
 		background-position: -135px -216px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1956,7 +1956,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/missions-de-guilde/"]:before {
+  &[href$="/miniatures/"]:before {
 		background-position: -162px -216px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -1981,7 +1981,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/mode-combat-a-mort/"]:before {
+  &[href$="/missions-de-guilde/"]:before {
 		background-position: -189px -216px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2006,7 +2006,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/mode-conquete/"]:before {
+  &[href$="/mode-combat-a-mort/"]:before {
 		background-position: -216px -216px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2031,7 +2031,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/mode/"]:before {
+  &[href$="/mode-conquete/"]:before {
 		background-position: -243px 0px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2056,7 +2056,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/monde-vivant/"]:before {
+  &[href$="/mode/"]:before {
 		background-position: -243px -27px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2081,7 +2081,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/mont-draconis/"]:before {
+  &[href$="/monde-vivant/"]:before {
 		background-position: -243px -54px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2106,7 +2106,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/nouvel-an-lunaire/"]:before {
+  &[href$="/mont-draconis/"]:before {
 		background-position: -243px -81px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2131,7 +2131,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/oasis-de-cristal/"]:before {
+  &[href$="/nouvel-an-lunaire/"]:before {
 		background-position: -243px -108px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2156,7 +2156,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/oree-d-emeraude/"]:before {
+  &[href$="/oasis-de-cristal/"]:before {
 		background-position: -243px -135px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2181,7 +2181,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/outils-gw2/"]:before {
+  &[href$="/oree-d-emeraude/"]:before {
 		background-position: -243px -162px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2206,7 +2206,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/passage-de-la-redemption/"]:before {
+  &[href$="/outils-gw2/"]:before {
 		background-position: -243px -189px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2231,7 +2231,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/pics-de-chef-tonnerre/"]:before {
+  &[href$="/passage-de-la-redemption/"]:before {
 		background-position: -243px -216px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2256,7 +2256,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/plage-des-sirenes/"]:before {
+  &[href$="/pics-de-chef-tonnerre/"]:before {
 		background-position: 0px -243px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2281,7 +2281,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/points-de-heros/"]:before {
+  &[href$="/plage-des-sirenes/"]:before {
 		background-position: -27px -243px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2306,7 +2306,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/presentation-du-serveur-roche-de-l-augure/"]:before {
+  &[href$="/points-de-heros/"]:before {
 		background-position: -54px -243px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2331,7 +2331,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/presentation-generale/"]:before {
+  &[href$="/presentation-du-serveur-roche-de-l-augure/"]:before {
 		background-position: -81px -243px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2356,7 +2356,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/profondeurs-verdoyantes/"]:before {
+  &[href$="/presentation-generale/"]:before {
 		background-position: -108px -243px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2381,7 +2381,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/promontoire-de-jahai/"]:before {
+  &[href$="/profondeurs-verdoyantes/"]:before {
 		background-position: -135px -243px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2406,7 +2406,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/raids/"]:before {
+  &[href$="/promontoire-de-jahai/"]:before {
 		background-position: -162px -243px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2431,7 +2431,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/reconstruction-arche/"]:before {
+  &[href$="/raids/"]:before {
 		background-position: -189px -243px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2456,7 +2456,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/refuge-du-soleil/"]:before {
+  &[href$="/reconstruction-arche/"]:before {
 		background-position: -216px -243px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2481,7 +2481,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/repli-du-dragon/"]:before {
+  &[href$="/refuge-du-soleil/"]:before {
 		background-position: -243px -243px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2506,7 +2506,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/rives-de-l-elon/"]:before {
+  &[href$="/repli-du-dragon/"]:before {
 		background-position: -270px 0px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2531,7 +2531,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/runes-et-cachets-legendaires/"]:before {
+  &[href$="/rives-de-l-elon/"]:before {
 		background-position: -270px -27px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2556,7 +2556,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/s2/"]:before {
+  &[href$="/runes-et-cachets-legendaires/"]:before {
 		background-position: -270px -54px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2581,7 +2581,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/sab/"]:before {
+  &[href$="/s2/"]:before {
 		background-position: -270px -81px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2606,7 +2606,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/sacs-a-dos-legendaires/"]:before {
+  &[href$="/sab/"]:before {
 		background-position: -270px -108px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2631,7 +2631,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/sacs-d-inventaire/"]:before {
+  &[href$="/sacs-a-dos-legendaires/"]:before {
 		background-position: -270px -135px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2656,7 +2656,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/salle-des-chaines/"]:before {
+  &[href$="/sacs-d-inventaire/"]:before {
 		background-position: -270px -162px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2681,7 +2681,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/succes-d-explorations/"]:before {
+  &[href$="/salle-des-chaines/"]:before {
 		background-position: -270px -189px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2706,7 +2706,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/succes/"]:before {
+  &[href$="/succes-d-explorations/"]:before {
 		background-position: -270px -216px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2731,7 +2731,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/tonnelle-du-crepuscule/"]:before {
+  &[href$="/succes/"]:before {
 		background-position: -270px -243px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2756,7 +2756,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/triple-terreur/"]:before {
+  &[href$="/tonnelle-du-crepuscule/"]:before {
 		background-position: 0px -270px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -2781,8 +2781,33 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/tutobus/"]:before {
+  &[href$="/triple-terreur/"]:before {
 		background-position: -27px -270px;
+    background-image: url(/assets/img/navigation-folders.png);
+    width: 24px !important;
+    height: 24px !important;
+    margin-right: .33em;
+    content: '';
+    display: inline-block;
+    opacity: 1;
+    -webkit-transform: scaleX(1);
+    transform: scaleX(1);
+    background-color: transparent;
+    vertical-align: middle;
+    position: relative;
+  }
+}
+
+
+#header nav#menu ul.nav a,
+#content #main #fluxrsslbm ul.rss_items li a,
+#content #sidebar .widget a,
+#wrapper ol.breadcrumb a,
+#content #main #view-item a,
+#content #main #view-page a,
+#content #main #view-category .media-body a {
+  &[href$="/tutobus/"]:before {
+		background-position: -54px -270px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
     height: 24px !important;
@@ -2832,7 +2857,7 @@
 #content #main #view-page a,
 #content #main #view-category .media-body a {
   &[href$="/world-boss/"]:before {
-		background-position: -54px -270px;
+		background-position: -81px -270px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
     height: 24px !important;
