@@ -1,0 +1,59 @@
+$hot: #7f9a3d; // HoT
+$pof: #d40143; // PoF
+
+
+$hot-list:
+  'gw2-heart-of-thorns',
+  'gw2-hot',
+  'heart-of-thorns',
+  'raids',
+  'hot-actes-1-a-4',
+  'preservation-de-la-magie.html',
+  'justice-de-la-lame.html',
+  'occurrences-d-anomalie.html',
+  'chasseur-de-transferts.html',
+  'chevalier-de-l-epine.html',
+  ''
+;
+
+$pof-list:
+  'gw2-pof',
+  'hspof-menace-en-eveil.html',
+  'razziafelis-en-monde-contre-monde.html'
+;
+
+nav#menu {
+  > ul ul {
+    li {
+      // padding: 1px;
+
+      a {
+        border-left: 5px solid transparent;
+
+        @each $item in $hot-list{
+          &[href*='#{$item}'] {
+            border-color: $hot;
+          }
+        }
+
+        @each $item in $pof-list{
+          &[href*='#{$item}'] {
+            border-color: $pof;
+          }
+        }
+
+      }
+
+      &.subnav {
+        > a {
+          &:after {
+            content: '\f0da';
+            font-family: 'Font Awesome 5 Pro';
+            font-weight: bold;
+            border: 0;
+          }
+        }
+      }
+    }
+  }
+}

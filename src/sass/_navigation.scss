@@ -1,0 +1,21 @@
+
+#menu .nav li a {
+  white-space: nowrap;
+}
+
+@media only screen and (min-width: 1200px) {
+  .navbar-nav .subnav-menu,
+  .navbar-nav .subnav-menu .subnav-menu {
+    width: auto !important;
+    min-width: 13vw !important;
+  }
+}
+
+
+
+// Exclure les icones dans les listes de pages de pages, dans la colone de la miniature
+#content #main #view-page .media-list .media-object a, #content #main #view-item .media-list .media-object a {
+  background-image: none !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
