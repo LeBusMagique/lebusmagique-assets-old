@@ -29,7 +29,7 @@ $hot-pof: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAcCAYAAAAX4C3rAAA
 
 @mixin hot-pof-icon-content($url, $img, $large: 0) {
 
-  #content {
+
     a[href*="#{$url}"]:not(.pull-left)::after {
 
       @extend %hot-pof-icon;
@@ -52,12 +52,14 @@ $hot-pof: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAcCAYAAAAX4C3rAAA
     .items-container a[href*="#{$url}"]:not(.pull-left)::after {
       float: right;
     }
-  }
+
 
 }
 
-#content li.rss_item > a,
-#content .widget .widget-content .nav-list li > a {
+li.rss_item > a,
+.widget .widget-content .nav-list li > a,
+#menu .nav .subnav .nav li > a,
+#menu .nav .subnav .nav .subnav > a.subnav-toggle {
   /* HoT */
   @include hot-pof-icon('/gw2-heart-of-thorns/', $hot);
   @include hot-pof-icon('/hot-actes-1-a-4/', $hot);
@@ -164,7 +166,7 @@ $hot-pof: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACoAAAAcCAYAAAAX4C3rAAA
   @include hot-pof-icon('/etudiant-prefere-de-zinn.html', $hot);
   @include hot-pof-icon('tissesort.html', $pof);
 }
-#content .column-content div:not(.media-object) {
+.column-content div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
   @include hot-pof-icon-content('/hot-actes-1-a-4/', $hot);
   @include hot-pof-icon-content('/s3/', $hot);
