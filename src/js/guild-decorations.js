@@ -242,8 +242,7 @@ function _init_guild_decorations() {
 
       var lang = $(this).data('lang');
       localStorage.setItem('lbm_guild_decorations_lang', lang);
-      _init_guild_decorations();
-
+      document.location.reload(true);
     });
 
   }
