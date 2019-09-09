@@ -20,28 +20,48 @@ function _guild_decorations_i18n(lang) {
       'search': 'Rechercher un objet',
       'level': 'Niveau :',
       'up': 'Prix unitaire :',
-      'unknown': 'inconnu'
+      'unknown': 'inconnu',
+      'pricedetails': 'Détails du prix',
+      'item': 'Objet',
+      'qty': 'Qt',
+      'unitprice': 'Prix unitaire',
+      'totalprice': 'Prix total'
     },
     'en': {
       'title': 'Guild hall decorations',
       'search': 'Looking for an item',
       'level': 'Level:',
       'up': 'Unit price:',
-      'unknown': 'unknown'
+      'unknown': 'unknown',
+      'pricedetails': 'Price details',
+      'item': 'Item',
+      'qty': 'Qty',
+      'unitprice': 'Unit price',
+      'totalprice': 'Total price'
     },
     'de': {
       'title': 'Zunfthalle Dekorationen',
       'search': 'Suchobjekt eingeben',
       'level': 'Level:',
       'up': 'Stückpreis:',
-      'unknown': 'unbekannte'
+      'unknown': 'unbekannte',
+      'pricedetails': 'Preisdetails',
+      'item': 'Objekt',
+      'qty': 'Anz',
+      'unitprice': 'Stückpreis',
+      'totalprice': 'Gesamtpreis'
     },
     'es': {
       'title': 'Decoraciones de la sala del gremio',
       'search': 'Buscar objeto',
       'level': 'Nivel :',
       'up': 'Precio unitario :',
-      'unknown': 'desconocido'
+      'unknown': 'desconocido',
+      'pricedetails': 'Detalles de los precios',
+      'item': 'Objeto',
+      'qty': 'Cant.',
+      'unitprice': 'Precio unitario',
+      'totalprice': 'Precio total'
     }
   };
 
@@ -196,6 +216,20 @@ function _init_guild_decorations() {
 
         $preview.find('h2 small').html(i18n.level + ' ' + res.recipe.min_rating);
         $preview.find('.total span').html(total);
+
+        // Détails du prix
+
+        if(typeof(res.prices) !== 'undefined') {
+          var tbPrices = [];
+          tbPrices.push('<h2>'+i18n.pricedetails+'</h2><table cellpadding="5" cellspacing="0" border="1"><thead><tr><th>'+i18n.item+'</th><th>'+i18n.qty+'</th><th>'+i18n.unitprice+'</th><th>'+i18n.totalprice+'</th></tr></thead><tbody>');
+          $.each(res.prices, function(k, v) {
+            tbPrices.push('<tr><td class="rarity-'+v.rarity+'"><img src="'+v.icon+'" width="18" /> '+v.name+'</td><td>'+v.quantity+'</td><td>'+doubleDotsToHTMLcurrencies(v.unit_price)+'</td><td>'+doubleDotsToHTMLcurrencies(v.total_price)+'</td></tr>');
+          });
+          tbPrices.push('</tbody></table><p><small>'+res.last_update+'</small></p>');
+          $preview.append(tbPrices.join(''));
+        }
+
+        
 
         $preview.data('requestRunning', false);
 
