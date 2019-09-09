@@ -12,6 +12,14 @@
       // background: rgba(255, 255, 255, .25);
       position: relative;
 
+      table {
+        img {
+          border-radius: 3px;
+          vertical-align: bottom;
+          width: 18px;
+        }
+      }
+
       h2 {
         // margin-top: 0;
         text-align: left !important;
@@ -39,9 +47,63 @@
         position: sticky;
       }
 
+      .ingredients {
+        ul {
+          list-style: none;
+          width: auto;
+          padding-left: 1.75em;
+          font-weight: bold;
+
+          img {
+            vertical-align: text-bottom;
+            border-radius: 3px;
+          }
+
+          ul {
+           display: none;
+           margin-top: .5em;
+         }
+
+         li {
+           margin-bottom: .5em;
+         }
+        }
+
+        input {
+          position: absolute;
+          clip: rect(0, 0, 0, 0);
+
+          &:checked {
+            ~ ul {
+              display: block;
+              // padding-left: calc(1em - 1px);
+            }
+
+          }
+        }
+
+        label {
+          position: relative;
+
+          &:before {
+            color: #ca953b;
+            position: absolute;
+            z-index: 1;
+            margin: 0 1em 0 -1.75em;
+            content: '\f0fe';
+            cursor:pointer;
+            font-family: "Font Awesome 5 Pro";
+            font-weight: bold;
+            vertical-align: text-bottom;
+          }
+        }
+
+        :checked ~ label:before { content: '\f146'; }
+      }
+
     }
 
-    ul {
+    > ul {
       list-style: none;
       padding: 0;
       margin: 0;
@@ -185,6 +247,21 @@
 
     &.lang {
       text-transform: uppercase;
+    }
+  }
+
+  $rarity-list: 'Junk', 'Basic', 'Fine', 'Masterwork', 'Rare', 'Exotic', 'Ascended', 'Legendary';
+  $rarity-colors: #AAA #FFF #62A4DA #1a9306 #fcd00b #ffa405 #fb3e8d #4C139D;
+
+  @each $current-rarity in $rarity-list {
+    $i: index($rarity-list, $current-rarity);
+    .rarity-#{$current-rarity} {
+      color: nth($rarity-colors, $i);
+
+      a {
+        color: inherit;
+        border-bottom: 1px dotted nth($rarity-colors, $i);
+      }
     }
   }
 

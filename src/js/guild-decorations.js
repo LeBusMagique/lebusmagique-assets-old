@@ -12,6 +12,30 @@ function doubleDotsToHTMLcurrencies(str) {
   return str;
 }
 
+function _uniqid() {
+  return (new Date().getTime() + Math.floor((Math.random()*10000)+1)).toString(16);
+}
+
+function _get_ingredients_list(recipe, items){
+  var ingredients_list = [];
+
+  if(recipe) {
+    if(typeof(recipe.ingredients) !== 'undefined') {
+      ingredients_list.push('<ul>');
+        $.each(recipe.ingredients, function(k, ing) {
+          var id = ing.item_id;
+          var uniqid = _uniqid();
+          var child = _get_ingredients_list(ing.recipe, items);
+          ingredients_list.push('<li class="rarity-'+items[id].rarity+'">'+((ing.recipe) ? '<input type="checkbox" id="checkbox-parent-'+uniqid+'"><label for="checkbox-parent-'+uniqid+'"></label>' : '')+'<img src="'+items[id].icon+'" width="18" /> '+ing.count+' &times; <a href="https://db.gw2.fr/item/'+id+'" target="_blank">'+items[id].name+'</a>'+child+'</li>');
+
+        });
+      ingredients_list.push('</ul>');
+    }
+  }
+
+  return ingredients_list.join('');
+}
+
 function _guild_decorations_i18n(lang) {
 
   var i18n = {
@@ -217,6 +241,12 @@ function _init_guild_decorations() {
         $preview.find('h2 small').html(i18n.level + ' ' + res.recipe.min_rating);
         $preview.find('.total span').html(total);
 
+        // Liste des ingrédients
+
+        if(res.recipe) {
+          $preview.append('<h2>Ingrédients basiques</h2><div class="ingredients">'+_get_ingredients_list(res.recipe, res.items)+'</div>');
+        }
+
         // Détails du prix
 
         if(typeof(res.prices) !== 'undefined') {
@@ -228,8 +258,6 @@ function _init_guild_decorations() {
           tbPrices.push('</tbody></table><p><small>'+res.last_update+'</small></p>');
           $preview.append(tbPrices.join(''));
         }
-
-        
 
         $preview.data('requestRunning', false);
 
