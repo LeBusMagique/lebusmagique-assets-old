@@ -126,8 +126,10 @@ li.rss_item > a,
   @include hot-pof-icon('/points-de-heros/', $hot-pof, 1);
   @include hot-pof-icon('/hotobus/', $hot);
   @include hot-pof-icon('/pofobus/', $pof);
-  @include hot-pof-icon('/hot-saison-3.html', $hot);
-  @include hot-pof-icon('/pof-saison-4.html', $pof);
+  @include hot-pof-icon('/hot.html', $hot);
+  @include hot-pof-icon('/saison-3.html', $hot);
+  @include hot-pof-icon('/pof', $pof);
+  @include hot-pof-icon('/saison-4.html', $pof);
   @include hot-pof-icon('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof, 1);
   @include hot-pof-icon('/maitrises/liste-des-maitrises.html', $hot);
   @include hot-pof-icon('/maitrises/liste-des-maitrises-1.html', $pof);
@@ -232,8 +234,10 @@ li.rss_item > a,
   @include hot-pof-icon-content('/points-de-heros/', $hot-pof, 1);
   @include hot-pof-icon-content('/hotobus/', $hot);
   @include hot-pof-icon-content('/pofobus/', $pof);
-  @include hot-pof-icon-content('/hot-saison-3.html', $hot);
-  @include hot-pof-icon-content('/pof-saison-4.html', $pof);
+  @include hot-pof-icon-content('/hot.html', $hot);
+  @include hot-pof-icon-content('/saison-3.html', $hot);
+  @include hot-pof-icon-content('/pof.html', $pof);
+  @include hot-pof-icon-content('/saison-4.html', $pof);
   @include hot-pof-icon-content('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof, 1);
   @include hot-pof-icon-content('/maitrises/liste-des-maitrises.html', $hot);
   @include hot-pof-icon-content('/maitrises/liste-des-maitrises-1.html', $pof);

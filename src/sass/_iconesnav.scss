@@ -53,6 +53,7 @@
 	@include my-awesome-icon('/le-discord-lbm.html', 'picture-215.png');
 	@include my-awesome-icon('/participer-au-contenu.html', 'kite-basket-supplies.png');
 	@include my-awesome-icon('/twitch-lbm.html', 'twitch.png');
+	@include my-awesome-icon('/soutenir-le-lbm.html', 'soutien.png');
 
 	// Succès
 	@include my-awesome-icon('/succes/', 'ic.ne-succ.s.png');
@@ -236,6 +237,7 @@
 	@include my-awesome-icon('/tactical-overlay.html', 'markertaco.png');
 	@include my-awesome-icon('/or-par-heure.html', 'piecedor.png');
 	@include my-awesome-icon('/banque-de-materiaux-et-portefeuille.html', 'guildbanker.png');
+	@include my-awesome-icon('/observatory.html', 'observatory32x32.png');
 
 	// Guides
 	@include my-awesome-icon('/guides/', 'ic.ne-.claireur.png');
@@ -264,6 +266,11 @@
 
 	// Guide > Monde Vivant
 	@include my-awesome-icon('/monde-vivant/', 'icone-etoile-histoire-vivante.png');
+  @include my-awesome-icon('/monde-vivant/h', 'living-story-recap.png');
+	@include my-awesome-icon('/monde-vivant/s', 'living-story-recap.png');
+	@include my-awesome-icon('/monde-vivant/hot', 'iconehotnews.png');
+	@include my-awesome-icon('/monde-vivant/pof', 'iconepofnews.png');
+
 
 	// Guide > Home
 	@include my-awesome-icon('/home/', '66927.png');
@@ -312,6 +319,8 @@
   @include my-awesome-icon('/nourritures-et-utilitaires-que-choisir.html', 'nourishment-food.png');
   @include my-awesome-icon('/augmenter-son-experience-recue.html', 'gain-d-xp.png');
   @include my-awesome-icon('/coupons-de-fournisseur.html', 'faction-provisioner.png');
+  @include my-awesome-icon('/sacs-d-inventaire/', 'sac32empla.png');
+  @include my-awesome-icon('/cuisiner-eleve.html', 'maitre-queu-icon-eleve.png');
 
 	// Guide > Dossier JcJ
 	@include my-awesome-icon('/jcj/', '20px-tournament-master-map-icon-.png');
@@ -388,6 +397,8 @@
 	@include my-awesome-icon('les-mini-pets-ensemble-2.html', 'tri-pack-de-miniatures-ensemble-2-.png');
 	@include my-awesome-icon('les-mini-pets-ensemble-3.html', 'tri-pack-de-miniatures-ensemble-3-.png');
   @include my-awesome-icon('/deverrouillage-de-garde-robe-garanti/', '79696.png');
+  @include my-awesome-icon('/mini-frappesol-ramona.html', 'mini-frappesol-ramona.png');
+  @include my-awesome-icon('/les-babioles.html', 'ballon-a-embleme-de-dragon.png');
 
 	// Expeditions
 	@include my-awesome-icon('/les-recompenses-de-fractales.html', 'coffre-1.png');
@@ -533,7 +544,7 @@
 	@include my-awesome-icon('/liste-des-maitrises-1.html', 'pofmaitrise.png');
 	@include my-awesome-icon('/comparatif-des-5-montures.html', 'pofmaitrise.png');
 	@include my-awesome-icon('/5-astuces-pour-mieux-profiter-des-montures.html', 'pofmaitrise.png');
-	@include my-awesome-icon('/skritt-dopee-a-la-cafeine.html', '258335iconskritt.png');
+	@include my-awesome-icon('/skritt-dopee-a-la-cafeine.html', 'skritt-dopee-a-la-cafeine.png');
 	@include my-awesome-icon('/casino-espress.html', 'casinoblitz.png');
 	@include my-awesome-icon('/domaine-d-istan/', 'pofdomainedistan.png');
 	@include my-awesome-icon('/meta-palawadan.html', 'coffre-1.png');
