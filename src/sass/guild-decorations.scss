@@ -16,7 +16,7 @@
         tr {
           td {
             white-space: nowrap;
-            
+
             &:nth-child(2) {
               text-align: center !important;
             }
@@ -270,8 +270,8 @@
     }
   }
 
-  $rarity-list: 'Junk', 'Basic', 'Fine', 'Masterwork', 'Rare', 'Exotic', 'Ascended', 'Legendary';
-  $rarity-colors: #AAA #FFF #62A4DA #1a9306 #fcd00b #ffa405 #fb3e8d #4C139D;
+  $rarity-list: 'Junk', 'Basic', 'Fine', 'Masterwork', 'Rare', 'Exotic', 'Ascended', 'Legendary', 'Guild-Ingredient';
+  $rarity-colors: #AAA #FFF #62A4DA #1a9306 #fcd00b #ffa405 #fb3e8d #4C139D #FFF;
 
   @each $current-rarity in $rarity-list {
     $i: index($rarity-list, $current-rarity);
@@ -282,6 +282,12 @@
         color: inherit !important;
         border-bottom: 1px dotted nth($rarity-colors, $i);
       }
+    }
+  }
+
+  .rarity-Guild-Ingredient {
+    a, a:hover, a:visited, a:focus, a:link {
+      border: 0 !important;
     }
   }
 

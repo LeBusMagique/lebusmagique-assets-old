@@ -29,6 +29,14 @@ function _get_ingredients_list(recipe, items){
           ingredients_list.push('<li class="rarity-'+items[id].rarity+'">'+((ing.recipe) ? '<input type="checkbox" id="checkbox-parent-'+uniqid+'"><label for="checkbox-parent-'+uniqid+'"></label>' : '')+'<img src="'+items[id].icon+'" width="18" /> '+ing.count+' &times; <a href="https://db.gw2.fr/item/'+id+'" target="_blank">'+items[id].name+'</a>'+child+'</li>');
 
         });
+
+        if(recipe.guild_ingredients) {
+
+          $.each(recipe.guild_ingredients, function(k, ing) {
+            ingredients_list.push('<li class="rarity-Guild-Ingredient"><img src="'+ing.upgrade.icon+'" width="18" /> '+ing.count+' &times; <a href="#!" data-guild-decorations-search="'+ing.upgrade.name+'">'+ing.upgrade.name+' <i class="fas fa-search"></i></a></li>');
+          });
+
+        }
       ingredients_list.push('</ul>');
     }
   }
@@ -289,6 +297,14 @@ function _init_guild_decorations() {
           $item.hide();
         }
       });
+
+    });
+
+    $(document).on('click', '[data-guild-decorations-search]', function(e) {
+      e.preventDefault();
+
+      var txt = $(this).data('guild-decorations-search');
+      $('[data-guild-decorations] .tools input#search').val(txt).keyup();
 
     });
 
