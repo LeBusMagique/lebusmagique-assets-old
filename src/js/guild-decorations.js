@@ -46,6 +46,7 @@ function _guild_decorations_i18n(lang) {
       'up': 'Prix unitaire :',
       'unknown': 'inconnu',
       'pricedetails': 'Détails du prix',
+      'basicingredients': 'Ingrédients basiques',
       'item': 'Objet',
       'qty': 'Qt',
       'unitprice': 'Prix unitaire',
@@ -58,6 +59,7 @@ function _guild_decorations_i18n(lang) {
       'up': 'Unit price:',
       'unknown': 'unknown',
       'pricedetails': 'Price details',
+      'basicingredients': 'Basic ingredients',
       'item': 'Item',
       'qty': 'Qty',
       'unitprice': 'Unit price',
@@ -70,6 +72,7 @@ function _guild_decorations_i18n(lang) {
       'up': 'Stückpreis:',
       'unknown': 'unbekannte',
       'pricedetails': 'Preisdetails',
+      'basicingredients': 'Basis-Zutaten',
       'item': 'Objekt',
       'qty': 'Anz',
       'unitprice': 'Stückpreis',
@@ -82,6 +85,7 @@ function _guild_decorations_i18n(lang) {
       'up': 'Precio unitario :',
       'unknown': 'desconocido',
       'pricedetails': 'Detalles de los precios',
+      'basicingredients': 'Ingredientes basicos',
       'item': 'Objeto',
       'qty': 'Cant.',
       'unitprice': 'Precio unitario',
@@ -244,7 +248,7 @@ function _init_guild_decorations() {
         // Liste des ingrédients
 
         if(res.recipe) {
-          $preview.append('<h2>Ingrédients basiques</h2><div class="ingredients">'+_get_ingredients_list(res.recipe, res.items)+'</div>');
+          $preview.append('<h2>'+i18n.basicingredients+'</h2><div class="ingredients">'+_get_ingredients_list(res.recipe, res.items)+'</div>');
         }
 
         // Détails du prix
