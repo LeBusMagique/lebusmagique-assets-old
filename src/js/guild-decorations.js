@@ -190,7 +190,7 @@ function _init_guild_decorations() {
 
     var requested = 0;
 
-    $(document).on('click', '[data-guild-decorations] #decorations ul li a', function(e) {
+    $(document).on('click', '[data-guild-decorations] #decorations ul li a[data-decoration-id]', function(e) {
       e.preventDefault();
 
       var $item = $(this)
