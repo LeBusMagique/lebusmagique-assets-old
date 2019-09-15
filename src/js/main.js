@@ -28,3 +28,6 @@ $('input:checkbox').bind('ifToggled', function() {
 @import "check-achievements.js"
 
 @import "twitch.js";
+
+
+@import "home-cats.js";
