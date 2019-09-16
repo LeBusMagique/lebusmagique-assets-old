@@ -284,7 +284,7 @@ function _init_home_cats() {
                     guide = (typeof(cat.guide) != 'undefined') ? '<a href="'+cat.guide+'" target="_blank">Guide</a>' : '&nbsp;',
                     food = (typeof(cat.food) !== 'undefined') ? cat.food : 'Aucun objet particulier';
 
-                tr.push('<tr data-home-cat="'+id+'"><td>'+map+'</td><td>'+food+'</td><td>'+wp+'</td><td>'+guide+'</td></tr>');
+                tr.push('<tr data-home-cat="'+id+'"><td>'+map+'</td><td>'+food+'</td><td style="width: 110px;">'+wp+'</td><td>'+guide+'</td></tr>');
               } else {
                 tr.push('<tr data-home-cat="'+id+'"><td colspan="4">Chat n°'+id+' ('+v.hint+'), <em>informations manquantes</em></td></tr>');
               }
