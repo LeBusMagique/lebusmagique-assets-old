@@ -301,7 +301,25 @@ function _init_home_cats() {
           });
         }
       }).fail(function(d) {
-        $cats.html('Impossible de récupérer les chats via l\'API, merci de réessayer plus tard. Si le problème persiste, n\'hésitez pas à nous le signaler par e-mail ou sur Discord.');
+
+        var tr = [];
+        var error = '<p style="color: red;">Impossible de récupérer les chats via l\'API, merci de réessayer plus tard.<br />Si le problème persiste, n\'hésitez pas à nous le signaler par e-mail ou sur Discord.</p>';
+
+        $.each(_cats, function(k, v) {
+          var id = v.id;
+
+          var cat = _cats[id],
+              map = (typeof(v.map_url) !== 'undefined') ? '<a href="'+v.map_url+'" target="_blank">'+v.map+'</a>' : v.map,
+              wp = (typeof(v.wp) !== 'undefined') ? '<copy-button target-text="Chat n°'+id+' '+v.wp+'" id="copy-button"><img src="https://www.lebusmagique.fr/medias/images/waypoint-map-icon.png" /> '+v.wp+'</copy-button>' : '&nbsp;',
+              guide = (typeof(v.guide) != 'undefined') ? '<a href="'+v.guide+'" target="_blank">Guide</a>' : '&nbsp;',
+              food = (typeof(v.food) !== 'undefined') ? v.food : 'Aucun objet particulier';
+
+          tr.push('<tr data-home-cat="'+id+'"><td>'+map+'</td><td>'+food+'</td><td style="width: 110px;">'+wp+'</td><td>'+guide+'</td></tr>');
+
+        });
+
+        $cats.html(error+'<table class="table" width="100%"><thead><tr class="thead"><th>Carte</th><th>Nourriture</th><th width="1">Point&nbsp;de&nbsp;p.</th><th width="1">Guide</th></tr></thead>'+tr.join('')+'</tbody></table>');
+
       });
 
     });
