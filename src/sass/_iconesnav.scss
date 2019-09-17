@@ -151,8 +151,8 @@
 	@include my-awesome-icon('/activites-de-la-foire-du-dragon.html', 'activitefoiredudragon.png');
 
 	// Succès > PoF
-	@include my-awesome-icon('/pages/gw2-pof/', 'icpofmini.png');
-	@include my-awesome-icon('/succes/gw2-pof/', 'icpofmini.png');
+	@include my-awesome-icon('/pages/gw2-pof/', 'iconepofnews.png');
+	@include my-awesome-icon('/succes/gw2-pof/', 'iconepofnews.png');
 	@include my-awesome-icon('/oasis-de-cristal/', 'pofoasisdecrystal.png');
 	@include my-awesome-icon('/hautes-terres-du-desert/', '1769810.png');
 	@include my-awesome-icon('/rives-de-l-elon/', '1769813.png');
@@ -164,9 +164,9 @@
 	@include my-awesome-icon('/path-of-fire-acte-3.html', 'pofacte3.png');
 
 	// Succès > HoT
-	@include my-awesome-icon('/heart-of-thorns/', 'logohot1-2.png');
-	@include my-awesome-icon('/hot/', 'logohot1-2.png');
-	@include my-awesome-icon('/gw2-heart-of-thorns/', 'logohot1-2.png');
+	@include my-awesome-icon('/heart-of-thorns/', 'iconehotnews.png');
+	@include my-awesome-icon('/hot/', 'iconehotnews.png');
+	@include my-awesome-icon('/gw2-heart-of-thorns/', 'iconehotnews.png');
 	@include my-awesome-icon('/oree-d-emeraude/', 'verdant-brink.png');
 	@include my-awesome-icon('/bassin-aurique/', 'auric-basin.png');
 	@include my-awesome-icon('/profondeurs-verdoyantes/', 'tangled-depths.png');
@@ -476,7 +476,7 @@
 	// GW2HoT > Dossiers
 	@include my-awesome-icon('/dossiers/', 'bestiaire-icone.png');
 	@include my-awesome-icon('/le-revenant/', 'revenant-tango-icon-20px.png');
-	@include my-awesome-icon('/gw2hot.html', 'logohot1-2.png');
+	@include my-awesome-icon('/gw2hot.html', 'iconehotnews.png');
 	@include my-awesome-icon('points-de-heros', 'point-de-heros-maguuma.png');
 	@include my-awesome-icon('/tyrie-centrale-recompenses-de-cartes.html', '1388038196.png');
 	@include my-awesome-icon('/les-specialisations-elites/', 'aptitude1fauchemort.png'); // + Champignons
@@ -579,6 +579,8 @@
 	@include my-awesome-icon('/razziafelis-en-monde-contre-monde.html', 'warclicone.png');
 	@include my-awesome-icon('/chute-draconique/', 'ep6chutedraconique.png');
 	@include my-awesome-icon('/acquisition-du-dracaille/', 'iconedracaille.png');
+  @include my-awesome-icon('/l-epopee-du-givre/', 'loliesparlesanggoicone.png');
+  @include my-awesome-icon('/lies-par-le-sang/', 'loliesparlesanggoicone.png');
 
 	// Fin
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE

@@ -150,6 +150,7 @@ li.rss_item > a,
   @include hot-pof-icon('/raids/bastion-du-penitent', $hot);
   @include hot-pof-icon('/raids/salle-des-chaines', $pof);
   @include hot-pof-icon('/raids/gambit-de-forgeconte', $pof);
+  @include hot-pof-icon('/raids/la-cle-d-ahdashim', $pof);
   @include hot-pof-icon('/chasses-a-la-prime/', $pof);
   @include hot-pof-icon('/halls-de-guilde/', $hot-pof, 1);
   @include hot-pof-icon('/expedition-acquerir-son-hall-de-guilde.html', $hot);
@@ -257,6 +258,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/raids/bastion-du-penitent', $hot);
   @include hot-pof-icon-content('/raids/salle-des-chaines', $pof);
   @include hot-pof-icon-content('/raids/gambit-de-forgeconte', $pof);
+  @include hot-pof-icon-content('/raids/la-cle-d-ahdashim', $pof);
   @include hot-pof-icon-content('/chasses-a-la-prime/', $pof);
   @include hot-pof-icon-content('/halls-de-guilde/', $hot-pof, 1);
   @include hot-pof-icon-content('/expedition-acquerir-son-hall-de-guilde.html', $hot);

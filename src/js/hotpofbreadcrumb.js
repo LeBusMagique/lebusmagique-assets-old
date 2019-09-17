@@ -91,6 +91,7 @@ var hot_urls = [
   		'/chasses-a-la-prime/',
       '/raids/salle-des-chaines',
       '/raids/gambit-de-forgeconte',
+      '/raids/la-cle-d-ahdashim',
       '/montures.html',
       '/razziafelis-en-monde-contre-monde.html',
       '/vision-i-eveil/',
