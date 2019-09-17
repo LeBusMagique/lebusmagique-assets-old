@@ -9,7 +9,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
 var cku = {
   name: "Vallée de Grothmar - Caveau de Khan-Ur",
-  link: "gw2-pof/l-epopee-du-givre/metapof-festival-de-khan-ur.html",
+  link: "gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html",
   type: 'pof',
   phases: [
     { duration:  10, bgcolor: "rgb(67,46,19)", name: "" },
