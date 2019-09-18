@@ -30,3 +30,4 @@ $('input:checkbox').bind('ifToggled', function() {
 @import "twitch.js";
 
 @import "home-cats.js";
+@import "home-nodes.js";

@@ -1,0 +1,27 @@
+[data-home-nodes] {
+  #nodes_api_key {
+    margin-bottom: 1em;
+  }
+
+  table {
+    tr {
+      td {
+
+        &:nth-child(3) {
+          white-space: nowrap;
+        }
+
+        img {
+          vertical-align: middle;
+        }
+
+        a {
+
+          img {
+            margin-right: .25em;
+          }
+        }
+      }
+    }
+  }
+}
