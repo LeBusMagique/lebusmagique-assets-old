@@ -831,7 +831,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/dossier-jeu/"]:before {
+  &[href$="/dossier-hot/"]:before {
 		background-position: -81px -135px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -856,7 +856,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/dossier-pof/"]:before {
+  &[href$="/dossier-jeu/"]:before {
 		background-position: -108px -135px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
@@ -881,7 +881,7 @@
 #content #main #view-item a,
 #content #main #view-page a,
 #content #main #view-category .media-body a {
-  &[href$="/dossier/"]:before {
+  &[href$="/dossier-pof/"]:before {
 		background-position: -135px -135px;
     background-image: url(/assets/img/navigation-folders.png);
     width: 24px !important;
