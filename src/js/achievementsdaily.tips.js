@@ -263,7 +263,7 @@ var achievementsdailytips = {
 	4006: "RA : Niv. 41 = 45.",
 	4028: "RA : Niv. 16 = 0.",
 	4030: "RA : Niv. 59 = 77.",
-	4930: "Réalisez ce succès en vous rendant à la Crique de reconnaissance. Pour vous y rendre, suivez notre <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/l-epopee-du-givre/lies-par-le-sang.html#cendre\">guide</a>.",
+	4930: "Réalisez ce succès en vous rendant à la Crique de reconnaissance. Pour vous y rendre, suivez notre guide du succès <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/l-epopee-du-givre/lies-par-le-sang.html#cendre\">Une voie toute tracée</a> sur notre guide général des succès du prologue Liés par le sang.",
 	4945: "Suivez le guide : <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html\">Caveau de Khan-Ur</a>.",
 	4976: "Suivez le guide : <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/l-epopee-du-givre/lies-par-le-sang.html#aventures\">Courses et aventures</a>.",
 	900001: "Ouvrez les 35 coffres des Lanciers du Soleil. <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/domaine-d-istan/le-gouffre-de-l-oubli.html\">Détails et parcours optimisé</a>.",
