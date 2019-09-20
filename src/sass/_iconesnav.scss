@@ -564,23 +564,23 @@
 	@include my-awesome-icon('/tsa.html', 'ftt-type-3-schematic-scrap.png');
 	@include my-awesome-icon('/promontoire-de-jahai/', 'guideparuneetoile.png');
 	@include my-awesome-icon('/refuge-du-soleil/', '83305.png');
-	@include my-awesome-icon('/marathon-de-lecture.html', 'iconecollectionrefuge.png');
-	@include my-awesome-icon('/preuve-a-l-appui.html', 'iconecollectionrefuge.png');
-	@include my-awesome-icon('/affinite-cristalline.html', 'iconecollectionrefuge.png');
-	@include my-awesome-icon('/dans-un-grain-de-sable.html', 'iconecollectionrefuge.png');
-	@include my-awesome-icon('/un-petit-nid-douillet.html', 'iconecollectionrefuge.png');
-	@include my-awesome-icon('/souvenirs.html', 'iconecollectionrefuge.png');
-	@include my-awesome-icon('/embleme.html', 'iconecollectionrefuge.png');
-	@include my-awesome-icon('/convergences-des-lamentations-i-elegie.html', 'iconecollectionrefuge.png');
-	@include my-awesome-icon('/convergences-des-lamentations-ii-requiem.html', 'iconecollectionrefuge.png');
-	@include my-awesome-icon('/une-porte-vers-le-passe.html', 'iconecollectionrefuge.png');
+	@include my-awesome-icon('/marathon-de-lecture.html', 'sun-s-refuge-collection.png');
+	@include my-awesome-icon('/preuve-a-l-appui.html', 'sun-s-refuge-collection.png');
+	@include my-awesome-icon('/affinite-cristalline.html', 'sun-s-refuge-collection.png');
+	@include my-awesome-icon('/dans-un-grain-de-sable.html', 'sun-s-refuge-collection.png');
+	@include my-awesome-icon('/un-petit-nid-douillet.html', 'sun-s-refuge-collection.png');
+	@include my-awesome-icon('/souvenirs.html', 'sun-s-refuge-collection.png');
+	@include my-awesome-icon('/embleme.html', 'sun-s-refuge-collection.png');
+	@include my-awesome-icon('/convergences-des-lamentations-i-elegie.html', 'sun-s-refuge-collection.png');
+	@include my-awesome-icon('/convergences-des-lamentations-ii-requiem.html', 'sun-s-refuge-collection.png');
+	@include my-awesome-icon('/une-porte-vers-le-passe.html', 'sun-s-refuge-collection.png');
 	@include my-awesome-icon('/pics-de-chef-tonnerre/', 'ep5picsdecheftonnerre.png');
 	@include my-awesome-icon('/armes-de-sang-de-dragon.html', 'boucliersangdragon.png');
 	@include my-awesome-icon('/razziafelis-en-monde-contre-monde.html', 'warclicone.png');
 	@include my-awesome-icon('/chute-draconique/', 'ep6chutedraconique.png');
 	@include my-awesome-icon('/acquisition-du-dracaille/', 'iconedracaille.png');
   @include my-awesome-icon('/l-epopee-du-givre/', 'loliesparlesanggoicone.png');
-  @include my-awesome-icon('/lies-par-le-sang/', 'loliesparlesanggoicone.png');
+  @include my-awesome-icon('/vallee-de-grothmar/', 'loliesparlesanggoicone.png');
 
 	// Fin
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
@@ -591,6 +591,7 @@
 	@include my-awesome-icon('/crpof-ciel-ouvert-griffon.html', 'mount-griffon.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/metapof', 'casinoblitz.png'); // A PLACER EN FIN DE CODE
   @include my-awesome-icon('/siterq', 'point-of-interest.png'); // A PLACER EN FIN DE CODE
+  @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png'); // A PLACER EN FIN DE CODE
 
 
 	// :hover
