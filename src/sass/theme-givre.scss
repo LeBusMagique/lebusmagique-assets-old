@@ -1,0 +1,225 @@
+$color1: rgba(43, 61, 95, 1)!important; // Couleur 1 foncée
+$color2: rgba(86, 102, 135, 1)!important; // Couleur 2 clair
+$color3: rgba(86, 102, 135, 0.7)!important; // Couleur 2 clair transparente
+$color4: rgba(128, 135, 218, 1)!important; // Titre H1H2 Clair
+$color5: rgba(87, 116, 157, 1)!important; // Titre H3 -Clair
+$color6: rgba(80, 72, 208, 1)!important; // Titre H4 foncé
+$color7: rgba(133, 113, 166, 1)!important; // Titre H5H6 +foncé
+$color8: rgba(102, 102, 102, 1)!important; // Couleur lignes tableau
+$color9: rgba(0, 0, 0, 0.6)!important; // Couleur fond du contenu+sidebar
+$color10: rgba(100, 155, 189, 1)!important; // Couleur (+) news, date et épingles
+$color11: rgba(86, 102, 135, 0.5)!important; // Couleur fond des news
+$color12: rgba(255, 255, 255, 0)!important; // Couleur fond du flux rss page d'accueil
+$color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier
+$color14: rgba(255, 255, 255, 1)!important; // Couleur liens dans le menu
+// Image footer : https://www.lebusmagique.fr/medias/images/bottom-graphics-givre-tiny.png
+
+body {
+	background: url("https://www.lebusmagique.fr/medias/images/the-alpine-blizzard-compressed.jpg") no-repeat bottom fixed;
+	background-size: cover;
+}
+#header-buttons {
+  background-image: url("https://www.lebusmagique.fr/medias/images/the-alpine-blizzard-compressed.jpg") !important;
+  background-position: center top;
+  background-size: cover;
+}
+::-webkit-scrollbar-thumb {
+    background: $color1;
+}
+::-webkit-scrollbar-track {
+    background: $color2;
+}
+.navbar-nav > li > a:before {
+	background-color:  $color2; /* 2019 Barre supérieure menu déroulé*/
+}
+.navbar-nav > .subnav > .subnav-menu:before {
+	border-bottom-color:  $color2; /* 2019 Flêche supérieure menu déroulé */
+}
+#header .open [data-toggle="dropdown"]:after {
+border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche*/
+}
+.navbar-nav .subnav-menu {
+    background-color: $color2; /* 2019 Barre gauche menu déroulé*/
+}
+.navbar .nav > li > a,
+.navbar .nav > li > a:hover {
+  background-color:$color3; /* menu h plus clair lors du passage de la souris */
+}
+#readingprogress > div {
+    background: $color2; /* couleur qui avance sur la ligne sous menu au defilement */
+}
+/* */
+.navbar .dropdown-menu > li:hover {
+  background-color:$color3;
+}
+
+.navbar .nav > li > a:focus,
+.navbar .nav > li > a:hover,
+.navbar .nav > li:hover > a {
+  background-color: $color3;
+}
+
+.navbar .dropdown-menu > li.active,
+.navbar .dropdown-menu > li:hover,
+.navbar .dropdown-menu > li:focus,
+.navbar .dropdown-submenu:hover,
+.navbar .dropdown-submenu:focus{
+  background-color: $color3;
+}
+.navbar .nav > li > a,
+.navbar .nav > li > a {
+  background-color: $color1;
+}
+
+.navbar .btn-navbar {
+  background-color: $color1;
+}
+
+.navbar {
+  background-color: $color1;
+}
+
+.navbar .dropdown-menu {
+  background-color: $color1;
+}
+
+.btn:hover,
+.lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:hover,
+.next-twitch .twitch-btn:hover {
+  background-color: $color3;
+}
+
+.btn,
+.btn-link,
+.btn.disabled,
+.btn.disabled:hover,
+.btn[disabled],
+.btn[disabled]:hover,
+.input-append .add-on,
+.input-prepend .add-on,
+.lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button,
+.next-twitch .twitch-btn {
+  background-color: $color1; /* couleur foncé de surlignement du menu h */
+}
+
+.btn-primary,
+.btn-primary.disabled:hover,
+.btn-primary[disabled],
+.btn-primary[disabled]:hover {
+  background-color: $color1; /* couleur foncé de surlignement du menu h */
+}
+
+.sidebar .widget-title {
+  background-color: $color1; /* couleur foncé de surlignement du menu h */
+}
+
+.thumbnail .item-infos,
+.view-blog .items-container .item-blog .item-infos,
+.blog-items .item-blog .item-infos,
+.view-pages .widget-blog-bloc .item-infos {
+  background-color: $color1; /* couleur foncé de haut de news */
+}
+
+/* Titres news et agenda normal et hover */
+.content .thumbnail-title a,
+.view-blog > .items-container .item-blog .media-heading a,
+.blog-items .item-blog .media-heading a,
+.view-pages .widget-blog-bloc .item-blog .media-heading a{
+  color:$color2; /* couleur texte clair de titre news page accueil */
+}
+
+.sidebar .media-heading a {
+  color:$color2;
+}
+
+.sidebar .media-heading a:hover {
+  color:$color1;
+}
+/* 2019 TITRES */
+h1, h1 a, h2:not(.name), .h2, h2 a {
+  color: $color4;
+      text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
+}
+ /* $color1 */
+h1 a:hover, h1 a:visited, h2 a:hover, h2 a:visited, h3.media-heading a, carousel-caption.h3 {
+  color: $color4;
+      text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
+}
+ /* $color0 */
+h3, .h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, .panel-heading a:hover, .panel-heading a:focus, p.media-heading a, .lebusmagique-raidplanner .raidplanner-title {
+  color: $color5;
+      text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
+}
+ /* $color1 */
+h4, .h4, h4 a, li.rss_item > a.item_title {
+  color: $color6;
+      text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
+}
+h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
+  color: $color7;
+}
+/* FIN TITRES */
+table tr > th {
+  background-color: $color1;
+}
+
+table,
+table td,
+.table td {
+  border: 1px solid $color8;
+}
+#content {
+  background-color: $color9; /* 2019 Fond du contenu + sidebar */
+}
+#main {
+	margin: 10px !important; /* 2019 Marges contenu */
+	margin-top: 20px !important;
+	margin-bottom: 20px !important;
+}
+#sidebar-wrapper {
+	margin-right: 10px !important; /* 2019 Marges sidebar */
+	margin-top: 10px !important;
+	margin-bottom: 20px !important;
+}
+.media-object > a > .mask, .badge:not([class*="bg-"]) {
+	background-color: $color10; /* 2019 Couleur (+) news et date */
+}
+.media-blog .media-date:before {
+    border: 12px solid $color10; /* 2019 Couleur news coin date */
+	border-left-color: transparent!important;
+    border-bottom-color: transparent!important;
+}
+.sticky {
+background-color: $color10; /* 2019 Couleur news épingle haut */
+}
+.sticky:after {
+	border: .75rem solid $color10; /* 2019 Couleur news épingle bas */
+	border-bottom-color: transparent!important;
+}
+.media-stacked>.media, .media-stacked>.media:not(:last-child), .lebusmagique-raidplanner, .next-twitch {
+    border: 1px solid $color10;
+}
+.media-blog li.media, .lebusmagique-raidplanner, .next-twitch {
+    background-color: $color11;
+}
+li.rss_item {
+    background-color: $color12;
+}
+/* Fin 2019*/
+.rarity_basic,
+a.rarity_basic {
+  color: $color13; /* ok */
+}
+
+.widget_tags a:hover{
+  background-color: $color1;
+}
+
+a:hover,
+a:focus,
+.dropdown-inverse li > a:active {
+	font-weight: bold !important;
+}
+.navbar-nav .subnav-menu > li > a {
+    color: $color13;
+}
