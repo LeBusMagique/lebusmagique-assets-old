@@ -26,9 +26,13 @@
       endpof = new Date("2019-12-31 23:59:59");
 
     if(now >= startpof && now <= endpof) {
-      document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-pof.min.css" />');
+      /* document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-pof.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-4.png" id="footer-pof" />');
+      }); */
+      document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-givre.min.css" />');
+      $( function() {
+          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre-tiny.png" id="footer-pof" />');
       });
     }
 
