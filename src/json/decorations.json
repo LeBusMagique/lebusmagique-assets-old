@@ -379,7 +379,7 @@
   {"id":86106,"name":{"fr":"Troph\u00e9e d'or de Dhuum","en":"Gold Dhuum Trophy","de":"Dhuum-Goldtroph\u00e4e","es":"Trofeo de Dhuum de oro"},"recipe":12508},
   {"id":9000000007,"name":{"fr":"Troph\u00e9e d'or de Djinn éthéré","en":"Gold Ether Djinn Trophy","de":"Gold Ether Djinn Trophy","es":"Gold Ether Djinn Trophy"}},
   {"id":77682,"name":{"fr":"Troph\u00e9e d'or de Gorseval","en":"Gold Gorseval Trophy","de":"Gorseval-Goldtroph\u00e4e","es":"Trofeo de Gorseval de oro"},"recipe":11768},
-  {"id":9000000006,"name":{"fr":"Troph\u00e9e d'or de la cardinale Adina","en":"Gold Cardinal Adina Trophy","de":"Gold Cardinal Adina Trophy","es":"Gold Cardinal Adina Trophy"}},
+  {"id":91208,"name":{"fr":"Troph\u00e9e d'or de la cardinale Adina","en":"Gold Cardinal Adina Trophy","de":"Gold Cardinal Adina Trophy","es":"Gold Cardinal Adina Trophy"},"recipe":13228},
   {"id":77495,"name":{"fr":"R\u00e9compense d'or de la Ligue des guildes-challengers","en":"Gold Guild Challenger Reward","de":"Gilden-Herausforderungs-Goldtroph\u00e4e","es":"Recompensa de clan aspirante de oro"}},
   {"id":86341,"name":{"fr":"Troph\u00e9e d'or de la Rivi\u00e8re des \u00e2mes","en":"Gold River of Souls Trophy","de":"\"Fluss der Seelen\"-Goldtroph\u00e4e","es":"Trofeo del R\u00edo de Almas de oro"},"recipe":12468},
 	{"id":85906,"name":{"fr":"Troph\u00e9e d'or de la statue de Grenth","en":"Gold Statue of Grenth Trophy","de":"Grenth-Statue-Goldtroph\u00e4e","es":"Trofeo de la estatua de Grenth de oro"},"recipe":12482},
