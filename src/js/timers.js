@@ -5,12 +5,12 @@ startHour = Math.floor(startHour.getUTCHours()/2)*2;
  * DONNÉES
  */
 
-var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4'};
+var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre'};
 
 var cku = {
   name: "Vallée de Grothmar - Caveau de Khan-Ur",
   link: "gw2-pof/l-epopee-du-givre/",
-  type: 'pof',
+  type: 'givre',
   phases: [
     { duration:  10, bgcolor: "rgb(67,46,19)", name: "" },
     { duration:  20, bgcolor: "rgb(142,81,24)", name: "Cérémonie de leffigie en feu (Clé de la Légion de Flammes)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#effigie" },
