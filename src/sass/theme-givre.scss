@@ -112,6 +112,7 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 .btn-primary[disabled],
 .btn-primary[disabled]:hover {
   background-color: $color1; /* couleur foncé de surlignement du menu h */
+	color: $color10;
 }
 
 .sidebar .widget-title {
@@ -143,22 +144,22 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 /* 2019 TITRES */
 h1, h1 a, h1 a:hover, h1 a:visited, h3.media-heading a {
   color: $color10;
-      text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 1) !important;
 }
  /* $color1 */
 h2:not(.name), .h2, h2 a, h2 a:hover, h2 a:visited, p.media-heading a, .carousel-caption .h3, .h3 {
   color: $color4;
-      text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 1) !important;
 }
  /* $color0 */
 h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, .panel-heading a:hover, .panel-heading a:focus, .view-members .media-heading p, .lebusmagique-raidplanner .raidplanner-title, #bottom-site h4 {
   color: $color5;
-      text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 1) !important;
 }
  /* $color1 */
 #content h4, .h4, h4 a, li.rss_item > a.item_title {
   color: $color6;
-      text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 1) !important;
 }
 h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-content>p.media-heading {
   color: $color7;
@@ -234,4 +235,8 @@ a:focus,
 }
 .qc-cmp-ui {
 	    background-color:  $color2;
+}
+/* Texte des imput */
+div.control-group div.controls {
+	color:$color9;
 }
