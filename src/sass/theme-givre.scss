@@ -51,6 +51,9 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 .navbar-nav .subnav-menu > li > a {
     color: $color13;
 }
+.navbar-nav .subnav-menu > li > a:hover {
+    color: $color14;
+}
 .navbar .dropdown-menu > li:hover {
   background-color:$color3;
 }
