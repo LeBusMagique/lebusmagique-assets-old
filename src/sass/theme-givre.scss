@@ -10,7 +10,7 @@ $color9: rgba(0, 0, 0, 0.6)!important; // Couleur fond du contenu+sidebar
 $color10: rgba(100, 155, 189, 1)!important; // Couleur (+) news, date et épingles
 $color11: rgba(86, 102, 135, 0.5)!important; // Couleur fond des news, événements, twitch
 $color12: rgba(255, 255, 255, 0)!important; // Couleur fond du flux rss page d'accueil
-$color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier
+$color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier + texte sous menu h
 $color14: rgba(255, 255, 255, 1)!important; // Couleur liens dans le menu
 // Image footer : https://www.lebusmagique.fr/medias/images/bottom-graphics-givre-tiny.png
 
@@ -41,14 +41,16 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 .navbar-nav .subnav-menu {
     background-color: $color2; /* 2019 Barre gauche menu déroulé*/
 }
-.navbar .nav > li > a,
-.navbar .nav > li > a:hover {
-  background-color:$color3; /* menu h plus clair lors du passage de la souris */
+.navbar .nav > li > a {
+  background-color:$color13; /* menu h plus clair lors du passage de la souris */
 }
 #readingprogress > div {
     background: $color2; /* couleur qui avance sur la ligne sous menu au defilement */
 }
 /* */
+.navbar-nav .subnav-menu > li > a {
+    color: $color13;
+}
 .navbar .dropdown-menu > li:hover {
   background-color:$color3;
 }
@@ -56,7 +58,7 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 .navbar .nav > li > a:focus,
 .navbar .nav > li > a:hover,
 .navbar .nav > li:hover > a {
-  background-color: $color3;
+  background-color: $color10;
 }
 
 .navbar .dropdown-menu > li.active,
@@ -155,7 +157,7 @@ h4, .h4, h4 a, li.rss_item > a.item_title {
   color: $color6;
       text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
 }
-h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a {
+h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-content>p.media-heading {
   color: $color7;
 }
 /* FIN TITRES */
@@ -218,6 +220,15 @@ a:focus,
 .dropdown-inverse li > a:active {
 	font-weight: bold !important;
 }
-.navbar-nav .subnav-menu > li > a {
-    color: $color13;
+/*Quantcast*/
+.qc-cmp-persistent-link {
+    background-color:  $color2;
+}
+.qc-cmp-small-toggle.qc-cmp-toggle-on,
+.qc-cmp-toggle.qc-cmp-toggle-on {
+	    background-color:  $color2;
+	    border-color:  $color2;
+}
+.qc-cmp-ui {
+	    background-color:  $color2;
 }

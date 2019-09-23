@@ -32,7 +32,7 @@
       }); */
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-givre.min.css" />');
       $( function() {
-          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre-tiny.png" id="footer-pof" />');
+          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />');
       });
     }
 
