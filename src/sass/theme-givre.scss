@@ -237,6 +237,6 @@ a:focus,
 	    background-color:  $color2;
 }
 /* Texte des imput */
-div.control-group div.controls {
+div.control-group div.controls input, div.control-group div.controls select {
 	color:$color9;
 }
