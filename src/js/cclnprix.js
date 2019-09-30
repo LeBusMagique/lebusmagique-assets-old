@@ -12,15 +12,15 @@ $(function(){
 		coin = coin * multiplier;
 
 		var text=(coin%100)+'pc';
-		var html=(coin%100)+'&nbsp;<img src="https://www.lebusmagique.fr/medias/images/20px-piece-de-bronze.png" alt="Pi&egrave;ces de Cuivre" />'; // AND : CorrigÃ© le pb d'accent
+		var html=(coin%100)+'<img src="https://www.lebusmagique.fr/medias/images/20px-piece-de-bronze.png" alt="Pi&egrave;ces de Cuivre" />'; // AND : CorrigÃ© le pb d'accent
 		if(coin>=100){
 			var silver=(coin/100>>0)%100;
-			html=silver+'&nbsp;<img src="https://www.lebusmagique.fr/medias/images/20px-piece-d-argent.png" alt="Pi&egrave;ces d\'Argent" />&nbsp;'+html; // AND : Corrigé le pb d'accent
+			html=silver+'<img src="https://www.lebusmagique.fr/medias/images/20px-piece-d-argent.png" alt="Pi&egrave;ces d\'Argent" />&nbsp;'+html; // AND : Corrigé le pb d'accent
 			text=silver+'pa '+text;
 		}
 		if(coin>=10000){
 			var gold=coin/10000>>0;
-			html=gold+'&nbsp;<img src="https://www.lebusmagique.fr/medias/images/piecedor.png" alt="Pi&egrave;ces d\'Or" />&nbsp;'+html; // AND : Corrigé le pb d'accent
+			html=gold+'<img src="https://www.lebusmagique.fr/medias/images/piecedor.png" alt="Pi&egrave;ces d\'Or" />&nbsp;'+html; // AND : Corrigé le pb d'accent
 			text=gold+'po '+text;
 		}
 
