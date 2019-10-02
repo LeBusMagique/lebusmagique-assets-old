@@ -39,8 +39,10 @@
 
     if(now >= starth && now <= endh) {
       document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-halloween.min.css" />');
-      $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logobleu.png" alt="androuw" class="brand-logo">');
-      $('img#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/footer1halloweenv5.png" id="footer-pof">');
+      $( function() {
+          $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logobleu.png" alt="androuw" class="brand-logo">');
+          $('img#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/footer1halloweenv5.png" id="footer-pof">');
+      });
     }
 
     if(now >= startn && now <= endn) {

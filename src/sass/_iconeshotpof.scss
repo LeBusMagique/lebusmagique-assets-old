@@ -168,6 +168,7 @@ li.rss_item > a,
   @include hot-pof-icon('/maitre-du-nid.html', $hot);
   @include hot-pof-icon('/etudiant-prefere-de-zinn.html', $hot);
   @include hot-pof-icon('tissesort.html', $pof);
+  @include hot-pof-icon('/mission-d-attaque', $pof);
 }
 .column-content div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
@@ -276,4 +277,5 @@ li.rss_item > a,
   @include hot-pof-icon-content('/maitre-du-nid.html', $hot);
   @include hot-pof-icon-content('/etudiant-prefere-de-zinn.html', $hot);
   @include hot-pof-icon-content('tissesort.html', $pof);
+  @include hot-pof-icon-content('/mission-d-attaque', $pof);
 }
