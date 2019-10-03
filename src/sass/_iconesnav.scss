@@ -50,7 +50,7 @@
 	@include my-awesome-icon('/comment-nous-rejoindre.html', '041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png');
 	@include my-awesome-icon('/l-equipe-staff-lbm.html', 'commandantrouge.png');
 	@include my-awesome-icon('/le-systeme-des-purges.html', 'coup-de-pied-guerrier-.jpg');
-	@include my-awesome-icon('/le-discord-lbm.html', 'picture-215.png');
+	@include my-awesome-icon('/le-discord-lbm.html', 'logo-discord.png');
 	@include my-awesome-icon('/participer-au-contenu.html', 'kite-basket-supplies.png');
 	@include my-awesome-icon('/twitch-lbm.html', 'twitch.png');
 	@include my-awesome-icon('/soutenir-le-lbm.html', 'soutien.png');
@@ -187,6 +187,7 @@
 	@include my-awesome-icon('/competition/', 'pvplobby.png');
 	@include my-awesome-icon('/annee-de-l-ascension-i-a-iv', 'legendary-backpacks.png');
 	@include my-awesome-icon('succes-mcm-la-lisiere-des-brumes.html', 'succ.s-du-monde-contre-monde.png');
+  @include my-awesome-icon('/monde-contre-monde.html', 'succ.s-du-monde-contre-monde.png');
 	@include my-awesome-icon('/succes/activites/', 'activit.s.png');
 	@include my-awesome-icon('course-du-sanctuaire.html', '48px-sanctum-sprint.png');
 	@include my-awesome-icon('lancer-de-crabe.html', 'crab-toss.png');
@@ -199,10 +200,11 @@
 
 	// Succès > Raids
 	@include my-awesome-icon('/raids/', 'iconeraid.png');
-	@include my-awesome-icon('vallee-des-esprits-succes.html', '48px-spirit-vale-achievements-.png');
-	@include my-awesome-icon('passage-de-la-redemption-succes.html', '48px-spirit-vale-achievements-.png');
-	@include my-awesome-icon('forteresse-des-fideles-succes.html', '48px-spirit-vale-achievements-.png');
-	@include my-awesome-icon('bastion-du-penitent-succes.html', '48px-spirit-vale-achievements-.png');
+	@include my-awesome-icon('/vallee-des-esprits-succes.html', '48px-spirit-vale-achievements-.png');
+	@include my-awesome-icon('/passage-de-la-redemption-succes.html', '48px-spirit-vale-achievements-.png');
+	@include my-awesome-icon('/forteresse-des-fideles-succes.html', '48px-spirit-vale-achievements-.png');
+	@include my-awesome-icon('/bastion-du-penitent-succes.html', '48px-spirit-vale-achievements-.png');
+	@include my-awesome-icon('/salle-des-chaines-succes.html', '48px-spirit-vale-achievements-.png');
 
 	// Succès > Collections (voir à la fin)
 	@include my-awesome-icon('/les-collections/', 'collectionicone.png');
@@ -300,7 +302,7 @@
 	@include my-awesome-icon('/un-guide-pour-les-recycler-tous.html', 'recyclage-64px.png');
 
 	// Guide > Guides 80
-	@include my-awesome-icon('/guide-lvl-80/', '80masteries.png');
+	@include my-awesome-icon('/guide-lvl-80/', 'mentor80.png');
 	@include my-awesome-icon('/sorts-de-race.html', 'sylvari-tango-icon-16px.png');
 	@include my-awesome-icon('/decouverte-de-magie.html', 'chance25px.png');
 	@include my-awesome-icon('/les-consommables/', 'nourishment-food.png');
@@ -317,14 +319,13 @@
 	@include my-awesome-icon('/obtenir-ses-premieres-pieces-elevees.html', 'legendary-crafting-map-icon-.png');
   @include my-awesome-icon('/montures.html', 'mount-raptor.png');
   @include my-awesome-icon('/nourritures-et-utilitaires-que-choisir.html', 'nourishment-food.png');
-  @include my-awesome-icon('/augmenter-son-experience-recue.html', 'gain-d-xp.png');
   @include my-awesome-icon('/coupons-de-fournisseur.html', 'faction-provisioner.png');
   @include my-awesome-icon('/sacs-d-inventaire/', 'sac32empla.png');
   @include my-awesome-icon('/cuisiner-eleve.html', 'maitre-queu-icon-eleve.png');
 
 	// Guide > Dossier JcJ
-	@include my-awesome-icon('/jcj/', '20px-tournament-master-map-icon-.png');
-  @include my-awesome-icon('/mode-combat-a-mort/', 'jcj.png');
+	@include my-awesome-icon('/jcj/', 'icone-pvp.png');
+  @include my-awesome-icon('/jcj/mode-', '20px-tournament-master-map-icon-.png');
 	@include my-awesome-icon('/odd-legendaire-l-ascension.html', 'legendary-backpacks.png');
 	@include my-awesome-icon('/la-revanche-du-capricorne.html', '1466307.png');
 	@include my-awesome-icon('/amphitheatre-eternel.html', '1494334.png');
@@ -388,6 +389,13 @@
 	@include my-awesome-icon('/la-liste-des-dons.html', '19674.png');
 	@include my-awesome-icon('/la-forge-mystique-fonction-loterie.html', 'trefle.jpg');
 	@include my-awesome-icon('/la-forge-mystique-manipuler-les-materiaux.html', 'gw090.jpg');
+
+  // GW2HoT > Maitrises
+  @include my-awesome-icon('/maitrises/', 'rang-de-maitrise.png');
+  @include my-awesome-icon('/liste-des-maitrises.html', '20px-mastery-maguuma.png');
+  @include my-awesome-icon('/le-reseau-des-agents-du-pacte.html', '20px-mastery-tyrie.png');
+  @include my-awesome-icon('/liste-des-maitrises-tyrie-centrale.html', '20px-mastery-tyrie.png');
+  @include my-awesome-icon('/augmenter-son-experience-recue.html', 'gain-d-xp.png');
 
 	// Guides > Garde-Robe
 	@include my-awesome-icon('/garde-robe/', 'reserve-de-garde-robe.png');
@@ -453,6 +461,7 @@
 	@include my-awesome-icon('/xera.html', 'xera-64px.png');
 	@include my-awesome-icon('/cairn-l-indomptable.html', 'cairn-64px.png');
 	@include my-awesome-icon('/surveillant-mursaat.html', 'mursaat-64px.jpg');
+  @include my-awesome-icon('/monter-un-statique.html', 'portailraid2.png');
 
 	// Expeditions > Cimesèche
 	@include my-awesome-icon('/les-cerf-volants-du-col-aride.html', 'iconecerfvolantsite.png');
@@ -487,13 +496,8 @@
   @include my-awesome-icon('/expedition-acquerir-son-hall-de-guilde.html', 'expeditionhothall.png');
 	@include my-awesome-icon('/gagner-de-la-faveur.html', 'faveur.png');
 	@include my-awesome-icon('/gagner-de-l-etherium.html', '20px-aetherium.png');
+  @include my-awesome-icon('/monter-un-illustrateur-niveau-400.html', 'scribe-tango-icon-20px.png');
 	@include my-awesome-icon('/obtenir-les-decorations-de-la-s03e04.html', 'scribe-tango-icon-20px.png');
-
-	// GW2HoT > Maitrises
-	@include my-awesome-icon('/maitrises/', '20px-mastery-point.png');
-	@include my-awesome-icon('/liste-des-maitrises.html', '20px-mastery-maguuma.png');
-	@include my-awesome-icon('/le-reseau-des-agents-du-pacte.html', '20px-mastery-tyrie.png');
-  @include my-awesome-icon('/liste-des-maitrises-tyrie-centrale.html', '20px-mastery-tyrie.png');
 
 	// GW2HoT > Cartes
 	@include my-awesome-icon('/acte-1-succes.html', 'heart-of-thorns-act-1.png');
@@ -598,6 +602,13 @@
 	&:hover {
 		@include my-awesome-icon('/infos/', '157354.png');
 		@include my-awesome-icon('/les-activites.html', 'ic.ne-coeur-plein.png');
+    @include my-awesome-icon('/comment-nous-rejoindre.html', '041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png');
+    @include my-awesome-icon('/l-equipe-staff-lbm.html', 'commandantrouge.png');
+    @include my-awesome-icon('/le-systeme-des-purges.html', 'coup-de-pied-guerrier-.jpg');
+    @include my-awesome-icon('/le-discord-lbm.html', 'logo-discord.png');
+    @include my-awesome-icon('/participer-au-contenu.html', 'kite-basket-supplies.png');
+    @include my-awesome-icon('/twitch-lbm.html', 'twitch.png');
+    @include my-awesome-icon('/soutenir-le-lbm.html', 'soutien.png');
 		@include my-awesome-icon('/timer-wb-et-hot.html', '1388038196hot.png');
 		@include my-awesome-icon('/carte-exploration.html', '1388038196.png');
 		@include my-awesome-icon('/farm/', 'croix-de-pharmaciepleine.png');

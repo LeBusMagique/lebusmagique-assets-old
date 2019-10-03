@@ -85,8 +85,11 @@ function event_get_icon(dungeon) {
   else if(dungeon == "Chute draconique"){
     icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_ep6chutedraconique.png";
   }
-  else if(dungeon == "Méta-événements"){
+  else if(dungeon == "Méta"){
     icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_casinoblitz.png";
+  }
+  else if(dungeon == "Mission d'attaque"){
+    icon = "http://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_missiondattaque.png";
   }
 
   return icon;

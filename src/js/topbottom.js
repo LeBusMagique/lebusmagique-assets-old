@@ -21,12 +21,14 @@ if(window.innerWidth>1315) {
   }
 if(window.innerWidth<1199) {
     if (posScroll >= un) {
-    $('.brand-logo').css("height","45px");
+    $('.brand-logo').css("height","40px");
     $('.brand-logo').css("margin-top","25px");
+    $('.brand-logo').css("margin-left","-45px");
      $('div#header-main').css("height","0em");
    } else {
    $('.brand-logo').css("height","90px");
    $('.brand-logo').css("margin-top","40px");
+   $('.brand-logo').css("margin-left","10px");
    $('div#header-main').css("height","3.5em");
  }
 }

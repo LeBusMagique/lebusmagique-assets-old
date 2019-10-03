@@ -26,14 +26,23 @@
       endpof = new Date("2019-12-31 23:59:59");
 
     if(now >= startpof && now <= endpof) {
-      document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-pof.min.css" />');
+      /* document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-pof.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-4.png" id="footer-pof" />');
+      }); */
+      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-givre.min.css" />');
+      $( function() {
+          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />');
+          $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logobleu.png" alt="androuw" class="brand-logo">');
       });
     }
 
     if(now >= starth && now <= endh) {
       document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-halloween.min.css" />');
+      $( function() {
+          $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logobleu.png" alt="androuw" class="brand-logo">');
+          $('img#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/footer1halloweenv5.png" id="footer-pof">');
+      });
     }
 
     if(now >= startn && now <= endn) {
