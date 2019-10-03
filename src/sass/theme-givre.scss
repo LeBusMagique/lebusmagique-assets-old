@@ -23,6 +23,12 @@ body {
   background-position: center top;
   background-size: cover;
 }
+a {
+	color: $color4;
+}
+.dropdown-inverse li > a:active {
+	font-weight: bold !important;
+}
 ::-webkit-scrollbar-thumb {
     background: $color1;
 }
@@ -217,12 +223,6 @@ a.rarity_basic {
 
 .widget_tags a:hover{
   background-color: $color1;
-}
-
-a:hover,
-a:focus,
-.dropdown-inverse li > a:active {
-	font-weight: bold !important;
 }
 /*Quantcast*/
 .qc-cmp-persistent-link {
