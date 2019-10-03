@@ -38,6 +38,7 @@ module.exports = function(grunt) {
           'dist/lebusmagique.guild-upgrades.min.js': 'src/js/guild-upgrades.js',
           'dist/lebusmagique.sab.min.js': 'src/js/sab.js',
           'dist/lebusmagique.guild-decorations.min.js': 'src/js/guild-decorations.js',
+          'dist/lebusmagique.farm-cles.min.js': 'src/js/farm-cles.js',
           'dist/assets/js/jquery.titlesequence.min.js': 'src/js/jquery.titlesequence.js',
         }
       }
@@ -59,6 +60,7 @@ module.exports = function(grunt) {
           'dist/lebusmagique.timersworldboss.min.css': 'src/sass/timersworldboss.scss',
           'dist/lebusmagique.theme-1avril.min.css': 'src/sass/theme-1avril.scss',
           'dist/lebusmagique.guild-decorations.min.css': 'src/sass/guild-decorations.scss',
+          'dist/lebusmagique.farm-cles.min.css': 'src/sass/farm-cles.scss',
           'dist/assets/css/jquery.titlesequence.min.css': 'src/sass/jquery.titlesequence.scss',
         }
       }
@@ -93,6 +95,7 @@ module.exports = function(grunt) {
           {expand: true, src: ['documentation/*'], dest: 'dist/'},
           {expand: true, cwd: 'src', src: ['img/guilds/decorations/no-icon.png', 'img/guilds/decorations/thumbs/*'], dest: 'dist/assets/'},
           {expand: true, cwd: 'src', src: ['json/*', 'json/*'], dest: 'dist/assets/'},
+          {expand: true, cwd: 'src', src: ['img/farm-cles/*'], dest: 'dist/assets/'},
           {expand: false, src: ['src/index.html'], dest: 'dist/index.html', filter: 'isFile'},
           {expand: false, src: ['src/twitch-credits.html'], dest: 'dist/twitch-credits.html', filter: 'isFile'},
         ],
