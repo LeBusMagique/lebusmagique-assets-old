@@ -20,7 +20,7 @@ function get_titles() {
       $('[data-titles] span#titles_i_have').text(data.length);
 
       $.each(data, function(i, title){
-        $('[data-titles] tr[data-title="'+title.id+'"]').hide();
+        $('[data-titles] tr[data-title="'+title+'"]').hide();
 
         if( localStorage.getItem("titles_api_key") !== $titles_api_key.val() ) {
           localStorage.setItem("titles_api_key", $titles_api_key.val());
@@ -46,9 +46,28 @@ function get_titles() {
     $titles_api_key.focus();
   }
 }
+
+
+
+
 function chunkString(str, length) {
   return str.match(new RegExp('.{1,' + length + '}', 'g'));
 }
+
+
+
+
+function chunkArray(myArray, chunk_size){
+    var results = [];
+
+    while (myArray.length) {
+        results.push(myArray.splice(0, chunk_size));
+    }
+
+    return results;
+}
+
+
 function _init_titles() {
 
   var $titles = $('#content').find('div[data-titles]');
@@ -65,42 +84,47 @@ function _init_titles() {
           var _max = res.length,
               _form = '<p><label for="titles_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître les titres qu\'il vous manque.</label><input type="text" id="titles_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level" /><button id="titles_send" class="btn btn-primary">Quels titres me manquent ?</button><button id="titles_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="titles_i_have">0</span>/<span id="titles_max">'+_max+'</span> titres.</strong></p>';
 
-			var idss = res.join(',');
-			console.log(idss);
-			var ids = chunkString(idss, 148);
-			console.log(ids);
+          var _ids = chunkArray(res, 148);
 
-          $.get('https://api.guildwars2.com/v2/titles', {'ids': ids}).done(function(res) {
+          var tr = [];
 
-            var tr = [];
+          $.each(_ids, function(k, ids) {
 
-            $.each(res, function(k, v) {
-              var id = v.id;
-              var name = v.name;
-			        var ap = v.ap_required;
-			        var ach = v.achievement;
-			        var guide = v.guide;
+            var ids = ids.join(',');
 
-              if(typeof(_titles[id]) !== 'undefined') {
-                var title = _titles[id],
-                    obj = (typeof(ach) != 'undefined') ? '<a href="'+guide+'" target="_blank">'+ach+'</a>' : 'Obtenu à '+ap+'<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />'; //A changer pour charger le nom du succes quand ca fonctionnera
+            $.get('https://api.guildwars2.com/v2/titles', {'ids': ids}).done(function(res) {
 
-                tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+' (Titre n°'+id+')</td><td>'+obj+'</td></tr>');
-              } else {
-                tr.push('<tr data-title="'+id+'"><td colspan="4"><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+' (Titre n°'+id+'), <em>informations manquantes</em></td></tr>');
+              $.each(res, function(k, v) {
+                var id = v.id;
+                var name = v.name;
+
+                if(typeof(_titles[id]) !== 'undefined') {
+                  var title = _titles[id],
+                      guide = title.guide,
+                      ach = title.ach,
+                      cat = title.cat,
+                      obj = (typeof(v.achievement) !== 'undefined') ? '<a href="'+guide+'" target="_blank">'+ach+'</a>' : 'Obtenu à '+v.ap_required+'<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />'; //A changer pour charger le nom du succes quand ca fonctionnera
+
+                  tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+'</td><td>'+cat+'</td><td>'+obj+'</td></tr>');
+                } else {
+                  tr.push('<tr data-title="'+id+'"><td colspan="4"><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+' (Titre n°'+id+'), <em>informations manquantes</em></td></tr>');
+                }
+              });
+
+              $titles.html(_form+'<table class="table" width="100%"><thead><tr class="thead"><th>Titre</th><th>Catégorie</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
+
+              var titles_api_key = localStorage.getItem("titles_api_key");
+
+              if(titles_api_key) {
+                $('[data-titles] input#titles_api_key').val(titles_api_key);
+                get_titles();
               }
             });
 
-            $titles.html(_form+'<table class="table" width="100%"><thead><tr class="thead"><th>Titre</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
 
-            var titles_api_key = localStorage.getItem("titles_api_key");
-
-            if(titles_api_key) {
-              $('[data-titles] input#titles_api_key').val(titles_api_key);
-              get_titles();
-            }
           });
-        }
+
+        } // if res
       }).fail(function(d) {
 
         var tr = [];
@@ -115,11 +139,11 @@ function _init_titles() {
               guide = (typeof(v.guide) != 'undefined') ? '<a href="'+v.guide+'" target="_blank">Guide</a>' : '&nbsp;',
               food = (typeof(v.food) !== 'undefined') ? v.food : 'Aucun objet particulier';
 
-          tr.push('<tr data-title="'+id+'"><td>'+map+'</td><td>'+food+'</td><td style="width: 110px;">'+wp+'</td><td>'+guide+'</td></tr>');
+          tr.push('<tr data-title="'+id+'"><td>'+map+'</td><td>'+food+'</td><td style="width: 110px;">'+wp+'</td></tr>');
 
         });
 
-        $titles.html(error+'<table class="table" width="100%"><thead><tr class="thead"><th>Titre</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
+        $titles.html(error+'<table class="table" width="100%"><thead><tr class="thead"><th>Titre</th><th>Catégorie</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
 
       });
 
