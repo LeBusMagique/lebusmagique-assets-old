@@ -33,16 +33,6 @@ function get_titles() {
   }
 }
 
-
-
-
-function chunkString(str, length) {
-  return str.match(new RegExp('.{1,' + length + '}', 'g'));
-}
-
-
-
-
 function chunkArray(myArray, chunk_size){
     var results = [];
 
@@ -52,7 +42,6 @@ function chunkArray(myArray, chunk_size){
 
     return results;
 }
-
 
 function _init_titles() {
 
@@ -97,7 +86,7 @@ function _init_titles() {
                 }
               });
 
-              $titles.html(_form+'<table class="table" width="100%"><thead><tr class="thead"><th>Titre</th><th>Catégorie</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
+              $titles.html(_form+'<table class="table" width="100%" id="titles"><thead><tr class="thead"><th>Titre</th><th>Catégorie</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
 
               var titles_api_key = localStorage.getItem("titles_api_key");
 
@@ -105,6 +94,8 @@ function _init_titles() {
                 $('[data-titles] input#titles_api_key').val(titles_api_key);
                 get_titles();
               }
+
+              $titles.find('table').tablesorter();
             });
 
 
@@ -116,21 +107,14 @@ function _init_titles() {
         var tr = [];
         var error = '<p style="color: red;">Impossible de récupérer les titres via l\'API, merci de réessayer plus tard.<br />Si le problème persiste, n\'hésitez pas à nous le signaler dans les commentaires.</p>';
 
-        $.each(_titles, function(k, v) {
-          var id = v.id;
-          var title = _titles[id],
-                name = title.name,
-                guide = title.guide,
-                ach = title.achievement,
-                cat = title.category,
-                ap = title.points,
-                obj = (typeof(ach) !== 'undefined') ? '<a href="'+guide+'" target="_blank">'+ach+'</a>' : 'Obtenu à '+ap+'<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />'; //A changer pour charger le nom du succes quand ca fonctionnera
+        $.each(_titles, function(k, title) {
+          var obj = (typeof(title.achievement) !== 'undefined') ? '<a href="'+title.guide+'" target="_blank">'+title.achievement+'</a>' : 'Obtenu à '+title.points+'<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />'; //A changer pour charger le nom du succes quand ca fonctionnera
 
-            tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" />'+name+'</td><td>'+cat+'</td><td>'+obj+'</td></tr>');
+            tr.push('<tr data-title="'+k+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" />'+title.name+'</td><td>'+title.category+'</td><td>'+obj+'</td></tr>');
         });
 
-        $titles.html(error+'<table class="table" width="100%"><thead><tr class="thead"><th>Titre</th><th>Catégorie</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
-
+        $titles.html(error+'<table class="table" width="100%" id="titles"><thead><tr class="thead"><th>Titre</th><th>Catégorie</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
+        $titles.find('table').tablesorter();
       });
 
     });
