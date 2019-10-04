@@ -188,6 +188,9 @@ table td,
     padding: 20px 10px 20px 10px!important;
 }
 }
+.media-date {
+	color: $color14; /* 2019 Texte date blog */
+}
 .media-object > a > .mask, .badge:not([class*="bg-"]) {
 	background-color: $color10; /* 2019 Couleur (+) news et date */
 }

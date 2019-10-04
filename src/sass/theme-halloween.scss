@@ -23,6 +23,9 @@ body {
   background-position: center top;
   background-size: cover;
 }
+.dropdown-inverse li > a:active {
+	font-weight: bold !important;
+}
 ::-webkit-scrollbar-thumb {
     background: $color1;
 }
@@ -185,6 +188,9 @@ table td,
     padding: 20px 10px 20px 10px!important;
 }
 }
+.media-date {
+	color: $color14; /* 2019 Texte date blog */
+}
 .media-object > a > .mask, .badge:not([class*="bg-"]) {
 	background-color: $color10; /* 2019 Couleur (+) news et date */
 }
@@ -217,12 +223,6 @@ a.rarity_basic {
 
 .widget_tags a:hover{
   background-color: $color1;
-}
-
-a:hover,
-a:focus,
-.dropdown-inverse li > a:active {
-	font-weight: bold !important;
 }
 /*Quantcast*/
 .qc-cmp-persistent-link {
