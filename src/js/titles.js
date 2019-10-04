@@ -1,15 +1,15 @@
 var _titles = {
   1 : {
-    'name' : 'Vallée de la Reine',
-    'ach' : 'Vallée de la Reine',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'cat' : '[&BPoAAAA=]',
+    'name' : 'Voyageur',
+    'ach' : 'Voyageur',
+    'guide' : '/pages/succes/general/',
+    'cat' : 'GW1',
   },
   2 : {
-    'name' : 'Vallée de la Reine',
-    'ach' : 'Vallée de la Reine',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'cat' : '[&BPoAAAA=]',
+    'name' : 'Guerrier(e) de guilde',
+    'ach' : 'Guerrier(e) de guilde',
+    'guide' : '/pages/succes/general/',
+    'cat' : 'GW1',
   },
 
 };
@@ -107,7 +107,7 @@ function _init_titles() {
                       cat = title.cat,
                       obj = (typeof(v.achievement) !== 'undefined') ? '<a href="'+guide+'" target="_blank">'+ach+'</a>' : 'Obtenu à '+v.ap_required+'<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />'; //A changer pour charger le nom du succes quand ca fonctionnera
 
-                  tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" />'+name+'</td><td>'+cat+'</td><td>'+obj+'</td></tr>');
+                  tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+' </td><td>'+cat+'</td><td>'+obj+'</td></tr>');
                 } else {
                   tr.push('<tr data-title="'+id+'"><td colspan="4"><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+' (Titre n°'+id+'), <em>informations manquantes</em></td></tr>');
                 }
@@ -133,13 +133,13 @@ function _init_titles() {
         var error = '<p style="color: red;">Impossible de récupérer les titres via l\'API, merci de réessayer plus tard.<br />Si le problème persiste, n\'hésitez pas à nous le signaler dans les commentaires.</p>';
 
         $.each(_titles, function(k, v) {
-          var id = title.id;
-
-            var title = _titles[id],
+          var id = v.id;
+          var title = _titles[id],
                 name = title.name,
                 guide = title.guide,
-                ach = title.ach,
-                cat = title.cat,
+                ach = title.achievement,
+                cat = title.category,
+                ap = title.points,
                 obj = (typeof(ach) !== 'undefined') ? '<a href="'+guide+'" target="_blank">'+ach+'</a>' : 'Obtenu à un palier de points de succès<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />'; //A changer pour charger le nom du succes quand ca fonctionnera
 
             tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" />'+name+'</td><td>'+cat+'</td><td>'+obj+'</td></tr>');
