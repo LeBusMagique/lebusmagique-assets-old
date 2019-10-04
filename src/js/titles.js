@@ -1,215 +1,13 @@
 var _titles = {
   1 : {
-    'map' : 'Vallée de la Reine',
+    'ach' : 'Vallée de la Reine',
     'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'wp' : '[&BPoAAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/24360" data-dbgw2fr-item="24360" data-dbgw2fr-lang="fr" target="_blank" class="rarity_fine"><img src="https://data.gw2.fr/db-icons/24360.png" class="dbgw2fr-tooltip-icon">Pavé de viande de volaille</a>'
+    'cat' : '[&BPoAAAA=]',
   },
   2 : {
-    'map' : 'Arche du Lion',
+    'ach' : 'Vallée de la Reine',
     'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'wp' : '[&BDEEAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/12209" target="_blank" class="rarity_fine" data-dbgw2fr-item="12209" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12209.png" class="dbgw2fr-tooltip-icon">Volaille grillée</a>'
-  },
-  3 : {
-    'map' : 'Arche du Lion',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'wp' : '[&BBAEAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/12148" target="_blank" class="rarity_fine" data-dbgw2fr-item="12148" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12148.png" class="dbgw2fr-tooltip-icon">Bifteck épicé</a>'
-  },
-  4 : {
-    'map' : 'Champs de ruine ',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'wp' : '[&BNMAAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/12429" target="_blank" class="rarity_fine" data-dbgw2fr-item="12429" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12429.png" class="dbgw2fr-tooltip-icon">Bavette très épicée</a>'
-  },
-  5 : {
-    'map' : 'Promontoire divin',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'wp' : '[&BCoDAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/12466" target="_blank" class="rarity_fine" data-dbgw2fr-item="12466" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12466.png" class="dbgw2fr-tooltip-icon">Assiette de bavette relevée</a>'
-  },
-  6 : {
-    'map' : 'Cimesèche',
-    'map_url' : '/pages/mises-a-jour-passees/col-aride/',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'wp' : '[&BIAHAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/66539" target="_blank" class="rarity_fine" data-dbgw2fr-item="66539" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/66539.png" class="dbgw2fr-tooltip-icon">Bol de farce pour sorbet à la figue de barbarie</a>'
-  },
-  7 : {
-    'map' : 'Cimesèche',
-    'map_url' : '/pages/mises-a-jour-passees/col-aride/',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'wp' : '[&BHoHAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/38213" target="_blank" class="rarity_fine" data-dbgw2fr-item="38213" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/38213.png" class="dbgw2fr-tooltip-icon">Bol de glace citron-gingembre</a>'
-  },
-  8 : {
-    'map' : 'Contrées sauvages d\'Argent ',
-    'map_url' : '/pages/mises-a-jour-passees/les-contrees-sauvages-d-argent/',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'wp' : '[&BKcHAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/38210" target="_blank" class="rarity_fine" data-dbgw2fr-item="38210" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/38210.png" class="dbgw2fr-tooltip-icon">Bol de glace mangue-safran</a>'
-  },
-  9 : {
-    'map' : 'Contrées sauvages d\'Argent ',
-    'map_url' : '/pages/mises-a-jour-passees/les-contrees-sauvages-d-argent/',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'wp' : '[&BLcHAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/38211" target="_blank" class="rarity_fine" data-dbgw2fr-item="38211" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/38211.png" class="dbgw2fr-tooltip-icon">Bol de glace à la pêche et coulis de framboise</a>'
-  },
-  10 : {
-    'map' : 'Le Bosquet (jour)',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'wp' : '[&BLwEAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/24360" target="_blank" class="rarity_fine" data-dbgw2fr-item="24360" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/24360.png" class="dbgw2fr-tooltip-icon">Pavé de viande de volaille</a>'
-  },
-  11 : {
-    'map' : 'Le Bosquet (nuit)',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
-    'wp' : '[&BHgEAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/24360" target="_blank" class="rarity_fine" data-dbgw2fr-item="24360" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/24360.png" class="dbgw2fr-tooltip-icon">Pavé de viande de volaille</a>'
-  },
-  12 : {
-    'map' : 'Vallée de la reine ',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chats-des-classes.html',
-    'wp' : '[&BO8AAAA=]',
-    'food' : '<img src="/medias/images/guerrier.png" width="18" /> - <a href="https://db.gw2.fr/item/12213" target="_blank" class="rarity_fine" data-dbgw2fr-item="12213" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12213.png" class="dbgw2fr-tooltip-icon">Cheeseburger</a>'
-  },
-  13 : {
-    'map' : 'Vallée de la reine',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chats-des-classes.html',
-    'wp' : '[&BO8AAAA=]',
-    'food' : '<img src="/medias/images/envouteur.png" width="18" /> - <a href="https://db.gw2.fr/item/20318" target="_blank" class="rarity_basic" data-dbgw2fr-item="20318" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/20318.png" class="dbgw2fr-tooltip-icon">Tonique mystérieux</a>'
-  },
-  14 : {
-    'map' : 'Forêt de Caledon ',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chats-des-classes.html',
-    'wp' : '[&BDQBAAA=]',
-    'food' : '<img src="/medias/images/rodeur.png" width="18" /> - <a href="https://db.gw2.fr/item/8752" target="_blank" class="rarity_basic" data-dbgw2fr-item="8752" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/8752.png" class="dbgw2fr-tooltip-icon">Cosse de graine curative</a>'
-  },
-  15 : {
-    'map' : 'Province de Métrica',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chats-des-classes.html',
-    'wp' : '[&BEAAAAA=]',
-    'food' : '<img src="/medias/images/gardien.png" width="18" /> - <a href="https://db.gw2.fr/item/72575" target="_blank" class="rarity_rare" data-dbgw2fr-item="72575" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/72575.png" class="dbgw2fr-tooltip-icon">Bol de soupe de moules au curry</a>'
-  },
-  16 : {
-    'map' : 'Forêt de Caledon',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chats-des-classes.html',
-    'wp' : '[&BDQBAAA=]',
-    'food' : '<img src="/medias/images/elementaliste.png" width="18" /> - <a href="https://db.gw2.fr/item/8517" target="_blank" class="rarity_basic" data-dbgw2fr-item="8517" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/8517.png" class="dbgw2fr-tooltip-icon">Tranche de gâteau arc-en-ciel</a>'
-  },
-  17 : {
-    'map' : 'Plaine d\'Ashford',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chats-des-classes.html',
-    'wp' : '[&BIABAAA=]',
-    'food' : '<img src="/medias/images/ingenieur.png" width="18" /> - <a href="https://db.gw2.fr/item/67371" target="_blank" class="rarity_masterwork" data-dbgw2fr-item="67371" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/67371.png" class="dbgw2fr-tooltip-icon">Flasque d\'huile de citrouille</a>'
-  },
-  18 : {
-    'map' : 'Cœur des Brumes',
-    'map_url' : '/pages/les-guides-du-passager/dossier-jcj/coeur-des-brumes.html',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chats-des-classes.html',
-    'food' : '<img src="/medias/images/revenant-tango-icon-20px.png" width="18" /> - 39&nbsp;&times; <a href="https://db.gw2.fr/item/12134" target="_blank" class="rarity_basic" data-dbgw2fr-item="12134" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12134.png" class="dbgw2fr-tooltip-icon">Carotte</a>'
-  },
-  19 : {
-    'map' : 'Plaine d\'Ashford',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chats-des-classes.html',
-    'wp' : '[&BIABAAA=]',
-    'food' : '<img src="/medias/images/voleur.png" width="18" /> - <a href="https://db.gw2.fr/item/8764" target="_blank" class="rarity_basic" data-dbgw2fr-item="8764" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/8764.png" class="dbgw2fr-tooltip-icon">Plumes de harpie</a>'
-  },
-  20 : {
-    'map' : 'Contrefort du voyageur',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chats-des-classes.html',
-    'wp' : '[&BHQBAAA=]',
-    'food' : '<img src="/medias/images/necromant.png" width="18" /> - <a href="https://db.gw2.fr/item/8535" target="_blank" class="rarity_basic" data-dbgw2fr-item="8535" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/8535.png" class="dbgw2fr-tooltip-icon">Gâteau grogneur</a>'
-  },
-  21 : {
-    'map' : 'Baie des Braises',
-    'map_url' : '/pages/gw2-hearth-of-thorns/baie-des-braises/',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/les-chats-de-la-baie-des-braises.html',
-    'wp' : '[&BFUJAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/12466" target="_blank" class="rarity_fine" data-dbgw2fr-item="12466" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12466.png" class="dbgw2fr-tooltip-icon">Assiette de bavette relevée</a>'
-  },
-  22 : {
-    'map' : 'Baie des Braises',
-    'map_url' : '/pages/gw2-hearth-of-thorns/baie-des-braises/',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/les-chats-de-la-baie-des-braises.html',
-    'wp' : '[&BHgJAAA=]',
-    'food' : '3&nbsp;&times; <a href="https://db.gw2.fr/item/12544" target="_blank" class="rarity_basic" data-dbgw2fr-item="12544" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12544.png" class="dbgw2fr-tooltip-icon">Piment Bhut Jolokia</a>'
-  },
-  23 : {
-    'map' : 'Instance personnelle',
-    'map_url' : '/pages/les-guides-du-passager/farm/l-instance-personnelle.html',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chat-de-la-sorciere.html',
-    'food' : '<a href="https://db.gw2.fr/item/23763" target="_blank" class="rarity_masterwork" data-dbgw2fr-item="23763" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/23763.png" class="dbgw2fr-tooltip-icon">Grenouille en bocal</a>'
-  },
-  24 : {
-    'map' : 'Confins de Givramer',
-    'map_url' : '/pages/gw2-hearth-of-thorns/fissure-dans-la-glace/',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/leopard-des-neiges.html',
-    'wp' : '[&BH0JAAA=]'
-  },
-  25 : {
-    'map' : 'Citadelle noire',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-givres.html',
-    'wp' : '[&BDcEAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/12444" target="_blank" class="rarity_fine" data-dbgw2fr-item="12444" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12444.png" class="dbgw2fr-tooltip-icon">Bol de soupe poireau-volaille</a>'
-  },
-  26 : {
-    'map' : 'Hoelbrak',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-givres.html',
-    'wp' : '[&BIcDAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/12443" target="_blank" class="rarity_fine" data-dbgw2fr-item="12443" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12443.png" class="dbgw2fr-tooltip-icon">Bol de soupe volaille-légumes d\'hiver</a>'
-  },
-  27 : {
-    'map' : 'Rata Sum',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-givres.html',
-    'wp' : '[&BLgEAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/12481" target="_blank" class="rarity_fine" data-dbgw2fr-item="12481" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12481.png" class="dbgw2fr-tooltip-icon">Bol de soupe volaille-citronnelle</a>'
-  },
-  28 : {
-    'map' : 'Le Bosquet',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-givres.html',
-    'wp' : '[&BLwEAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/12480" target="_blank" class="rarity_fine" data-dbgw2fr-item="12480" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/12480.png" class="dbgw2fr-tooltip-icon">Bol de soupe de volaille aux arômes de safran</a>'
-  },
-  29 : {
-    'map' : 'Lac Doric',
-    'map_url' : '/pages/gw2-hearth-of-thorns/lac-doric/',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chat-fantome-et-dame-wisteria-moustachnom.html',
-    'wp' : '[&BPoAAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/68409" target="_blank" class="rarity_masterwork" data-dbgw2fr-item="68409" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/68409.png" class="dbgw2fr-tooltip-icon">Bol de goulash à la pierre de sang</a>'
-  },
-  32 : {
-    'map' : 'Lac Doric',
-    'map_url' : '/pages/gw2-hearth-of-thorns/lac-doric/',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chat-fantome-et-dame-wisteria-moustachnom.html',
-    'wp' : '[&BK8JAAA=]',
-    'food' : '<a href="https://db.gw2.fr/item/36076" target="_blank" class="rarity_fine" data-dbgw2fr-item="36076" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/36076.png" class="dbgw2fr-tooltip-icon">Fantômes à la fraise</a>'
-  },
-  33 : {
-    'map' : 'Super Adventure Box (monde 2 zone 2)',
-    'map_url' : 'https://www.lebusmagique.fr/sab',
-    'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/chats-de-la-sab.html',
-    'wp' : '[&BBQEAAA=]',
-    'food' : 'Piranha'
-  },
-  35 : {
-    'map' : 'Fractale de l\'Observatoire détruit',
-    'map_url' : 'https://www.lebusmagique.fr/pages/expeditions/fractales-des-brumes/fractale-de-l-observatoire-detruit.html',
-    'guide' : '/pages/guides/home/chats/simon-le-chat-cosmique-de-l-observatoire-detruit.html',
-    'wp' : '[&BDAEAAA=]',
-    'food' : 'Voir le guide pour plus de détails'
-  },
-  36: {
-    'map' : 'Monde contre Monde',
-    'guide' : '/pages/guides/home/chats/chat-holographique-et-gadgets-felins.html',
-    'food' : '<a href="https://db.gw2.fr/item/78320" target="_blank" class="rarity_fine" data-dbgw2fr-item="78320" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/78320.png" class="dbgw2fr-tooltip-icon">Conserve de chili à la viande pimenté</a>'
-  },
-  37: {
-    'map' : 'Monde contre Monde',
-    'guide' : '/pages/guides/home/chats/chat-holographique-et-gadgets-felins.html',
-    'food' : '<a href="https://db.gw2.fr/item/19678" target="_blank" class="rarity_legendary" data-dbgw2fr-item="19678" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/19678.png" class="dbgw2fr-tooltip-icon">Don de combat</a>'
+    'cat' : '[&BPoAAAA=]',
   },
 
 };
@@ -279,9 +77,9 @@ function _init_titles() {
             $.each(res, function(k, v) {
               var id = v.id;
               var name = v.name;
-			  var ap = v.ap_required;
-			  var ach = v.achievement;
-			  var guide = v.guide;
+			        var ap = v.ap_required;
+			        var ach = v.achievement;
+			        var guide = v.guide;
 
               if(typeof(_titles[id]) !== 'undefined') {
                 var title = _titles[id],
