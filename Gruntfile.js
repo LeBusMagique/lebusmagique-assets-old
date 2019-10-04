@@ -39,7 +39,10 @@ module.exports = function(grunt) {
           'dist/lebusmagique.sab.min.js': 'src/js/sab.js',
           'dist/lebusmagique.guild-decorations.min.js': 'src/js/guild-decorations.js',
           'dist/lebusmagique.farm-cles.min.js': 'src/js/farm-cles.js',
-          'dist/lebusmagique.titles.min.js': 'src/js/titles.js',
+          'dist/lebusmagique.titles.min.js': [
+            'src/js/titles.data.js',
+            'src/js/titles.js'
+          ],
           'dist/assets/js/jquery.titlesequence.min.js': 'src/js/jquery.titlesequence.js',
         }
       }
