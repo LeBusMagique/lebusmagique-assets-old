@@ -852,7 +852,7 @@ var _titles = {
 		'category': '',
 	},
 	274: {
-		'name': 'Conteur d'Orr',
+		'name': 'Conteur d\'Orr',
 		'achievement': '',
 		'guide': '',
 		'category': '',
@@ -894,7 +894,7 @@ var _titles = {
 		'category': '',
 	},
 	283: {
-		'name': 'Ami d'Amnoon',
+		'name': 'Ami d\'Amnoon',
 		'achievement': '',
 		'guide': '',
 		'category': '',
