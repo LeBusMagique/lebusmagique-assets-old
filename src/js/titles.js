@@ -1,19 +1,3 @@
-var _titles = {
-  1 : {
-    'name' : 'Voyageur',
-    'ach' : 'Voyageur',
-    'guide' : '/pages/succes/general/',
-    'cat' : 'GW1',
-  },
-  2 : {
-    'name' : 'Guerrier(e) de guilde',
-    'ach' : 'Guerrier(e) de guilde',
-    'guide' : '/pages/succes/general/',
-    'cat' : 'GW1',
-  },
-
-};
-
 function get_titles() {
   var $titles_api_key = $('[data-titles] input#titles_api_key');
   if( $titles_api_key.val().length > 0 ) {
@@ -103,8 +87,8 @@ function _init_titles() {
                 if(typeof(_titles[id]) !== 'undefined') {
                   var title = _titles[id],
                       guide = title.guide,
-                      ach = title.ach,
-                      cat = title.cat,
+                      ach = title.achievement,
+                      cat = title.category,
                       obj = (typeof(v.achievement) !== 'undefined') ? '<a href="'+guide+'" target="_blank">'+ach+'</a>' : 'Obtenu à '+v.ap_required+'<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />'; //A changer pour charger le nom du succes quand ca fonctionnera
 
                   tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+' </td><td>'+cat+'</td><td>'+obj+'</td></tr>');
@@ -140,7 +124,7 @@ function _init_titles() {
                 ach = title.achievement,
                 cat = title.category,
                 ap = title.points,
-                obj = (typeof(ach) !== 'undefined') ? '<a href="'+guide+'" target="_blank">'+ach+'</a>' : 'Obtenu à un palier de points de succès<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />'; //A changer pour charger le nom du succes quand ca fonctionnera
+                obj = (typeof(ach) !== 'undefined') ? '<a href="'+guide+'" target="_blank">'+ach+'</a>' : 'Obtenu à '+ap+'<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />'; //A changer pour charger le nom du succes quand ca fonctionnera
 
             tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" />'+name+'</td><td>'+cat+'</td><td>'+obj+'</td></tr>');
         });
