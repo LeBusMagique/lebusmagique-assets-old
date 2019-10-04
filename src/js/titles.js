@@ -1,10 +1,12 @@
 var _titles = {
   1 : {
+    'name' : 'Vallée de la Reine',
     'ach' : 'Vallée de la Reine',
     'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
     'cat' : '[&BPoAAAA=]',
   },
   2 : {
+    'name' : 'Vallée de la Reine',
     'ach' : 'Vallée de la Reine',
     'guide' : '/pages/les-guides-du-passager/guide-lvl-80/chats/des-chats-pour-votre-instance-personnelle.html',
     'cat' : '[&BPoAAAA=]',
@@ -105,7 +107,7 @@ function _init_titles() {
                       cat = title.cat,
                       obj = (typeof(v.achievement) !== 'undefined') ? '<a href="'+guide+'" target="_blank">'+ach+'</a>' : 'Obtenu à '+v.ap_required+'<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />'; //A changer pour charger le nom du succes quand ca fonctionnera
 
-                  tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+'</td><td>'+cat+'</td><td>'+obj+'</td></tr>');
+                  tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" />'+name+'</td><td>'+cat+'</td><td>'+obj+'</td></tr>');
                 } else {
                   tr.push('<tr data-title="'+id+'"><td colspan="4"><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+' (Titre n°'+id+'), <em>informations manquantes</em></td></tr>');
                 }
@@ -131,16 +133,16 @@ function _init_titles() {
         var error = '<p style="color: red;">Impossible de récupérer les titres via l\'API, merci de réessayer plus tard.<br />Si le problème persiste, n\'hésitez pas à nous le signaler dans les commentaires.</p>';
 
         $.each(_titles, function(k, v) {
-          var id = v.id;
+          var id = title.id;
 
-          var title = _titles[id],
-              map = (typeof(v.map_url) !== 'undefined') ? '<a href="'+v.map_url+'" target="_blank">'+v.map+'</a>' : v.map,
-              wp = (typeof(v.wp) !== 'undefined') ? '<copy-button target-text="Titre n°'+id+' '+v.wp+'" id="copy-button"><img src="https://www.lebusmagique.fr/medias/images/waypoint-map-icon.png" /> '+v.wp+'</copy-button>' : '&nbsp;',
-              guide = (typeof(v.guide) != 'undefined') ? '<a href="'+v.guide+'" target="_blank">Guide</a>' : '&nbsp;',
-              food = (typeof(v.food) !== 'undefined') ? v.food : 'Aucun objet particulier';
+            var title = _titles[id],
+                name = title.name,
+                guide = title.guide,
+                ach = title.ach,
+                cat = title.cat,
+                obj = (typeof(ach) !== 'undefined') ? '<a href="'+guide+'" target="_blank">'+ach+'</a>' : 'Obtenu à un palier de points de succès<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />'; //A changer pour charger le nom du succes quand ca fonctionnera
 
-          tr.push('<tr data-title="'+id+'"><td>'+map+'</td><td>'+food+'</td><td style="width: 110px;">'+wp+'</td></tr>');
-
+            tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" />'+name+'</td><td>'+cat+'</td><td>'+obj+'</td></tr>');
         });
 
         $titles.html(error+'<table class="table" width="100%"><thead><tr class="thead"><th>Titre</th><th>Catégorie</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
