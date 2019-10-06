@@ -76,6 +76,7 @@
 	@include my-awesome-icon('/s3/', '1677315.png');
 	@include my-awesome-icon('/pof-actes-1-a-3/', 'pofacte3.png');
   @include my-awesome-icon('/s4/', 'longuevieliche.png');
+  @include my-awesome-icon('/s5/', 'loliesparlesanggoicone.png');
 
 	// Succès > Général
 	@include my-awesome-icon('/general/', 'ic.ne-succ.s.png');
@@ -205,6 +206,8 @@
 	@include my-awesome-icon('/forteresse-des-fideles-succes.html', '48px-spirit-vale-achievements-.png');
 	@include my-awesome-icon('/bastion-du-penitent-succes.html', '48px-spirit-vale-achievements-.png');
 	@include my-awesome-icon('/salle-des-chaines-succes.html', '48px-spirit-vale-achievements-.png');
+  @include my-awesome-icon('/gambit-de-forgeconte-succes.html', '48px-spirit-vale-achievements-.png');
+	@include my-awesome-icon('/la-cle-d-ahdashim-succes.html', '48px-spirit-vale-achievements-.png');
 
 	// Succès > Collections (voir à la fin)
 	@include my-awesome-icon('/les-collections/', 'collectionicone.png');

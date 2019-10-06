@@ -66,6 +66,7 @@ li.rss_item > a,
   @include hot-pof-icon('/s3/', $hot);
   @include hot-pof-icon('/pof-actes-1-a-3/', $pof);
   @include hot-pof-icon('/s4/', $pof);
+  @include hot-pof-icon('/s5/', $pof);
   @include hot-pof-icon('/succes/general/explorateur/esprit-du-tigre.html', $hot);
   @include hot-pof-icon('/succes/heart-of-thorns/', $hot);
   @include hot-pof-icon('/preservation-de-la-magie.html', $hot);
@@ -130,6 +131,7 @@ li.rss_item > a,
   @include hot-pof-icon('/saison-3.html', $hot);
   @include hot-pof-icon('/pof', $pof);
   @include hot-pof-icon('/saison-4.html', $pof);
+  @include hot-pof-icon('/saison-5.html', $pof);
   @include hot-pof-icon('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof, 1);
   @include hot-pof-icon('/maitrises/liste-des-maitrises.html', $hot);
   @include hot-pof-icon('/maitrises/liste-des-maitrises-1.html', $pof);
@@ -176,6 +178,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/s3/', $hot);
   @include hot-pof-icon-content('/pof-actes-1-a-3/', $pof);
   @include hot-pof-icon-content('/s4/', $pof);
+  @include hot-pof-icon-content('/s5/', $pof);
   @include hot-pof-icon-content('/succes/general/explorateur/esprit-du-tigre.html', $hot);
   @include hot-pof-icon-content('/succes/heart-of-thorns/', $hot);
   @include hot-pof-icon-content('/preservation-de-la-magie.html', $hot);
@@ -240,6 +243,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/saison-3.html', $hot);
   @include hot-pof-icon-content('/pof.html', $pof);
   @include hot-pof-icon-content('/saison-4.html', $pof);
+  @include hot-pof-icon-content('/saison-5.html', $pof);
   @include hot-pof-icon-content('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof, 1);
   @include hot-pof-icon-content('/maitrises/liste-des-maitrises.html', $hot);
   @include hot-pof-icon-content('/maitrises/liste-des-maitrises-1.html', $pof);
