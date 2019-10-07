@@ -66,6 +66,7 @@ module.exports = function(grunt) {
           'dist/lebusmagique.theme-1avril.min.css': 'src/sass/theme-1avril.scss',
           'dist/lebusmagique.guild-decorations.min.css': 'src/sass/guild-decorations.scss',
           'dist/lebusmagique.farm-cles.min.css': 'src/sass/farm-cles.scss',
+          'dist/lebusmagique.documentation.min.css': 'src/sass/documentation.scss',
           'dist/assets/css/jquery.titlesequence.min.css': 'src/sass/jquery.titlesequence.scss',
         }
       }
