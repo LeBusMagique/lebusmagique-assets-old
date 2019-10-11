@@ -4,8 +4,17 @@
     display: flex;
     justify-content: space-between;
 
+    @media screen and (max-width: 840px) {
+      display: block;
+    }
+
     ul, .preview {
       width: calc(50% - .5em);
+
+      @media screen and (max-width: 840px) {
+        width: 100%;
+        box-sizing: border-box;
+      }
     }
 
     .preview {
@@ -128,6 +137,11 @@
       overflow-y: scroll;
       padding: 3px;
 
+      @media screen and (max-width: 840px) {
+        max-height: 50vh;
+        margin-bottom: 1em;
+      }
+
       li {
         display: inline-block;
         border-radius: 3px;
@@ -190,10 +204,6 @@
 
   .icon {
     background-image: url(/assets/img/guilds/decorations/no-icon.png);
-  }
-
-  .tools {
-    display: flex;
   }
 
   input#search {
@@ -270,6 +280,23 @@
     }
   }
 
+  .tools {
+    display: flex;
+
+    @media screen and (max-width: 600px) {
+      display: block;
+
+      input#search {
+        margin-bottom: 1em;
+      }
+
+      ul.list-inline {
+        margin-left: 0 !important;
+        display: inline-block;
+      }
+    }
+  }
+
   $rarity-list: 'Junk', 'Basic', 'Fine', 'Masterwork', 'Rare', 'Exotic', 'Ascended', 'Legendary', 'Guild-Ingredient';
   $rarity-colors: #AAA #FFF #62A4DA #1a9306 #fcd00b #ffa405 #fb3e8d #4C139D #FFF;
 
@@ -290,6 +317,8 @@
       border: 0 !important;
     }
   }
+
+
 
 }
 
