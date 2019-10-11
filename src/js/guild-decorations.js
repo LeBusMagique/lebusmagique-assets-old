@@ -263,11 +263,11 @@ function _init_guild_decorations() {
 
         if(typeof(res.prices) !== 'undefined') {
           var tbPrices = [];
-          tbPrices.push('<h2>'+i18n.pricedetails+'</h2><table cellpadding="5" cellspacing="0" border="1"><thead><tr><th>'+i18n.item+'</th><th>'+i18n.qty+'</th><th>'+i18n.unitprice+'</th><th>'+i18n.totalprice+'</th></tr></thead><tbody>');
+          tbPrices.push('<h2>'+i18n.pricedetails+'</h2><div style="overflow-x:auto;"><table cellpadding="5" cellspacing="0" border="1"><thead><tr><th>'+i18n.item+'</th><th>'+i18n.qty+'</th><th>'+i18n.unitprice+'</th><th>'+i18n.totalprice+'</th></tr></thead><tbody>');
           $.each(res.prices, function(k, v) {
             tbPrices.push('<tr><td class="rarity-'+v.rarity+'"><img src="'+v.icon+'" width="18" /> '+v.name+'</td><td>'+v.quantity+'</td><td>'+doubleDotsToHTMLcurrencies(v.unit_price)+'</td><td>'+doubleDotsToHTMLcurrencies(v.total_price)+'</td></tr>');
           });
-          tbPrices.push('</tbody></table><p><small>'+res.last_update+'</small></p>');
+          tbPrices.push('</tbody></table></div><p><small>'+res.last_update+'</small></p>');
           $preview.append(tbPrices.join(''));
         }
 
