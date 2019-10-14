@@ -207,12 +207,12 @@ var _cats = {
   36: {
     'map' : 'Monde contre Monde',
     'guide' : '/pages/guides/home/chats/chat-holographique-et-gadgets-felins.html',
-    'food' : '<a href="https://db.gw2.fr/item/78320" target="_blank" class="rarity_fine" data-dbgw2fr-item="78320" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/78320.png" class="dbgw2fr-tooltip-icon">Conserve de chili à la viande pimenté</a>'
+    'food' : '<a href="https://db.gw2.fr/item/19678" target="_blank" class="rarity_legendary" data-dbgw2fr-item="19678" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/19678.png" class="dbgw2fr-tooltip-icon">Don de combat</a>'
   },
   37: {
     'map' : 'Monde contre Monde',
     'guide' : '/pages/guides/home/chats/chat-holographique-et-gadgets-felins.html',
-    'food' : '<a href="https://db.gw2.fr/item/19678" target="_blank" class="rarity_legendary" data-dbgw2fr-item="19678" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/19678.png" class="dbgw2fr-tooltip-icon">Don de combat</a>'
+    'food' : '<a href="https://db.gw2.fr/item/78320" target="_blank" class="rarity_fine" data-dbgw2fr-item="78320" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/78320.png" class="dbgw2fr-tooltip-icon">Conserve de chili à la viande pimenté</a>'
   },
 
 };
