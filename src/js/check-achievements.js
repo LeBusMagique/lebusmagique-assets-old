@@ -142,19 +142,33 @@ function init_check_achievements_form() {
   } else {
     target = $("#content #view-page #rows > .row-container").first();
   }
-
-  target.before(
-    '<div id="check-achievements-form">' +
-      '<h4>Suivez votre progression</h4>' +
-      '<div class="inner">' +
-        '<p><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître votre avancement des succès suivants. Les données sont mises à jour toutes les 5 minutes.</p>' +
-        '<p><strong>Légende :</strong> <i class="fa fa-key"></i> Clé d\'API requise <i class="fa fa-lock"></i> À déverrouiller <i class="fa fa-times" style="color:red;"></i> À faire <i class="fa fa-check" style="color:lightgreen;"></i> Terminé</p>' +
-        '<input type="text" id="achievements_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level">' +
-        '<button id="achievements_send" class="btn btn-primary">Valider</button>' +
-        '<button id="achievements_reset" class="btn btn-error pull-right">Réinitialiser</button>' +
-      '</div>' +
-    '</div>'
-  );
+  if(document.URL.indexOf("/en/") >= 0){
+    target.before(
+      '<div id="check-achievements-form">' +
+        '<h4>Follow your progress</h4>' +
+        '<div class="inner">' +
+          '<p><a href="https://account.arena.net/applications/create" target="_blank">Create an API key</a>  (check "progression") and paste it in the field below to see how well you\'ve progressed with your achievements. Data are updated every 5 minutes.</p>' +
+          '<p><strong>Légende :</strong> <i class="fa fa-key"></i> API key required <i class="fa fa-lock"></i> To unlock <i class="fa fa-times" style="color:red;"></i> To do <i class="fa fa-check" style="color:lightgreen;"></i> Completed</p>' +
+          '<input type="text" id="achievements_api_key" placeholder="Paste your API key here" class="input-block-level">' +
+          '<button id="achievements_send" class="btn btn-primary">Apply</button>' +
+          '<button id="achievements_reset" class="btn btn-error pull-right">Reset</button>' +
+        '</div>' +
+      '</div>'
+    );
+  } else {
+    target.before(
+      '<div id="check-achievements-form">' +
+        '<h4>Suivez votre progression</h4>' +
+        '<div class="inner">' +
+          '<p><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître votre avancement des succès suivants. Les données sont mises à jour toutes les 5 minutes.</p>' +
+          '<p><strong>Légende :</strong> <i class="fa fa-key"></i> Clé d\'API requise <i class="fa fa-lock"></i> À déverrouiller <i class="fa fa-times" style="color:red;"></i> À faire <i class="fa fa-check" style="color:lightgreen;"></i> Terminé</p>' +
+          '<input type="text" id="achievements_api_key" placeholder="Collez votre clé puis validez" class="input-block-level">' +
+          '<button id="achievements_send" class="btn btn-primary">Valider</button>' +
+          '<button id="achievements_reset" class="btn btn-error pull-right">Réinitialiser</button>' +
+        '</div>' +
+      '</div>'
+    );
+  }
 }
 
 
