@@ -67,7 +67,6 @@ var hot_urls = [
       '/m-o-x-pour-votre-instance.html',
       '/guides/guides-jce-avances/guide-jce-avance-le-chronomancien.html',
       '/guides/guides-jce-avances/support-en-raid-druide.html',
-    	'/outils-gw2/decorations-de-hall-de-guilde.html',
       '/maitre-du-nid.html',
       '/etudiant-prefere-de-zinn.html',
     	'/expedition-acquerir-son-hall-de-guilde.html'
@@ -111,6 +110,7 @@ var hot_urls = [
       '/points-de-heros/',
 			'/optimisation-du-deverrouillage-des-maitrises.html',
 			'/raids/',
+      '/outils-gw2/decorations-de-hall-de-guilde.html',
 			'/succes/les-collections/colifichets-legendaires/',
 			'/precurseurs-saison-3.html',
       '/armes-des-brumes.html',
