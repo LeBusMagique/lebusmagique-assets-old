@@ -219,11 +219,11 @@
 	@include my-awesome-icon('/collections-rares/', 'rare-collections.png');
 	@include my-awesome-icon('/collections-festivalieres/', 'collections-festivalieres.png');
 	@include my-awesome-icon('/presence-hivernale.html', 'crpresencehivernale.png');
-	@include my-awesome-icon('/collection-rare-la-super-adventure.html', 'suabbleu.png');
-	@include my-awesome-icon('/collection-rare-le-roi-crapaud.html', 'suabvert.png');
-	@include my-awesome-icon('/collection-rare-le-sorcier-de-la-tempete.html', 'suabjaune.png');
-	@include my-awesome-icon('/collection-rare-l-empereur.html', 'suaborange.png');
-	@include my-awesome-icon('/collection-rare-l-assassin-cramoisi.html', 'suabrouge.png');
+	@include my-awesome-icon('/la-super-adventure.html', 'suabbleu.png');
+	@include my-awesome-icon('/le-roi-crapaud.html', 'suabvert.png');
+	@include my-awesome-icon('/le-sorcier-de-la-tempete.html', 'suabjaune.png');
+	@include my-awesome-icon('/l-empereur.html', 'suaborange.png');
+	@include my-awesome-icon('/l-assassin-cramoisi.html', 'suabrouge.png');
 	@include my-awesome-icon('/collections-de-specialisation/', 'specialization-collections.png');
 	@include my-awesome-icon('/armes-legendaires/', 'legendary-weapons.png');
 	@include my-awesome-icon('/sacs-a-dos-legendaires/', 'legendary-backpacks.png');
@@ -231,6 +231,8 @@
 	@include my-awesome-icon('/collections-du-lion-noir/', 'succes-de-collections-du-lion-noir.png');
 	@include my-awesome-icon('/jardinier-assidu.html', 'gardener.png');
 	@include my-awesome-icon('/colifichets-legendaires/', '1730770.png');
+  @include my-awesome-icon('/collections-festivalieres/halloween', '1862652.png');
+  @include my-awesome-icon('/collections-festivalieres/hivernel', 'le-merveilleux-atelier-du-fabricant-de-jouets.png');
 
 	// Succès > HV
 	@include my-awesome-icon('histoire-vivante.html', 'icone-etoile-histoire-vivante.png');
