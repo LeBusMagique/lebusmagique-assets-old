@@ -123,10 +123,13 @@
 
 	// Succès > Festivals > Halloween
 	@include my-awesome-icon('/halloween/', 'ombre-du-roi-dement.png');
+  @include my-awesome-icon('/halloween/activites/', '20px-event-pumpkin-map-icon-.png');
 	@include my-awesome-icon('/garde-robe-lunatique.html', '1862651.png');
 	@include my-awesome-icon('/ombre-du-roi-dement.html', '1862652.png');
+  @include my-awesome-icon('/fous-mefaits.html', '1862652.png');
 	@include my-awesome-icon('/succes-ombre-du-roi-dement.html', 'ombre-du-roi-dement.png');
-	@include my-awesome-icon('/ombre-du-roi-dement', 'ombre-du-roi-dement.png');
+  @include my-awesome-icon('/farm-du-labyrinthe-du-roi-dement.html', 'porte-du-roi-dement.png');
+  @include my-awesome-icon('/ascension-vers-la-folie.html', 'porte-du-prince-sanglant.png');
 
 	// Succès > Festivals > Hivernel
 	@include my-awesome-icon('/hivernel/', 'le-merveilleux-atelier-du-fabricant-de-jouets.png');
