@@ -53,6 +53,12 @@ $color: #ca953b;
     color: #ffe0a7 !important;
     text-shadow: 1px 1px 0 #000;
     line-height: 1.2;
+
+    small {
+      color: #fff;
+      font-style: normal;
+      font-size: .8em;
+    }
   }
 
   ul {
