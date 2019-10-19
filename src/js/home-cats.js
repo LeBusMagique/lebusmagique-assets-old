@@ -197,6 +197,12 @@ var _cats = {
     'wp' : '[&BBQEAAA=]',
     'food' : 'Piranha'
   },
+  34 : {
+    'map' : 'Rata Sum',
+    'guide' : '/pages/guides/home/chats/chat-holographique-et-gadgets-felins.html',
+    'wp' : '[&BLgEAAA=]',
+    'food' : 'Chat-Holographique - <a href="https://db.gw2.fr/item/84314" target="_blank" class="rarity_exotic" data-dbgw2fr-item="84314" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/84314.png" class="dbgw2fr-tooltip-icon">Chaton holographique</a>'
+  },
   35 : {
     'map' : 'Fractale de l\'Observatoire détruit',
     'map_url' : 'https://www.lebusmagique.fr/pages/expeditions/fractales-des-brumes/fractale-de-l-observatoire-detruit.html',
@@ -207,12 +213,12 @@ var _cats = {
   36: {
     'map' : 'Monde contre Monde - Carte alpine',
     'guide' : '/pages/guides/home/chats/chat-holographique-et-gadgets-felins.html',
-    'food' : '<a href="https://db.gw2.fr/item/19678" target="_blank" class="rarity_legendary" data-dbgw2fr-item="19678" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/19678.png" class="dbgw2fr-tooltip-icon">Don de combat</a>'
+    'food' : 'Chat-commandant bleu - <a href="https://db.gw2.fr/item/19678" target="_blank" class="rarity_legendary" data-dbgw2fr-item="19678" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/19678.png" class="dbgw2fr-tooltip-icon">Don de combat</a>'
   },
   37: {
     'map' : 'Monde contre Monde - Carte désertique',
     'guide' : '/pages/guides/home/chats/chat-holographique-et-gadgets-felins.html',
-    'food' : '<a href="https://db.gw2.fr/item/78320" target="_blank" class="rarity_fine" data-dbgw2fr-item="78320" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/78320.png" class="dbgw2fr-tooltip-icon">Conserve de chili à la viande pimenté</a>'
+    'food' : 'Chat-commandant jaune - <a href="https://db.gw2.fr/item/78320" target="_blank" class="rarity_fine" data-dbgw2fr-item="78320" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/78320.png" class="dbgw2fr-tooltip-icon">Conserve de chili à la viande pimenté</a>'
   },
 
 };
