@@ -91,6 +91,9 @@ function event_get_icon(dungeon) {
   else if(dungeon == "Mission d'attaque"){
     icon = "http://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_missiondattaque.png";
   }
+  else if(dungeon == "Le Bus Maudit"){
+    icon = "https://event.lebusmagique.fr/raidplanner/files/icons/dungeons/dungeon_logohalloweenlbmvicone.png";
+  }
 
   return icon;
 }
