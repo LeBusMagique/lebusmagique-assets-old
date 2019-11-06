@@ -269,6 +269,7 @@
 	@include my-awesome-icon('/glyphes-de-recolte.html', 'glyphe.png');
   @include my-awesome-icon('/runes-et-cachets-legendaires/', 'legendary-rune.png');
   @include my-awesome-icon('/les-cachets-d-armes.html', 'cachetexemple.png');
+  @include my-awesome-icon('/auras-cosmetiques.html', '84871.png');
 
 	// Guide > Tutobus
 	@include my-awesome-icon('/tutobus/', '041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png');
@@ -354,6 +355,8 @@
 	@include my-awesome-icon('/porteguerre-dorsale-legendaire.html', '81356.png');
 	@include my-awesome-icon('/armure-du-heros-triomphant-de-la-forge-des-brumes.html', '81509.png');
 	@include my-awesome-icon('/les-escarmouches.html', 'skirmish-chest.png');
+  @include my-awesome-icon('/armes-de-siege-et-pieges.html', 'marchand-de-siege.png');
+  @include my-awesome-icon('/rangs-et-capacites.html', '20px-wvw-ability-point.png');
 
 	// Guide > Dossier Jeu
 	@include my-awesome-icon('/dossier-jeu/', '663113icon1.png');
@@ -594,7 +597,7 @@
 	@include my-awesome-icon('/razziafelis-en-monde-contre-monde.html', 'warclicone.png');
 	@include my-awesome-icon('/chute-draconique/', 'ep6chutedraconique.png');
 	@include my-awesome-icon('/acquisition-du-dracaille/', 'iconedracaille.png');
-  @include my-awesome-icon('/l-epopee-du-givre/', 'loliesparlesanggoicone.png');
+  @include my-awesome-icon('/l-epopee-du-givre/', 'icones5news.png');
   @include my-awesome-icon('/vallee-de-grothmar/', 'loliesparlesanggoicone.png');
 
 	// Fin
