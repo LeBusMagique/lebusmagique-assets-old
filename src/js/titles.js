@@ -77,17 +77,18 @@ function _init_titles() {
                   var title = _titles[id],
                       guide = title.guide,
                       ach = title.achievement,
-                      cat = title.category,
+                      cat = '<a href="'+title.liencategory+'" target="_blank">'+title.category+'</a>',
+                      cont = title.contenu,
                       obj = (typeof(title.info) !== 'undefined') ? '<a href="'+guide+'" target="_blank">'+ach+'</a> ('+title.info+')' : '<a href="'+guide+'" target="_blank">'+ach+'</a>',
                       objectif = (typeof(v.achievement) !== 'undefined') ? ''+obj+'' : 'Obtenu à '+v.ap_required+'<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />';
 
-                  tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+' </td><td>'+cat+'</td><td>'+objectif+'</td></tr>');
+                  tr.push('<tr data-title="'+id+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+' </td><td>'+cont+'</td><td>'+cat+'</td><td>'+objectif+'</td></tr>');
                 } else {
                   tr.push('<tr data-title="'+id+'"><td colspan="4"><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" /> '+name+' (Titre n°'+id+'), <em>informations manquantes</em></td></tr>');
                 }
               });
 
-              $titles.html(_form+'<table class="table" width="100%" id="titles"><thead><tr class="thead"><th>Titre</th><th>Catégorie</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
+              $titles.html(_form+'<table class="table" width="100%" id="titles"><thead><tr class="thead"><th>Titre</th><th>Contenu</th><th>Catégorie</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
 
               var titles_api_key = localStorage.getItem("titles_api_key");
 
@@ -109,14 +110,16 @@ function _init_titles() {
         var error = '<p style="color: red;">Impossible de récupérer les titres via l\'API, merci de réessayer plus tard.<br />Si le problème persiste, n\'hésitez pas à nous le signaler dans les commentaires.</p>';
 
         $.each(_titles, function(k, title) {
-          var obj = (typeof(title.achievement) !== 'undefined') ? '<a href="'+title.guide+'" target="_blank">'+title.achievement+'</a> ('+title.info+')' : '<a href="'+title.guide+'" target="_blank">'+title.achievement+'</a>',
+          var cat = '<a href="'+title.liencategory+'" target="_blank">'+title.category+'</a>',
+              cont = title.contenu,
+              obj = (typeof(title.achievement) !== 'undefined') ? '<a href="'+title.guide+'" target="_blank">'+title.achievement+'</a> ('+title.info+')' : '<a href="'+title.guide+'" target="_blank">'+title.achievement+'</a>',
               objectif = (typeof(title.info) !== 'undefined') ? ''+obj+'' : 'Obtenu à '+title.points+'<img src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" />';
 
 
-            tr.push('<tr data-title="'+k+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" />'+title.name+'</td><td>'+title.category+'</td><td>'+objectif+'</td></tr>');
+            tr.push('<tr data-title="'+k+'"><td><img src="https://www.lebusmagique.fr/medias/images/20px-title-icon.png" />'+title.name+'</td><td>'+title.contenu+'</td><td>'+title.category+'</td><td>'+objectif+'</td></tr>');
         });
 
-        $titles.html(error+'<table class="table" width="100%" id="titles"><thead><tr class="thead"><th>Titre</th><th>Catégorie</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
+        $titles.html(error+'<table class="table" width="100%" id="titles"><thead><tr class="thead"><th>Titre</th><th>Contenu</th><th>Catégorie</th><th>Objectif</th></tr></thead>'+tr.join('')+'</tbody></table>');
         $titles.find('table').tablesorter();
       });
 
