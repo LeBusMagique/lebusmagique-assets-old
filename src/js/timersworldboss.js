@@ -440,7 +440,7 @@ function _init_timers_worldboss() {
         $.each(dataSort, function(k, wb) {
 
           var i = k + 1,
-              items = (wb.rewards.items) ? '<td class="tar">' + wb.rewards.items + ' <img src="/medias/images/35px-tarnished-chain-armor.png?fx=r_16_16" width="16" height="16" alt="Objet Gold" /></td>' : '<td class="tac">&times;</td>',
+              items = (wb.rewards.items) ? '<td class="tar">' + wb.rewards.items + ' <img src="/medias/images/35px-tarnished-chain-armor.png?fx=r_16_16" width="16" height="16" alt="Item rare" /></td>' : '<td class="tac">&times;</td>',
               dragonite = (wb.rewards.dragonite) ? '<td class="tar">' + wb.rewards.dragonite + ' <img src="/medias/images/dragonite-ore.png?fx=r_16_16" width="16" height="16" alt="Minerai de dragonite" /></td>' : '<td class="tac">&times;</td>',
               chests = (wb.rewards.chests) ? '<td class="tar">' + wb.rewards.chests + ' <img src="/medias/images/gilded-coffer.png?fx=r_16_16" width="16" height="16" alt="Coffre de champion" /></td>' : '<td class="tac">&times;</td>',
               name = wb.name,

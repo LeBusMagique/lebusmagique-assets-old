@@ -35,6 +35,7 @@ module.exports = function(grunt) {
             'src/js/achievementsdaily.js'
           ],
           'dist/lebusmagique.timersworldboss.min.js': 'src/js/timersworldboss.js',
+          'dist/lebusmagique.timersworldboss.en.min.js': 'src/js/timersworldboss.en.js',
           'dist/lebusmagique.guild-upgrades.min.js': 'src/js/guild-upgrades.js',
           'dist/lebusmagique.sab.min.js': 'src/js/sab.js',
           'dist/lebusmagique.guild-decorations.min.js': 'src/js/guild-decorations.js',
