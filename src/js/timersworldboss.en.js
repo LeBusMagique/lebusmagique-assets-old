@@ -16,7 +16,7 @@
        dragonite: '15-25',
        chests: '2'
      },
-     link: '/pages/expeditions/world-boss/golem-marque-ii.html'
+     link: '/en/pages/expeditions/world-boss/golem-marque-ii.html'
    },
    {
      id: 'Gui',
@@ -31,7 +31,7 @@
        items: '1',
        dragonite: '3-5'
      },
-     link: '/pages/expeditions/world-boss/guivre-de-la-jungle.html'
+     link: '/en/pages/expeditions/world-boss/guivre-de-la-jungle.html'
    },
    {
      id: 'Jor',
@@ -46,7 +46,7 @@
        dragonite: '15-25',
        chests: '2'
      },
-     link: '/pages/expeditions/world-boss/griffe-de-jormag.html'
+     link: '/en/pages/expeditions/world-boss/griffe-de-jormag.html'
    },
    {
      id: 'Beh',
@@ -61,7 +61,7 @@
        items: '1',
        dragonite: '3-5',
      },
-     link: '/pages/expeditions/world-boss/behemoth-des-ombres.html'
+     link: '/en/pages/expeditions/world-boss/behemoth-des-ombres.html'
    },
    {
      id: 'Teq',
@@ -74,7 +74,7 @@
        dragonite: '20',
        chests: '2'
      },
-     link: '/pages/expeditions/world-boss/tequatl-le-sans-soleil.html'
+     link: '/en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html'
    },
    {
      id: 'Teq',
@@ -87,7 +87,7 @@
        dragonite: '20',
        chests: '2'
      },
-     link: '/pages/expeditions/world-boss/tequatl-le-sans-soleil.html'
+     link: '/en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html'
    },
    {
      id: 'Tai',
@@ -99,7 +99,7 @@
        items: '1',
        dragonite: '3-5',
      },
-     link: '/pages/expeditions/world-boss/taidha-covington.html'
+     link: '/en/pages/expeditions/world-boss/taidha-covington.html'
    },
    {
      id: 'Cha',
@@ -114,7 +114,7 @@
        items: '1',
        dragonite: '3-5'
      },
-     link: '/pages/expeditions/world-boss/gouffre-gele.html'
+     link: '/en/pages/expeditions/world-boss/gouffre-gele.html'
    },
    {
      id: 'Meg',
@@ -127,7 +127,7 @@
      rewards: {
        items: '1'
      },
-     link: '/pages/expeditions/world-boss/le-megadestructeur.html'
+     link: '/en/pages/expeditions/world-boss/le-megadestructeur.html'
    },
    {
      id: 'Ele',
@@ -143,7 +143,7 @@
        dragonite: '3-5',
        chests: '2'
      },
-     link: '/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html'
+     link: '/en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html'
    },
    {
      id: 'Gra',
@@ -158,7 +158,7 @@
        dragonite: '40',
        chests: '2'
      },
-     link: '/pages/expeditions/world-boss/triple-terreur/'
+     link: '/en/pages/expeditions/world-boss/triple-terreur/'
    },
    {
      id: 'Des',
@@ -172,7 +172,7 @@
        items: '1',
        dragonite: '15-25',
      },
-     link: '/pages/expeditions/world-boss/le-destructeur.html'
+     link: '/en/pages/expeditions/world-boss/le-destructeur.html'
    },
    {
      id: 'Ulg',
@@ -187,7 +187,7 @@
        dragonite: '3-5',
        chests: '2'
      },
-     link: '/pages/expeditions/world-boss/ulgoth-le-modniir.html'
+     link: '/en/pages/expeditions/world-boss/ulgoth-le-modniir.html'
    },
    {
      id: 'Kar',
@@ -202,7 +202,7 @@
        dragonite: '30',
        chests: '2'
      },
-     link: '/pages/expeditions/world-boss/reine-karka.html'
+     link: '/en/pages/expeditions/world-boss/reine-karka.html'
    },
   // {
   //   id: '',
