@@ -9,7 +9,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
 var cku = {
   name: "Vallée de Grothmar - Caveau de Khan-Ur",
-  link: "gw2-pof/l-epopee-du-givre/",
+  link: "gw2-pof/vallee-de-grothmar/",
   type: 'givre',
   phases: [
     { duration:  10, bgcolor: "rgb(67,46,19)", name: "" },
@@ -244,6 +244,7 @@ var pofdv = {
  var zeghai = {
  	name: "Zeghai des égarés",
  	link: "guides/equipement-hl/armes-des-brumes.html",
+  type: 'hot',
  	phases: [
  		{ duration:  15, bgcolor: "rgb(217,188,222)", name: "" },
  		{ duration:  25, bgcolor: "rgb(117,106,119)", name: "Zeghai (emplacement)", link: "guides/equipement-hl/armes-des-brumes.html#timer" },
