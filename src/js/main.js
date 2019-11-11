@@ -27,6 +27,7 @@ $('input:checkbox').bind('ifToggled', function() {
 
 @import "check-achievements.js"
 
+@import "flipclock.js";
 @import "twitch.js";
 
 @import "home-cats.js";

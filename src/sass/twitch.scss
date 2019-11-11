@@ -9,6 +9,24 @@
   border: 1px solid #cea057;
   max-width: 400px;
 
+  .next-twitch-countdown.flip-clock-wrapper {
+    zoom: 50%;
+    height: 420px;
+    align-items: center;
+    display: flex;
+    margin: 0 0 -420px !important;
+    justify-content: center;
+
+    .flip-clock-label {
+      color: #eee;
+      font-weight: bold;
+      font-size: 19px;
+      text-transform: uppercase;
+      letter-spacing: .025em;
+      text-shadow: 5px 0 0 #000;
+    }
+  }
+
   img {
     width: 100%;
     display: block;
