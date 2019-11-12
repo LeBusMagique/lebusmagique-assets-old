@@ -23,8 +23,8 @@ if(window.innerWidth<1199) {
     if (posScroll >= un) {
     $('.brand-logo').css("height","40px");
     $('.brand-logo').css("margin-top","25px");
-    $('.brand-logo').css("margin-left","-60px");
-    $('.brand-titles').css("margin-left","-20px");
+    $('.brand-logo').css("margin-left","-65px");
+    $('.brand-titles').css("margin-left","-25px");
      $('div#header-main').css("height","0em");
    } else {
    $('.brand-logo').css("height","90px");
