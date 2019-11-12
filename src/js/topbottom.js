@@ -23,7 +23,7 @@ if(window.innerWidth<1199) {
     if (posScroll >= un) {
     $('.brand-logo').css("height","40px");
     $('.brand-logo').css("margin-top","25px");
-    $('.brand-logo').css("margin-left","-55px");
+    $('.brand-logo').css("margin-left","-65px");
      $('div#header-main').css("height","0em");
    } else {
    $('.brand-logo').css("height","90px");
