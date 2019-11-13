@@ -88,6 +88,7 @@ blockquote.anet {
   line-height:1.6;
   position: relative;
   background:#EDEDED url(https://www.lebusmagique.fr/medias/images/arenanetlogo.png) 98% 90% no-repeat;
+  background-position-y: bottom;
     background-size: 125px;
         box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
 }
@@ -188,6 +189,10 @@ blockquote span{
   font-weight: bold;
   margin-top:1em;
 }
+/* Titres dans blockquote*/
+blockquote h1, blockquote h2, blockquote h3, blockquote h4 {
+    text-shadow: none !important;
+  }
 /* Ancien blockquote normal */
 .quote{
   font-size: 0.9em;
