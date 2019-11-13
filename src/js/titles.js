@@ -1,9 +1,5 @@
 function get_titles() {
   var $titles_api_key = $('[data-titles] input#titles_api_key');
-  if(localStorage.getItem("achievements_api_key") !== 0){
-    var $titles_api_key = localStorage.getItem("achievements_api_key");
-  }
-
   if( $titles_api_key.val().length > 0 ) {
     $.getJSON( 'https://api.guildwars2.com/v2/account/titles?access_token=' + $titles_api_key.val(), function(data){
 
