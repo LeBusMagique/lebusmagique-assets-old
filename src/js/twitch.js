@@ -1,7 +1,4 @@
-
-
-function _init_twitch_next() {
-
+jQuery(document).ready(function($) {
   var $twitchnext = $('body').find('[data-twitch-next]');
 
   if($twitchnext.length > 0) {
@@ -18,13 +15,13 @@ function _init_twitch_next() {
 
           var next = $('.next-twitch-countdown').data('countdown');
 
-          $('.next-twitch-countdown').countdown('2019-11-27', function(event) {
+          $('.next-twitch-countdown').countdown(next, function(event) {
           var totalDays = event.offset.weeks * 7 + event.offset.days;
           var $this = $(this).html(event.strftime(''
-              + '<div><span class="num">'+totalDays+'</span><span class="label">jours</span></div>'
-              + '<div><span class="num">%H</span><span class="label">heures</span></div>'
-              + '<div><span class="num">%M</span><span class="label">minutes</span></div>'
-              + '<div><span class="num">%S</span><span class="label">secondes</span></div>'));
+              + ((totalDays) ? '<div><span class="num">'+totalDays+'</span><span class="label">jours</span></div>' : '')
+              + ((totalDays || event.offset.hours) ? '<div><span class="num">%H</span><span class="label">heures</span></div>' : '')
+              + ((totalDays || event.offset.hours || event.offset.minutes) ? '<div><span class="num">%M</span><span class="label">minutes</span></div>' : '')
+              + ((totalDays || event.offset.hours || event.offset.minutes || event.offset.secondes) ? '<div><span class="num">%S</span><span class="label">secondes</span></div>' : '') ));
           });
 
           // var currentDate = new Date();
@@ -40,12 +37,4 @@ function _init_twitch_next() {
 
     });
   }
-
-}
-
-
-$(document).ready(function() {
-
-  _init_twitch_next();
-
 });
