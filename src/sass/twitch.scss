@@ -9,28 +9,74 @@
   border: 1px solid #cea057;
   max-width: 400px;
 
-  .next-twitch-countdown.flip-clock-wrapper {
-    zoom: 50%;
-    height: 420px;
-    align-items: center;
+  // .next-twitch-countdown.flip-clock-wrapper {
+  //   zoom: 50%;
+  //   height: 420px;
+  //   align-items: center;
+  //   display: flex;
+  //   margin: 0 0 -420px !important;
+  //   justify-content: center;
+  //
+  //   .flip-clock-label {
+  //     color: #eee;
+  //     font-weight: bold;
+  //     font-size: 19px;
+  //     text-transform: uppercase;
+  //     letter-spacing: .025em;
+  //     text-shadow: 5px 0 0 #000;
+  //   }
+  // }
+
+  .next-img-countdown {
+    position: relative;
+    z-index: 1;
+    height: 200px;
+    overflow:hidden;
+  }
+
+  .next-twitch-countdown {
     display: flex;
-    margin: 0 0 -420px !important;
+    width: 100%;
+    height: 100%;
+    z-index: 9;
+    position: relative;
+    align-items: center;
     justify-content: center;
 
-    .flip-clock-label {
-      color: #eee;
-      font-weight: bold;
-      font-size: 19px;
-      text-transform: uppercase;
-      letter-spacing: .025em;
-      text-shadow: 5px 0 0 #000;
+    > div {
+      height: auto;
+      margin: 10px;
+
+      > span {
+        display: block;
+        text-align: center;
+      }
+
+      .num {
+        font-family: 'Bangers';
+        font-size: 50px;
+        text-shadow: 0 0 5px #000;
+      }
+
+      .label {
+        font-size: 10px;
+        font-weight: bold;
+        text-transform: uppercase;
+        text-shadow: 0 0 3px #000;
+      }
     }
   }
 
   img {
     width: 100%;
     display: block;
+    height:auto;
+    object-fit: cover;
+    object-position: center;
     border-radius: 3px;
+    position: absolute;
+    top: 0;
+    z-index: 1;
   }
 
   .twitch-date {
@@ -46,6 +92,7 @@
     letter-spacing: .025em;
     text-transform: uppercase;
     border-top-right-radius: 4px;
+    z-index: 9;
 
     &:before {
       display: block;
