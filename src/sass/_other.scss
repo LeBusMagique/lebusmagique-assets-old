@@ -233,35 +233,35 @@ blockquote h1, blockquote h2, blockquote h3, blockquote h4 {
 /************************************************
 DB GW2 FR
 ************************************************/
-.rarity_exotic, a.rarity_exotic { color: #cb8b00; }
+.rarity_exotic, a.rarity_exotic { color: #cb8b00 !important; }
 .back_rarity_exotic { background: rgba(203, 139, 0, 0.6); }
 hr.rarity_exotic { border: 1px solid #cb8b00; }
 
-.rarity_rare, a.rarity_rare { color: #cab900; }
+.rarity_rare, a.rarity_rare { color: #cab900 !important; }
 .back_rarity_rare { background: rgba(202, 185, 0, 0.5); }
 hr.rarity_rare { border: 1px solid #cab900; }
 
-.rarity_masterwork, a.rarity_masterwork { color: #20a800; }
+.rarity_masterwork, a.rarity_masterwork { color: #20a800 !important; }
 .back_rarity_masterwork { background: rgba(32, 168, 0, 0.5); }
 hr.rarity_masterwork { border: 1px solid #20a800; }
 
-.rarity_fine, a.rarity_fine { color: #217fff; }
+.rarity_fine, a.rarity_fine { color: #217fff !important; }
 .back_rarity_fine { background: rgba(33, 127, 255, 0.3); }
 hr.rarity_fine { border: 1px solid #217fff; }
 
-.rarity_legendary, a.rarity_legendary { color: #9f51dc; }
+.rarity_legendary, a.rarity_legendary { color: #9f51dc !important; }
 .back_rarity_legendary { background: rgba(143, 0, 254, 0.2); }
 hr.rarity_legendary { border: 1px solid #8f00fe; }
 
-.rarity_junk, a.rarity_junk { color: #787878; }
+.rarity_junk, a.rarity_junk { color: #787878 !important; }
 .back_rarity_junk { background: none; }
 hr.rarity_junk { border: 1px solid #787878; }
 
-.rarity_basic, a.rarity_basic { color: #aaaaaa; }
+.rarity_basic, a.rarity_basic { color: #aaaaaa !important; }
 .back_rarity_basic { background: rgba(100, 100, 100, 0.4); }
 hr.rarity_basic { border: 1px solid #3a3a3a; }
 
-.rarity_ascended, a.rarity_ascended { color: #f52176; }
+.rarity_ascended, a.rarity_ascended { color: #f52176 !important; }
 .back_rarity_ascended { background: rgba(245, 33, 118, 0.5); }
 hr.rarity_ascended { border: 1px solid #f52176; }
 /************************************************
