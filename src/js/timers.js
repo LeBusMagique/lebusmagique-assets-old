@@ -7,6 +7,21 @@ startHour = Math.floor(startHour.getUTCHours()/2)*2;
 
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre'};
 
+var fdb = {
+  name: "Frontière de Bjora - Tempête hivernale",
+  link: "gw2-pof/frontiere-de-bjora/",
+  type: 'givre',
+  phases: [
+
+    { duration:  40, bgcolor: "rgb(67,46,19)", name: "" },
+    { duration:  10, bgcolor: "rgb(59,72,91)", name: "Sanctuaires du corbeau", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  7, bgcolor: "rgb(67,46,19)", name: "Eclats corrompus et balistes", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  15, bgcolor: "rgb(142,81,24)", name: "Goliath & Champions", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  48, bgcolor: "rgb(67,46,19)", name: "" },
+    { duration:  15, bgcolor: "rgb(67,46,19)", name: "" , class: "future" }
+  ]
+};
+
 var cku = {
   name: "Vallée de Grothmar - Caveau de Khan-Ur",
   link: "gw2-pof/vallee-de-grothmar/",
