@@ -8,7 +8,7 @@ startHour = Math.floor(startHour.getUTCHours()/2)*2;
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre'};
 
 var fdb = {
-  name: "Frontière de Bjora - Tempête hivernale",
+  name: "Frontière de Bjora - Tempêtes hivernales",
   link: "gw2-pof/frontiere-de-bjora/",
   type: 'givre',
   phases: [
@@ -16,7 +16,7 @@ var fdb = {
     { duration:  35, bgcolor: "rgb(169,226,243)", name: "" },
     { duration:  5, bgcolor: "rgb(8,138,133)", name: "Préparation", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
     { duration:  10, bgcolor: "rgb(1,223,215)", name: "Sanctuaires du corbeau", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
-    { duration:  7, bgcolor: "rgb(46,254,247)", name: "Eclats corrompus et balistes", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  7, bgcolor: "rgb(46,254,247)", name: "Eclats & balistes", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
     { duration:  15, bgcolor: "rgb(129,247,243)", name: "Goliath & Champions", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
     { duration:  48, bgcolor: "rgb(169,226,243)", name: "" },
     { duration:  15, bgcolor: "rgba(169,226,243,0.3)", name: "" , class: "future" }
