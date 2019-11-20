@@ -13,12 +13,13 @@ var fdb = {
   type: 'givre',
   phases: [
 
-    { duration:  40, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  10, bgcolor: "rgb(59,72,91)", name: "Sanctuaires du corbeau", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
-    { duration:  7, bgcolor: "rgb(67,46,19)", name: "Eclats corrompus et balistes", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
-    { duration:  15, bgcolor: "rgb(142,81,24)", name: "Goliath & Champions", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
-    { duration:  48, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  15, bgcolor: "rgb(67,46,19)", name: "" , class: "future" }
+    { duration:  35, bgcolor: "rgb(169,226,243)", name: "" },
+    { duration:  5, bgcolor: "rgb(8,138,133)", name: "Préparation", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  10, bgcolor: "rgb(1,223,215)", name: "Sanctuaires du corbeau", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  7, bgcolor: "rgb(46,254,247)", name: "Eclats corrompus et balistes", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Goliath & Champions", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  48, bgcolor: "rgb(169,226,243)", name: "" },
+    { duration:  15, bgcolor: "rgba(169,226,243,0.3)", name: "" , class: "future" }
   ]
 };
 
