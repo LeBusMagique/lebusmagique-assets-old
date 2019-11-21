@@ -1,4 +1,9 @@
 var gw2_api_url = 'https://api.guildwars2.com/v2';
+if(document.URL.indexOf("/en/") >= 0){
+var lang = 'en';
+}else {
+  var lang = 'fr';
+};
 
 function loadAchievementsDaily( type ) {
   $('#today-content').html('<i class="fa fa-spinner fa-spin fa-fw"></i> <span>Chargement en cours...</span>');
@@ -23,7 +28,7 @@ function loadAchievementsDaily( type ) {
     var high_level = 80;
     var account_access = '';
 
-    $.getJSON(gw2_api_url+'/achievements?lang=fr&ids='+ids, function(d) {
+    $.getJSON(gw2_api_url+'/achievements?lang='+lang+'&ids='+ids, function(d) {
       var cueilleur = 0;
       var expert = 0;
       var bucheron = 0;
@@ -179,7 +184,7 @@ function loadAchievementsTomorrow( type ) {
     var high_level = 80;
     var account_access = '';
 
-    $.getJSON(gw2_api_url+'/achievements?lang=fr&ids='+ids, function(d) {
+    $.getJSON(gw2_api_url+'/achievements?lang='+lang+'&ids='+ids, function(d) {
       var cueilleur = 0;
       var expert = 0;
       var bucheron = 0;
@@ -313,7 +318,7 @@ function loadAchievementsTomorrow( type ) {
 function loadAchievementsCategory(catid) {
   $('#today-content').html('<i class="fa fa-spinner fa-spin fa-fw"></i> <span>Chargement en cours...</span>');
 
-  $.getJSON(gw2_api_url+'/achievements/categories/'+catid+'?lang=fr', function(data) {
+  $.getJSON(gw2_api_url+'/achievements/categories/'+catid+'?lang='+lang, function(data) {
 
     var list = data.achievements;
     var icon = data.icon;
@@ -322,7 +327,7 @@ function loadAchievementsCategory(catid) {
 
     var ids = list.join(',');
 
-    $.getJSON(gw2_api_url+'/achievements?lang=fr&ids='+ids, function(d) {
+    $.getJSON(gw2_api_url+'/achievements?lang='+lang+'&ids='+ids, function(d) {
       $.each(d, function(m, n) {
         if(typeof(n.icon) !== "undefined") {
           icon = n.icon;
