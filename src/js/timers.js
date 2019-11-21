@@ -18,7 +18,7 @@ var fdb = {
     { duration:  10, bgcolor: "rgb(129,247,243)", name: "Prép.", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
     { duration:  10, bgcolor: "rgb(46,254,247)", name: "Sanctuaires du corbeau", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
     { duration:  7, bgcolor: "rgb(1,223,215)", name: "Eclat", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
-    { duration:  3, bgcolor: "rgb(8,138,133)" },
+    { duration:  3, bgcolor: "rgb(8,138,133)", name: "" },
     { duration:  12, bgcolor: "rgba(8,138,133,0.3)", name: "Goliath & Champions", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html", class: "future" },
     { duration:  3, bgcolor: "rgba(169,226,243,0.3)", name: "", class: "future" }
   ]
