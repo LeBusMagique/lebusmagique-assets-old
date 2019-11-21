@@ -1,8 +1,10 @@
 var gw2_api_url = 'https://api.guildwars2.com/v2';
 if(document.URL.indexOf("/en/") >= 0){
 var lang = 'en';
-}else {
+var achievementsdailytips = achievementsdailytipsen ;
+} else {
   var lang = 'fr';
+  var achievementsdailytips = achievementsdailytipsfr ;
 };
 
 function loadAchievementsDaily( type ) {

@@ -1,4 +1,4 @@
-var achievementsdailytips = {
+var achievementsdailytipsfr = {
 	500: "Trouvez des idées de recettes dans <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/guides/la-forge-mystique/\">notre dossier spécial sur la Forge Mystique</a>.",
 	1262: "Découvrez notre guide complet du pays des merveilles d\'Hivernel : <a target=\"_blank\" rel=\"nofollow\" href=\"https://goo.gl/1tru5W\">https://goo.gl/1tru5W</a>.",
 	1263: "<p>Voir guide :&nbsp;<a href=\"http://www.lebusmagique.fr/pages/mises-a-jour-passees/hivernel-2014/activite-orchestre-de-sonneur.html\" title=\"Activité : Orchestre de sonneurs\">Activit&eacute; : Orchestre de sonneurs</a>",
@@ -287,4 +287,6 @@ var achievementsdailytips = {
 	900016: "Vous avez une petite chance de trouver le <a target=\"_blank\" rel=\"nofollow\" href=\"http://db.gw2.fr/item/39475\" target=\"_blank\" class=\"rarity_exotic\">Pendentif d\'Arah</a> dans le coffre glorieux journalier que vous recevez en récompense d\'avoir tué l\'Œil. Cet objet qui participe à la progression du succès <a href=\"/pages/succes/les-collections/collections-rares/collection-rare-chasseur-de-tresors.html\">Chasseur de trésor</a> vaut plusieurs centaines de pièces d\'or au comptoir.",
 	900017: "Vous avez une petite chance de trouver <a target=\"_blank\" rel=\"nofollow\" href=\"http://db.gw2.fr/item/39470\" target=\"_blank\" class=\"rarity_exotic\">Sam</a> dans le grand coffre splendide que vous recevez en récompense d\'avoir tué la chef. Cet objet qui participe à la progression du succès <a href=\"/pages/succes/les-collections/collections-rares/collection-rare-chasseur-de-tresors.html\">Chasseur de trésor</a> vaut plusieurs centaines de pièces d\'or au comptoir.",
 	900018: "Vous avez une petite chance de trouver le <a target=\"_blank\" rel=\"nofollow\" href=\"http://db.gw2.fr/item/39481\" target=\"_blank\" class=\"rarity_exotic\">Signe de Rhendak</a> dans le coffre glorieux journalier que vous recevez en récompense d\'avoir tué le Fou. Cet objet qui participe à la progression du succès <a href=\"/pages/succes/les-collections/collections-rares/collection-rare-chasseur-de-tresors.html\">Chasseur de trésor</a> vaut plus d\'une centaine de pièces d\'or au comptoir.",
+};
+var achievementsdailytipsen = {
 };
