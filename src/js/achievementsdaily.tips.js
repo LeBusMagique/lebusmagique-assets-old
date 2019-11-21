@@ -289,4 +289,5 @@ var achievementsdailytipsfr = {
 	900018: "Vous avez une petite chance de trouver le <a target=\"_blank\" rel=\"nofollow\" href=\"http://db.gw2.fr/item/39481\" target=\"_blank\" class=\"rarity_exotic\">Signe de Rhendak</a> dans le coffre glorieux journalier que vous recevez en récompense d\'avoir tué le Fou. Cet objet qui participe à la progression du succès <a href=\"/pages/succes/les-collections/collections-rares/collection-rare-chasseur-de-tresors.html\">Chasseur de trésor</a> vaut plus d\'une centaine de pièces d\'or au comptoir.",
 };
 var achievementsdailytipsen = {
+	500: "Throw 4 pieces of worthless armor to the mystic forge.",
 };
