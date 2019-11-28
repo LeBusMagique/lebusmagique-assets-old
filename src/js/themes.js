@@ -23,7 +23,7 @@
       endp = new Date("2019-04-21 23:59:59");
   /* PoF */
       startpof = new Date("2019-04-18 21:00:01"),
-      endpof = new Date("2019-12-31 23:59:59");
+      endpof = new Date("2020-12-31 23:59:59");
 
     if(now >= startpof && now <= endpof) {
       /* document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-pof.min.css" />');
