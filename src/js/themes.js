@@ -54,8 +54,7 @@
       var year = now.getFullYear();
       document.write('<script type="text/javascript" src="https://data.gw2.fr/winter-event-'+year+'/assets/calendar.js"></script>');
     }
-*/
-/*
+
     if(now >= startm && now <= endm) {
       document.write('<style>#header {background-image: url("https://www.lebusmagique.fr/medias/images/bannierenoel2018.jpg");}</style>');
     }
