@@ -3,16 +3,13 @@
       starth = new Date("2019-10-15 18:00:00"),
       endh = new Date("2019-11-05 17:59:59");
   /* Theme Hivernel */
-      startn = new Date("2019-12-11 18:00:00"),
-      endn = new Date("2020-01-08 17:59:59");
+      startn = new Date("2018-12-11 18:00:00"),
+      endn = new Date("2019-01-08 17:59:59");
     /* Calendrier Hivernel */
       startc = new Date("2019-12-01 00:05:00"),
       endc = new Date("2019-12-26 23:59:59");
       startf = new Date("2018-12-01 00:05:00"),
       endf = new Date("2019-01-03 17:59:59");
-    /* Banniere bonnes fetes */
-      startm = new Date("2019-12-24 00:05:00"),
-      endm = new Date("2020-01-10 17:59:59");
   /* Poisson avril*/
       starta = new Date("2019-04-01 00:00:01"),
       enda = new Date("2019-04-01 23:59:59");
@@ -52,16 +49,17 @@
           $('#footer').prepend('<img src="https://waldolf.fr/Bottom_Graphics_3_noelok2.png" id="footer-pof" />');
       });*/
     }
-
+/*
     if(now >= startc && now <= endc)  {
       var year = now.getFullYear();
       document.write('<script type="text/javascript" src="https://data.gw2.fr/winter-event-'+year+'/assets/calendar.js"></script>');
     }
-
+*/
+/*
     if(now >= startm && now <= endm) {
       document.write('<style>#header {background-image: url("https://www.lebusmagique.fr/medias/images/bannierenoel2018.jpg");}</style>');
     }
-
+*/
     if(now >= starts && now <= ends) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-sab.min.css" />');
       /* Footer SAB
