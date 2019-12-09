@@ -30,9 +30,9 @@ var cku = {
   type: 'givre',
   phases: [
     { duration:  10, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  15, bgcolor: "rgb(142,81,24)", name: "Cérémonie de l'effigie en feu (Clé. de Flammes)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#effigie" },
+    { duration:  15, bgcolor: "rgb(142,81,24)", name: "C. de l'effigie en feu (Clé. de Flammes)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#effigie" },
     { duration:  13, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  15, bgcolor: "rgb(59,72,91)", name: "Sanctuaire de la légende funeste (Clé. des Cendres)", chatlink: "[&BA4MAAA=][&BAUMAAA=][&BAEMAAA=]", link: "gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#sanctuaire" },
+    { duration:  15, bgcolor: "rgb(59,72,91)", name: "S. de la légende funeste (Clé. des Cendres)", chatlink: "[&BA4MAAA=][&BAUMAAA=][&BAEMAAA=]", link: "gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#sanctuaire" },
     { duration:  12, bgcolor: "rgb(67,46,19)", name: "" },
     { duration:  18, bgcolor: "rgb(169,51,21)", name: "Fosse à limons (Clé. Sanglante)", chatlink: "[&BPgLAAA=][&BP0LAAA=]", link: "gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#fosse" },
     { duration:  17, bgcolor: "rgb(67,46,19)", name: "" },
