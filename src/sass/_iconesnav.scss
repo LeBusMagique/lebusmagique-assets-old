@@ -54,6 +54,7 @@
 	@include my-awesome-icon('/participer-au-contenu.html', 'kite-basket-supplies.png');
 	@include my-awesome-icon('/twitch-lbm.html', 'twitch.png');
 	@include my-awesome-icon('/soutenir-le-lbm.html', 'soutien.png');
+  @include my-awesome-icon('rejoindre-le-staff.html', 'blogecrireregistrar.png');
 
 	// Succès
 	@include my-awesome-icon('/succes/', 'ic.ne-succ.s.png');
@@ -81,7 +82,9 @@
 	// Succès > Général
 	@include my-awesome-icon('/general/', 'ic.ne-succ.s.png');
 	@include my-awesome-icon('contrees-sauvages-d-argent/', 'the-silverwastes.png');
+  @include my-awesome-icon('contrees-sauvages-d-argent/collectionneur', 'csa-piece-collec.png');
 	@include my-awesome-icon('/cimeseche/', 'dry-top.png');
+  @include my-awesome-icon('/cimeseche/collectionneur', 'dry-top-piece-collec.png');
 	@include my-awesome-icon('/col-aride/', 'dry-top.png');
 	@include my-awesome-icon('/chemin-de-l-ether', '40px-chemin-de-l-ether-de-la-tonnelle-du-crepuscule.png');
 	@include my-awesome-icon('/boss/', 'succ.s-de-boss.png');
@@ -199,6 +202,7 @@
 	@include my-awesome-icon('lancer-de-crabe.html', 'crab-toss.png');
 	@include my-awesome-icon('bagarre-de-barils.html', 'keg-brawl-achievements-.png');
 	@include my-awesome-icon('survie-a-sud-soleil.html', 'survie-sud-soleil.png');
+  @include my-awesome-icon('/bluff-de-l-eructeur.html', 'bluff-de-l-eructeur.png');
 
 	// Succès > Fractales
 	@include my-awesome-icon('/fractales-des-brumes/', 'iconefractalehot.png');
@@ -251,6 +255,7 @@
 	@include my-awesome-icon('/or-par-heure.html', 'piecedor.png');
 	@include my-awesome-icon('/banque-de-materiaux-et-portefeuille.html', 'guildbanker.png');
 	@include my-awesome-icon('/observatory.html', 'observatory32x32.png');
+  @include my-awesome-icon('/les-titres.html', 'titre.png');
 
 	// Guides
 	@include my-awesome-icon('/guides/', 'ic.ne-.claireur.png');
@@ -273,6 +278,7 @@
 
 	// Guide > Tutobus
 	@include my-awesome-icon('/tutobus/', '041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png');
+  @include my-awesome-icon('/les-guildes.html', '45px-ic.ne-guilde.png');
 
 	// Guide > Hotobus
 	@include my-awesome-icon('/hotobus/', 'green-school-bus2.png');
@@ -357,6 +363,7 @@
 	@include my-awesome-icon('/les-escarmouches.html', 'skirmish-chest.png');
   @include my-awesome-icon('/armes-de-siege-et-pieges.html', 'marchand-de-siege.png');
   @include my-awesome-icon('/rangs-et-capacites.html', '20px-wvw-ability-point.png');
+  @include my-awesome-icon('/acces-et-interface.html', 'apercu-du-match-mcm.png');
 
 	// Guide > Dossier Jeu
 	@include my-awesome-icon('/dossier-jeu/', '663113icon1.png');
