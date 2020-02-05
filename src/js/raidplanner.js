@@ -101,7 +101,7 @@ function event_get_icon(dungeon) {
 
 function _init_raidplanner() {
 
-  console.log('_init_raidplanner()');
+  // console.log('_init_raidplanner()');
 
   var $raidplanner = $('body').find('[data-raidplanner]');
 
