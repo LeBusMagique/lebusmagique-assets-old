@@ -1445,25 +1445,27 @@ function _init_timers_toolbar_hide_bars() {
 
  var achievements_api_key = localStorage.getItem("achievements_api_key");
 
- $.ajax({
-     type: 'GET',
-     url:'https://api.guildwars2.com/v2/account/mapchests?access_token=' + achievements_api_key
- }).done(function(result) {
-     $.each(result, function(index, value) {
-        $('.coffreheros.'+value).parents('.coffreheros-wrapper').addClass('check achievement_');
-        $('.coffreheros.'+value).parent().append('<i class="fa fa-check"></i>');
-     });
- });
- // get worldbosses achievements
-  $.ajax({
-    type: 'GET',
-    url:'https://api.guildwars2.com/v2/account/worldbosses?access_token=' + achievements_api_key
-  }).done(function(result) {
-    $.each(result, function(index, value) {
-      $('.coffreheros.wb.'+value).parents('.coffreheros-wrapper').addClass('check achievement_');
-      $('.coffreheros.wb.'+value).parent().append('<i class="fa fa-check"></i>');
+ if(achievements_api_key) {
+   $.ajax({
+       type: 'GET',
+       url:'https://api.guildwars2.com/v2/account/mapchests?access_token=' + achievements_api_key
+   }).done(function(result) {
+       $.each(result, function(index, value) {
+          $('.coffreheros.'+value).parents('.coffreheros-wrapper').addClass('check achievement_');
+          $('.coffreheros.'+value).parent().append('<i class="fa fa-check"></i>');
+       });
+   });
+   // get worldbosses achievements
+    $.ajax({
+      type: 'GET',
+      url:'https://api.guildwars2.com/v2/account/worldbosses?access_token=' + achievements_api_key
+    }).done(function(result) {
+      $.each(result, function(index, value) {
+        $('.coffreheros.wb.'+value).parents('.coffreheros-wrapper').addClass('check achievement_');
+        $('.coffreheros.wb.'+value).parent().append('<i class="fa fa-check"></i>');
+      });
     });
-  });
+ }
 
 }
 
