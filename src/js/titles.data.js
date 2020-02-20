@@ -1509,7 +1509,7 @@ var _titles = {
 		'guide': '/pages/succes/general/explorateur/souverrain-ne-des-cieux.html',
 		'category': 'Explorateur',
 		'liencategory': '/pages/succes/general/explorateur/',
-		'contenu': 'Général',
+		'contenu': 'Saison 4',
 	},
 	326: {
 		'name': 'Bienfaiteur mystique',
@@ -1684,7 +1684,7 @@ var _titles = {
 		'achievement': 'Maître de la forge ancestrale',
 		'guide': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/maitre-de-la-forge-ancestrale.html',
 		'category': 'Murmure dans la nuit',
-		'liencategory': '/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/',
+		'liencategory': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/',
 		'contenu': 'Épopée du Givre',
 	},
 	350: {
@@ -1692,16 +1692,16 @@ var _titles = {
 		'achievement': 'Lumière',
 		'guide': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/murmure-dans-la-nuit.html#puzzle',
 		'category': 'Murmure dans la nuit',
-		'liencategory': '/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/',
+		'liencategory': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/',
 		'contenu': 'Épopée du Givre',
 	},
 	351: {
 		'name': 'Cobaye du tournoi',
 		'achievement': 'Cobaye du tournoi',
-		'info': 'Ce succès était donné aux joueurs ayant participé aux tests du tournoi en ronde suisse durant le mois de février 2020.'
+		'info': 'Ce succès était donné aux joueurs ayant participé aux tests du tournoi en ronde suisse durant le mois de février 2020.',
 		'guide': '/pages/succes/competition/conquerant-jcj.html#obsolete',
 		'category': 'Conquérant JcJ',
-		'liencategory': '/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/',
+		'liencategory': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/',
 		'contenu': 'JcJ',
 	},
 	352: {
@@ -1709,7 +1709,7 @@ var _titles = {
 		'achievement': 'Mise en lumière',
 		'guide': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/mise-en-lumiere.html',
 		'category': 'Une ombre dans la glace',
-		'liencategory': '/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/',
+		'liencategory': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/',
 		'contenu': 'Épopée du Givre',
 	},
 	353: {
@@ -1717,7 +1717,7 @@ var _titles = {
 		'achievement': 'Assaut véritablement élégant',
 		'guide': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/drakkar.html#assaut',
 		'category': 'Drakkar',
-		'liencategory': 'https://www.lebusmagique.fr/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/Drakkar',
+		'liencategory': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/Drakkar',
 		'contenu': 'Épopée du Givre',
 	},
 	354: {
@@ -1725,7 +1725,7 @@ var _titles = {
 		'achievement': 'Drakkar, champion du dragon des glaces',
 		'guide': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/drakkar.html#succes',
 		'category': 'Drakkar',
-		'liencategory': 'https://www.lebusmagique.fr/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/Drakkar',
+		'liencategory': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/Drakkar',
 		'contenu': 'Épopée du Givre',
 	},
 };
