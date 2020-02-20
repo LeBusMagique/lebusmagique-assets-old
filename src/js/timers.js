@@ -15,7 +15,7 @@ var fdb = {
 
     { duration:  20, bgcolor: "rgb(129,247,243)", name: "Tempêtes hivernales", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
     { duration:  45, bgcolor: "rgb(169,226,243)", name: "" },
-    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "gw2-pof/frontiere-de-bjora/drakkar.html" },
+    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "gw2-pof/frontiere-de-bjora/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
     { duration:  5, bgcolor: "rgb(169,226,243)", name: "" },
     { duration:  15, bgcolor: "rgb(129,247,243)", name: "Tempêtes hivernales", chatlink: "[&BCAMAAA=]", link: "gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
     { duration:  15, bgcolor: "rgba(129,247,243,0.3)", name: "", chatlink: "", link: "", class: "future" },
