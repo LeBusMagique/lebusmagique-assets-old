@@ -287,22 +287,25 @@ var _nodes = {
   },
   'black_lion_expedition_board_s4' : {
   'item': '<a href="https://db.gw2.fr/item/91060" target="_blank" class="rarity_rare" data-dbgw2fr-item="91060" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/91060.png" class="dbgw2fr-tooltip-icon">Contrat d\'expédition de la saison 4</a>',
+  'tip': 'Périodiquement disponible à la vente à la Boutique aux gemmes, section Améliorations.',
   'source': '%%gemme%%',
   'price': '1000 %%gemme%%',
   },
   'black_lion_industry_board' : {
   'item': '<a href="https://db.gw2.fr/item/92427" target="_blank" class="rarity_rare" data-dbgw2fr-item="92427" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/92427.png" class="dbgw2fr-tooltip-icon">Contrat industriel du Lion noir</a>',
+  'tip': 'Périodiquement disponible à la vente à la Boutique aux gemmes, section Améliorations.',
   'source': '%%gemme%%',
   'price': '1000 %%gemme%%',
   },
   'bound_hatched_chili_pepper_node' : {
   'item': '<a href="https://db.gw2.fr/item/92035" target="_blank" class="rarity_rare" data-dbgw2fr-item="92035" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/92035.png" class="dbgw2fr-tooltip-icon">Ressource liée de pousses de piment pour zone personnelle</a>',
+  'tip': 'Auprès du Fournisseur du rassemblement situé près de La Fosse à limons et au Fort sanglant inférieur (Vallée de Grothmar).',
   'source': '%%epopee%%',
   'price': '60 %%or%% + 5000 %%magievolatile%%',
   },
-
   'eternal_ice_shard_node' : {
   'item': '<a href="https://db.gw2.fr/item/92361" target="_blank" class="rarity_rare" data-dbgw2fr-item="92361" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/92361.png" class="dbgw2fr-tooltip-icon">Ressource d\'éclats de glace éternelle pour zone personnelle</a>',
+  'tip': 'À Anette Eymundrdottir près du point de passage du Fort de Jora [&BCcMAAA=] (Frontière de Bjora).',
   'source': '%%epopee%%',
   'price': '245000 %%karma%% + 50 %%or%%',
   },
@@ -311,6 +314,7 @@ var _nodes = {
 function pcCurrencies(str) {
 
   str = str.replace(/%%laurier%%/g, '<img alt="Lauriers" height="20" src="/medias/images/lauriers.png" width="20">');
+  str = str.replace(/%%karma%%/g, '<img alt="Lauriers" height="20" src="/medias/images/20px-karma.png" width="20">');
   str = str.replace(/%%or%%/g, '<img alt="Piece d\'or" height="20" src="/medias/images/piecedor.png" width="20">');
   str = str.replace(/%%argent%%/g, '<img alt="Pièce d\'argent" height="20" src="/medias/images/20px-piece-d-argent.png" width="20">');
   str = str.replace(/%%cuivre%%/g, '<img alt="Piece de cuivre" height="20" src="/medias/images/20px-piece-de-bronze.png" width="20">');
