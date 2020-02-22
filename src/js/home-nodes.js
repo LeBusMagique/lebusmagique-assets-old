@@ -312,7 +312,7 @@ var _nodes = {
   'garden_plot_03' : {
   'item': '<a href="https://db.gw2.fr/item/91777" target="_blank" class="rarity_rare" data-dbgw2fr-item="91777" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/91777.png" class="dbgw2fr-tooltip-icon">Acte de propriété de parcelle de potager</a>',
   'tip': 'Compléter la partie sylvari du succès <a href="https://www.lebusmagique.fr/pages/succes/general/marchand/maitre-gourmet.html" target="_blank">Maître gourmet</a>',
-  'source': '%%succes%%'
+  'source': '%%succes%%',
   'price': 'Récompense du succès',
   },
 };
