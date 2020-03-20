@@ -18,7 +18,6 @@ $('input:checkbox').bind('ifToggled', function() {
 @import "quantcast.js";
 @import "raidplanner.js";
 @import "lity.js";
-@import "gw2tooltip.js";
 
 @import "embedrecipe.js";
 @import "timers.js";
@@ -29,6 +28,10 @@ $('input:checkbox').bind('ifToggled', function() {
 
 @import "jquery.countdown.min.js";
 @import "twitch.js";
+
+@import "tooltipster.bundle.min.js";
+@import "tooltipster-follower.min.js";
+@import "gw2tooltip.js";
 
 @import "home-cats.js";
 @import "home-nodes.js";

@@ -42,6 +42,127 @@
 @import "home-nodes";
 
 
+@import "tooltipster.bundle.min";
+@import "tooltipster-follower.min";
+@import "tooltipster-sideTip-borderless.min";
+
+.tooltipster-borderless-custom {
+  /* max-width: 360px; */
+  font-family: Arial;
+  font-size: 14px;
+
+  h1 {
+    font-size: 16px;
+    margin-top: 0;
+  }
+
+  img {
+    width: 60px;
+    height: 60px;
+    border-radius: 4px;
+    margin-right: .5em;
+  }
+
+  .items .item {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.tooltipster-follower .tooltipster-content {
+  padding: 7px;
+}
+
+.tooltipstered img {
+  width: 1em;
+  height: auto;
+  border-radius: 3px;
+  vertical-align: text-bottom;
+  margin-right: .25em;
+}
+
+.db-item {
+  h1 {
+    display: flex;
+    align-items: center;
+
+    img {
+      margin-right: .5em;
+      border-radius: 4px;
+      //border: 3px solid #fff;
+      //box-shadow: 0 0 5px rgba(0, 0, 0, .75);
+    }
+  }
+
+  .list:first-of-type, .description {
+    margin-bottom: .5em;
+  }
+
+  .description {
+    color: #62A4DA;
+
+    &.details {
+      color: #1a9306;
+    }
+  }
+
+  .power, .defense, .attribute {
+    span {
+      color: #1a9306;
+    }
+
+    span + span {
+      color: #AAA;
+    }
+  }
+
+  .item[class*="flag-"] {
+    color: #AAA;
+  }
+
+  $rarity-list: "Junk" "Basic" "Fine" "Masterwork" "Rare" "Exotic" "Ascended" "Legendary";
+  $rarity-color: #AAA #fff #62A4DA #1a9306 #fcd00b #ffa405 #fb3e8d #4C139D;
+  @each $current in $rarity-list {
+    $i: index($rarity-list, $current);
+    .rarity-#{$current} {
+      color: nth($rarity-color, $i) !important;
+    }
+  }
+
+  .currency {
+    .copper, .silver, .gold {
+      &:after {
+        content: '';
+        width: 0.75em;
+        height: .75em;
+        display: inline-block;
+        background: #D3824C;
+        vertical-align: middle;
+        border-radius: 50%;
+        margin-right: .5em;
+        margin-left: .25em;
+      }
+    }
+
+    .copper:after {
+      margin-right: 0;
+    }
+
+    .silver:after {
+      background: silver;
+    }
+
+    .gold:after {
+      background: gold;
+    }
+  }
+
+}
+
+
+
+
+
 .mt-100 {
   margin-top: 100px !important;
 }
