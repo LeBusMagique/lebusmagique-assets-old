@@ -195,7 +195,7 @@ div#header-main, div#content {
       border-image-outset: 2 !important;
 }
 /* BOutons type nes */
-.btn, .btn-default, .btn-group > .btn, .btn-primary, .header-btn, .event-button, .twitch-btn {
+.btn, .btn-default, .btn-group > .btn, .btn-primary, .header-btn, .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button, .next-twitch .twitch-btn {
     border-style: solid !important;
     border-width: 4px !important;
     border-image-slice: 2 !important;
@@ -217,7 +217,7 @@ div#header-main, div#content {
     color: #fff !important;
     background-color: #92cc41 !important;
   }
-.btn::after, .btn-default::after, .btn-group > .btn::after, .btn-primary::after, .header-btn::after, .event-button::after, .twitch-btn::after {
+.btn::after, .btn-default::after, .btn-group > .btn::after, .btn-primary::after, .header-btn::after, .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button::after, .next-twitch .twitch-btn::after {
   position:absolute !important;
   top:-4px !important;
   right:-4px !important;
@@ -226,15 +226,15 @@ div#header-main, div#content {
   content:"" !important;
   box-shadow:inset -4px -4px #4aa52e !important;
 }
-.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus, .event-button:focus, .twitch-btn:focus,
-.btn:hover, .btn-default:hover, .btn-group > .btn:hover, .btn-primary:hover, .header-btn:hover, .event-button:hover, .twitch-btn:hover {
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus, .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:focus, .next-twitch .twitch-btn:focus,
+.btn:hover, .btn-default:hover, .btn-group > .btn:hover, .btn-primary:hover, .header-btn:hover, .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:hover, .next-twitch .twitch-btn:hover {
     background-color: #76c442 !important;
 }
-.btn:focus::after, .btn-default:focus::after, .btn-group > .btn:focus::after, .btn-primary:focus::after, .header-btn:focus::after, .event-button:focus::after, .twitch-btn:focus::after,
-.btn:hover::after, .btn-default:hover::after, .btn-group > .btn:hover::after, .btn-primary:hover::after, .header-btn:hover::after, .event-button:hover::after, .twitch-btn:hover::after {
+.btn:focus::after, .btn-default:focus::after, .btn-group > .btn:focus::after, .btn-primary:focus::after, .header-btn:focus::after, .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:focus::after, .next-twitch .twitch-btn:focus::after,
+.btn:hover::after, .btn-default:hover::after, .btn-group > .btn:hover::after, .btn-primary:hover::after, .header-btn:hover::after, .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:hover::after, .next-twitch .twitch-btn:hover::after {
     box-shadow:inset -6px -6px #4aa52e !important;
 }
-.btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after, .btn-primary:active::after, .header-btn:active::after, .event-button:active::after, .twitch-btn:active::after {
+.btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after, .btn-primary:active::after, .header-btn:active::after, .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:active::after, .next-twitch .twitch-btn:active::after {
     box-shadow:inset 4px 4px #4aa52e !important;
 }
 .btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus, .event-button:focus, .twitch-btn:focus {
