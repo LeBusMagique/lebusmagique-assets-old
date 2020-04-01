@@ -85,7 +85,7 @@ h1 a:hover, h1 a:visited, h2 a:hover, h2 a:visited {
       text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
 }
  /* $color0 */
-h3, .h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus, p.media-heading a, .raidplanner-title {
+h3, .h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus, p.media-heading a, .raidplanner-title, .twitch-title {
   color: $color10;
       text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
 }
@@ -111,7 +111,7 @@ table td,
   border: 1px solid $color0;
 }
 /*BLoG*/
-.media-stacked > .media, .media-stacked > .media:not(:last-child), .lebusmagique-raidplanner {
+.media-stacked > .media, .media-stacked > .media:not(:last-child), .lebusmagique-raidplanner, .next-twitch {
 /* border: 1px solid $color4; */
 border-style: solid !important;
 border-width: 4px !important;
@@ -121,10 +121,10 @@ border-image-width: 2 !important;
 border-image-source: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8" ?><svg version="1.1" width="5" height="5" xmlns="http://www.w3.org/2000/svg"><path d="M2 1 h1 v1 h-1 z M1 2 h1 v1 h-1 z M3 2 h1 v1 h-1 z M2 3 h1 v1 h-1 z" fill="rgb(33,37,41)" /></svg>') !important;
 border-image-outset: 2 !important;
 }
-.column-content .media-stacked:not(.media-blog) > .media, .lebusmagique-raidplanner {
+.column-content .media-stacked:not(.media-blog) > .media, .lebusmagique-raidplanner, .next-twitch {
     background-color: rgba(0, 0, 0, 0.6) !important;
 }
-.media-blog li.media, .lebusmagique-raidplanner {
+.media-blog li.media, .lebusmagique-raidplanner, .next-twitch {
     background-color: $color6;
 }
 /*Scrollbar*/
@@ -145,7 +145,7 @@ border-image-outset: 2 !important;
   background-color: $color0;
 }
 /* Police + taille texte */
-h1, h1 a, h2, h2 a, h3, h3 a, .h3, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus, p.media-heading a, .raidplanner-title,  {
+h1, h1 a, h2, h2 a, h3, h3 a, .h3, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus, p.media-heading a, .raidplanner-title, .twitch-title {
     font-family: 'VT323' !important;
     font-weight: 800 !important;
   }
@@ -195,7 +195,7 @@ div#header-main, div#content {
       border-image-outset: 2 !important;
 }
 /* BOutons type nes */
-.btn, .btn-default, .btn-group > .btn, .btn-primary, .header-btn, .event-button {
+.btn, .btn-default, .btn-group > .btn, .btn-primary, .header-btn, .event-button, .twitch-btn {
     border-style: solid !important;
     border-width: 4px !important;
     border-image-slice: 2 !important;
@@ -217,7 +217,7 @@ div#header-main, div#content {
     color: #fff !important;
     background-color: #92cc41 !important;
   }
-.btn::after, .btn-default::after, .btn-group > .btn::after, .btn-primary::after, .header-btn::after, .event-button::after {
+.btn::after, .btn-default::after, .btn-group > .btn::after, .btn-primary::after, .header-btn::after, .event-button::after, .twitch-btn::after {
   position:absolute !important;
   top:-4px !important;
   right:-4px !important;
@@ -226,18 +226,18 @@ div#header-main, div#content {
   content:"" !important;
   box-shadow:inset -4px -4px #4aa52e !important;
 }
-.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus, .event-button:focus,
-.btn:hover, .btn-default:hover, .btn-group > .btn:hover, .btn-primary:hover, .header-btn:hover, .event-button:hover {
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus, .event-button:focus, .twitch-btn:focus,
+.btn:hover, .btn-default:hover, .btn-group > .btn:hover, .btn-primary:hover, .header-btn:hover, .event-button:hover, .twitch-btn:hover {
     background-color: #76c442 !important;
 }
-.btn:focus::after, .btn-default:focus::after, .btn-group > .btn:focus::after, .btn-primary:focus::after, .header-btn:focus::after, .event-button:focus::after,
-.btn:hover::after, .btn-default:hover::after, .btn-group > .btn:hover::after, .btn-primary:hover::after, .header-btn:hover::after, .event-button:hover::after {
+.btn:focus::after, .btn-default:focus::after, .btn-group > .btn:focus::after, .btn-primary:focus::after, .header-btn:focus::after, .event-button:focus::after, .twitch-btn:focus::after,
+.btn:hover::after, .btn-default:hover::after, .btn-group > .btn:hover::after, .btn-primary:hover::after, .header-btn:hover::after, .event-button:hover::after, .twitch-btn:hover::after {
     box-shadow:inset -6px -6px #4aa52e !important;
 }
-.btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after, .btn-primary:active::after, .header-btn:active::after, .event-button:active::after {
+.btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after, .btn-primary:active::after, .header-btn:active::after, .event-button:active::after, .twitch-btn:active::after {
     box-shadow:inset 4px 4px #4aa52e !important;
 }
-.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus, .event-button:focus {
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus, .event-button:focus, .twitch-btn:focus {
     outline: 0 !important !important;
 }
 .btn-default::before, .btn-primary::before {
