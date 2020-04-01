@@ -63,6 +63,7 @@
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-sab.min.css" />');
       /* Footer SAB */
       $( function() {
+        $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />');
         $('#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-sab">');
         /*  $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-sab" />');*/
       });
