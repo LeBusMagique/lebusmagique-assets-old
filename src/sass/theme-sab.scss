@@ -75,7 +75,7 @@ a:hover, a:focus, .dropdown-inverse li>a:active {
 }
 /* Titres */
 /* $color0 */
-h1, h1 a, h2:not(.name), .h2, h2 a, .raidplanner-title {
+h1, h1 a, h2:not(.name), .h2, h2 a {
   color: $color10;
       text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
 }
@@ -85,7 +85,7 @@ h1 a:hover, h1 a:visited, h2 a:hover, h2 a:visited {
       text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
 }
  /* $color0 */
-h3, .h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus, p.media-heading a {
+h3, .h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, h3.media-heading a, .panel-heading a:hover, .panel-heading a:focus, p.media-heading a, .raidplanner-title {
   color: $color10;
       text-shadow: 0 0 5px rgba(0, 0, 0, 1) !important;
 }
@@ -226,18 +226,18 @@ div#header-main, div#content {
   content:"" !important;
   box-shadow:inset -4px -4px #4aa52e !important;
 }
-.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus,
-.btn:hover, .btn-default:hover, .btn-group > .btn:hover, .btn-primary:hover, .header-btn:hover {
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus, .event-button:focus,
+.btn:hover, .btn-default:hover, .btn-group > .btn:hover, .btn-primary:hover, .header-btn:hover, .event-button:hover {
     background-color: #76c442 !important;
 }
-.btn:focus::after, .btn-default:focus::after, .btn-group > .btn:focus::after, .btn-primary:focus::after, .header-btn:focus::after,
-.btn:hover::after, .btn-default:hover::after, .btn-group > .btn:hover::after, .btn-primary:hover::after, .header-btn:hover::after {
+.btn:focus::after, .btn-default:focus::after, .btn-group > .btn:focus::after, .btn-primary:focus::after, .header-btn:focus::after, .event-button:focus::after,
+.btn:hover::after, .btn-default:hover::after, .btn-group > .btn:hover::after, .btn-primary:hover::after, .header-btn:hover::after, .event-button:hover::after {
     box-shadow:inset -6px -6px #4aa52e !important;
 }
-.btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after, .btn-primary:active::after, .header-btn:active::after {
+.btn:active::after, .btn-default:active::after, .btn-group > .btn:active::after, .btn-primary:active::after, .header-btn:active::after, .event-button:active::after {
     box-shadow:inset 4px 4px #4aa52e !important;
 }
-.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus {
+.btn:focus, .btn-default:focus, .btn-group > .btn:focus, .btn-primary:focus, .header-btn:focus, .event-button:focus {
     outline: 0 !important !important;
 }
 .btn-default::before, .btn-primary::before {
