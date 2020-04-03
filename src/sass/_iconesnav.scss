@@ -120,9 +120,12 @@
 
 	// Succès > Festivals > Nouvel an lunaire
 	@include my-awesome-icon('/nouvel-an-lunaire', '48px-lunar-new-year-dailies.png');
+  @include my-awesome-icon('/nouvel-an-lunaire/activites/', 'activit.s.png');
 	@include my-awesome-icon('/dragonballeur.html', '1938779.png');
 	@include my-awesome-icon('/traditions-du-nouvel-an.html', 'traditionnouvelanlunaire.png');
 	@include my-awesome-icon('/dragonball-guide.html', '20px-dragon-bash.png');
+  @include my-awesome-icon('/activite-arene-de-dragonball.html', '20px-dragon-bash.png');
+  @include my-awesome-icon('/armes-chamarrees-etincelantes.html', 'coffre-20d-armes-20chamarr-c3-a9es-20-c3-a9tincelantes.png');
 
 	// Succès > Festivals > Halloween
 	@include my-awesome-icon('/halloween/', 'ombre-du-roi-dement.png');
@@ -270,6 +273,8 @@
 	@include my-awesome-icon('/liste-des-teintures.html', '64px-teinture-rare.png');
 	@include my-awesome-icon('/les-infusions.html', '48px-infusion-de-pr.cision-polyvalente.png');
 	@include my-awesome-icon('/colifichets-legendaires/', '81908.png');
+	@include my-awesome-icon('/transcendance.html', 'transcendance.png');
+	@include my-awesome-icon('/confluence.html', 'confluence.png');
 	@include my-awesome-icon('/l-armure-legendaire-en-mcm.html', '81509.png');
 	@include my-awesome-icon('/glyphes-de-recolte.html', 'glyphe.png');
   @include my-awesome-icon('/runes-et-cachets-legendaires/', 'legendary-rune.png');
