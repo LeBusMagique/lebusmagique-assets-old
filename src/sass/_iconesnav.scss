@@ -104,6 +104,7 @@
   @include my-awesome-icon('/bienfaiteur-mystique.html', 'eventforgemystique.png');
   @include my-awesome-icon('/chercheur-de-la-forge-mystique.html', 'eventforgemystique.png');
   @include my-awesome-icon('/maitre-d-arme.html', 'maitre-d-arme.png');
+  @include my-awesome-icon('/didacticiel.html', '2261498.png');
 
 	// Succès > Festivals
 	@include my-awesome-icon('/festivals/', 'iconefestivitu00e9site.png');
@@ -620,6 +621,11 @@
   @include my-awesome-icon('/une-ombre-dans-la-glace/', 'ombredslaglace.png');
   @include my-awesome-icon('/drakkar', 'wbdrakkar.png');
   @include my-awesome-icon('/maitrises-de-l-epopee-du-givre.html', 'maitriseepopee.png');
+  @include my-awesome-icon('/visions-du-passe/', 'visiondupasseacieretlefeu.png');
+  @include my-awesome-icon('/oeil-du-nord/', 'pierre-de-portail-du-pantheon-des-hauts-faits.png');
+  @include my-awesome-icon('/oeil-du-nord.html', 'visiondupasseacieretlefeu.png');
+  @include my-awesome-icon('/coffre-d-emissaire.html', 'coffre-1.png');
+  @include my-awesome-icon('/bassin-de-divination/', 'living-story-recap.png');
 
 	// Fin
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
