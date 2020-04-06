@@ -1733,7 +1733,7 @@ var _titles = {
 	'achievement': 'Élite du 2c2',
 	'guide': '/pages/succes/competition/conquerant-jcj.html#classement',
 	'category': 'Conquérant JcJ',
-	'liencategory': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/',
+	'liencategory': '/pages/succes/competition/conquerant-jcj.html',
 	'contenu': 'JcJ',
 	},
 	357: {
