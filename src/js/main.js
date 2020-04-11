@@ -17,7 +17,6 @@ $('input:checkbox').bind('ifToggled', function() {
 @import "hotpofbreadcrumb.js";
 @import "quantcast.js";
 @import "raidplanner.js";
-@import "discord-events.js";
 @import "lity.js";
 
 @import "embedrecipe.js";

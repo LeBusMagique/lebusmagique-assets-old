@@ -11,16 +11,16 @@
       startf = new Date("2018-12-01 00:05:00"),
       endf = new Date("2019-01-03 17:59:59");
   /* Poisson avril*/
-      starta = new Date("2021-04-01 00:00:01"),
-      enda = new Date("2021-04-01 23:59:59");
-      starts = new Date("2020-04-14 00:00:01"),
-      ends = new Date("2020-05-05 21:00:00");
+      starta = new Date("2019-04-01 00:00:01"),
+      enda = new Date("2019-04-01 23:59:59");
+      starts = new Date("2019-04-01 00:00:01"),
+      ends = new Date("2019-04-18 21:00:00");
       /* Paques */
-      startp = new Date("2020-04-21 00:00:01"),
-      endp = new Date("2020-04-21 23:59:59");
+      startp = new Date("2019-04-21 00:00:01"),
+      endp = new Date("2019-04-21 23:59:59");
   /* PoF */
-      startpof = new Date("2020-04-02 00:00:01"),
-      endpof = new Date("2020-04-13 23:59:59");
+      startpof = new Date("2019-04-18 21:00:01"),
+      endpof = new Date("2020-12-31 23:59:59");
 
     if(now >= startpof && now <= endpof) {
       /* document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-pof.min.css" />');
@@ -61,12 +61,10 @@
 */
     if(now >= starts && now <= ends) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-sab.min.css" />');
-      /* Footer SAB */
+      /* Footer SAB
       $( function() {
-        $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />');
-        $('#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-sab">');
-        /*  $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-sab" />');*/
-      });
+          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-sab" />');
+      });*/
     }
     if(now >= starta && now <= enda) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-1avril.min.css" />');

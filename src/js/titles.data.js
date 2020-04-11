@@ -1728,28 +1728,4 @@ var _titles = {
 		'liencategory': '/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/Drakkar',
 		'contenu': 'Épopée du Givre',
 	},
-	356: {
-	'name': 'Élite du 2c2',
-	'achievement': 'Élite du 2c2',
-	'guide': '/pages/succes/competition/conquerant-jcj.html#classement',
-	'category': 'Conquérant JcJ',
-	'liencategory': '/pages/succes/competition/conquerant-jcj.html',
-	'contenu': 'JcJ',
-	},
-	357: {
-		'name': 'Romance',
-		'achievement': 'En quête d\'inspiration',
-		'guide': '/pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/oeil-du-nord.html',
-		'category': 'Visions du passé : L\'acier et le feu',
-		'liencategory': '/pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/',
-		'contenu': 'Épopée du Givre',
-	},
-	358: {
-		'name': 'Acier forgé',
-		'achievement': 'Maîtrise de "L\'acier et le feu" ',
-		'guide': '/pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/visions-du-passe-l-acier-et-le-feu.html',
-		'category': 'Visions du passé : L\'acier et le feu',
-		'liencategory': '/pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/',
-		'contenu': 'Épopée du Givre',
-	},
 };
