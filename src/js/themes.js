@@ -23,11 +23,11 @@
       endpof = new Date("2020-04-14 17:59:59");
 
     if(now >= startpof && now <= endpof) {
-      /* document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-pof.min.css" />');
+      /* document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-4.png" id="footer-pof" />');
       }); */
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-givre.min.css" />');
+      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-givre.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />');
           $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logobleu.png" alt="androuw" class="brand-logo">');
@@ -35,7 +35,7 @@
     }
 
     if(now >= starth && now <= endh) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-halloween.min.css" />');
+      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-halloween.min.css" />');
       $( function() {
           $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logohalloweenlbmv2.png" alt="androuw" class="brand-logo">');
           $('#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/footer1halloweenv5.png" id="footer-pof">');
@@ -43,7 +43,7 @@
     }
 
     if(now >= startn && now <= endn) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-hivernel.min.css" />');
+      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-hivernel.min.css" />');
       /* Footer PoFnoel
       $( function() {
           $('#footer').prepend('<img src="https://waldolf.fr/Bottom_Graphics_3_noelok2.png" id="footer-pof" />');
@@ -60,7 +60,7 @@
     }
 */
     if(now >= starts && now <= ends) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-sab.min.css" />');
+      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-sab.min.css" />');
       /* Footer SAB */
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />');
@@ -68,8 +68,8 @@
       });
     }
     if(now >= starta && now <= enda) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-1avril.min.css" />');
+      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-1avril.min.css" />');
     }
     if(now >= startp && now <= endp) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.com/lebusmagique.theme-paques.min.css" />');
+      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-paques.min.css" />');
     }
