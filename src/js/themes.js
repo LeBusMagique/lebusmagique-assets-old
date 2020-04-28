@@ -19,14 +19,20 @@
       startp = new Date("2019-04-21 00:00:01"),
       endp = new Date("2019-04-21 23:59:59");
   /* PoF */
-      startpof = new Date("2020-04-02 00:00:01"),
-      endpof = new Date("2020-04-14 17:59:59");
+      startpof = new Date("2019-04-02 00:00:01"),
+      endpof = new Date("2019-04-14 17:59:59");
+      /* Givre */
+          startgivre = new Date("2020-04-02 00:00:01"),
+          endgivre = new Date("2020-04-14 17:59:59");
 
     if(now >= startpof && now <= endpof) {
-      /* document.write('<link rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
+      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-4.png" id="footer-pof" />');
-      }); */
+      });
+    }
+
+    if(now >= startgivre && now <= endgivre) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-givre.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />');
@@ -64,7 +70,7 @@
       /* Footer SAB */
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />');
-          $('#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-sab" />');
+          $('#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-pof" />');
       });
     }
     if(now >= starta && now <= enda) {
