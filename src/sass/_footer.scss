@@ -5,7 +5,7 @@ div#centrebas {   padding-left:10px;   margin-left:33%;   margin-right:33%; }
 div#mentions { display:inline-block; text-align:center; }
 div#colonnebas { display:inline-block; }
 /* Footer Pof */
-    #footer-pof {
+    #footer-pof>.footer-pof {
         margin-top: -20%; /*-200px */
         width: 100% !important;
       /*  margin-left: -20px; */
@@ -13,17 +13,17 @@ div#colonnebas { display:inline-block; }
 
     }
     @media screen and (max-width: 790px) {
-        #footer-pof {
+        #footer-pof>.footer-pof {
             margin-top: -100px;
         }
     }
     @media screen and (max-width: 350px) {
-        #footer-pof {
+        #footer-pof>.footer-pof {
             margin-top: -50px;
         }
     }
     /* Footer SAB */
-        #footer-pof .footer-sab {
+        #footer-pof>.footer-sab {
             margin-top: -600px;
             width: 100% !important;
           /*  margin-left: -20px; */
@@ -31,47 +31,47 @@ div#colonnebas { display:inline-block; }
 
         }
         @media screen and (max-width: 1660px) {
-            #footer-pof .footer-sab {
+            #footer-pof>.footer-sab {
                 margin-top: -525px;
             }
         }
         @media screen and (max-width: 1440px) {
-            #footer-pof .footer-sab {
+            #footer-pof>.footer-sab {
                 margin-top: -450px;
             }
         }
         @media screen and (max-width: 1230px) {
-            #footer-pof .footer-sab {
+            #footer-pof>.footer-sab {
                 margin-top: -385px;
             }
         }
         @media screen and (max-width: 1035px) {
-            #footer-pof .footer-sab {
+            #footer-pof>.footer-sab {
                 margin-top: -350px;
             }
         }
         @media screen and (max-width: 930px) {
-            #footer-pof .footer-sab {
+            #footer-pof>.footer-sab {
                 margin-top: -300px;
             }
         }
         @media screen and (max-width: 790px) {
-            #footer-pof .footer-sab {
+            #footer-pof>.footer-sab {
                 margin-top: -250px;
             }
         }
         @media screen and (max-width: 630px) {
-            #footer-pof .footer-sab {
+            #footer-pof>.footer-sab {
                 margin-top: -200px;
             }
         }
         @media screen and (max-width: 492px) {
-            #footer-pof .footer-sab {
+            #footer-pof>.footer-sab {
                 margin-top: -165px;
             }
         }
         @media screen and (max-width: 395px) {
-            #footer-pof .footer-sab {
+            #footer-pof>.footer-sab {
                 margin-top: -140px;
             }
         }
