@@ -270,3 +270,7 @@ select, input[type="text"], input[type="date"], input[type="password"], input[ty
 #main {
   margin-bottom:250px;
 }
+/* changement couleur titre dans quote */
+blockquote h1, blockquote h2, blockquote h3, blockquote h4 {
+  color:black !important;
+}
