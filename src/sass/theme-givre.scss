@@ -12,6 +12,7 @@ $color11: rgba(86, 102, 135, 0.5)!important; // Couleur 2 plus clair fond des ne
 $color12: rgba(255, 255, 255, 0)!important; // Couleur fond du flux rss page d'accueil
 $color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier + texte sous menu h
 $color14: rgba(255, 255, 255, 1)!important; // Couleur liens dans le menu
+$color15: rgba(21, 28, 41, 0.8)!important; // couleur fond des listes déroulantes de formulaire
 // Image footer : https://www.lebusmagique.fr/medias/images/bottom-graphics-givre-tiny.png
 
 body {
@@ -239,4 +240,8 @@ a.rarity_basic {
 /* Fond des overlay commentaire */
 .modal-overlay.in .modal {
     background-color: $color2;
+}
+/* Fond des listes déroulantes */
+select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"]{
+	background-color: $colo15;
 }
