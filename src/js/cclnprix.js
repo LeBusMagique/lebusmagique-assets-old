@@ -96,7 +96,28 @@ $(function(){
 					buys = buys + item.buys.unit_price;
 				});
 
-				$target.html('≃&nbsp;' + getCoin(Math.round(buys*multiplier/total), null, true));
+				var total = Math.round(buys*multiplier/total);
+
+				$target.html('≃&nbsp;' + getCoin(total, null, true));
+				$target.data('buys-total', total);
+
+				$('.gw2ccln-avg-sum').each(function() {
+					var $target = $(this);
+					var uids = $(this).data('uids');
+					var total = 0;
+					uids = uids.split(',');
+					$.each(uids, function(k, id) {
+						var buys = $('.gw2ccln-avg[data-uid="'+id+'"]').data('buys-total');
+						if(typeof(buys) == 'number') {
+							total = buys + total;
+						}
+					});
+
+					if(total) {
+						$target.html( '≃&nbsp;' + getCoin(total, null, true) );
+					}
+
+				});
 
 			});
 		}
