@@ -69,4 +69,38 @@ $(function(){
 		});
 	}
 
+	var avgids=[];
+
+	$('.gw2ccln-avg').each(function(){
+		var $target = $(this);
+		var ids=$(this).data('ids');
+		var multiplier= (m = $(this).data('multiplier')) ? m : 1 ;
+		if(typeof(ids) == 'undefined'){
+			return;
+		}
+
+		ids = ids.split(',');
+
+		$(ids).each(function(k, v) {
+			if(avgids.indexOf(v) < 0) {
+				avgids.push(parseInt(v));
+			}
+		});
+
+		if(avgids.length > 0) {
+			var ids = avgids.join(',');
+			$.getJSON('https://api.guildwars2.com/v2/commerce/prices?wiki=1&ids='+ids).done(function(data){
+				var total = data.length;
+				var buys = 0;
+				$.each(data, function(index,item){
+					buys = buys + item.buys.unit_price;
+				});
+
+				$target.html('≃&nbsp;' + getCoin(Math.round(buys*multiplier/total), null, true));
+
+			});
+		}
+
+	});
+
 });
