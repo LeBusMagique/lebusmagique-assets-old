@@ -59,11 +59,33 @@ $(function(){
 					} else {
 						this.elem.innerHTML=getCoin(item.sells.unit_price, this.objJQuery, true);
 						this.elem.title=sellText+' / '+buyText;
+						var multiplier = (m = this.objJQuery.data('multiplier')) ? m : 1;
+						this.elem.setAttribute('data-buys-total', item.sells.unit_price * multiplier);
+
+						$('.gw2ccln-divide').each(function() {
+							var $target = $(this);
+							var uid = $(this).data('uid');
+							var multiplier = $(this).data('multiplier');
+							var total = 0;
+
+							var buys = $('.gw2ccln[data-uid="'+uid+'"]').data('buys-total');
+							if(typeof(buys) == 'number') {
+								total = Math.round(buys / multiplier);
+							}
+
+							if(total) {
+								$target.html( '≃&nbsp;' + getCoin(total, null, true) );
+							}
+
+						});
+
 					}
 					if((this.info=='buy'&&!item.buys.quantity)||(this.info!='buy'&&!item.sells.quantity)){
 						this.elem.style.opacity='.5';
 						this.elem.innerHTML='Aucun en vente'; // AND : +++
 					}
+
+
 				});
 			});
 		});
