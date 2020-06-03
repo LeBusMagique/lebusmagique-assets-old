@@ -79,6 +79,23 @@ $(function(){
 
 						});
 
+						$('.gw2ccln-multiply').each(function() {
+							var $target = $(this);
+							var uid = $(this).data('uid');
+							var coeff = $(this).data('coeff');
+							var total = 0;
+
+							var buys = $('.gw2ccln[data-uid="'+uid+'"]').data('buys-total');
+							if(typeof(buys) == 'number') {
+								total = Math.round(buys * coeff);
+							}
+
+							if(total) {
+								$target.html( '≃&nbsp;' + getCoin(total, null, true) );
+							}
+
+						});
+
 					}
 					if((this.info=='buy'&&!item.buys.quantity)||(this.info!='buy'&&!item.sells.quantity)){
 						this.elem.style.opacity='.5';
