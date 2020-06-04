@@ -144,6 +144,7 @@ $(function(){
 					var $target = $(this);
 					var uids = $(this).data('uids');
 					var total = 0;
+					var coeff = $target.data('coeff');
 					uids = uids.split(',');
 					$.each(uids, function(k, id) {
 						var buys = $('.gw2ccln-avg[data-uid="'+id+'"]').data('buys-total');
@@ -153,7 +154,11 @@ $(function(){
 					});
 
 					if(total) {
-						$target.html( '≃&nbsp;' + getCoin(total, null, true) );
+						if(coeff) {
+							$target.html( '≃&nbsp;' + getCoin(Math.round(total * coeff), null, true) );
+						} else {
+							$target.html( '≃&nbsp;' + getCoin(total, null, true) );
+						}
 					}
 
 				});
