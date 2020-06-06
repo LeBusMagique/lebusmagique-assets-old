@@ -322,6 +322,7 @@
   @include my-awesome-icon('/farm-de-ressources-t6.html', 'sang.png');
 	@include my-awesome-icon('/les-coeurs-a-farmer.html', '1495572.png');
   @include my-awesome-icon('/farm-de-karma.html', '20px-karma.png');
+  @include my-awesome-icon('/devenir-riche-sans-bouger-de-chez-vous.html', 'equipeleveobtenir.png');
 
 	// Guide > Mécaniques
 	@include my-awesome-icon('/mecaniques/', 'mecaniquesdejeu4.png');
@@ -628,6 +629,8 @@
   @include my-awesome-icon('/coffre-d-emissaire.html', 'coffre-1.png');
   @include my-awesome-icon('/bassin-de-divination/', 'living-story-recap.png');
   @include my-awesome-icon('/cote-de-bruinebois/', 'quartierpas.png');
+  @include my-awesome-icon('/optimiser-les-recompenses-de-la-cote-de-bruinebois.html', 'cbmetadominion.png');
+  @include my-awesome-icon('/missions-speciales.html', 'cbspecialmission.png');  
 
 	// Fin
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
