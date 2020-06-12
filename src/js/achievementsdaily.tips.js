@@ -273,6 +273,7 @@ var achievementsdailytipsfr = {
 	4977: "Suivez le guide : <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#sanctuaire\">Sanctuaire de la Légion funeste</a>.",
 	4934: "Suivez le guide : <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#fosse\">Fosse à limons</a>.",
 	4953: "Terminez 3 des 5 succès suivants.",
+	5239: "Retrouvez toutes les informations utiles dans notre guide de la mission d'attaque du <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/mission-d-attaque-col-des-cimefroides.html\">Col de Cimefroides</a>.",
 	900001: "Ouvrez les 35 coffres des Lanciers du Soleil. <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/domaine-d-istan/le-gouffre-de-l-oubli.html\">Détails et parcours optimisé</a>.",
 	900002: "<strong>Une fois par jour, par carte, par personnage.</strong> Tous les détails et vidéos disponibles dans notre <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/guides/farm/farm-tas-de-graines-de-lin.html\">guide dédié</a>.",
 	900005: "<strong>Une fois par jour, par compte.</strong> Métiers (450) : <img src=\"/medias/images/craft-artificier-icon.png?fx=r_20_20\" alt=\"\" /> Artificier, <img src=\"/medias/images/craft-chasseur-icon.png?fx=r_20_20\" alt=\"\" /> Chasseur, <img src=\"/medias/images/craft-forgeronarmes-icon.png?fx=r_20_20\" alt=\"\" /> Forgeron d\'armes et <img src=\"/medias/images/armorsmith-tango-icon-20px.png?fx=r_20_20\" alt=\"\" /> d\'armures.",
