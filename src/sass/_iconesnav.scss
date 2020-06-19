@@ -541,6 +541,7 @@
 	@include my-awesome-icon('/profondeurs-verdoyantes-guide.html', 'oypf7nw.png');
 	@include my-awesome-icon('/repli-du-dragon-guide.html', 'oypf7nw.png');
 	@include my-awesome-icon('-aventures.html', 'adventure.png');
+  @include my-awesome-icon('/meta-la-bouche-de-mordremoth.html', 'event-mordremoth-map-icon-.png');
 
 	// GW2HoT > Autre
 	@include my-awesome-icon('/equipement-hot/', 'equipementhot2.png');
@@ -630,7 +631,7 @@
   @include my-awesome-icon('/bassin-de-divination/', 'living-story-recap.png');
   @include my-awesome-icon('/cote-de-bruinebois/', 'quartierpas.png');
   @include my-awesome-icon('/optimiser-les-recompenses-de-la-cote-de-bruinebois.html', 'cbmetadominion.png');
-  @include my-awesome-icon('/missions-speciales.html', 'cbspecialmission.png');  
+  @include my-awesome-icon('/missions-speciales.html', 'cbspecialmission.png');
 
 	// Fin
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
