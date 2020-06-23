@@ -1768,4 +1768,12 @@ var _titles = {
 	'liencategory': '/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/',
 	'contenu': 'Épopée du Givre',
 	},
+	362: {
+		'name': 'Conquérant communautaire',
+		'achievement': 'Conquérant communautaire',
+		'guide': '/pages/succes/competition/conquerant-jcj.html#classement',
+		'category': 'Conquérant JcJ',
+		'liencategory': '/pages/succes/competition/conquerant-jcj',
+		'contenu': 'JcJ',
+	},
 };
