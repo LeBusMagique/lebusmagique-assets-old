@@ -315,6 +315,11 @@ var _nodes = {
   'source': '%%succes%%',
   'price': 'Récompense du succès',
   },
+  'salvage_pile' : {
+  'item': '<a href="https://fr.gw2treasures.com/item/93503" target="_blank" class="rarity_rare" data-dbgw2fr-item="93502" data-dbgw2fr-lang="fr" ><img src="https://darthmaim-cdn.de/gw2treasures/icons/090DCF2997042B700DD99764A80ACF13062AFCA7/2292708-64px.png" class="dbgw2fr-tooltip-icon">Tas de matériaux de récupération de zone personnelle</a>',
+  'source': '%%epopee%%',
+  'price': '245000 %%karma%% + 50 %%or%%',
+  },
 };
 
 function pcCurrencies(str) {
