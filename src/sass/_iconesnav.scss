@@ -162,6 +162,7 @@
 	@include my-awesome-icon('/prouesses-de-la-foire-du-dragon.html', 'prouessefoiredudra.png');
 	@include my-awesome-icon('/les-marchands-de-la-foire-du-dragon.html', 'marchandfoiredudragon2.png');
 	@include my-awesome-icon('/activites-de-la-foire-du-dragon.html', 'activitefoiredudragon.png');
+  @include my-awesome-icon('/armes-holographiques.html', 'armes-holographiques.png');
 
 	// Succès > PoF
 	@include my-awesome-icon('/pages/gw2-pof/', 'iconepofnews.png');
@@ -541,7 +542,6 @@
 	@include my-awesome-icon('/profondeurs-verdoyantes-guide.html', 'oypf7nw.png');
 	@include my-awesome-icon('/repli-du-dragon-guide.html', 'oypf7nw.png');
 	@include my-awesome-icon('-aventures.html', 'adventure.png');
-  @include my-awesome-icon('/meta-la-bouche-de-mordremoth.html', 'event-mordremoth-map-icon-.png');
 
 	// GW2HoT > Autre
 	@include my-awesome-icon('/equipement-hot/', 'equipementhot2.png');
