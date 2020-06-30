@@ -2537,7 +2537,7 @@ function _init_timers_toolbar_hide_bars() {
                 var segmentLink = (typeof(metaPhase.chatlink) !== 'undefined' ? '<copy-button target-text="' + metaPhase.name + ' - ' + metaPhase.chatlink + '" id="copy-button"><img src="https://www.lebusmagique.fr/medias/images/waypointicon.png" width="15px" height="15px" valign="bottom" ></copy-button>' : '');
 
                 if(document.URL.indexOf("/en/") >= 0){
-                  var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/en/pages/guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
+                  var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/amalgemstone"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
                   var phaseSegmentimgWb = (typeof(metaPhase.wb_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros wb event'+ (metaPhase.wb_key != undefined ? ' '+metaPhase.wb_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Daily reward chest : You get this chest once per worldboss, per day and per account" width="24px"/></a>' : '');
                 } else {
                   var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
@@ -2612,15 +2612,28 @@ function _init_timers_toolbar_hide_bars() {
    $('.title-toggle').click(function() {
    	var thisElem = $(this);
    	var titleElem = $('.timers-wrapper .mw-headline').parent();
-   	var btnText = "Masquer les titres";
-   	if(thisElem.hasClass('no-titles')) {
-   		titleElem.fadeIn('fast');
-   		thisElem.removeClass('no-titles')
-   	} else {
-   		titleElem.fadeOut('fast');
-   		thisElem.addClass('no-titles')
-   		btnText = "Afficher les titres";
-   	}
+    if(document.URL.indexOf("/en/") >= 0){
+      var btnText = "Hide titles";
+     	if(thisElem.hasClass('no-titles')) {
+     		titleElem.fadeIn('fast');
+     		thisElem.removeClass('no-titles')
+     	} else {
+     		titleElem.fadeOut('fast');
+     		thisElem.addClass('no-titles')
+     		btnText = "Show titles";
+     	}
+    } else {
+      var btnText = "Masquer les titres";
+     	if(thisElem.hasClass('no-titles')) {
+     		titleElem.fadeIn('fast');
+     		thisElem.removeClass('no-titles')
+     	} else {
+     		titleElem.fadeOut('fast');
+     		thisElem.addClass('no-titles')
+     		btnText = "Afficher les titres";
+     	}
+    };
+
    	thisElem.val(btnText);
    });
  });
