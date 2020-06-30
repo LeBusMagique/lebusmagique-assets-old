@@ -2244,13 +2244,6 @@ var pofdv = {
 
 
 
-
-
-
-
-
-
-
 /**
  * SCRIPT TIMERS
  */
@@ -2270,7 +2263,12 @@ var pofdv = {
 
      if (date.getTimezoneOffset() != 0) {
        var offset = (-1 * date.getTimezoneOffset() / 60);
-       v.innerHTML = ' <span style="cursor:help; border-bottom:1px dotted #6E6E6E;" title="C\'est votre fuseau horaire (UTC' + (offset < 0 ? offset : '+' + offset) + ')">' + pad(date.getHours()) + ':' + pad(date.getMinutes()) + '</span>';
+       if(document.URL.indexOf("/en/") >= 0){
+         v.innerHTML = ' <span style="cursor:help; border-bottom:1px dotted #6E6E6E;" title="It\'s your time zone (UTC' + (offset < 0 ? offset : '+' + offset) + ')">' + pad(date.getHours()) + ':' + pad(date.getMinutes()) + '</span>';
+
+       } else {
+         v.innerHTML = ' <span style="cursor:help; border-bottom:1px dotted #6E6E6E;" title="C\'est votre fuseau horaire (UTC' + (offset < 0 ? offset : '+' + offset) + ')">' + pad(date.getHours()) + ':' + pad(date.getMinutes()) + '</span>';
+       };
      }
    });
  }
@@ -2423,19 +2421,34 @@ function _init_timers_toolbar_hide_bars() {
              karma_n = karma_n - 1;
            }
           }
+          if(document.URL.indexOf("/en/") >= 0){
+            var karma_s = (typeof(pact_agents[karma_n]) !== 'undefined') ? pact_agents[karma_n].day : 'Error',
+                karma_t = (typeof(pact_agents[karma_n]) !== 'undefined') ? pact_agents[karma_n].loc : 'Unknown positions';
 
-          var karma_s = (typeof(pact_agents[karma_n]) !== 'undefined') ? pact_agents[karma_n].day : 'Erreur',
-              karma_t = (typeof(pact_agents[karma_n]) !== 'undefined') ? pact_agents[karma_n].loc : 'Positions inconnues';
+            html += '<div class="timers-toolbar">'+
+                      '<div id="pact-div" title="' + karma_s.toLowerCase() + ' locations - Vendor locations change every day at '+ reset_UTC_hour + 'h UTC (autorefresh), vendors\' offered recipes change every day at dayli reset.">'+
+                        '<span id="pact-span"><b><a href="https://www.lebusmagique.fr/en/pages/gw2-hearth-of-thorns/maitrises/le-reseau-des-agents-du-pacte.html">Pact Supply Network Agent </a></b></span>'+
+                        '<copy-button id="copy-button" target-text="' +karma_s+' # '+karma_t + '">'+
+                          '<img  src="https://www.lebusmagique.fr/medias/images/waypointicon.png" valign="bottom" width="15px" height="15px"/>'+
+                          'Copy waypoints'+
+                        '</copy-button>'+
+                        '</div><!-- #pact-div -->'+
+                        '<div class="pact-div clearfix"><input type="button" value="Hide titles" class="title-toggle btn btn-small"></div><!-- #titres-div -->';
+          } else {
+            var karma_s = (typeof(pact_agents[karma_n]) !== 'undefined') ? pact_agents[karma_n].day : 'Erreur',
+                karma_t = (typeof(pact_agents[karma_n]) !== 'undefined') ? pact_agents[karma_n].loc : 'Positions inconnues';
 
-          html += '<div class="timers-toolbar">'+
-                    '<div id="pact-div" title="Positions du ' + karma_s.toLowerCase() + ' - Reset à '+ reset_UTC_hour + 'h UTC (autorefresh de la page), l\'inventaire change au reset quotidien.">'+
-                      '<span id="pact-span"><b><a href="https://www.lebusmagique.fr/pages/gw2-hearth-of-thorns/maitrises/le-reseau-des-agents-du-pacte.html">Réseau d\'agents du Pacte </a></b></span>'+
-                      '<copy-button id="copy-button" target-text="' +karma_s+' # '+karma_t + '">'+
-                        '<img  src="https://www.lebusmagique.fr/medias/images/waypointicon.png" valign="bottom" width="15px" height="15px"/>'+
-                        'Copier les points de passage'+
-                      '</copy-button>'+
-                      '</div><!-- #pact-div -->'+
-                      '<div class="pact-div clearfix"><input type="button" value="Masquer les titres" class="title-toggle btn btn-small"></div><!-- #titres-div -->';
+            html += '<div class="timers-toolbar">'+
+                      '<div id="pact-div" title="Positions du ' + karma_s.toLowerCase() + ' - Reset à '+ reset_UTC_hour + 'h UTC (autorefresh de la page), l\'inventaire change au reset quotidien.">'+
+                        '<span id="pact-span"><b><a href="https://www.lebusmagique.fr/pages/gw2-hearth-of-thorns/maitrises/le-reseau-des-agents-du-pacte.html">Réseau d\'agents du Pacte </a></b></span>'+
+                        '<copy-button id="copy-button" target-text="' +karma_s+' # '+karma_t + '">'+
+                          '<img  src="https://www.lebusmagique.fr/medias/images/waypointicon.png" valign="bottom" width="15px" height="15px"/>'+
+                          'Copier les points de passage'+
+                        '</copy-button>'+
+                        '</div><!-- #pact-div -->'+
+                        '<div class="pact-div clearfix"><input type="button" value="Masquer les titres" class="title-toggle btn btn-small"></div><!-- #titres-div -->';
+          };
+
 
                 html += '<ul id="timers-toggle">';
 
