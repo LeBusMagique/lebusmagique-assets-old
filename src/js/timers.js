@@ -280,7 +280,7 @@ var pofdv = {
             { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Dredgehaunt Cliffs", chatlink: "[&BGMCAAA=]" },
             { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Lornar's Pass", chatlink: "[&BJkBAAA=]" },
             { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Snowden Drifts", chatlink: "[&BL4AAAA=]" },
-            { duration:  15, bgcolor: "linear-gradient( 90deg, rgba(85, 255, 234, 0.3), rgba(86, 154, 146, 0.3) )", name: "Wayfarer Foothills", class: "future" }
+            { duration:  15, bgcolor: "linear-gradient( 90deg, rgba(85, 255, 234, 0.3), rgba(86, 154, 146, 0.3) )", name: "Wayfarer Foothills", chatlink: "[&BH0BAAA=]", class: "future" }
         ]
  };
  var pofpj = {
@@ -1071,6 +1071,44 @@ var pofdv = {
      };
      break;
  }
+
+ /**
+  * DONNÉES AGENTS DU PACTE EN
+  */
+
+  var reset_UTC_hour = 8;
+
+  var pact_agents = [
+    {
+      day: 'Sunday',
+      loc: 'Mehem@[&BIsHAAA=] Fox@[&BDoBAAA=] Derwena@[&BC0AAAA=] Yana@[&BP8DAAA=] Katyn@[&BIUCAAA=] Verma@[&BCECAAA=]'
+    },
+    {
+      day: 'Monday',
+      loc: 'Mehem@[&BIcHAAA=] Fox@[&BEwDAAA=] Derwena@[&BKYBAAA=] Yana@[&BNIEAAA=] Katyn@[&BIMCAAA=] Verma@[&BA8CAAA=]'
+    },
+    {
+      day: 'Tuesday',
+      loc: 'Mehem@[&BH8HAAA=] Fox@[&BEgAAAA=] Derwena@[&BBkAAAA=] Yana@[&BKgCAAA=] Katyn@[&BGQCAAA=] Verma@[&BIMBAAA=]'
+    },
+    {
+      day: 'Wednesday',
+      loc: 'Mehem@[&BH4HAAA=] Fox@[&BMIBAAA=] Derwena@[&BKEAAAA=] Yana@[&BP0CAAA=] Katyn@[&BDgDAAA=] Verma@[&BPEBAAA=]'
+    },
+    {
+      day: 'Thursday',
+      loc: 'Mehem@[&BKsHAAA=] Fox@[&BF0AAAA=] Derwena@[&BIMAAAA=] Yana@[&BO4CAAA=] Katyn@[&BF0GAAA=] Verma@[&BOQBAAA=]'
+    },
+    {
+      day: 'Friday',
+      loc: 'Mehem@[&BJQHAAA=] Fox@[&BMMCAAA=] Derwena@[&BNUGAAA=] Yana@[&BJsCAAA=] Katyn@[&BHsBAAA=] Verma@[&BNMAAAA=]'
+    },
+    {
+      day: 'Saturday',
+      loc: 'Mehem@[&BH8HAAA=] Fox@[&BNMCAAA=] Derwena@[&BJIBAAA=] Yana@[&BBEDAAA=] Katyn@[&BEICAAA=] Verma@[&BBABAAA=]'
+    }
+  ];
+
 } else {
 
 /**
@@ -2159,8 +2197,6 @@ var pofdv = {
      break;
  }
 
-};
-
 
 
 
@@ -2204,7 +2240,7 @@ var pofdv = {
      loc: 'Mehem@[&BH8HAAA=] Fox@[&BNMCAAA=] Derwena@[&BJIBAAA=] Yana@[&BBEDAAA=] Katyn@[&BEICAAA=] Verma@[&BBABAAA=]'
    }
  ];
-
+};
 
 
 
