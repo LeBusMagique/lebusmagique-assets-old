@@ -1,6 +1,30 @@
 var startHour = new Date();
 startHour = Math.floor(startHour.getUTCHours()/2)*2;
 
+if(document.URL.indexOf("/en/") >= 0){
+var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga'};
+
+var cku = {
+  name: "Grothmar Valley - Vault of the Khan-Ur",
+  link: "gw2-pof/l-epopee-du-givre/",
+  type: 'givre',
+  phases: [
+    { duration:  10, bgcolor: "rgb(67,46,19)", name: "" },
+    { duration:  15, bgcolor: "rgb(142,81,24)", name: "Ceremony of the Sacred Flame (Flame Legion Key)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#effigie" },
+    { duration:  13, bgcolor: "rgb(67,46,19)", name: "" },
+    { duration:  20, bgcolor: "rgb(59,72,91)", name: "Doomlore Shrine (Ash Legion Key)", chatlink: "[&BA4MAAA=][&BAUMAAA=][&BAEMAAA=]", link: "gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#sanctuaire" },
+    { duration:  7, bgcolor: "rgb(67,46,19)", name: "" },
+    { duration:  18, bgcolor: "rgb(169,51,21)", name: "Ooze Pit (Blood Legion Key)", chatlink: "[&BPgLAAA=][&BP0LAAA=]", link: "gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#fosse" },
+    { duration:  17, bgcolor: "rgb(67,46,19)", name: "" },
+    { duration:  15, bgcolor: "rgb(91,62,86)", name: "Metal Concert (Iron Legion Key)", chatlink: "[&BPgLAAA=][&BBkMAAA=]", link: "gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#concert" },
+    { duration:  5, bgcolor: "rgb(67,46,19)", name: "" },
+    { duration:  10, bgcolor: "rgba(67,46,19,0.3)", name: "", class: "future" },
+    { duration:  5, bgcolor: "rgba(142,81,24,0.3)", name: "Ceremony", class: "future" }
+  ]
+};
+
+} else {
+
 /**
  * DONNÉES
  */
@@ -1087,7 +1111,7 @@ var pofdv = {
      break;
  }
 
-
+};
 
 
 
