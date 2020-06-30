@@ -9,6 +9,21 @@ if(document.URL.indexOf("/en/") >= 0){
 
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga'};
 
+var fdb = {
+  name: "Bjora Marches",
+  link: "en/pages/gw2-pof/frontiere-de-bjora/",
+  type: 'givre',
+  phases: [
+
+    { duration:  20, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "en/pages/gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  45, bgcolor: "rgb(169,226,243)", name: "" },
+    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/frontiere-de-bjora/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  5, bgcolor: "rgb(169,226,243)", name: "" },
+    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=]", link: "en/pages/gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  15, bgcolor: "rgba(129,247,243,0.3)", name: "", chatlink: "", link: "", class: "future" },
+  ]
+};
+
 var cku = {
   name: "Grothmar Valley - Vault of the Khan-Ur",
   link: "en/pages/gw2-pof/l-epopee-du-givre/",
@@ -93,7 +108,7 @@ var pa = {
    type: 'hot',
    phases: [
      { duration:  90, bgcolor: "linear-gradient(90deg, #bfbbdd, #cfcce6)", name: "" },
-     { duration:  30, bgcolor: "linear-gradient(90deg, #9f99cc, #afaad5)", name: "Début", chatlink: "[&BBAIAAA=]", chest_key: "dragons_stand_heros_choice_chest", chest_img: "/medias/images/coffrereplichoixduheros.png" },
+     { duration:  30, bgcolor: "linear-gradient(90deg, #9f99cc, #afaad5)", name: "Début", chatlink: "[&BBAIAAA=]", link: "en/pages/gw2-heart-of-thorns/repli-du-dragon/meta-la-bouche-de-mordremoth.html", chest_key: "dragons_stand_heros_choice_chest", chest_img: "/medias/images/coffrereplichoixduheros.png" },
  		{ duration:  15, bgcolor: "linear-gradient(90deg, rgba(175,170,213,0.3), rgba(191,187,221,0.3))", name: "", class: "future" }
    ]
  };
