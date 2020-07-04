@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>inventory-mk</title>
+    <link rel="stylesheet" href="../lebusmagique.min.css">
+    <link rel="stylesheet" href="../lebusmagique.documentation.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="../lebusmagique.min.js" charset="utf-8"></script>
+    <script src="../lebusmagique.inventory-mk.min.js" charset="utf-8"></script>
+    <base href="https://www.lebusmagique.fr" target="_blank">
+    <style media="screen">
+
+      [data-inventory-mk] #inventory-mk-result {
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      [data-inventory-mk] #inventory-mk-result .wait {
+        width: 100%;
+      }
+
+      [data-inventory-mk] #inventory-mk-result > ul {
+        width: calc(100% / 3 * 2 - 1em);
+        padding: 0;
+      }
+
+      [data-inventory-mk] #inventory-mk-result .details {
+        width: calc(100% / 3 - 1em);
+      }
+
+      [data-inventory-mk] #inventory-mk-result > ul li {
+        display: inline-block;
+        width: 50px;
+        height: 50px;
+        list-style: none;
+        position: relative;
+        margin: 0.25em;
+        border-radius: 3px;
+        overflow: hidden;
+        border: 2px solid #fff;
+      }
+
+      [data-inventory-mk] #inventory-mk-result > ul li.rarity-Junk {
+        border-color: #AAA;
+      }
+
+      [data-inventory-mk] #inventory-mk-result > ul li.rarity-Fine {
+        border-color: #62A4DA;
+      }
+
+      [data-inventory-mk] #inventory-mk-result > ul li.rarity-Masterwork {
+        border-color: #1a9306;
+      }
+
+      [data-inventory-mk] #inventory-mk-result > ul li.rarity-Rare {
+        border-color: #fcd00b;
+      }
+
+      [data-inventory-mk] #inventory-mk-result > ul li.rarity-Exotic {
+        border-color: #ffa405;
+      }
+
+      [data-inventory-mk] #inventory-mk-result > ul li.rarity-Ascended {
+        border-color: #fb3e8d;
+      }
+
+      [data-inventory-mk] #inventory-mk-result > ul li.rarity-Legendary {
+        border-color: #4C139D;
+      }
+
+      [data-inventory-mk] #inventory-mk-result > ul li img {
+        width: 100%;
+        height: auto;
+      }
+
+      [data-inventory-mk] #inventory-mk-result > ul li .total {
+        display: inline-block;
+        position: absolute;
+        top: 3px;
+        right: 3px;
+        font-size: .8em;
+        text-shadow: 0 0 1px #000;
+      }
+
+      [data-inventory-mk] #inventory-mk-result .details ul {
+        padding: 0;
+      }
+
+      [data-inventory-mk] #inventory-mk-result .details ul li {
+        display: flex;
+        justify-content: space-between;
+      }
+
+      [data-inventory-mk] #inventory-mk-result .details ul li:last-child {
+        border-top: 1px solid white;
+        margin-top: .5em;
+        padding-top: .5em;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <p><strong>Code :</strong></p>
+    <code>&lt;div data-inventory-mk&gt;...&lt;/div&gt;</code>
+    <p><strong>Résultat :</strong></p>
+    <div data-inventory-mk>...</div>
+  </body>
+</html>
