@@ -29,7 +29,7 @@ function check_achievements() {
   var icon_check = '<i class="fa fa-check"></i>';
   var icon_times = '<i class="fa fa-times"></i>';
   var icon_times_pending = '<i class="fa fa-times pending"></i>';
-  var icon_anet_points = '<img alt="20px arenanet points" height="20" src="http://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" width="20">';
+  var icon_anet_points = '<img alt="20px arenanet points" height="20" src="https://www.lebusmagique.fr/medias/images/20px-arenanet-points.png" width="20">';
 
   achievements.html(icon_key);
 
