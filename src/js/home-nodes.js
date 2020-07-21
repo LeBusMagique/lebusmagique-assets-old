@@ -125,14 +125,14 @@ var _nodes = {
   },
   'candy_corn_node' : {
     'item': '<a href="https://v2.lebusmagique.fr/fr/items/48804" target="_blank" class="rarity_rare" data-dbgw2fr-item="48804" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/48804.png" class="dbgw2fr-tooltip-icon">Don de bonbons</a>',
-    'tip': 'Halloween 2013, obtenu en récompense du succès <a href="/pages/mises-a-jour-passees/sang-et-demence/succes-sang-et-demence.html" target="_blank">Retourner dans la boîte</a>. <br /><strong>Aujourd\'hui, à acheter aux marchands de lauriers.</strong>',
-    'source': '%%arenapoints%%',
+    'tip': 'Halloween 2013, obtenu en récompense du succès <a href="/pages/mises-a-jour-passees/sang-et-demence/succes-sang-et-demence.html" target="_blank">Retourner dans la boîte</a>. <br /><strong>Aujourd\'hui, à acheter aux marchands de lauriers</strong> ou auprès du vendeur d\'Halloween durant le festival contre 5 agglomérats ou auprès du vendeur de récompenses du Festival des 4 vents pendant le festival contre 400 coupons du festival.',
+    'source': '%%festival%%',
     'price': '25 %%laurier%% + 15 %%or%%',
   },
   'king_sized_candy_corn' : {
     'item': '<a href="https://v2.lebusmagique.fr/fr/items/79646" target="_blank" class="rarity_exotic" data-dbgw2fr-item="79646" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/79646.png" class="dbgw2fr-tooltip-icon">Grand don de bonbons</a>',
-    'tip': 'Halloween 2016, contre l\'équivalent de 5&nbsp;000 &times; <a href="https://v2.lebusmagique.fr/fr/items/36041" target="_blank">Morceau de bonbons</a>.',
-    'source': '%%arenapoints%%',
+    'tip': 'Disponible durant Halloween contre l\'équivalent de 5&nbsp;000 &times; <a href="https://v2.lebusmagique.fr/fr/items/36041" target="_blank">Morceau de bonbons</a>.',
+    'source': '%%festival%%',
     'price': '5 &times; <a href="https://v2.lebusmagique.fr/fr/items/47909" target="_blank" class="rarity_rare" data-dbgw2fr-item="47909" data-dbgw2fr-lang="fr"><img src="https://data.gw2.fr/db-icons/47909.png" class="dbgw2fr-tooltip-icon">Agglomérat de bonbons</a>',
   },
   'wintersday_tree' : {
@@ -168,7 +168,7 @@ var _nodes = {
   'bauble_gathering_system' : {
     'item': '<a href="https://v2.lebusmagique.fr/fr/items/87324" target="_blank" class="rarity_rare" data-dbgw2fr-item="87324" data-dbgw2fr-lang="fr"><img src="https://data.gw2.fr/db-icons/87324.png" class="dbgw2fr-tooltip-icon">Système de récolte de babioles</a>',
     'tip': 'À acheter au Marchand de la Super Adventure Box à Rata Sum.',
-    'source': '&nbsp;',
+    'source': '%%festival%%',
     'price': '20&nbsp;&times; <a href="https://v2.lebusmagique.fr/fr/items/41886" target="_blank" class="rarity_basic" data-dbgw2fr-item="41886" data-dbgw2fr-lang="fr"><img src="https://data.gw2.fr/db-icons/41886.png" class="dbgw2fr-tooltip-icon">Bulle de babioles</a>',
   },
   'airship_cargo' : {
@@ -312,13 +312,20 @@ var _nodes = {
   'garden_plot_03' : {
   'item': '<a href="https://v2.lebusmagique.fr/fr/items/91777" target="_blank" class="rarity_rare" data-dbgw2fr-item="91777" data-dbgw2fr-lang="fr" ><img src="https://data.gw2.fr/db-icons/91777.png" class="dbgw2fr-tooltip-icon">Acte de propriété de parcelle de potager</a>',
   'tip': 'Compléter la partie sylvari du succès <a href="https://www.lebusmagique.fr/pages/succes/general/marchand/maitre-gourmet.html" target="_blank">Maître gourmet</a>',
-  'source': '%%succes%%',
+  'source': '%%arenapoints%%',
   'price': 'Récompense du succès',
   },
   'salvage_pile' : {
-  'item': '<a href="https://fr.gw2treasures.com/item/93503" target="_blank" class="rarity_rare" data-dbgw2fr-item="93502" data-dbgw2fr-lang="fr" ><img src="https://darthmaim-cdn.de/gw2treasures/icons/090DCF2997042B700DD99764A80ACF13062AFCA7/2292708-64px.png" class="dbgw2fr-tooltip-icon">Tas de matériaux de récupération de zone personnelle</a>',
+  'item': '<a href="https://v2.lebusmagique.fr/fr/items/93503" target="_blank" class="rarity_rare" data-dbgw2fr-item="93502" data-dbgw2fr-lang="fr" ><img src="https://darthmaim-cdn.de/gw2treasures/icons/090DCF2997042B700DD99764A80ACF13062AFCA7/2292708-64px.png" class="dbgw2fr-tooltip-icon">Tas de matériaux de récupération de zone personnelle</a>',
+  'tip': 'Auprès d\'Annona Frappelierre à la Grotte obscure, sur la Côte de Bruinebois [&BGQMAAA=].',
   'source': '%%epopee%%',
   'price': '245000 %%karma%% + 50 %%or%%',
+  },
+  'commemorative_dragon_pinata' : {
+  'item': '<a href="https://v2.lebusmagique.fr/fr/items/93686" target="_blank" class="rarity_rare" data-dbgw2fr-item="93686" data-dbgw2fr-lang="fr" ><img src="https://darthmaim-cdn.de/gw2treasures/icons/C247F12B1F9454A5CF0D075E6057286DA5C8F8E8/2306760-64px.png" class="dbgw2fr-tooltip-icon">Piñata du Dragon commémorative</a>',
+  'tip': 'Auprès du <a href="https://www.lebusmagique.fr/pages/succes/festivals/foire-du-dragon/les-marchands-de-la-foire-du-dragon.html" target="_blank">[Marchand des prix de la Foire du Dragon]</a>, durant le festival du même nom, à Hoelbrak.',
+  'source': '%%festival%%',
+  'price': '10 %%jorcolat%%',
   },
 };
 
@@ -334,6 +341,8 @@ function pcCurrencies(str) {
   str = str.replace(/%%force%%/g, '<img alt="Cristaux des lignes de force" height="20" src="/medias/images/ley-line-crystal.png?fx=r_20_20" width="20">');
   str = str.replace(/%%magie%%/g, '<img alt="20px unbound magic" height="20" src="/medias/images/20px-unbound-magic.png" width="20">');
   str = str.replace(/%%gemme%%/g, '<img alt="Gemme 32px" height="20" src="/medias/images/gemme-32px.png?fx=r_20_20" width="20">');
+  str = str.replace(/%%jorcolat%%/g, '<img alt="Jorcolat 32px" height="20" src="/medias/images/jorcolat.png?fx=r_20_20" width="20">');
+  str = str.replace(/%%festival%%/g, '<img alt="festival 32px" height="20" src="/medias/images/iconefestivitu00e9site.png?fx=r_20_20" width="20">');
   str = str.replace(/%%arenapoints%%/g, '<img alt="20px arenanet points" height="20" src="/medias/images/20px-arenanet-points.png" width="20">');
   str = str.replace(/%%hot%%/g, '<img alt="64px logo gw2 heart of thorns" height="20" src="data:image/png;base64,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" width="20">');
   str = str.replace(/%%ccln%%/g, '<img alt="Lion Noir" height="20" src="/medias/images/cclncompagnoecommerciale2.png?fx=r_20_20" width="16">');
