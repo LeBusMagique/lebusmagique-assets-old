@@ -438,6 +438,16 @@ function loadCustomsDaily() {
         name: "Tuez Rendhak le Fou au Plateau de Diessa",
         tip: achievementsdailytips[900018]
       },
+      {
+        id: 900019,
+        name: "Acheter les 15 clés de brumebois quotidiennnes",
+        tip: achievementsdailytips[900019]
+      },
+      {
+        id: 900020,
+        name: "Autre",
+        tip: achievementsdailytips[900020]
+      },
     ]
 
 
