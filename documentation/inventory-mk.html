@@ -27,6 +27,10 @@
 
       [data-inventory-mk] #inventory-mk-result .details {
         width: calc(100% / 3 - 1em);
+        position: -webkit-sticky; /* Safari */
+        position: sticky;
+        top: 0;
+        align-self: flex-start;
       }
 
       [data-inventory-mk] #inventory-mk-result > ul li {
