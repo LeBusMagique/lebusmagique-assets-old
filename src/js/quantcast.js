@@ -1,5 +1,4 @@
-<!-- Quantcast Choice. Consent Manager Tag v2.0 (for TCF 2.0) -->
-<script type="text/javascript" async=true>
+// Quantcast Choice. Consent Manager Tag v2.0 (for TCF 2.0)
 (function() {
     var host = window.location.hostname;
     var element = document.createElement('script');
@@ -157,5 +156,4 @@
         var uspInterval = setInterval(checkIfUspIsReady, 6000);
     }
 })();
-</script>
-<!-- End Quantcast Choice. Consent Manager Tag v2.0 (for TCF 2.0) -->
+// End Quantcast Choice. Consent Manager Tag v2.0 (for TCF 2.0)
