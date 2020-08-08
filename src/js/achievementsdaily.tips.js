@@ -273,7 +273,7 @@ var achievementsdailytipsfr = {
 	4977: "Suivez le guide : <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#sanctuaire\">Sanctuaire de la Légion funeste</a>.",
 	4934: "Suivez le guide : <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#fosse\">Fosse à limons</a>.",
 	4953: "Terminez 3 des 5 succès suivants.",
-	5194: "Retrouvez toutes les informations utiles dans notre guide de la mission d'attaque du <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/l-epopee-du-givre/mission-d-attaque/arene-du-sanctuaire/desosseur.html\">Désosseur</a>."
+	5194: "Retrouvez toutes les informations utiles dans notre guide de la mission d'attaque du <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/l-epopee-du-givre/mission-d-attaque/arene-du-sanctuaire/desosseur.html\">Désosseur</a>.",
 	5207: "Retrouvez toutes les informations utiles dans notre guide de la mission d'attaque de <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/l-epopee-du-givre/mission-d-attaque/arene-du-sanctuaire/voix-et-la-griffe-des-dechus.html\">Voix et Griffe des déchus</a>.",
 	5239: "Retrouvez toutes les informations utiles dans notre guide de la mission d'attaque du <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/mission-d-attaque-col-des-cimefroides.html\">Col de Cimefroides</a>.",
 	900001: "Ouvrez les 35 coffres des Lanciers du Soleil. <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/domaine-d-istan/le-gouffre-de-l-oubli.html\">Détails et parcours optimisé</a>.",
