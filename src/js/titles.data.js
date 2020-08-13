@@ -1760,14 +1760,14 @@ var _titles = {
 	'liencategory': '/pages/succes/competition/conquerant-jcj',
 	'contenu': 'JcJ',
 },
-	361: {
+361: {
 	'name': 'Invoque-tempête',
-	'achievement': 'Collectionneur d\'armements d\'Invoque-tempête ',
+	'achievement': 'Collectionneur d\'armements d\'Invoque-tempête" ',
 	'guide': '/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/specialiste-collectionneur-d-armes-d-invoque-tempete.html',
 	'category': 'Pas de quartier',
-	'liencategory': '/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/',
+	'liencategory': 'https://www.lebusmagique.fr/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/pas-de-quartier/',
 	'contenu': 'Épopée du Givre',
-	},
+},
 	362: {
 		'name': 'Conquérant communautaire',
 		'achievement': 'Conquérant communautaire',
@@ -1775,5 +1775,21 @@ var _titles = {
 		'category': 'Conquérant JcJ',
 		'liencategory': '/pages/succes/competition/conquerant-jcj',
 		'contenu': 'JcJ',
+	},
+	363: {
+		'name': 'Élève de la Chouette',
+		'achievement': 'Renouveau spirituel',
+		'guide': '/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/l-emprise-de-jormag/renouveau-spirituel.html',
+		'category': 'L\'emprise de Jormag',
+		'liencategory': 'https://www.lebusmagique.fr/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/l-emprise-de-jormag/',
+		'contenu': 'Épopée du Givre',
+	},
+	364: {
+		'name': 'Divinité du McM',
+		'achievement': 'Divinité du McM',
+		'guide': 'https://www.lebusmagique.fr/pages/succes/competition/monde-contre-monde.html',
+		'category': 'Monde contre Monde',
+		'liencategory': 'https://www.lebusmagique.fr/pages/succes/competition/monde-contre-monde.html',
+		'contenu': 'McM',
 	},
 };
