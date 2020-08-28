@@ -45,6 +45,10 @@ module.exports = function(grunt) {
             'src/js/titles.data.js',
             'src/js/titles.js'
           ],
+          'dist/lebusmagique.mounts.min.js': [
+            'src/js/mounts.data.js',
+            'src/js/mounts.js'
+          ],
           'dist/assets/js/jquery.titlesequence.min.js': 'src/js/jquery.titlesequence.js',
         }
       }

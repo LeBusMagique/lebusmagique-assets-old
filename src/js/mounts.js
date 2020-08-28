@@ -1,0 +1,141 @@
+function get_mounts() {
+  var $mounts_api_key = $('[data-mounts] input#mounts_api_key');
+  if( $mounts_api_key.val().length > 0 ) {
+    $.getJSON( 'https://api.guildwars2.com/v2/account/mounts/skins?access_token=' + $mounts_api_key.val(), function(data){
+
+      $('[data-mounts] span#mounts_i_have').text(data.length);
+
+      $.each(data, function(i, mount){
+        $('[data-mounts] tr[data-mount="'+mount+'"]').hide();
+
+        if( localStorage.getItem("mounts_api_key") !== $mounts_api_key.val() ) {
+          localStorage.setItem("mounts_api_key", $mounts_api_key.val());
+        }
+
+      });
+    }).fail(function(e) {
+      var mounts_error_msg = e.responseJSON.text;
+      switch(mounts_error_msg) {
+        case 'Invalid access token':
+          alert('Clé API invalide');
+          $mounts_api_key.val('').focus();
+          break;
+
+        case 'requires scope progression':
+          alert('Vous devez utiliser une clé avec un accès à "progression".');
+          $mounts_api_key.val('').focus();
+          break;
+      }
+    });
+  } else {
+    alert('Merci de renseigner une clé API.');
+    $mounts_api_key.focus();
+  }
+}
+
+function chunkArray(myArray, chunk_size){
+    var results = [];
+
+    while (myArray.length) {
+        results.push(myArray.splice(0, chunk_size));
+    }
+
+    return results;
+}
+
+function _init_mounts() {
+
+  var $mounts = $('#content').find('div[data-mounts]');
+
+  if($mounts.length > 0) {
+
+    $('#content [data-mounts]').each(function() {
+
+      var _mounts_ids;
+
+      $.getJSON('https://api.guildwars2.com/v2/mounts/skins', function(res) {
+        if(res) {
+
+          var _max = res.length,
+              _form = '<p><label for="mounts_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître les titres qu\'il vous manque.</label><input type="text" id="mounts_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level" /><button id="mounts_send" class="btn btn-primary">Quels titres me manquent ?</button><button id="mounts_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="mounts_i_have">0</span>/<span id="mounts_max">'+_max+'</span> titres.</strong></p>';
+
+          var _ids = chunkArray(res, 148);
+
+          var tr = [];
+
+          $.each(_ids, function(k, ids) {
+
+            var ids = ids.join(',');
+
+            $.get('https://api.guildwars2.com/v2/mounts/skins', {'ids': ids}).done(function(res) {
+
+              $.each(res, function(k, v) {
+                var id = v.id;
+                var name = v.name;
+                var icon = v.icon;
+                var type = v.mount;
+
+                if(typeof(_mounts[id]) !== 'undefined') {
+                  var mount = _mounts[id],
+                      box = mount.box,
+                      price = mount.price;
+
+                  tr.push('<tr data-mount="'+id+'"><td><img src="'+icon+'" /></td><td> '+name+' </td><td>'+type+'</td><td>'+box+'</td><td>'+price+'</td></tr>');
+                } else {
+                  tr.push('<tr data-mount="'+id+'"><td colspan="4"> '+name+' (Titre n°'+id+'), <em>informations manquantes</em></td></tr>');
+                }
+              });
+
+              $mounts.html(_form+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th>Icone</th><th>Nom</th><th>Monture</th><th>Licence</th><th>Prix</th></tr></thead>'+tr.join('')+'</tbody></table>');
+
+              var mounts_api_key = localStorage.getItem("mounts_api_key");
+
+              if(mounts_api_key) {
+                $('[data-mounts] input#mounts_api_key').val(mounts_api_key);
+                get_mounts();
+              }
+
+              $mounts.find('table').tablesorter();
+            });
+
+
+          });
+
+        } // if res
+      }).fail(function(d) {
+
+        var tr = [];
+        var error = '<p style="color: red;">Impossible de récupérer les titres via l\'API, merci de réessayer plus tard.<br />Si le problème persiste, n\'hésitez pas à nous le signaler dans les commentaires.</p>';
+
+        $.each(_mounts, function(k, mount) {
+          var name = mount.name
+              box = mount.box,
+              price = mount.price;
+
+
+            tr.push('<tr data-mount="'+k+'"><td>'+name+'</td><td>'+box+'</td><td>'+price+'</td></tr>');
+        });
+
+        $mounts.html(error+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th>Nom</th><th>Licence</th><th>Prix</th></tr></thead>'+tr.join('')+'</tbody></table>');
+        $mounts.find('table').tablesorter();
+      });
+
+    });
+  }
+
+  $(document).on('click', '[data-mounts] button#mounts_send', function() {
+    get_mounts();
+  });
+
+  $(document).on('click', '[data-mounts] button#mounts_reset', function() {
+    localStorage.removeItem("mounts_api_key");
+    $('[data-mounts] tr[data-mount]').show();
+    $('#mounts_api_key').val('').focus();
+    $('#mounts_i_have').text(0);
+  });
+
+}
+
+$(document).ready(function() {
+  _init_mounts();
+});
