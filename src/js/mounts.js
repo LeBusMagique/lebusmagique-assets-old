@@ -57,9 +57,9 @@ function _init_mounts() {
         if(res) {
 
           var _max = res.length,
-              _form = '<p><label for="mounts_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître les titres qu\'il vous manque.</label><input type="text" id="mounts_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level" /><button id="mounts_send" class="btn btn-primary">Quels titres me manquent ?</button><button id="mounts_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="mounts_i_have">0</span>/<span id="mounts_max">'+_max+'</span> titres.</strong></p>';
+              _form = '<p><label for="mounts_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître les titres qu\'il vous manque.</label><input type="text" id="mounts_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level" /><button id="mounts_send" class="btn btn-primary">Quels apparences me manquent ?</button><button id="mounts_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="mounts_i_have">0</span>/<span id="mounts_max">'+_max+'</span> apparences de montures.</strong></p>';
 
-          var _ids = chunkArray(res, 148);
+          var _ids = chunkArray(res, 146);
 
           var tr = [];
 
@@ -82,7 +82,7 @@ function _init_mounts() {
 
                   tr.push('<tr data-mount="'+id+'"><td><img src="'+icon+'" /></td><td> '+name+' </td><td>'+type+'</td><td>'+box+'</td><td>'+price+'</td></tr>');
                 } else {
-                  tr.push('<tr data-mount="'+id+'"><td colspan="4"> '+name+' (Titre n°'+id+'), <em>informations manquantes</em></td></tr>');
+                  tr.push('<tr data-mount="'+id+'"><td colspan="4"> '+name+' (Apparence n°'+id+'), <em>informations manquantes</em></td></tr>');
                 }
               });
 
@@ -105,7 +105,7 @@ function _init_mounts() {
       }).fail(function(d) {
 
         var tr = [];
-        var error = '<p style="color: red;">Impossible de récupérer les titres via l\'API, merci de réessayer plus tard.<br />Si le problème persiste, n\'hésitez pas à nous le signaler dans les commentaires.</p>';
+        var error = '<p style="color: red;">Impossible de récupérer les apparences via l\'API, merci de réessayer plus tard.<br />Si le problème persiste, n\'hésitez pas à nous le signaler dans les commentaires.</p>';
 
         $.each(_mounts, function(k, mount) {
           var name = mount.name
