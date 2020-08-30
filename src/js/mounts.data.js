@@ -1,7 +1,10 @@
 var _mounts = {
 	1: {
 		'name': 'Raptor',
-		'box': 'License test',
-		'price': '1600',
+		'famille': 'Sans apparence',
+		'licence': 'Monture de base',
+		'price': '20PO',
+		'apercuimg':'',
+		'apercuvid':'',
 	},
 };

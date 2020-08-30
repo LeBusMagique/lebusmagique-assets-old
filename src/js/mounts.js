@@ -77,16 +77,19 @@ function _init_mounts() {
 
                 if(typeof(_mounts[id]) !== 'undefined') {
                   var mount = _mounts[id],
-                      box = mount.box,
-                      price = mount.price;
+                      famille = mount.famille,
+                      licence = mount.licence,
+                      price = mount.price,
+                      img = (typeof(mount.apercuimg) !== 'undefined') ? '<a href="https://www.lebusmagique.fr/medias/images/'+mount.apercuimg+'.png?fx=r_800_500" title="'+v.name+'" data-lity=""><i class="fas fa-map" aria-hidden="true"></i></a>' : '',
+                      vid = (typeof(mount.apercuvid) !== 'undefined') ? '<a href="https://youtu.be/'+mount.apercuvid+'?autoplay=1" data-lity=""><i class="fab fa-youtube" aria-hidden="true"></i></a>' : '';
 
-                  tr.push('<tr data-mount="'+id+'"><td><img src="'+icon+'" /></td><td> '+name+' </td><td>'+type+'</td><td>'+box+'</td><td>'+price+'</td></tr>');
+                  tr.push('<tr data-mount="'+id+'"><td><img src="'+icon+'" /></td><td>'+name+'</td><td>'+type+'</td><td>'+famille+'</td><td>'+licence+'</td><td>'+price+'</td><td><p align="center">'+img+''+vid+'</p></td></tr>');
                 } else {
                   tr.push('<tr data-mount="'+id+'"><td colspan="4"> '+name+' (Apparence n°'+id+'), <em>informations manquantes</em></td></tr>');
                 }
               });
 
-              $mounts.html(_form+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th>Icone</th><th>Nom</th><th>Monture</th><th>Licence</th><th>Prix</th></tr></thead>'+tr.join('')+'</tbody></table>');
+              $mounts.html(_form+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th>Icone</th><th>Nom</th><th>Monture</th><th>Famille</th><th>Licence</th><th>Prix</th><th>Aperçu</th></tr></thead>'+tr.join('')+'</tbody></table>');
 
               var mounts_api_key = localStorage.getItem("mounts_api_key");
 
@@ -109,14 +112,17 @@ function _init_mounts() {
 
         $.each(_mounts, function(k, mount) {
           var name = mount.name
-              box = mount.box,
-              price = mount.price;
+              famille = mount.famille,
+              licence = mount.licence,
+              price = mount.price,
+              img = (typeof(mount.apercuimg) !== 'undefined') ? '<a href="https://www.lebusmagique.fr/medias/images/'+mount.apercuimg+'.png?fx=r_800_500" title="'+mount.name+'" data-lity=""><i class="fas fa-map" aria-hidden="true"></i></a>' : '',
+              vid = (typeof(mount.apercuvid) !== 'undefined') ? '<a href="https://youtu.be/'+mount.apercuvid+'?autoplay=1" data-lity=""><i class="fab fa-youtube" aria-hidden="true"></i></a>' : '';
 
 
-            tr.push('<tr data-mount="'+k+'"><td>'+name+'</td><td>'+box+'</td><td>'+price+'</td></tr>');
+            tr.push('<tr data-mount="'+k+'"><td>'+name+'</td><td>'+famille+'</td><td>'+licence+'</td><td>'+price+'</td><td><p align="center">'+img+''+vid+'</p></td></tr>');
         });
 
-        $mounts.html(error+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th>Nom</th><th>Licence</th><th>Prix</th></tr></thead>'+tr.join('')+'</tbody></table>');
+        $mounts.html(error+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th>Nom</th><th>Famille</th><th>Licence</th><th>Prix</th><th>Aperçu</th></tr></thead>'+tr.join('')+'</tbody></table>');
         $mounts.find('table').tablesorter();
       });
 
