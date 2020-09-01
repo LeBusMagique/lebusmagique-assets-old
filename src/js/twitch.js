@@ -9,7 +9,7 @@ jQuery(document).ready(function($) {
 
       target.html('');
 
-      $.get('https://outils.lebusmagique.fr/twitch/prochain.php').done(function(res) {
+      $.get('https://v2.lebusmagique.fr/fr/events/next-stream').done(function(res) {
         if(res.length >= 100) {
           target.html(res);
 
@@ -24,14 +24,6 @@ jQuery(document).ready(function($) {
               + ((totalDays || event.offset.hours || event.offset.minutes || event.offset.secondes) ? '<div><span class="num">%S</span><span class="label">secondes</span></div>' : '') ));
           });
 
-          // var currentDate = new Date();
-  				// var futureDate  = new Date(next);
-          // var diff = futureDate.getTime() / 1000 - currentDate.getTime() / 1000;
-
-          // var clock = $('.next-twitch-countdown').FlipClock(diff, {
-  					// clockFace: 'DailyCounter',
-  					// countdown: true
-  				// });
         }
       });
 
