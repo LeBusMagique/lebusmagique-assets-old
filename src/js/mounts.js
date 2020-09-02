@@ -107,7 +107,7 @@ function _init_mounts() {
                       img = (typeof(mount.apercuimg) !== 'undefined') ? '<a href="https://www.lebusmagique.fr/medias/images/'+mount.apercuimg+'.png?fx=r_800_500" title="'+v.name+'" data-lity=""><i class="fas fa-map" aria-hidden="true"></i></a>' : '',
                       vid = (typeof(mount.apercuvid) !== 'undefined') ? '<a href="https://youtu.be/'+mount.apercuvid+'?autoplay=1" data-lity=""><i class="fab fa-youtube" aria-hidden="true"></i></a>' : '';
 
-                  tr.push('<tr data-mount="'+id+'"><td><img src="'+icon+'" width="36px" /></td><td>'+name+'</td><td>'+type+'</td><td>'+famille+'</td><td>'+licence+'</td><td>'+price+'</td><td><p align="center">'+img+''+vid+'</p></td></tr>');
+                  tr.push('<tr data-mount="'+id+'"><td><img src="'+icon+'" width="36px" /></td><td>'+name+'</td><td>'+type+'</td><td>'+famille+'</td><td>'+licence+'</td><td>'+price+'</td><td><p align="center">'+img+'/'+vid+'</p></td></tr>');
                 } else {
                   tr.push('<tr data-mount="'+id+'"><td><img src="'+icon+'" width="36px" /></td><td colspan="6"> '+name+' (Apparence n°'+id+'), <em>informations manquantes</em></td></tr>');
                 }
