@@ -57,7 +57,7 @@ function _init_mounts() {
         if(res) {
 
           var _max = res.length,
-              _form = '<p><label for="mounts_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître les titres qu\'il vous manque.</label><input type="text" id="mounts_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level" /><button id="mounts_send" class="btn btn-primary">Quels apparences me manquent ?</button><button id="mounts_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="mounts_i_have">0</span>/<span id="mounts_max">'+_max+'</span> apparences de montures.</strong></p>';
+              _form = '<p><label for="mounts_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître les apparences de monture qu\'il vous manque.</label><input type="text" id="mounts_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level" /><button id="mounts_send" class="btn btn-primary">Quelles apparences me manquent-ils ?</button><button id="mounts_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="mounts_i_have">0</span>/<span id="mounts_max">'+_max+'</span> apparences de montures.</strong></p>';
 
           var _ids = chunkArray(res, 146);
 
@@ -74,6 +74,9 @@ function _init_mounts() {
                 var name = v.name;
                 var icon = v.icon;
                 var type = v.mount;
+                if(type == 'raptor'){
+                  type = '<img src="https://www.lebusmagique.fr/medias/images/mount-raptor.png" width="36px" />'
+                }
 
                 if(typeof(_mounts[id]) !== 'undefined') {
                   var mount = _mounts[id],
