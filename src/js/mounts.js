@@ -77,6 +77,27 @@ function _init_mounts() {
                 if(type == 'raptor'){
                   type = '<img src="https://www.lebusmagique.fr/medias/images/mount-raptor.png" width="36px" />'
                 }
+                if(type == 'springer'){
+                  type = '<img src="https://www.lebusmagique.fr/medias/images/mount-springer.png" width="36px" />'
+                }
+                if(type == 'skimmer'){
+                  type = '<img src="https://www.lebusmagique.fr/medias/images/mount-skimmer.png" width="36px" />'
+                }
+                if(type == 'jackal'){
+                  type = '<img src="https://www.lebusmagique.fr/medias/images/mount-jackal.png" width="36px" />'
+                }
+                if(type == 'griffon'){
+                  type = '<img src="https://www.lebusmagique.fr/medias/images/mount-griffon.png" width="36px" />'
+                }
+                if(type == 'roller_beetle'){
+                  type = '<img src="https://www.lebusmagique.fr/medias/images/roller-beetle-map-icon-.png" width="36px" />'
+                }
+                if(type == 'skyscale'){
+                  type = '<img src="https://www.lebusmagique.fr/medias/images/iconedracaille.png" width="36px" />'
+                }
+                if(type == 'warclaw'){
+                  type = '<img src="https://www.lebusmagique.fr/medias/images/warclicone.png" width="36px" />'
+                }
 
                 if(typeof(_mounts[id]) !== 'undefined') {
                   var mount = _mounts[id],
@@ -92,7 +113,7 @@ function _init_mounts() {
                 }
               });
 
-              $mounts.html(_form+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th width="36px">Icone</th><th>Nom</th><th>Monture</th><th>Famille</th><th>Licence</th><th>Prix</th><th>Aperçu</th></tr></thead>'+tr.join('')+'</tbody></table>');
+              $mounts.html(_form+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th width="36px">Icone</th><th>Nom</th><th width="36px">Monture</th><th>Famille</th><th>Licence</th><th>Prix</th><th>Aperçu</th></tr></thead>'+tr.join('')+'</tbody></table>');
 
               var mounts_api_key = localStorage.getItem("mounts_api_key");
 
