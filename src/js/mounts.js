@@ -104,8 +104,8 @@ function _init_mounts() {
                       famille = mount.famille,
                       licence = mount.licence,
                       price = mount.price,
-                      img = (typeof(mount.apercuimg) !== 'undefined') ? '<a href="https://www.lebusmagique.fr/medias/images/'+mount.apercuimg+'.png?fx=r_800_500" title="'+v.name+'" data-lity=""><i class="fas fa-map" aria-hidden="true"></i></a>' : '',
-                      vid = (typeof(mount.apercuvid) !== 'undefined') ? '<a href="https://youtu.be/'+mount.apercuvid+'?autoplay=1" data-lity=""><i class="fab fa-youtube" aria-hidden="true"></i></a>' : '';
+                      img = (typeof(mount.apercuimg) !== 'undefined') ? '<a href="https://http://images.lebusmagique.fr/montures/apparences/'+mount.apercuimg+'.jpg?fx=r_800_500" title="'+v.name+'" data-lity=""><i class="fas fa-map fa-2x" aria-hidden="true"></i></a>' : '',
+                      vid = (typeof(mount.apercuvid) !== 'undefined') ? '<a href="https://youtu.be/'+mount.apercuvid+'?autoplay=1" data-lity=""><i class="fab fa-youtube fa-2x" aria-hidden="true"></i></a>' : '';
 
                   tr.push('<tr data-mount="'+id+'"><td align="center"><img src="'+icon+'" width="36px" /></td><td>'+name+'</td><td align="center">'+type+'</td><td>'+famille+'</td><td>'+licence+'</td><td align="center">'+price+'</td><td><p align="center">'+img+''+vid+'</p></td></tr>');
                 } else {
