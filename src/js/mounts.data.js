@@ -29,7 +29,7 @@ var _mounts = {
 		'licence': 'Monture de base',
 		'price': '250PO',
 
-        
+
 	},
 		6: {
 		'name': 'Chacal',
@@ -1795,4 +1795,46 @@ var _mounts = {
 
     'apercuvid':'lewN0FUMQWo',
 	},
+	1030: {
+			'name': 'Raptor du Roi Dément',
+			'famille': 'Roi Dément',
+			'licence': 'Pack de montures du Roi Dément',
+			'price': '2000 gemme',
+			'apercuvid':'aghh7htmHIE?t=6',
+		},
+		1031: {
+			'name': 'Frappesol du Roi Dément',
+			'famille': 'Roi Dément',
+			'licence': 'Pack de montures du Roi Dément',
+			'price': '2000 gemme',
+			'apercuvid':'aghh7htmHIE?t=48',
+		},
+		1032: {
+			'name': 'Voldécume du Roi Dément',
+			'famille': 'Roi Dément',
+			'licence': 'Pack de montures du Roi Dément',
+			'price': '2000 gemme',
+			'apercuvid':'aghh7htmHIE?t=75',
+		},
+		1033: {
+			'name': 'Chacal du Roi Dément',
+			'famille': 'Roi Dément',
+			'licence': 'Pack de montures du Roi Dément',
+			'price': '2000 gemme',
+			'apercuvid':'aghh7htmHIE?t=117',
+		},
+		1034: {
+			'name': 'Griffon du Roi Dément',
+			'famille': 'Roi Dément',
+			'licence': 'Pack de montures du Roi Dément',
+			'price': '2000 gemme',
+			'apercuvid':'aghh7htmHIE?t=174',
+		},
+	1035: {
+			'name': 'Tricorne sauvage',
+			'famille': 'Apparence unique',
+			'licence': 'Apparence de raptor tricorne sauvage',
+			'price': '',
+			'apercuvid':'5RgNpsj1pCg',
+		},
 };
