@@ -75,28 +75,28 @@ function _init_mounts() {
                 var icon = v.icon;
                 var type = v.mount;
                 if(type == 'raptor'){
-                  type = '<img src="https://www.lebusmagique.fr/medias/images/mount-raptor.png" width="36px" />'
+                  type = '<img title="'+type+'" src="https://www.lebusmagique.fr/medias/images/mount-raptor.png" width="36px" />'
                 }
                 if(type == 'springer'){
-                  type = '<img src="https://www.lebusmagique.fr/medias/images/mount-springer.png" width="36px" />'
+                  type = '<img title="'+type+'" src="https://www.lebusmagique.fr/medias/images/mount-springer.png" width="36px" />'
                 }
                 if(type == 'skimmer'){
-                  type = '<img src="https://www.lebusmagique.fr/medias/images/mount-skimmer.png" width="36px" />'
+                  type = '<img title="'+type+'" src="https://www.lebusmagique.fr/medias/images/mount-skimmer.png" width="36px" />'
                 }
                 if(type == 'jackal'){
-                  type = '<img src="https://www.lebusmagique.fr/medias/images/mount-jackal.png" width="36px" />'
+                  type = '<img title="'+type+'" src="https://www.lebusmagique.fr/medias/images/mount-jackal.png" width="36px" />'
                 }
                 if(type == 'griffon'){
-                  type = '<img src="https://www.lebusmagique.fr/medias/images/mount-griffon.png" width="36px" />'
+                  type = '<img title="'+type+'" src="https://www.lebusmagique.fr/medias/images/mount-griffon.png" width="36px" />'
                 }
                 if(type == 'roller_beetle'){
-                  type = '<img src="https://www.lebusmagique.fr/medias/images/roller-beetle-map-icon-.png" width="36px" />'
+                  type = '<img title="'+type+'" src="https://www.lebusmagique.fr/medias/images/roller-beetle-map-icon-.png" width="36px" />'
                 }
                 if(type == 'skyscale'){
-                  type = '<img src="https://www.lebusmagique.fr/medias/images/iconedracaille.png" width="36px" />'
+                  type = '<img title="'+type+'" src="https://www.lebusmagique.fr/medias/images/iconedracaille.png" width="36px" />'
                 }
                 if(type == 'warclaw'){
-                  type = '<img src="https://www.lebusmagique.fr/medias/images/warclicone.png" width="36px" />'
+                  type = '<img title="'+type+'" src="https://www.lebusmagique.fr/medias/images/warclicone.png" width="36px" />'
                 }
 
                 if(typeof(_mounts[id]) !== 'undefined') {
