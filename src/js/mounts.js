@@ -103,8 +103,8 @@ function _init_mounts() {
                   var mount = _mounts[id],
                       famille = mount.famille,
                       licence = mount.licence,
-                      pricegem = (typeof(mount.pricegem) !== 'undefined') ? '<p>'+mount.pricegem+'<img title="'+mount.pricegem+' gemmes" src="https://www.lebusmagique.fr/medias/images/warclicone.png" width="36px" /></p>' : '',
-                      pricepo = (typeof(mount.pricecc) !== 'undefined') ? '<p>'+mount.pricepo+'<img title="'+mount.pricepo+' po" src="https://www.lebusmagique.fr/medias/images/warclicone.png" width="36px" /> & '+mount.pricecc+'<img title="'+mount.pricecc+' contrats commerciaux" src="https://www.lebusmagique.fr/medias/images/warclicone.png" width="36px" /></p>' : '<p>'+mount.pricepo+'<img title="'+mount.pricepo+' po" src="https://www.lebusmagique.fr/medias/images/warclicone.png" width="36px" /></p>',
+                      pricegem = (typeof(mount.pricegem) !== 'undefined') ? '<p>'+mount.pricegem+'<img title="'+mount.pricegem+' gemmes" src="https://www.lebusmagique.fr/medias/images/trade-contract.png" width="22px" /></p>' : '',
+                      pricepo = (typeof(mount.pricecc) !== 'undefined') ? '<p>'+mount.pricepo+'<img title="'+mount.pricepo+' po" src="https://www.lebusmagique.fr/medias/images/piecedor.png" width="22px" /> & '+mount.pricecc+'<img title="'+mount.pricecc+' contrats commerciaux" src="https://www.lebusmagique.fr/medias/images/trade-contract.png" width="22px" /></p>' : '<p>'+mount.pricepo+'<img title="'+mount.pricepo+' po" src="https://www.lebusmagique.fr/medias/images/piecedor.png" width="22px" /></p>',
                       price = (typeof(mount.pricegem) !== 'undefined') ? pricegem : pricepo,
                       img = '<a href="http://images.lebusmagique.fr/montures/apparences/'+id+'.jpg?fx=r_800_500" title="'+v.name+'" data-lity=""><i class="fas fa-map fa-2x" aria-hidden="true"></i></a>',
                       vid = (typeof(mount.apercuvid) !== 'undefined') ? '<a href="https://youtu.be/'+mount.apercuvid+'?autoplay=1" data-lity=""><i class="fab fa-youtube fa-2x" aria-hidden="true"></i></a>' : '';

@@ -656,9 +656,7 @@ var _mounts = {
 		'name': 'Scaraboule',
 		'famille': 'Sans apparence',
 		'licence': 'Monture de base',
-		'price': '',
-
-        'apercuvid':'n2iO2nrGpIQ',
+    'apercuvid':'n2iO2nrGpIQ',
 	},
 		104: {
 		'name': 'Tatou sismique',
