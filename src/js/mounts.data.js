@@ -3,7 +3,7 @@ var _mounts = {
 		'name': 'Raptor',
 		'famille': 'Sans apparence',
 		'licence': 'Monture de base',
-		'price': '20PO',
+		'pricepo': '20',
 
 
 	},
@@ -11,15 +11,16 @@ var _mounts = {
 		'name': 'Voldécume',
 		'famille': 'Sans apparence',
 		'licence': 'Monture de base',
-		'price': '4PO & 50 Contrat commercial',
-
+		'pricepo': '4',
+		'pricecc': '50',
 
 	},
 		3: {
 		'name': 'Frappesol',
 		'famille': 'Sans apparence',
 		'licence': 'Monture de base',
-		'price': '1PO & 50 Contrat commercial',
+		'pricepo': '1',
+		'pricecc': '50',
 
 
 	},
@@ -27,7 +28,7 @@ var _mounts = {
 		'name': 'Griffon',
 		'famille': 'Sans apparence',
 		'licence': 'Monture de base',
-		'price': '250PO',
+		'pricepo': '250',
 
 
 	},
@@ -35,26 +36,27 @@ var _mounts = {
 		'name': 'Chacal',
 		'famille': 'Sans apparence',
 		'licence': 'Monture de base',
-		'price': '20PO & 200 Contrat commercial',
+		'pricepo': '20',
+		'pricecc': '200',
 	},
 		12: {
 		'name': 'Écailles étoilées',
 		'famille': 'Stellaire',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 	},
 		13: {
 		'name': 'Raptor sinistre',
 		'famille': 'Sinistre',
 		'licence': 'Pack de montures sinistres',
-		'price': '2000 gemme',
+		'pricegem': '2000',
     'apercuvid':'OWyNvLeG2TU',
 	},
 		14: {
 		'name': 'Chacal sinistre',
 		'famille': 'Sinistre',
 		'licence': 'Pack de montures sinistres',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'OWyNvLeG2TU',
 	},
@@ -62,7 +64,7 @@ var _mounts = {
 		'name': 'Frappesol sinistre',
 		'famille': 'Sinistre',
 		'licence': 'Pack de montures sinistres',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'OWyNvLeG2TU',
 	},
@@ -70,7 +72,7 @@ var _mounts = {
 		'name': 'Griffon sinistre',
 		'famille': 'Sinistre',
 		'licence': 'Pack de montures sinistres',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'OWyNvLeG2TU',
 	},
@@ -78,7 +80,7 @@ var _mounts = {
 		'name': 'Avialan resplendissant',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de raptor avialan resplendissant',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'T-K4wHF9UYE',
 	},
@@ -86,7 +88,7 @@ var _mounts = {
 		'name': 'Voldécume sinistre',
 		'famille': 'Sinistre',
 		'licence': 'Pack de montures sinistres',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'OWyNvLeG2TU',
 	},
@@ -94,7 +96,7 @@ var _mounts = {
 		'name': 'Coin venteux',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=76',
 	},
@@ -102,7 +104,7 @@ var _mounts = {
 		'name': 'Cordulegastre côtier',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=108',
 	},
@@ -110,7 +112,7 @@ var _mounts = {
 		'name': 'Pierre polie',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=129',
 	},
@@ -118,7 +120,7 @@ var _mounts = {
 		'name': 'Aileron de feu',
 		'famille': 'Flamme',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=144',
 	},
@@ -126,7 +128,7 @@ var _mounts = {
 		'name': 'Crête de tempête',
 		'famille': 'Tempête',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=81',
 	},
@@ -134,7 +136,7 @@ var _mounts = {
 		'name': 'Sylphide tachetée',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=55',
 	},
@@ -142,7 +144,7 @@ var _mounts = {
 		'name': 'Raie des océans',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=68',
 	},
@@ -150,7 +152,7 @@ var _mounts = {
 		'name': 'Lié par les astres',
 		'famille': 'Stellaire',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=161',
 	},
@@ -158,7 +160,7 @@ var _mounts = {
 		'name': 'Mystique zébré',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=91',
 	},
@@ -166,7 +168,7 @@ var _mounts = {
 		'name': 'Surveillant de la savane',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=20',
 	},
@@ -174,7 +176,7 @@ var _mounts = {
 		'name': 'Pyroclaste',
 		'famille': 'Flamme',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=174',
 	},
@@ -182,7 +184,7 @@ var _mounts = {
 		'name': 'Jerboa arctique',
 		'famille': 'Glace',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=155',
 	},
@@ -190,7 +192,7 @@ var _mounts = {
 		'name': 'Cordulegastre des canyons',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=65',
 	},
@@ -198,7 +200,7 @@ var _mounts = {
 		'name': 'Sables gémellaires',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=29',
 	},
@@ -206,7 +208,7 @@ var _mounts = {
 		'name': 'Circaète des Hautes Terres',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=103',
 	},
@@ -214,7 +216,7 @@ var _mounts = {
 		'name': 'Tricorn rayé',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=134',
 	},
@@ -222,7 +224,7 @@ var _mounts = {
 		'name': 'Aileron annelé vif',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=35',
 	},
@@ -230,7 +232,7 @@ var _mounts = {
 		'name': 'Sandre de l\'oasis',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=86',
 	},
@@ -238,7 +240,7 @@ var _mounts = {
 		'name': 'Chacalope élonienne',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=72',
 	},
@@ -246,7 +248,7 @@ var _mounts = {
 		'name': 'Tête couronnée ancienne',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=114',
 	},
@@ -254,7 +256,7 @@ var _mounts = {
 		'name': 'Corvus nuageux',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=150',
 	},
@@ -262,7 +264,7 @@ var _mounts = {
 		'name': 'Hase primaire',
 		'famille': 'Flamme',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=187',
 	},
@@ -270,7 +272,7 @@ var _mounts = {
 		'name': 'Hase mordorée',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=60',
 	},
@@ -278,7 +280,7 @@ var _mounts = {
 		'name': 'Lapin bélier du désert',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=166',
 	},
@@ -286,7 +288,7 @@ var _mounts = {
 		'name': 'Aile de papillon de rivière',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=181',
 	},
@@ -294,7 +296,7 @@ var _mounts = {
 		'name': 'Longuequeue épineuse',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=25',
 	},
@@ -302,7 +304,7 @@ var _mounts = {
 		'name': 'Molosseguerre reforgé',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de chacal molosseguerre reforgé',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'QFEoWZOvQcM',
 	},
@@ -310,7 +312,7 @@ var _mounts = {
 		'name': 'Lanterne de Dajkah',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=118',
 	},
@@ -318,7 +320,7 @@ var _mounts = {
 		'name': 'Arpenteur des flammes',
 		'famille': 'Flamme',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=170',
 	},
@@ -326,7 +328,7 @@ var _mounts = {
 		'name': 'Nébuleuse',
 		'famille': 'Stellaire',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=123',
 	},
@@ -334,7 +336,7 @@ var _mounts = {
 		'name': 'Félin de Morneterre',
 		'famille': 'Apparence unique',
 		'licence': 'Licence d\'adoption de monture',
-		'price': '400 gemme',
+		'pricegem': '400',
 
         'apercuvid':'dCjpc_TtUBc?t=94',
 	},
@@ -342,7 +344,7 @@ var _mounts = {
 		'name': 'Voldécume d\'Hivernel douillet',
 		'famille': 'Hivernel douillet',
 		'licence': 'Pack de montures d\'Hivernel douillettes',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'GA-mSfp2JYU',
 	},
@@ -350,7 +352,7 @@ var _mounts = {
 		'name': 'Griffon d\'Hivernel douillet',
 		'famille': 'Hivernel douillet',
 		'licence': 'Pack de montures d\'Hivernel douillettes',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'GA-mSfp2JYU',
 	},
@@ -358,7 +360,7 @@ var _mounts = {
 		'name': 'Chacal d\'Hivernel douillet',
 		'famille': 'Hivernel douillet',
 		'licence': 'Pack de montures d\'Hivernel douillettes',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'GA-mSfp2JYU',
 	},
@@ -366,7 +368,7 @@ var _mounts = {
 		'name': 'Démon obscur',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence démon obscur de voldécume',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'1LSMOanC12k',
 	},
@@ -374,7 +376,7 @@ var _mounts = {
 		'name': 'Raptor d\'Hivernel douillet',
 		'famille': 'Hivernel douillet',
 		'licence': 'Pack de montures d\'Hivernel douillettes',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'GA-mSfp2JYU',
 	},
@@ -382,7 +384,7 @@ var _mounts = {
 		'name': 'Frappesol d\'Hivernel douillet',
 		'famille': 'Hivernel douillet',
 		'licence': 'Pack de montures d\'Hivernel douillettes',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'GA-mSfp2JYU',
 	},
@@ -390,7 +392,7 @@ var _mounts = {
 		'name': 'Cabri du sommet',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de frappesol de cabri du sommet',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'SKgJMPUsVcg',
 	},
@@ -398,7 +400,7 @@ var _mounts = {
 		'name': 'Grand lion',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de griffon de grand lion',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'27QfmCn76xM',
 	},
@@ -406,7 +408,7 @@ var _mounts = {
 		'name': 'Frappesol stigmatisé',
 		'famille': 'Stigmatisé',
 		'licence': 'Pack de montures stigmatisées',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'iAl6-wmes3M',
 	},
@@ -414,7 +416,7 @@ var _mounts = {
 		'name': 'Chacal stigmatisé',
 		'famille': 'Stigmatisé',
 		'licence': 'Pack de montures stigmatisées',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'iAl6-wmes3M',
 	},
@@ -422,7 +424,7 @@ var _mounts = {
 		'name': 'Voldécume stigmatisé',
 		'famille': 'Stigmatisé',
 		'licence': 'Pack de montures stigmatisées',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'iAl6-wmes3M',
 	},
@@ -430,7 +432,7 @@ var _mounts = {
 		'name': 'Griffon stigmatisé',
 		'famille': 'Stigmatisé',
 		'licence': 'Pack de montures stigmatisées',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'iAl6-wmes3M',
 	},
@@ -438,7 +440,7 @@ var _mounts = {
 		'name': 'Raptor stigmatisé',
 		'famille': 'Stigmatisé',
 		'licence': 'Pack de montures stigmatisées',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'iAl6-wmes3M',
 	},
@@ -446,7 +448,7 @@ var _mounts = {
 		'name': 'Tonte d\'Istan',
 		'famille': 'Apparence unique',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -454,7 +456,7 @@ var _mounts = {
 		'name': 'Pelage long d\'Issnur',
 		'famille': 'Apparence unique',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -462,7 +464,7 @@ var _mounts = {
 		'name': 'Foudre de Sargol',
 		'famille': 'Tempête',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -470,7 +472,7 @@ var _mounts = {
 		'name': 'Bandit céleste',
 		'famille': 'Apparence unique',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -478,7 +480,7 @@ var _mounts = {
 		'name': 'Rayures de Jarin',
 		'famille': 'Apparence unique',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -486,7 +488,7 @@ var _mounts = {
 		'name': 'Primitif',
 		'famille': 'Primitif',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -494,7 +496,7 @@ var _mounts = {
 		'name': 'Karakul océanique',
 		'famille': 'Apparence unique',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -502,7 +504,7 @@ var _mounts = {
 		'name': 'Bêta Primus',
 		'famille': 'Apparence unique',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -510,7 +512,7 @@ var _mounts = {
 		'name': 'Dérive stellaire',
 		'famille': 'Stellaire',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -518,7 +520,7 @@ var _mounts = {
 		'name': 'Chasseur du Marais de Lahtenda',
 		'famille': 'Apparence unique',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -526,7 +528,7 @@ var _mounts = {
 		'name': 'Primitif',
 		'famille': 'Primitif',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -534,7 +536,7 @@ var _mounts = {
 		'name': 'Écaille de glace de Dzalana',
 		'famille': 'Glace',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -542,7 +544,7 @@ var _mounts = {
 		'name': 'Flot glacial',
 		'famille': 'Glace',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -550,7 +552,7 @@ var _mounts = {
 		'name': 'Coupe de Ceylan',
 		'famille': 'Apparence unique',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -558,7 +560,7 @@ var _mounts = {
 		'name': 'Sentinelle céleste exaltée',
 		'famille': 'Exalté',
 		'licence': 'Îles d\'Istan',
-		'price': '900 gemme',
+		'pricegem': '900',
 
 
 	},
@@ -566,7 +568,7 @@ var _mounts = {
 		'name': 'Frappesol en exocombinaison',
 		'famille': 'Exocombinaison',
 		'licence': 'Pack de montures en exocombinaison',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'6ltRgHxvK2w',
 	},
@@ -574,7 +576,7 @@ var _mounts = {
 		'name': 'Chacal en exocombinaison',
 		'famille': 'Exocombinaison',
 		'licence': 'Pack de montures en exocombinaison',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'6ltRgHxvK2w',
 	},
@@ -582,7 +584,7 @@ var _mounts = {
 		'name': 'Raptor en exocombinaison',
 		'famille': 'Exocombinaison',
 		'licence': 'Pack de montures en exocombinaison',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'6ltRgHxvK2w',
 	},
@@ -590,7 +592,7 @@ var _mounts = {
 		'name': 'Griffon en exocombinaison',
 		'famille': 'Exocombinaison',
 		'licence': 'Pack de montures en exocombinaison',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'6ltRgHxvK2w',
 	},
@@ -598,7 +600,7 @@ var _mounts = {
 		'name': 'Voldécume en exocombinaison',
 		'famille': 'Exocombinaison',
 		'licence': 'Pack de montures en exocombinaison',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'6ltRgHxvK2w',
 	},
@@ -606,7 +608,7 @@ var _mounts = {
 		'name': 'Garde de sanctuaire',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de chacal de garde de sanctuaire',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'rFJ0KoXTIug',
 	},
@@ -614,7 +616,7 @@ var _mounts = {
 		'name': 'Frappesol éveillé',
 		'famille': 'Éveillé',
 		'licence': 'Pack de montures éveillées',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'kSrd9cgPjz8',
 	},
@@ -622,7 +624,7 @@ var _mounts = {
 		'name': 'Raptor éveillé',
 		'famille': 'Éveillé',
 		'licence': 'Pack de montures éveillées',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'kSrd9cgPjz8',
 	},
@@ -630,7 +632,7 @@ var _mounts = {
 		'name': 'Griffon éveillé',
 		'famille': 'Éveillé',
 		'licence': 'Pack de montures éveillées',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'kSrd9cgPjz8',
 	},
@@ -638,7 +640,7 @@ var _mounts = {
 		'name': 'Voldécume éveillé',
 		'famille': 'Éveillé',
 		'licence': 'Pack de montures éveillées',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'kSrd9cgPjz8',
 	},
@@ -646,7 +648,7 @@ var _mounts = {
 		'name': 'Chacal éveillé',
 		'famille': 'Éveillé',
 		'licence': 'Pack de montures éveillées',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'kSrd9cgPjz8',
 	},
@@ -662,7 +664,7 @@ var _mounts = {
 		'name': 'Tatou sismique',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de scaraboule tatou sismique',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'2QFWsL4qGW0',
 	},
@@ -670,7 +672,7 @@ var _mounts = {
 		'name': 'Scarabée funéraire',
 		'famille': 'Apparence unique',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -678,7 +680,7 @@ var _mounts = {
 		'name': 'Lièvre de Kourna',
 		'famille': 'Apparence unique',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -686,7 +688,7 @@ var _mounts = {
 		'name': 'Camouflage miroitant',
 		'famille': 'Apparence unique',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -694,7 +696,7 @@ var _mounts = {
 		'name': 'Primitif',
 		'famille': 'Primitif',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -702,7 +704,7 @@ var _mounts = {
 		'name': 'Chasseur de tempêtes',
 		'famille': 'Tempête',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -710,7 +712,7 @@ var _mounts = {
 		'name': 'Nocturne touffu',
 		'famille': 'Apparence unique',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -718,7 +720,7 @@ var _mounts = {
 		'name': 'Écailles de Ntouka',
 		'famille': 'Apparence unique',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -726,7 +728,7 @@ var _mounts = {
 		'name': 'Tête de marteau aride',
 		'famille': 'Apparence unique',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -734,7 +736,7 @@ var _mounts = {
 		'name': 'Iceberg',
 		'famille': 'Glace',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -742,7 +744,7 @@ var _mounts = {
 		'name': 'Coccinelle colossale',
 		'famille': 'Apparence unique',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -750,7 +752,7 @@ var _mounts = {
 		'name': 'Aile à plumes septentrionales',
 		'famille': 'Apparence unique',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -758,7 +760,7 @@ var _mounts = {
 		'name': 'Pionnier',
 		'famille': 'Flamme',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -766,7 +768,7 @@ var _mounts = {
 		'name': 'Mastiff des dunes',
 		'famille': 'Apparence unique',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -774,7 +776,7 @@ var _mounts = {
 		'name': 'Plateau peint',
 		'famille': 'Apparence unique',
 		'licence': 'Coureurs du désert',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -782,7 +784,7 @@ var _mounts = {
 		'name': 'Cuirasse',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de raptor cuirassé',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'XDh_9eiHJAE',
 	},
@@ -790,7 +792,7 @@ var _mounts = {
 		'name': 'Croc-de-nuit',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de griffon croc-de-nuit',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'nZJgL7PNi50',
 	},
@@ -798,7 +800,7 @@ var _mounts = {
 		'name': 'Voldécume du royaume démentiel',
 		'famille': 'Royaume démentiel',
 		'licence': 'Pack de montures du royaume démentiel',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'zcUwCgn-HbM',
 	},
@@ -806,7 +808,7 @@ var _mounts = {
 		'name': 'Chacal du royaume démentiel',
 		'famille': 'Royaume démentiel',
 		'licence': 'Pack de montures du royaume démentiel',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'zcUwCgn-HbM',
 	},
@@ -814,7 +816,7 @@ var _mounts = {
 		'name': 'Griffon du royaume démentiel',
 		'famille': 'Royaume démentiel',
 		'licence': 'Pack de montures du royaume démentiel',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'zcUwCgn-HbM',
 	},
@@ -822,7 +824,7 @@ var _mounts = {
 		'name': 'Raptor du royaume démentiel',
 		'famille': 'Royaume démentiel',
 		'licence': 'Pack de montures du royaume démentiel',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'zcUwCgn-HbM',
 	},
@@ -830,7 +832,7 @@ var _mounts = {
 		'name': 'Frappesol du royaume démentiel',
 		'famille': 'Royaume démentiel',
 		'licence': 'Pack de montures du royaume démentiel',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'zcUwCgn-HbM',
 	},
@@ -838,7 +840,7 @@ var _mounts = {
 		'name': 'Salamandre aurique',
 		'famille': 'Apparence unique',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -846,7 +848,7 @@ var _mounts = {
 		'name': 'Vague à rayures',
 		'famille': 'Apparence unique',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -854,7 +856,7 @@ var _mounts = {
 		'name': 'Rôdeur lumineux',
 		'famille': 'Lumineux',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -862,7 +864,7 @@ var _mounts = {
 		'name': 'Lapin bélier krytien',
 		'famille': 'Apparence unique',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -870,7 +872,7 @@ var _mounts = {
 		'name': 'Panda roux des forêts',
 		'famille': 'Apparence unique',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -878,7 +880,7 @@ var _mounts = {
 		'name': 'Traqueur des neiges',
 		'famille': 'Apparence unique',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -886,7 +888,7 @@ var _mounts = {
 		'name': 'Torpille du Sud-Soleil',
 		'famille': 'Tempête',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -894,7 +896,7 @@ var _mounts = {
 		'name': 'Chasseur de lignes de force exalté',
 		'famille': 'Exalté',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -902,7 +904,7 @@ var _mounts = {
 		'name': 'Kournan dentelé',
 		'famille': 'Apparence unique',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -910,7 +912,7 @@ var _mounts = {
 		'name': 'Sentinelle en alliage',
 		'famille': 'Alliage',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -918,7 +920,7 @@ var _mounts = {
 		'name': 'Âme des sables',
 		'famille': 'Sables',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -926,7 +928,7 @@ var _mounts = {
 		'name': 'Rayures de Bahdzan',
 		'famille': 'Apparence unique',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -934,7 +936,7 @@ var _mounts = {
 		'name': 'Lapinou stellaire',
 		'famille': 'Stellaire',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -942,7 +944,7 @@ var _mounts = {
 		'name': 'Tourbe-molosse des sables',
 		'famille': 'Apparence unique',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -950,7 +952,7 @@ var _mounts = {
 		'name': 'Pic des Cimefroides',
 		'famille': 'Apparence unique',
 		'licence': 'Terres lointaines',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -958,7 +960,7 @@ var _mounts = {
 		'name': 'Gecko du temple du soleil',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de frappesol gecko du temple du soleil',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'5uXPAInG5Ec',
 	},
@@ -966,7 +968,7 @@ var _mounts = {
 		'name': 'Chacal des Cimefroides',
 		'famille': 'Cimefroides',
 		'licence': 'Pack de montures des Cimefroides',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'fIfDQ82FyQw',
 	},
@@ -974,7 +976,7 @@ var _mounts = {
 		'name': 'Voldécume des Cimefroides',
 		'famille': 'Cimefroides',
 		'licence': 'Pack de montures des Cimefroides',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'fIfDQ82FyQw',
 	},
@@ -982,7 +984,7 @@ var _mounts = {
 		'name': 'Griffon des Cimefroides',
 		'famille': 'Cimefroides',
 		'licence': 'Pack de montures des Cimefroides',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'fIfDQ82FyQw',
 	},
@@ -990,7 +992,7 @@ var _mounts = {
 		'name': 'Frappesol des Cimefroides',
 		'famille': 'Cimefroides',
 		'licence': 'Pack de montures des Cimefroides',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'fIfDQ82FyQw',
 	},
@@ -998,7 +1000,7 @@ var _mounts = {
 		'name': 'Raptor des Cimefroides',
 		'famille': 'Cimefroides',
 		'licence': 'Pack de montures des Cimefroides',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'fIfDQ82FyQw',
 	},
@@ -1006,7 +1008,7 @@ var _mounts = {
 		'name': 'Razziafelis',
 		'famille': 'Sans apparence',
 		'licence': 'Monture de base',
-		'price': '8PO',
+		'pricepo': '8',
 
         'apercuvid':'Gc-LypjhOxw',
 	},
@@ -1014,7 +1016,7 @@ var _mounts = {
 		'name': 'Razziafelis d\'assaut',
 		'famille': 'Apparence unique',
 		'licence': 'Pack de montures razziafelis du front',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'VBbolVtKYVA',
 	},
@@ -1022,7 +1024,7 @@ var _mounts = {
 		'name': 'Razziafelis de Précurseur',
 		'famille': 'Apparence unique',
 		'licence': 'Pack de montures razziafelis du front',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'VBbolVtKYVA?t=226',
 	},
@@ -1030,7 +1032,7 @@ var _mounts = {
 		'name': 'Razziafelis stigmatisé',
 		'famille': 'Stigmatisé',
 		'licence': 'Pack de montures razziafelis du front',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'VBbolVtKYVA?t=74',
 	},
@@ -1038,7 +1040,7 @@ var _mounts = {
 		'name': 'Razziafelis de l\'Avant-garde',
 		'famille': 'Apparence unique',
 		'licence': 'Pack de montures razziafelis du front',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'VBbolVtKYVA?t=296',
 	},
@@ -1046,7 +1048,7 @@ var _mounts = {
 		'name': 'Razziafelis braisecrin',
 		'famille': 'Flamme',
 		'licence': 'Pack de montures razziafelis du front',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'VBbolVtKYVA?t=150',
 	},
@@ -1054,7 +1056,7 @@ var _mounts = {
 		'name': 'Colibri magnifique',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de voldécume-colibri magnifique',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'dnKtmFquUy4',
 	},
@@ -1062,7 +1064,7 @@ var _mounts = {
 		'name': 'Queue de fer en alliage',
 		'famille': 'Alliage',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1070,7 +1072,7 @@ var _mounts = {
 		'name': 'Carapace stellaire',
 		'famille': 'Stellaire',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1078,7 +1080,7 @@ var _mounts = {
 		'name': 'Âme des sables',
 		'famille': 'Sables',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1086,7 +1088,7 @@ var _mounts = {
 		'name': 'Carapace serpentine de Ntouka',
 		'famille': 'Apparence unique',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1094,7 +1096,7 @@ var _mounts = {
 		'name': 'Gardien de portail exalté',
 		'famille': 'Exalté',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1102,7 +1104,7 @@ var _mounts = {
 		'name': 'Orchidée tachetée',
 		'famille': 'Apparence unique',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1110,7 +1112,7 @@ var _mounts = {
 		'name': 'Raptor primordial',
 		'famille': 'Apparence unique',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1118,7 +1120,7 @@ var _mounts = {
 		'name': 'Vif-argent en alliage',
 		'famille': 'Alliage',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1126,7 +1128,7 @@ var _mounts = {
 		'name': 'Queue-vive kournane',
 		'famille': 'Apparence unique',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1134,7 +1136,7 @@ var _mounts = {
 		'name': 'Queue touffue de Brisban',
 		'famille': 'Apparence unique',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1142,7 +1144,7 @@ var _mounts = {
 		'name': 'Coureur masqué',
 		'famille': 'Apparence unique',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1150,7 +1152,7 @@ var _mounts = {
 		'name': 'Primitif',
 		'famille': 'Primitif',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1158,7 +1160,7 @@ var _mounts = {
 		'name': 'Aile-de-glace arctique',
 		'famille': 'Glace',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1166,7 +1168,7 @@ var _mounts = {
 		'name': 'Queue rayée de la savane',
 		'famille': 'Apparence unique',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1174,7 +1176,7 @@ var _mounts = {
 		'name': 'Patte légère vabbienne',
 		'famille': 'Apparence unique',
 		'licence': 'Exotique',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1182,7 +1184,7 @@ var _mounts = {
 		'name': 'Dracaille',
 		'famille': 'Sans apparence',
 		'licence': 'Monture de base',
-		'price': '41PO - 121PO',
+		'pricepo': '41',
 
         'apercuvid':'_mZF8Nf-ie8',
 	},
@@ -1190,7 +1192,7 @@ var _mounts = {
 		'name': 'Brille-aile',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de dracaille brille-aile',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'OTy228bQCCY',
 	},
@@ -1198,7 +1200,7 @@ var _mounts = {
 		'name': 'Dracaille à mâchoire tranchante',
 		'famille': 'Apparence unique',
 		'licence': 'Pack de montures dracailles de l\'Ascension',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
 
 	},
@@ -1206,7 +1208,7 @@ var _mounts = {
 		'name': 'Dracaille de la caldeira',
 		'famille': 'Apparence unique',
 		'licence': 'Pack de montures dracailles de l\'Ascension',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
 
 	},
@@ -1214,7 +1216,7 @@ var _mounts = {
 		'name': 'Dracaille stigmatisé',
 		'famille': 'Stigmatisé',
 		'licence': 'Pack de montures dracailles de l\'Ascension',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
 
 	},
@@ -1222,7 +1224,7 @@ var _mounts = {
 		'name': 'Dracaille bioluminescent',
 		'famille': 'Bioluminescent',
 		'licence': 'Pack de montures dracailles de l\'Ascension',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
 
 	},
@@ -1230,7 +1232,7 @@ var _mounts = {
 		'name': 'Dracaille roussi',
 		'famille': 'Apparence unique',
 		'licence': 'Pack de montures dracailles de l\'Ascension',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
 
 	},
@@ -1238,7 +1240,7 @@ var _mounts = {
 		'name': 'Éclairé élégant',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de raptor éclairé élégant',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'-j1F9H8lntw',
 	},
@@ -1246,7 +1248,7 @@ var _mounts = {
 		'name': 'Taureau à larges cornes',
 		'famille': 'Apparence unique',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1254,7 +1256,7 @@ var _mounts = {
 		'name': 'Crêtedos à fulgurites',
 		'famille': 'Tempête',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1262,7 +1264,7 @@ var _mounts = {
 		'name': 'Gladiateur sauvage',
 		'famille': 'Apparence unique',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1270,7 +1272,7 @@ var _mounts = {
 		'name': 'Lithosol',
 		'famille': 'Lithosol',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1278,7 +1280,7 @@ var _mounts = {
 		'name': 'Bourbeclair',
 		'famille': 'Apparence unique',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1286,7 +1288,7 @@ var _mounts = {
 		'name': 'Stellafelis',
 		'famille': 'Stellaire',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1294,7 +1296,7 @@ var _mounts = {
 		'name': 'Lièvre de Maguuma',
 		'famille': 'Apparence unique',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1302,7 +1304,7 @@ var _mounts = {
 		'name': 'Rasoir arctique',
 		'famille': 'Glace',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1310,7 +1312,7 @@ var _mounts = {
 		'name': 'Pêcheur céleste couronné',
 		'famille': 'Apparence unique',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1318,7 +1320,7 @@ var _mounts = {
 		'name': 'Flamme incarnée',
 		'famille': 'Flamme',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1326,7 +1328,7 @@ var _mounts = {
 		'name': 'Traqueur solaire',
 		'famille': 'Apparence unique',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1334,7 +1336,7 @@ var _mounts = {
 		'name': 'Bouvier des cascades',
 		'famille': 'Apparence unique',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1342,7 +1344,7 @@ var _mounts = {
 		'name': 'Scarabée du désert profond',
 		'famille': 'Apparence unique',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1350,7 +1352,7 @@ var _mounts = {
 		'name': 'Raie lumineuse',
 		'famille': 'Lumineux',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1358,7 +1360,7 @@ var _mounts = {
 		'name': 'Géode vitale',
 		'famille': 'Géode',
 		'licence': 'Nouveaux horizons',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1366,7 +1368,7 @@ var _mounts = {
 		'name': 'Esprit primaire',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de chacal esprit primaire',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'9ZnovSwoc1k',
 	},
@@ -1374,7 +1376,7 @@ var _mounts = {
 		'name': 'Horreur infernale',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de frappesol horreur infernale',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'zSKP0xduGQs',
 	},
@@ -1382,7 +1384,7 @@ var _mounts = {
 		'name': 'Pégase sacré',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de griffon Pégase sacré',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'kZCmVS0UBEI',
 	},
@@ -1390,7 +1392,7 @@ var _mounts = {
 		'name': 'Razziafelis destrier de guilde',
 		'famille': 'Apparence unique',
 		'licence': 'Parcours de récompenses d\'apparence de razziafelis destrier de guilde',
-		'price': '200PO',
+		'pricepo': '200',
 
         'apercuvid':'9rEnq9TD7h4',
 	},
@@ -1398,7 +1400,7 @@ var _mounts = {
 		'name': 'Maraudeur ravagé par la guerre',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de razziafelis maraudeur ravagé par la guerre',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'FFnOSXAQJ8Y',
 	},
@@ -1406,7 +1408,7 @@ var _mounts = {
 		'name': 'Super raptor hors-la-loi',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de Super raptor hors-la-loi',
-		'price': '1600 gemme',
+		'pricegem': '1600',
 
         'apercuvid':'eL9M3TCf4rg',
 	},
@@ -1414,7 +1416,7 @@ var _mounts = {
 		'name': 'Dracaille à marques de papillon de nuit',
 		'famille': 'Apparence unique',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1422,7 +1424,7 @@ var _mounts = {
 		'name': 'Sprinteur archaius',
 		'famille': 'Apparence unique',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1430,7 +1432,7 @@ var _mounts = {
 		'name': 'Lithosol',
 		'famille': 'Lithosol',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1438,7 +1440,7 @@ var _mounts = {
 		'name': 'Raie volcanique',
 		'famille': 'Flamme',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1446,7 +1448,7 @@ var _mounts = {
 		'name': 'Champion des Brumes exalté',
 		'famille': 'Exalté',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1454,7 +1456,7 @@ var _mounts = {
 		'name': 'Tourbe-molosse des brumes sombres',
 		'famille': 'Apparence unique',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1462,7 +1464,7 @@ var _mounts = {
 		'name': 'Œil-de-faucon de Gendarran',
 		'famille': 'Apparence unique',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1470,7 +1472,7 @@ var _mounts = {
 		'name': 'Coureur des dunes élancé',
 		'famille': 'Apparence unique',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1478,7 +1480,7 @@ var _mounts = {
 		'name': 'Raptor bioluminescent',
 		'famille': 'Bioluminescent',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1486,7 +1488,7 @@ var _mounts = {
 		'name': 'Cornu venimeux',
 		'famille': 'Apparence unique',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1494,7 +1496,7 @@ var _mounts = {
 		'name': 'Géode vitale',
 		'famille': 'Géode',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1502,7 +1504,7 @@ var _mounts = {
 		'name': 'Scaraboule lumineux',
 		'famille': 'Lumineux',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1510,7 +1512,7 @@ var _mounts = {
 		'name': 'Scaraboule éveillé',
 		'famille': 'Éveillé',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1518,7 +1520,7 @@ var _mounts = {
 		'name': 'Sabregriffe vigilant',
 		'famille': 'Apparence unique',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1526,7 +1528,7 @@ var _mounts = {
 		'name': 'Dracaille âme de givre',
 		'famille': 'Glace',
 		'licence': 'Créatures curieuses',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1534,7 +1536,7 @@ var _mounts = {
 		'name': 'Alpha mordrem',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de chacal alpha mordrem',
-		'price': '1600 gemme',
+		'pricegem': '1600',
 
         'apercuvid':'_VURo3WL3Jw',
 	},
@@ -1542,7 +1544,7 @@ var _mounts = {
 		'name': 'Monarque sombre',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de dracaille du monarque sombre',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
         'apercuvid':'kI9jyyiq3Gg',
 	},
@@ -1550,7 +1552,7 @@ var _mounts = {
 		'name': 'Coureur à crête',
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1558,7 +1560,7 @@ var _mounts = {
 		'name': 'Primitif',
 		'famille': 'Primitif',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1566,7 +1568,7 @@ var _mounts = {
 		'name': 'Courte-queue de Caledon',
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1574,7 +1576,7 @@ var _mounts = {
 		'name': 'Voltigeur exalté des lignes de force',
 		'famille': 'Exalté',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1582,7 +1584,7 @@ var _mounts = {
 		'name': 'Lithosol',
 		'famille': 'Lithosol',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1590,7 +1592,7 @@ var _mounts = {
 		'name': 'Sables luisants',
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1598,7 +1600,7 @@ var _mounts = {
 		'name': 'Scaraboule stigmatisé',
 		'famille': 'Stigmatisé',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1606,7 +1608,7 @@ var _mounts = {
 		'name': 'Nautiloïde',
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1614,7 +1616,7 @@ var _mounts = {
 		'name': 'Faucheur de glace',
 		'famille': 'Glace',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1622,7 +1624,7 @@ var _mounts = {
 		'name': 'Razziafelis orageux',
 		'famille': 'Tempête',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1630,7 +1632,7 @@ var _mounts = {
 		'name': 'Traqueur lumineux',
 		'famille': 'Lumineux',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1638,7 +1640,7 @@ var _mounts = {
 		'name': 'Corvus acéré',
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1646,7 +1648,7 @@ var _mounts = {
 		'name': 'Dracaille d\'Hivernel douillet',
 		'famille': 'Hivernel douillet',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1654,7 +1656,7 @@ var _mounts = {
 		'name': 'Courte-griffe moucheté',
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1662,7 +1664,7 @@ var _mounts = {
 		'name': 'Dracaille à ailes rayées',
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
-		'price': '1200 gemme',
+		'pricegem': '1200',
 
 
 	},
@@ -1790,7 +1792,7 @@ var _mounts = {
 		'name': 'Surfeur à coquille',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de voldécume surfeur à coquille',
-		'price': '1600 gemme',
+		'pricegem': '1600',
 
     'apercuvid':'lewN0FUMQWo',
 	},
@@ -1798,7 +1800,7 @@ var _mounts = {
 		'name': 'Raptor du Roi Dément',
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
 		'apercuvid':'aghh7htmHIE?t=6',
 	},
@@ -1806,7 +1808,7 @@ var _mounts = {
 		'name': 'Frappesol du Roi Dément',
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
 		'apercuvid':'aghh7htmHIE?t=48',
 	},
@@ -1814,7 +1816,7 @@ var _mounts = {
 		'name': 'Voldécume du Roi Dément',
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
 		'apercuvid':'aghh7htmHIE?t=75',
 	},
@@ -1822,7 +1824,7 @@ var _mounts = {
 		'name': 'Chacal du Roi Dément',
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
 		'apercuvid':'aghh7htmHIE?t=117',
 	},
@@ -1830,7 +1832,7 @@ var _mounts = {
 		'name': 'Griffon du Roi Dément',
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
-		'price': '2000 gemme',
+		'pricegem': '2000',
 
 		'apercuvid':'aghh7htmHIE?t=174',
 	},

@@ -103,11 +103,13 @@ function _init_mounts() {
                   var mount = _mounts[id],
                       famille = mount.famille,
                       licence = mount.licence,
-                      price = mount.price,
+                      pricegem = (typeof(mount.pricegem) !== 'undefined') ? '<p>'+mount.pricegem+'<img title="'+mount.pricegem+' gemmes" src="https://www.lebusmagique.fr/medias/images/warclicone.png" width="36px" /></p>' : '',
+                      pricepo = (typeof(mount.pricecc) !== 'undefined') ? '<p>'+mount.pricepo+'<img title="'+mount.pricepo+' po" src="https://www.lebusmagique.fr/medias/images/warclicone.png" width="36px" /> & '+mount.pricecc+'<img title="'+mount.pricecc+' contrats commerciaux" src="https://www.lebusmagique.fr/medias/images/warclicone.png" width="36px" /></p>' : '<p>'+mount.pricepo+'<img title="'+mount.pricepo+' po" src="https://www.lebusmagique.fr/medias/images/warclicone.png" width="36px" /></p>',
+                      price = (typeof(mount.pricegem) !== 'undefined') ? pricegem : pricepo,
                       img = '<a href="http://images.lebusmagique.fr/montures/apparences/'+id+'.jpg?fx=r_800_500" title="'+v.name+'" data-lity=""><i class="fas fa-map fa-2x" aria-hidden="true"></i></a>',
                       vid = (typeof(mount.apercuvid) !== 'undefined') ? '<a href="https://youtu.be/'+mount.apercuvid+'?autoplay=1" data-lity=""><i class="fab fa-youtube fa-2x" aria-hidden="true"></i></a>' : '';
 
-                  tr.push('<tr data-mount="'+id+'"><td align="center"><img src="'+icon+'" width="36px" /></td><td>'+name+'</td><td align="center">'+type+'</td><td>'+famille+'</td><td>'+licence+'</td><td align="center">'+price+'</td><td><p align="center">'+img+''+vid+'</p></td></tr>');
+                  tr.push('<tr data-mount="'+id+'"><td align="center"><img src="'+icon+'" width="36px" /></td><td>'+name+'</td><td align="center">'+type+'</td><td>'+famille+'</td><td>'+licence+'</td><td align="center">'+price+'</td><td><p align="center">'+img+' '+vid+'</p></td></tr>');
                 } else {
                   tr.push('<tr data-mount="'+id+'"><td><img src="'+icon+'" width="36px" /></td><td colspan="6"> '+name+' (Apparence n°'+id+'), <em>informations manquantes</em></td></tr>');
                 }
