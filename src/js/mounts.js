@@ -104,7 +104,7 @@ function _init_mounts() {
                       famille = mount.famille,
                       licence = mount.licence,
                       price = mount.price,
-                      img = '<a href="https://http://images.lebusmagique.fr/montures/apparences/'+mount.id+'.jpg?fx=r_800_500" title="'+v.name+'" data-lity=""><i class="fas fa-map fa-2x" aria-hidden="true"></i></a>',
+                      img = '<a href="http://images.lebusmagique.fr/montures/apparences/'+mount+'.jpg?fx=r_800_500" title="'+v.name+'" data-lity=""><i class="fas fa-map fa-2x" aria-hidden="true"></i></a>',
                       vid = (typeof(mount.apercuvid) !== 'undefined') ? '<a href="https://youtu.be/'+mount.apercuvid+'?autoplay=1" data-lity=""><i class="fab fa-youtube fa-2x" aria-hidden="true"></i></a>' : '';
 
                   tr.push('<tr data-mount="'+id+'"><td align="center"><img src="'+icon+'" width="36px" /></td><td>'+name+'</td><td align="center">'+type+'</td><td>'+famille+'</td><td>'+licence+'</td><td align="center">'+price+'</td><td><p align="center">'+img+''+vid+'</p></td></tr>');
