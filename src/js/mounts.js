@@ -52,6 +52,7 @@ function _init_mounts() {
     $('#content [data-mounts]').each(function() {
 
       var _mounts_ids;
+      // TR
 
       $.getJSON('https://api.guildwars2.com/v2/mounts/skins', function(res) {
         if(res) {
@@ -163,6 +164,16 @@ function _init_mounts() {
         $mounts.html(error+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th>Nom</th><th>Famille</th><th>Licence</th><th>Prix</th><th>Aperçu</th></tr></thead>'+tr.join('')+'</tbody></table>');
         $mounts.find('table').tablesorter();
       });
+
+      $.each(_mounts, function(k, v) {
+        if(k >= 1000) {
+          // Afficher la monture
+          // // tr.push
+        }
+      });
+
+      // $mounts.html
+      // tablesorter
 
     });
   }
