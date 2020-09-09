@@ -52,7 +52,7 @@ function _init_mounts() {
     $('#content [data-mounts]').each(function() {
 
       var _mounts_ids;
-      // TR
+      var tr = [];
 
       $.getJSON('https://api.guildwars2.com/v2/mounts/skins', function(res) {
         if(res) {
@@ -61,8 +61,6 @@ function _init_mounts() {
               _form = '<p><label for="mounts_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître les apparences de monture qu\'il vous manque.</label><input type="text" id="mounts_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level" /><button id="mounts_send" class="btn btn-primary">Quelles apparences me manquent-ils ?</button><button id="mounts_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="mounts_i_have">0</span>/<span id="mounts_max">'+_max+'</span> apparences de montures.</strong></p>';
 
           var _ids = chunkArray(res, 146);
-
-          var tr = [];
 
           $.each(_ids, function(k, ids) {
 
@@ -114,18 +112,6 @@ function _init_mounts() {
                 } else {
                   tr.push('<tr data-mount="'+id+'"><td><img src="'+icon+'" width="50px" /></td><td colspan="6"> '+name+' (Apparence n°'+id+'), <em>informations manquantes</em></td></tr>');
                 }
-                if(typeof(_mounts[id]) !== 'undefined' & typeof(_mounts[id]) >= 1000) {
-                  var mount = _mounts[id],
-                      famille = mount.famille,
-                      licence = mount.licence,
-                      pricegem = (typeof(mount.pricegem) !== 'undefined') ? '<p>'+mount.pricegem+'<img title="'+mount.pricegem+' gemmes" src="https://www.lebusmagique.fr/medias/images/gemme-32px.png" width="22px" /></p>' : '',
-                      pricepo = (typeof(mount.pricecc) !== 'undefined') ? '<p>'+mount.pricepo+'<img title="'+mount.pricepo+' po" src="https://www.lebusmagique.fr/medias/images/piecedor.png" width="22px" /> & '+mount.pricecc+'<img title="'+mount.pricecc+' contrats commerciaux" src="https://www.lebusmagique.fr/medias/images/trade-contract.png" width="22px" /></p>' : '<p>'+mount.pricepo+'<img title="'+mount.pricepo+' po" src="https://www.lebusmagique.fr/medias/images/piecedor.png" width="22px" /></p>',
-                      price = (typeof(mount.pricegem) !== 'undefined') ? pricegem : pricepo,
-                      img = '<a href="http://images.lebusmagique.fr/montures/apparences/'+id+'.jpg?fx=r_800_500" title="'+mount.name+'" data-lity=""><i class="fas fa-map fa-2x" aria-hidden="true"></i></a>',
-                      vid = (typeof(mount.apercuvid) !== 'undefined') ? '<a href="https://youtu.be/'+mount.apercuvid+'?autoplay=1" data-lity=""><i class="fab fa-youtube fa-2x" aria-hidden="true"></i></a>' : '';
-
-                  tr.push('<tr data-mount="'+mount+'"><td align="center"><img src="'+icon+'" width="50px" /></td><td>'+name+'</td><td align="center">'+type+'</td><td>'+famille+'</td><td>'+licence+'</td><td align="center">'+price+'</td><td><p align="center">'+img+' '+vid+'</p></td></tr>');
-                }
               });
 
               $mounts.html(_form+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th width="36px">Icone</th><th>Nom</th><th width="36px">Monture</th><th>Famille</th><th>Licence</th><th>Prix</th><th>Aperçu</th></tr></thead>'+tr.join('')+'</tbody></table>');
@@ -161,19 +147,26 @@ function _init_mounts() {
             tr.push('<tr data-mount="'+k+'"><td>'+name+'</td><td>'+famille+'</td><td>'+licence+'</td><td>'+price+'</td><td><p align="center">'+img+''+vid+'</p></td></tr>');
         });
 
-        $mounts.html(error+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th>Nom</th><th>Famille</th><th>Licence</th><th>Prix</th><th>Aperçu</th></tr></thead>'+tr.join('')+'</tbody></table>');
-        $mounts.find('table').tablesorter();
       });
 
       $.each(_mounts, function(k, v) {
         if(k >= 1000) {
-          // Afficher la monture
-          // // tr.push
+            var mount = _mounts[k],
+                famille = mount.famille,
+                licence = mount.licence,
+                pricegem = (typeof(mount.pricegem) !== 'undefined') ? '<p>'+mount.pricegem+'<img title="'+mount.pricegem+' gemmes" src="https://www.lebusmagique.fr/medias/images/gemme-32px.png" width="22px" /></p>' : '',
+                pricepo = (typeof(mount.pricecc) !== 'undefined') ? '<p>'+mount.pricepo+'<img title="'+mount.pricepo+' po" src="https://www.lebusmagique.fr/medias/images/piecedor.png" width="22px" /> & '+mount.pricecc+'<img title="'+mount.pricecc+' contrats commerciaux" src="https://www.lebusmagique.fr/medias/images/trade-contract.png" width="22px" /></p>' : '<p>'+mount.pricepo+'<img title="'+mount.pricepo+' po" src="https://www.lebusmagique.fr/medias/images/piecedor.png" width="22px" /></p>',
+                price = (typeof(mount.pricegem) !== 'undefined') ? pricegem : pricepo,
+                img = '<a href="http://images.lebusmagique.fr/montures/apparences/'+id+'.jpg?fx=r_800_500" title="'+mount.name+'" data-lity=""><i class="fas fa-map fa-2x" aria-hidden="true"></i></a>',
+                vid = (typeof(mount.apercuvid) !== 'undefined') ? '<a href="https://youtu.be/'+mount.apercuvid+'?autoplay=1" data-lity=""><i class="fab fa-youtube fa-2x" aria-hidden="true"></i></a>' : '';
+
+            tr.push('<tr data-mount="'+mount+'"><td align="center"><img src="'+icon+'" width="50px" /></td><td>'+name+'</td><td align="center">'+type+'</td><td>'+famille+'</td><td>'+licence+'</td><td align="center">'+price+'</td><td><p align="center">'+img+' '+vid+'</p></td></tr>');
+          }
         }
       });
 
-      // $mounts.html
-      // tablesorter
+      $mounts.html(error+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th>Nom</th><th>Famille</th><th>Licence</th><th>Prix</th><th>Aperçu</th></tr></thead>'+tr.join('')+'</tbody></table>');
+      $mounts.find('table').tablesorter();
 
     });
   }
