@@ -113,7 +113,7 @@ function _init_mounts() {
                 } else {
                   tr.push('<tr data-mount="'+id+'"><td><img src="'+icon+'" width="50px" /></td><td colspan="6"> '+name+' (Apparence n°'+id+'), <em>informations manquantes</em></td></tr>');
                 }
-                if(typeof(_mounts[id]) >= '1000') {
+                if(typeof(_mounts[id]) >= 1000) {
                   var mount = _mounts[id],
                       famille = mount.famille,
                       licence = mount.licence,
