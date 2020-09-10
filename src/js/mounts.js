@@ -58,7 +58,7 @@ function _init_mounts() {
 
   var size = Object.size(_mounts);
 
-  var $form = '<p><label for="mounts_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître les apparences de monture qu\'il vous manque.</label><input type="text" id="mounts_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level" /><button id="mounts_send" class="btn btn-primary">Quelles apparences me manquent-ils ?</button><button id="mounts_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="mounts_i_have">0</span>/<span id="mounts_max">'+size+'</span> apparences de montures.</strong></p>';
+  var $form = '<p><label for="mounts_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression") et collez-la dans le champ ci-dessous pour connaître les apparences de monture qu\'il vous manque.</label><input type="text" id="mounts_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level" /><button id="mounts_send" class="btn btn-primary">Quelles apparences me manquent-ils ?</button><button id="mounts_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="mounts_i_have">0</span>/<span id="mounts_max">'+size+'</span> apparences de montures parmis celles disponibles dans l\'API.</strong></p>';
   var $table = '<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th>Icon</th><th>Nom</th><th>Monture</th><th>Famille</th><th>Licence</th><th>Prix</th><th>Aperçu</th></tr></thead><tbody></tbody></table>';
 
   if($mounts.length > 0) {

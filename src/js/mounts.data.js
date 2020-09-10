@@ -1568,7 +1568,7 @@ var _mounts = {
 	},
 		1002: {
 		'name': 'Courte-queue de Caledon',
-		'type': 'springer'
+		'type': 'springer',
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
@@ -1677,9 +1677,8 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Bêtes bizarres',
 		'pricegem': '1200',
-		'type': 'raptor'
-
-        'apercuvid':'BBctI4dvbJM',
+		'type': 'raptor',
+		'apercuvid':'BBctI4dvbJM',
 	},
 		1016: {
 		'name': 'Salamandre des marais',
@@ -1798,8 +1797,7 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de voldécume surfeur à coquille',
 		'pricegem': '1600',
-		'type': 'skimmer'
-
+		'type': 'skimmer',
 		'apercuvid':'lewN0FUMQWo',
 	},
 		1031: {
@@ -1807,8 +1805,7 @@ var _mounts = {
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
 		'pricegem': '2000',
-		'type': 'raptor'
-
+		'type': 'raptor',
 		'apercuvid':'aghh7htmHIE?t=6',
 	},
 		1032: {
@@ -1816,7 +1813,7 @@ var _mounts = {
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
 		'pricegem': '2000',
-		'type': 'springer'
+		'type': 'springer',
 
 		'apercuvid':'aghh7htmHIE?t=48',
 	},
@@ -1825,7 +1822,7 @@ var _mounts = {
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
 		'pricegem': '2000',
-		'type': 'skimmer'
+		'type': 'skimmer',
 
 		'apercuvid':'aghh7htmHIE?t=75',
 	},
@@ -1834,7 +1831,7 @@ var _mounts = {
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
 		'pricegem': '2000',
-		'type': 'jackal'
+		'type': 'jackal',
 
 		'apercuvid':'aghh7htmHIE?t=117',
 	},
@@ -1843,7 +1840,7 @@ var _mounts = {
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
 		'pricegem': '2000',
-		'type': 'griffon'
+		'type': 'griffon',
 
 		'apercuvid':'aghh7htmHIE?t=174',
 	},
@@ -1852,7 +1849,7 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de raptor tricorne sauvage',
 		'price': '',
-		'type': 'raptor'
+		'type': 'raptor',
 
 		'apercuvid':'5RgNpsj1pCg',
 	},
@@ -1861,7 +1858,7 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de scaraboule gyrocycle synergétique',
 		'pricegem': '1600',
-		'type': 'roller_beetle'
+		'type': 'roller_beetle',
 
 		'apercuvid':'Y5l-cWa6ggA',
 	},
