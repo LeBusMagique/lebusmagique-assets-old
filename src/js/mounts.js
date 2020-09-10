@@ -157,7 +157,7 @@ function _init_mounts() {
               vid = (typeof(mount.apercuvid) !== 'undefined') ? '<a href="https://youtu.be/'+mount.apercuvid+'?autoplay=1" data-lity=""><i class="fab fa-youtube" aria-hidden="true"></i></a>' : '';
 
 
-            tr.push('<tr data-mount="'+k+'"><td align="center"><img title="Aucune API disponible" src="https://www.lebusmagique.fr/medias/images/no-api-icon.png" width="50px" /></td><td>'+name+'</td><td align="center">&nbsp;</td><td>'+famille+'</td><td>'+licence+'</td><td>'+price+'</td><td><p align="center">'+img+''+vid+'</p></td></tr>');
+            tr.push('<tr data-mount="'+k+'"><td align="center"><img title="Aucune API disponible2" src="https://www.lebusmagique.fr/medias/images/no-api-icon.png" width="50px" /></td><td>'+name+'</td><td align="center">&nbsp;</td><td>'+famille+'</td><td>'+licence+'</td><td>'+price+'</td><td><p align="center">'+img+''+vid+'</p></td></tr>');
         });
 
       });

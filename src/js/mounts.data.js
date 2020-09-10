@@ -1554,7 +1554,7 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'raptor'
 
 	},
 		1001: {
