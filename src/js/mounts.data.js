@@ -44,13 +44,16 @@ var _mounts = {
 		'famille': 'Stellaire',
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
+
+		'apercuvid':'kq_mU3BqNWk?t=24',
 	},
 		13: {
 		'name': 'Raptor sinistre',
 		'famille': 'Sinistre',
 		'licence': 'Pack de montures sinistres',
 		'pricegem': '2000',
-    'apercuvid':'OWyNvLeG2TU',
+
+		'apercuvid':'OWyNvLeG2TU',
 	},
 		14: {
 		'name': 'Chacal sinistre',
@@ -450,7 +453,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=184',
 	},
 		78: {
 		'name': 'Pelage long d\'Issnur',
@@ -458,7 +461,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=47',
 	},
 		79: {
 		'name': 'Foudre de Sargol',
@@ -466,7 +469,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=71',
 	},
 		80: {
 		'name': 'Bandit céleste',
@@ -474,7 +477,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=199',
 	},
 		81: {
 		'name': 'Rayures de Jarin',
@@ -482,7 +485,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=35',
 	},
 		82: {
 		'name': 'Primitif',
@@ -490,7 +493,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=59',
 	},
 		83: {
 		'name': 'Karakul océanique',
@@ -498,7 +501,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=84',
 	},
 		84: {
 		'name': 'Bêta Primus',
@@ -506,7 +509,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=101',
 	},
 		85: {
 		'name': 'Dérive stellaire',
@@ -514,7 +517,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=119',
 	},
 		86: {
 		'name': 'Chasseur du Marais de Lahtenda',
@@ -522,7 +525,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=23',
 	},
 		87: {
 		'name': 'Primitif',
@@ -538,7 +541,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=9',
 	},
 		89: {
 		'name': 'Flot glacial',
@@ -546,7 +549,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=150',
 	},
 		90: {
 		'name': 'Coupe de Ceylan',
@@ -554,7 +557,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=134',
 	},
 		91: {
 		'name': 'Sentinelle céleste exaltée',
@@ -562,7 +565,7 @@ var _mounts = {
 		'licence': 'Îles d\'Istan',
 		'pricegem': '900',
 
-
+        'apercuvid':'lZET1ZAVwy4?t=167',
 	},
 		92: {
 		'name': 'Frappesol en exocombinaison',
@@ -672,7 +675,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=136',
 	},
 		106: {
 		'name': 'Lièvre de Kourna',
@@ -680,7 +683,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=38',
 	},
 		107: {
 		'name': 'Camouflage miroitant',
@@ -688,7 +691,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=108',
 	},
 		108: {
 		'name': 'Primitif',
@@ -696,7 +699,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=148',
 	},
 		109: {
 		'name': 'Chasseur de tempêtes',
@@ -704,7 +707,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=189',
 	},
 		110: {
 		'name': 'Nocturne touffu',
@@ -712,7 +715,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=204',
 	},
 		111: {
 		'name': 'Écailles de Ntouka',
@@ -720,7 +723,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=9',
 	},
 		112: {
 		'name': 'Tête de marteau aride',
@@ -728,7 +731,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=63',
 	},
 		113: {
 		'name': 'Iceberg',
@@ -736,7 +739,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=77',
 	},
 		114: {
 		'name': 'Coccinelle colossale',
@@ -744,7 +747,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=123',
 	},
 		115: {
 		'name': 'Aile à plumes septentrionales',
@@ -752,7 +755,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=174',
 	},
 		116: {
 		'name': 'Pionnier',
@@ -760,7 +763,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=160',
 	},
 		117: {
 		'name': 'Mastiff des dunes',
@@ -768,7 +771,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=94',
 	},
 		118: {
 		'name': 'Plateau peint',
@@ -776,7 +779,7 @@ var _mounts = {
 		'licence': 'Coureurs du désert',
 		'pricegem': '1200',
 
-
+        'apercuvid':'kq_mU3BqNWk?t=52',
 	},
 		126: {
 		'name': 'Cuirasse',
@@ -840,7 +843,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=9'
 	},
 		137: {
 		'name': 'Vague à rayures',
@@ -848,7 +851,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=86'
 	},
 		138: {
 		'name': 'Rôdeur lumineux',
@@ -856,7 +859,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=24'
 	},
 		139: {
 		'name': 'Lapin bélier krytien',
@@ -864,7 +867,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=40'
 	},
 		140: {
 		'name': 'Panda roux des forêts',
@@ -872,7 +875,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=73'
 	},
 		141: {
 		'name': 'Traqueur des neiges',
@@ -880,7 +883,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=249'
 	},
 		142: {
 		'name': 'Torpille du Sud-Soleil',
@@ -888,7 +891,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=104'
 	},
 		143: {
 		'name': 'Chasseur de lignes de force exalté',
@@ -896,7 +899,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=119'
 	},
 		144: {
 		'name': 'Kournan dentelé',
@@ -904,7 +907,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=184'
 	},
 		145: {
 		'name': 'Sentinelle en alliage',
@@ -912,7 +915,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=157'
 	},
 		146: {
 		'name': 'Âme des sables',
@@ -920,7 +923,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=221'
 	},
 		147: {
 		'name': 'Rayures de Bahdzan',
@@ -928,7 +931,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=200'
 	},
 		148: {
 		'name': 'Lapinou stellaire',
@@ -936,7 +939,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=58'
 	},
 		149: {
 		'name': 'Tourbe-molosse des sables',
@@ -944,7 +947,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=137'
 	},
 		150: {
 		'name': 'Pic des Cimefroides',
@@ -952,7 +955,7 @@ var _mounts = {
 		'licence': 'Terres lointaines',
 		'pricegem': '1200',
 
-
+        'apercuvid':'E2neDBreLp8?t=235'
 	},
 		152: {
 		'name': 'Gecko du temple du soleil',
@@ -1064,7 +1067,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=60'
 	},
 		170: {
 		'name': 'Carapace stellaire',
@@ -1072,7 +1075,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=179'
 	},
 		171: {
 		'name': 'Âme des sables',
@@ -1080,7 +1083,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=103'
 	},
 		172: {
 		'name': 'Carapace serpentine de Ntouka',
@@ -1088,7 +1091,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=163'
 	},
 		173: {
 		'name': 'Gardien de portail exalté',
@@ -1096,7 +1099,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=9'
 	},
 		174: {
 		'name': 'Orchidée tachetée',
@@ -1104,7 +1107,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=116'
 	},
 		175: {
 		'name': 'Raptor primordial',
@@ -1112,7 +1115,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=45'
 	},
 		176: {
 		'name': 'Vif-argent en alliage',
@@ -1120,7 +1123,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=129'
 	},
 		177: {
 		'name': 'Queue-vive kournane',
@@ -1128,7 +1131,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=215'
 	},
 		178: {
 		'name': 'Queue touffue de Brisban',
@@ -1136,7 +1139,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=73'
 	},
 		179: {
 		'name': 'Coureur masqué',
@@ -1144,7 +1147,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=28'
 	},
 		180: {
 		'name': 'Primitif',
@@ -1152,7 +1155,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=234'
 	},
 		181: {
 		'name': 'Aile-de-glace arctique',
@@ -1160,7 +1163,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=197'
 	},
 		182: {
 		'name': 'Queue rayée de la savane',
@@ -1168,7 +1171,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=87'
 	},
 		183: {
 		'name': 'Patte légère vabbienne',
@@ -1176,7 +1179,7 @@ var _mounts = {
 		'licence': 'Exotique',
 		'pricegem': '1200',
 
-
+        'apercuvid':'mFOkl7slZbI?t=146'
 	},
 		186: {
 		'name': 'Dracaille',
@@ -1248,7 +1251,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=179'
 	},
 		203: {
 		'name': 'Crêtedos à fulgurites',
@@ -1256,7 +1259,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=82'
 	},
 		204: {
 		'name': 'Gladiateur sauvage',
@@ -1264,7 +1267,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=137'
 	},
 		205: {
 		'name': 'Lithosol',
@@ -1272,7 +1275,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=9'
 	},
 		206: {
 		'name': 'Bourbeclair',
@@ -1280,7 +1283,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=195'
 	},
 		207: {
 		'name': 'Stellafelis',
@@ -1288,7 +1291,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=150'
 	},
 		208: {
 		'name': 'Lièvre de Maguuma',
@@ -1296,7 +1299,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=57'
 	},
 		209: {
 		'name': 'Rasoir arctique',
@@ -1304,7 +1307,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=109'
 	},
 		210: {
 		'name': 'Pêcheur céleste couronné',
@@ -1312,7 +1315,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=163'
 	},
 		211: {
 		'name': 'Flamme incarnée',
@@ -1320,7 +1323,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=210'
 	},
 		213: {
 		'name': 'Traqueur solaire',
@@ -1328,7 +1331,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=95'
 	},
 		215: {
 		'name': 'Bouvier des cascades',
@@ -1336,7 +1339,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=42'
 	},
 		216: {
 		'name': 'Scarabée du désert profond',
@@ -1344,7 +1347,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=124'
 	},
 		217: {
 		'name': 'Raie lumineuse',
@@ -1352,7 +1355,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=69'
 	},
 		218: {
 		'name': 'Géode vitale',
@@ -1360,7 +1363,7 @@ var _mounts = {
 		'licence': 'Nouveaux horizons',
 		'pricegem': '1200',
 
-
+        'apercuvid':'oe3I0v0ykj4?t=28'
 	},
 		220: {
 		'name': 'Esprit primaire',
@@ -1559,14 +1562,17 @@ var _mounts = {
 		'famille': 'Primitif',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
+		'type': 'raptor'
 
 
 	},
 		1002: {
 		'name': 'Courte-queue de Caledon',
+		'type': 'springer'
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
+		'type': 'springer'
 
 
 	},
@@ -1575,7 +1581,7 @@ var _mounts = {
 		'famille': 'Exalté',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'springer'
 
 	},
 		1004: {
@@ -1583,7 +1589,7 @@ var _mounts = {
 		'famille': 'Lithosol',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'skimmer'
 
 	},
 		1005: {
@@ -1591,7 +1597,7 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'jackal'
 
 	},
 		1006: {
@@ -1599,7 +1605,7 @@ var _mounts = {
 		'famille': 'Stigmatisé',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'roller_beetle'
 
 	},
 		1007: {
@@ -1607,7 +1613,7 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'roller_beetle'
 
 	},
 		1008: {
@@ -1615,7 +1621,7 @@ var _mounts = {
 		'famille': 'Glace',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'warclaw'
 
 	},
 		1009: {
@@ -1623,7 +1629,7 @@ var _mounts = {
 		'famille': 'Tempête',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'warclaw'
 
 	},
 		1010: {
@@ -1631,7 +1637,7 @@ var _mounts = {
 		'famille': 'Lumineux',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'griffon'
 
 	},
 		1011: {
@@ -1639,7 +1645,7 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'griffon'
 
 	},
 		1012: {
@@ -1647,7 +1653,7 @@ var _mounts = {
 		'famille': 'Hivernel douillet',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'skyscale'
 
 	},
 		1013: {
@@ -1655,7 +1661,7 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'skyscale'
 
 	},
 		1014: {
@@ -1663,14 +1669,15 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Brumaille',
 		'pricegem': '1200',
-
+		'type': 'skyscale'
 
 	},
 		1015: {
 		'name': 'Raptor prismatique d\'Aurene',
 		'famille': 'Apparence unique',
 		'licence': 'Bêtes bizarres',
-		'price': '',
+		'pricegem': '1200',
+		'type': 'raptor'
 
         'apercuvid':'BBctI4dvbJM',
 	},
@@ -1678,112 +1685,112 @@ var _mounts = {
 		'name': 'Salamandre des marais',
 		'famille': 'Apparence unique',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'raptor'
 
 	},
 		1017: {
 		'name': 'Chacal lumineux',
 		'famille': 'Lumineux',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'jackal'
 
 	},
 		1018: {
 		'name': 'Chacal kintsugi',
 		'famille': 'Apparence unique',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'jackal'
 
 	},
 		1019: {
 		'name': 'Voldécume primitif',
 		'famille': 'Primitif',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'skimmer'
 
 	},
 		1020: {
 		'name': 'Chevaucheur de vagues élonien',
 		'famille': 'Apparence unique',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'skimmer'
 
 	},
 		1021: {
 		'name': 'Bondisseur tacheté',
 		'famille': 'Apparence unique',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'springer'
 
 	},
 		1022: {
 		'name': 'Grièche des brumes sombre',
 		'famille': 'Apparence unique',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'griffon'
 
 	},
 		1023: {
 		'name': 'Scaraboule en exocombinaison',
 		'famille': 'Exocombinaison',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'roller_beetle'
 
 	},
 		1024: {
 		'name': 'Empereur céleste exalté',
 		'famille': 'Exalté',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'skyscale'
 
 	},
 		1025: {
 		'name': 'Dragon à barbe',
 		'famille': 'Apparence unique',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'skyscale'
 
 	},
 		1026: {
 		'name': 'Noctécaille brisé',
 		'famille': 'Apparence unique',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'skyscale'
 
 	},
 		1027: {
 		'name': 'Géode vitale',
 		'famille': 'Géode',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'warclaw'
 
 	},
 		1028: {
 		'name': 'Razziafelis du royaume démentiel',
 		'famille': 'Royaume démentiel',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'warclaw'
 
 	},
 		1029: {
 		'name': 'Chargeur à grandes cornes',
 		'famille': 'Apparence unique',
 		'licence': 'Bêtes bizarres',
-		'price': '',
-
+		'pricegem': '1200',
+		'type': 'warclaw'
 
 	},
 		1030: {
@@ -1791,14 +1798,16 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de voldécume surfeur à coquille',
 		'pricegem': '1600',
+		'type': 'skimmer'
 
-    'apercuvid':'lewN0FUMQWo',
+		'apercuvid':'lewN0FUMQWo',
 	},
 		1031: {
 		'name': 'Raptor du Roi Dément',
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
 		'pricegem': '2000',
+		'type': 'raptor'
 
 		'apercuvid':'aghh7htmHIE?t=6',
 	},
@@ -1807,6 +1816,7 @@ var _mounts = {
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
 		'pricegem': '2000',
+		'type': 'springer'
 
 		'apercuvid':'aghh7htmHIE?t=48',
 	},
@@ -1815,6 +1825,7 @@ var _mounts = {
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
 		'pricegem': '2000',
+		'type': 'skimmer'
 
 		'apercuvid':'aghh7htmHIE?t=75',
 	},
@@ -1823,6 +1834,7 @@ var _mounts = {
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
 		'pricegem': '2000',
+		'type': 'jackal'
 
 		'apercuvid':'aghh7htmHIE?t=117',
 	},
@@ -1831,6 +1843,7 @@ var _mounts = {
 		'famille': 'Roi Dément',
 		'licence': 'Pack de montures du Roi Dément',
 		'pricegem': '2000',
+		'type': 'griffon'
 
 		'apercuvid':'aghh7htmHIE?t=174',
 	},
@@ -1839,6 +1852,7 @@ var _mounts = {
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de raptor tricorne sauvage',
 		'price': '',
+		'type': 'raptor'
 
 		'apercuvid':'5RgNpsj1pCg',
 	},
@@ -1846,7 +1860,8 @@ var _mounts = {
 		'name': 'Gyrocycle synergétique',
 		'famille': 'Apparence unique',
 		'licence': 'Apparence de scaraboule gyrocycle synergétique',
-		'price': '',
+		'pricegem': '1600',
+		'type': 'roller_beetle'
 
 		'apercuvid':'Y5l-cWa6ggA',
 	},
