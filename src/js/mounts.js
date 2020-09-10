@@ -161,7 +161,6 @@ function _init_mounts() {
 
             tr.push('<tr data-mount="'+mount+'"><td align="center"><img src="'+icon+'" width="50px" /></td><td>'+name+'</td><td align="center">'+type+'</td><td>'+famille+'</td><td>'+licence+'</td><td align="center">'+price+'</td><td><p align="center">'+img+' '+vid+'</p></td></tr>');
           }
-        }
       });
 
       $mounts.html(error+'<table class="table" width="100%" id="mounts"><thead><tr class="thead"><th>Nom</th><th>Famille</th><th>Licence</th><th>Prix</th><th>Aperçu</th></tr></thead>'+tr.join('')+'</tbody></table>');
