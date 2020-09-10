@@ -132,7 +132,6 @@ function _init_mounts() {
         } // if res
       }).fail(function(d) {
 
-        var tr = [];
         var error = '<p style="color: red;">Impossible de récupérer les apparences via l\'API, merci de réessayer plus tard.<br />Si le problème persiste, n\'hésitez pas à nous le signaler dans les commentaires.</p>';
 
         $.each(_mounts, function(k, mount) {
