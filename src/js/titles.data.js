@@ -559,9 +559,9 @@ var _titles = {
 	175: {
 		'name': 'Le Porteur de soleil',
 		'achievement': 'Tequatl le Sans-soleil',
-		'guide': '/pages/mises-a-jour-passees/semaine-du-boss/succes-boss-tequatl.html',
+		'guide': '/pages/succes/general/succes-boss-tequatl.html',
 		'category': 'Tequatl',
-		'liencategory': '/pages/mises-a-jour-passees/semaine-du-boss/succes-boss-tequatl.html',
+		'liencategory': '/pages/succes/general/succes-boss-tequatl.html',
 		'contenu': 'Boss',
 	},
 	178: {
@@ -1765,7 +1765,7 @@ var _titles = {
 	'achievement': 'Collectionneur d\'armements d\'Invoque-tempête" ',
 	'guide': '/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/specialiste-collectionneur-d-armes-d-invoque-tempete.html',
 	'category': 'Pas de quartier',
-	'liencategory': 'https://www.lebusmagique.fr/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/pas-de-quartier/',
+	'liencategory': '/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/pas-de-quartier/',
 	'contenu': 'Épopée du Givre',
 },
 	362: {
@@ -1781,7 +1781,7 @@ var _titles = {
 		'achievement': 'Renouveau spirituel',
 		'guide': '/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/l-emprise-de-jormag/renouveau-spirituel.html',
 		'category': 'L\'emprise de Jormag',
-		'liencategory': 'https://www.lebusmagique.fr/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/l-emprise-de-jormag/',
+		'liencategory': '/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/l-emprise-de-jormag/',
 		'contenu': 'Épopée du Givre',
 	},
 	364: {
@@ -1789,7 +1789,23 @@ var _titles = {
 		'achievement': 'Divinité du McM',
 		'guide': 'https://www.lebusmagique.fr/pages/succes/competition/monde-contre-monde.html',
 		'category': 'Monde contre Monde',
-		'liencategory': 'https://www.lebusmagique.fr/pages/succes/competition/monde-contre-monde.html',
+		'liencategory': '/pages/succes/competition/monde-contre-monde.html',
 		'contenu': 'McM',
+	},
+	365: {
+		'name': 'Lanceur de défi du doute',
+		'achievement': 'Ici et maintenant',
+		'guide': '/pages/expeditions/fractales-des-brumes/pic-de-sunqua/pic-de-sunqua-succes.html',
+		'category': 'Fractale du Pic de Sunqua',
+		'liencategory': '/pages/expeditions/fractales-des-brumes/pic-de-sunqua/pic-de-sunqua-succes.html',
+		'contenu': 'Fractales',
+	},
+	366: {
+		'name': 'Danse avec les démons',
+		'achievement': 'Danse avec les démons',
+		'guide': '/pages/expeditions/fractales-des-brumes/pic-de-sunqua/pic-de-sunqua-succes.html',
+		'category': 'Fractale du Pic de Sunqua',
+		'liencategory': '/pages/expeditions/fractales-des-brumes/pic-de-sunqua/pic-de-sunqua-succes.html',
+		'contenu': 'Fractales',
 	},
 };
