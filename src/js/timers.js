@@ -2548,7 +2548,7 @@ function _init_timers_toolbar_hide_bars() {
 
 
                 var segmentClass = (typeof(metaPhase.class) !== 'undefined' ? metaPhase.class : '');
-                var segmentLabel = (typeof(metaPhase.link) !== 'undefined' ? '<a href="/pages/' + metaPhase.link + '" title="' + metaPhase.name + '">' + metaPhase.name + '</a>' : metaPhase.name);
+                var segmentLabel = (typeof(metaPhase.link) !== 'undefined' ? '<a href="/' + metaPhase.link + '" title="' + metaPhase.name + '">' + metaPhase.name + '</a>' : metaPhase.name);
                 var segmentLink = (typeof(metaPhase.chatlink) !== 'undefined' ? '<copy-button target-text="' + metaPhase.name + ' - ' + metaPhase.chatlink + '" id="copy-button"><img src="https://www.lebusmagique.fr/medias/images/waypointicon.png" width="15px" height="15px" valign="bottom" ></copy-button>' : '');
 
                 if(document.URL.indexOf("/en/") >= 0){
