@@ -1,7 +1,7 @@
   var now = new Date(),
   /* Theme Halloween*/
-      starth = new Date("2020-10-15 18:00:00"),
-      endh = new Date("2020-11-05 17:59:59");
+      starth = new Date("2020-10-13 18:00:00"),
+      endh = new Date("2020-11-03 17:59:59");
   /* Theme Hivernel */
       startn = new Date("2018-12-11 18:00:00"),
       endn = new Date("2019-01-08 17:59:59");
