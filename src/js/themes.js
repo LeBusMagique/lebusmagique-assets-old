@@ -23,7 +23,7 @@
       endpof = new Date("2019-04-14 17:59:59");
       /* Givre */
           startgivre = new Date("2020-05-12 18:00:00"),
-          endgivre = new Date("2020-10-13 17:59:59");
+          endgivre = new Date("2020-12-30 17:59:59");
 
     if(now >= startpof && now <= endpof) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
