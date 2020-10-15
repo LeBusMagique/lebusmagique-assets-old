@@ -152,7 +152,7 @@ var pa = {
  };
  var la = {
    name: "Lion's Arch",
- 	link: "en/pages/succes/festivals/succes-ombre-du-roi-dement.html",
+ 	link: "en/pages/succes/festivals/halloween/",
    phases: [
      { duration: 120, bgcolor: "linear-gradient(90deg, #ED9F4F, #efb981)", name: "Mad King" },
      { duration:  15, bgcolor: "rgba(237,159,79,0.3)", name: "Mad King", class: "future" }
@@ -1276,7 +1276,7 @@ var pa = {
  };
  var la = {
    name: "Arche du Lion",
- 	link: "pages/succes/festivals/succes-ombre-du-roi-dement.html",
+ 	link: "pages/succes/festivals/halloween/",
    phases: [
      { duration: 120, bgcolor: "linear-gradient(90deg, #ED9F4F, #efb981)", name: "Roi dément" },
      { duration:  15, bgcolor: "rgba(237,159,79,0.3)", name: "Roi dément", class: "future" }
