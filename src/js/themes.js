@@ -3,8 +3,8 @@
       starth = new Date("2020-10-13 18:00:00"),
       endh = new Date("2020-11-03 17:59:59");
   /* Theme Hivernel */
-      startn = new Date("2018-12-11 18:00:00"),
-      endn = new Date("2019-01-08 17:59:59");
+      startn = new Date("2020-12-11 18:00:00"),
+      endn = new Date("2021-01-08 17:59:59");
     /* Calendrier Hivernel */
       startc = new Date("2019-12-01 00:05:00"),
       endc = new Date("2019-12-26 23:59:59");
@@ -23,7 +23,7 @@
       endpof = new Date("2019-04-14 17:59:59");
       /* Givre */
           startgivre = new Date("2020-05-12 18:00:00"),
-          endgivre = new Date("2020-12-30 17:59:59");
+          endgivre = new Date("2021-08-25 17:59:59");
 
     if(now >= startpof && now <= endpof) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');

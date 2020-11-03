@@ -57,10 +57,10 @@
 	@include my-awesome-icon('/participer-au-contenu.html', 'kite-basket-supplies.png');
 	@include my-awesome-icon('/twitch-lbm.html', 'twitch.png');
 	@include my-awesome-icon('/soutenir-le-lbm.html', 'soutien.png');
-  @include my-awesome-icon('rejoindre-le-staff.html', 'blogecrireregistrar.png');
+  @include my-awesome-icon('/rejoindre-le-staff.html', 'blogecrireregistrar.png');
 
 	// Succès
-	@include my-awesome-icon('/succes/', 'ic.ne-succ.s.png');
+	@include my-awesome-icon('/pages/succes/', 'ic.ne-succ.s.png');
 
 	// Expeditions
 	@include my-awesome-icon('/expeditions/', '258335iconskritt.png');
