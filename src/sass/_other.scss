@@ -114,6 +114,45 @@ blockquote.anet span{
   font-weight: bold;
   margin-top:1em;
 }
+/*blockquote genshin */
+blockquote.genshin {
+  font-size: 0.9em;
+  width: 90%;
+  margin:30px auto !important;
+  font-family:Open Sans;
+  font-style:italic;
+  color: #555555;
+  padding:1.2em 30px 1.2em 75px !important;
+  border-left:8px solid #1B76BC !important;
+  line-height:1.6;
+  position: relative;
+  background:#EDEDED url(https://www.lebusmagique.fr/medias/images/logo-genshin-impact.png) 98% 90% no-repeat;
+  background-position-y: bottom;
+    background-size: 125px;
+        box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+}
+
+blockquote.genshin::before{
+  font-family:Arial;
+  content: "\201C";
+  color:#1B76BC;
+  font-size:7em;
+  position: absolute;
+  left: 10px;
+  top:-10px;
+}
+
+blockquote.genshin::after{
+  content: '';
+}
+
+blockquote.genshin span{
+  display:block;
+  color:#333333;
+  font-style: normal;
+  font-weight: bold;
+  margin-top:1em;
+}
 /* Ancienne blockquote anet*/
 .quotea {
   font-size: 0.9em;
