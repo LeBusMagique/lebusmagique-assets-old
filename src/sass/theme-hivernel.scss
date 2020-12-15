@@ -24,9 +24,10 @@ body {
   background: url("https://www.lebusmagique.fr/medias/images/fondnowel.jpg") no-repeat bottom fixed;
   background-size: cover;
 }
+/*
 a {
   color: $color13;
-}
+} */
 /* menu h plus clair lors du passage de la souris */
 .navbar .nav > li > a,
 .navbar .nav > li > a:hover,
@@ -53,7 +54,7 @@ background-color: rgba(61, 6, 63, 1) !important;
 .navbar .dropdown-menu {
   background-color: $color1; /* couleur foncé de surlignement du menu h */
 }
-.navbar-nav .subnav-menu>li>a {
+.navbar-nav .subnav-menu > li > a:hover, .navbar-nav .subnav-menu > li > a:active , .navbar-nav .subnav-menu>li>a {
   color: $color2;
 }
 /* */
@@ -74,6 +75,7 @@ background-color: rgba(61, 6, 63, 1) !important;
 .btn-primary[disabled]:hover,
 .sidebar .widget-title {
   background-color: $color1; /* couleur foncé de surlignement du menu h */
+  color: $color2;
 }
 /* retiré car inutile
 .sidebar .widget-content {
@@ -145,15 +147,6 @@ h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-titl
 h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-content>p.media-heading {
   color: $color1; /* ok */
 }
-
-.carousel-control {
-  background-color: $color1; /* couleur foncé caroussel */ /* PAS ok */
-}
-
-.carousel-control:hover {
-  background-color: $color0; /* couleur clair caroussel */ /* PAS ok */
-}
-
 table tr > th {
 /* color: rgba(188, 50, 153, 1) !important; A VOIR */
   color: $color11;
