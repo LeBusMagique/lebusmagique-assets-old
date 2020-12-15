@@ -24,10 +24,9 @@ body {
   background: url("https://www.lebusmagique.fr/medias/images/fondnowel.jpg") no-repeat bottom fixed;
   background-size: cover;
 }
-/*
-a {
-  color: $color13;
-} */
+.navbar-gaming a {
+  color: $color2;
+}
 /* menu h plus clair lors du passage de la souris */
 .navbar .nav > li > a,
 .navbar .nav > li > a:hover,
