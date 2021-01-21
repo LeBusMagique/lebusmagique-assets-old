@@ -645,7 +645,11 @@
   @include my-awesome-icon('/optimiser-les-recompenses-cote-de-bruinebois.html', 'cbmetadominion.png');
   @include my-awesome-icon('/recherche-de-sibaha.html', 'plongvoldecume.png');
   @include my-awesome-icon('/champions/', 'championdragon.png');
-  @include my-awesome-icon('/missions-d-endiguement/', 'energieprimordius.png');
+  @include my-awesome-icon('/missions-d-endiguement/', 'missions-d-endiguement.png');
+  @include my-awesome-icon('/champions-de-primordius/', 'energieprimordius.png');
+  @include my-awesome-icon('/champions-de-jormag/', 'energiejormag.png');
+  @include my-awesome-icon('/missions-d-endiguement-', 'energieprimordius.png');
+  @include my-awesome-icon('/med-j', 'energiejormag.png');
 
 	// Fin
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
