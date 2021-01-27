@@ -101,7 +101,8 @@ var hot_urls = [
       '/souverrain-ne-des-cieux.html',
       '/le-tissesort.html',
       '/mission-d-attaque',
-      '/maitrises-de-l-epopee-du-givre.html'
+      '/maitrises-de-l-epopee-du-givre.html',
+      '/missions-d-endiguement/'
     ],
     hotpof_urls = [
       '/succes/les-collections/armes-legendaires/',
