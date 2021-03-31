@@ -33,18 +33,77 @@ body {
 #overlay {
   background-color: $color12;
 }
-/* menu h plus clair lors du passage de la souris */
+/* menu h plus clair lors du passage de la souris
 #header nav#menu ul.nav a:visited,
 #header nav#menu ul.nav a.subnav-toggle:visited,
 .navbar-nav > .active > a, .navbar-nav > .open > [data-toggle="subnav"],
 div#header-main, #header nav#menu ul.nav {
   background-color: $color12;
 }
-/* couleur foncé de surlignement du menu h */
+/* couleur foncé de surlignement du menu h *
 #header nav#menu ul.nav a:hover,
 #header nav#menu ul.nav a.subnav-toggle:hover {
   background-color: $color0;
 }
+.navbar-nav > li > a:before {
+	background-color:  $color2; /* 2019 Barre supérieure menu déroulé
+}*/
+.navbar-nav > .subnav > .subnav-menu:before {
+	border-bottom-color:  $color0; /* 2019 Flêche supérieure menu déroulé */
+}
+#header .open [data-toggle="dropdown"]:after {
+border-bottom: 8px solid $color0; /* 2019 Flêche supérieure champ de recherche*/
+}
+.navbar-nav .subnav-menu {
+    background-color: $color0; /* 2019 Barre gauche menu déroulé*/
+}
+.navbar .nav > li > a {
+  background-color:$color12; /* menu h plus clair lors du passage de la souris */
+}
+#readingprogress > div {
+    background: $color0; /* couleur qui avance sur la ligne sous menu au defilement */
+}
+/* */
+.navbar-nav .subnav-menu > li > a {
+    color: $color12;
+}
+.navbar-nav .subnav-menu > li > a:hover, .navbar-nav .subnav-menu > li > a:active {
+    color: $color12;
+}
+.navbar .dropdown-menu > li:hover {
+  background-color:$color12;
+}
+
+.navbar .nav > li > a:focus,
+.navbar .nav > li > a:hover,
+.navbar .nav > li:hover > a {
+  background-color: $color12;
+}
+
+.navbar .dropdown-menu > li.active,
+.navbar .dropdown-menu > li:hover,
+.navbar .dropdown-menu > li:focus,
+.navbar .dropdown-submenu:hover,
+.navbar .dropdown-submenu:focus{
+  background-color: $color12;
+}
+.navbar .nav > li > a,
+.navbar .nav > li > a {
+  background-color: $color0;
+}
+
+.navbar .btn-navbar {
+  background-color: $color0;
+}
+
+.navbar {
+  background-color: $color0;
+}
+
+.navbar .dropdown-menu {
+  background-color: $color0;
+}
+
 /* Footer okok */
 #overlay.loader {
   background-color: $color12;
