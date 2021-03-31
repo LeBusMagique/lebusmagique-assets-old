@@ -13,8 +13,8 @@
   /* Poisson avril*/
       starta = new Date("2021-04-01 00:00:01"),
       enda = new Date("2021-04-01 23:59:59");
-      starts = new Date("2020-04-14 18:00:00"),
-      ends = new Date("2020-05-12 17:59:59");
+      starts = new Date("2021-04-06 18:00:00"),
+      ends = new Date("2021-04-27 17:59:59");
       /* Paques */
       startp = new Date("2019-04-21 00:00:01"),
       endp = new Date("2019-04-21 23:59:59");
