@@ -77,7 +77,7 @@
     if(now >= starta && now <= enda) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-1avril.min.css" />');
       $( function() {
-          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-4.png" id="footer-pof" class="footer-pof" />');
+          $('#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-4.png" id="footer-pof" class="footer-pof" />');
       });
     }
     if(now >= startp && now <= endp) {
