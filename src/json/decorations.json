@@ -449,6 +449,7 @@
   {"id":93818,"name":{"fr":"Statue de la Chouette","en":"Owl Statue","de":"Eulenstatue","es":"Estatua de la Lechuza"},"note":"S'achète contre 1000 ravitaillements de guerre auprès d'un questeur sur la Côte de Bruinebois (S5E3 et 4)(voir guide du site)."},
   {"id":93684,"name":{"fr":"Affiche triomphale de la Foire du Dragon","en":"Triumphant Dragon Bash Poster","de":"Triumphales Drachen-Gepolter-Plakat","es":"Cartel del Dragonicidio triunfante"},"recipe":13370},
   {"id":93690,"name":{"fr":"Affiche victorieuse de la Foire du Dragon","en":"Victorious Dragon Bash Poster","de":"Siegreiches Drachen-Gepolter-Plakat","es":"Cartel del Dragonicidio victorioso"},"recipe":13369},
+  {"id":94440,"name":{"fr":"Amas de boules de neige","en":"Snowfall Drift","de":"Schneefall-Verwehung","es":"Nevero"},"recipe":13413},
   {"id":77596,"name":{"fr":"Arbre d'Hivernel","en":"Wintersday Tree","de":"Wintertag-Baum","es":"\u00c1rbol del D\u00eda Invernal"},"recipe":11746},
   {"id":79656,"name":{"fr":"Arbre du pendu","en":"Hanging Tree","de":"Galgenbaum","es":"\u00c1rbol de los ahorcados"},"recipe":11872},
   {"id":77726,"name":{"fr":"Arche lunaire","en":"Lunar Arch","de":"Mond-Bogen","es":"Arco lunar"},"recipe":11758},
@@ -488,6 +489,8 @@
   {"id":79956,"name":{"fr":"Grand pav\u00e9 de neige","en":"Large Cuboid of Snow","de":"Gro\u00dfer Quader aus Schnee","es":"Ortoedro de nieve grande"},"recipe":11897},
   {"id":94115,"name":{"fr":"Rouage de grand beffroi","en":"Grand Clock Tower Gear","de":"\"Gro\u00dfer Uhrturm\"-Zahnrad","es":"Engranaje de la Torre del Reloj grandioso"},"recipe":13393},
   {"id":80043,"name":{"fr":"Grande demi-sph\u00e8re de neige","en":"Large Hemisphere of Snow","de":"Gro\u00dfe Halbkugel aus Schnee","es":"Semiesfera de nieve grande"},"recipe":11891},
+  {"id":94426,"name":{"fr":"Guirlande d'Hivernel","en":"Wintersday Garland","de":"Wintertag-Girlande","es":"Guirnalda del D\u00eda Invernal"},"recipe":13416},
+  {"id":94400,"name":{"fr":"Guirlande suspendue d'Hivernel","en":"Draped Wintersday Garland","de":"Drapierte Wintertag-Girlande","es":"Guirnalda del D\u00eda Invernal drapeada"},"recipe":13414},
   {"id":91321,"name":{"fr":"G\u00e9n\u00e9rateur d'hologrammes de dragon","en":"Dragon Hologram Generator","de":"Drachenhologramm-Generator","es":"Generador de hologramas drac\u00f3nicos"},"recipe":13235},
   {"id":94111,"name":{"fr":"Lanterne de la chauve-souris","en":"Bat Lanterns","de":"Fledermaus-Laterne","es":"Linterna de murciélago"},"recipe":13394},
   {"id":94114,"name":{"fr":"Lanterne de la citrouille","en":"Pumpkin Lanterns","de":"Kürbis-Laterne","es":"Farol de calabaza"},"recipe":13392},
@@ -555,6 +558,12 @@
   {"id":80922,"name":{"fr":"Super fleur","en":"Super Flower","de":"Super-Blume","es":"Superflor"},"recipe":12037},
   {"id":87351,"name":{"fr":"Super gros rocher","en":"Super Large Rock","de":"Super-Gro\u00dfer Fels","es":"Superroca grande"},"recipe":12663},
   {"id":87345,"name":{"fr":"Super h\u00eatre","en":"Super Beech Tree","de":"Super-Buche","es":"Superhaya"},"recipe":12665},
+  {"id":94902,"name":{"fr":"Super main gaie pointant du doigt","en":"Super Pointing Glad Hand","de":"Frohe Super-Zeigehand","es":"Supermano apuntadora alegre"},"recipe":13485},
+  {"id":94916,"recipe":13484},
+  {"id":94907,"name":{"fr":"Super main plate pointant du doigt","en":"Super Pointing Flat Hand","de":"Flache Super-Zeigehand","es":"Supermano apuntadora plana"},"recipe":13487},
+  {"id":94909,"recipe":13488},
+  {"id":94918,"recipe":13483},
+  {"id":94915,"recipe":13486},
   {"id":80866,"name":{"fr":"Super maison foresti\u00e8re","en":"Super Forest House","de":"Super-Waldhaus","es":"Supercaba\u00f1a"},"recipe":12040},
   {"id":78034,"name":{"fr":"Super montagne","en":"Super Mountain","de":"Super-Berg","es":"Supermonta\u00f1a"},"recipe":11795},
   {"id":90078,"name":{"fr":"Super mur de glace","en":"Super Ice Wall","de":"Super-Eiswand","es":"Supermuro de hielo"},"recipe":13133},
@@ -592,5 +601,7 @@
   {"id":92184,"name":{"fr":"Visage de la démence","en":"Visage of Madness","de":"Antlitz des Irrsinns","es":"Faz de la Locura"},"note":"Objet interactif : le mur se déforme pour faire apparaitre le visage de la démence un court instant.","recipe":13270},
   {"id":88134,"name":{"fr":"Voile du Z\u00e9phyr","en":"Zephyr Sail","de":"Zephyr-Segel","es":"Vela del c\u00e9firo"},"recipe":12758},
   {"id":91418,"name":{"fr":"Voilier du z\u00e9phyr","en":"Zephyr Sailboat","de":"Zephyr-Segelboot","es":"Velero del c\u00e9firo"},"recipe":13245},
-  {"id":77041,"name":{"fr":"\u00c9pouvantail","en":"Scarecrow","de":"Vogelscheuche","es":"Espantap\u00e1jaros"},"recipe":10038}
+  {"id":77041,"name":{"fr":"\u00c9pouvantail","en":"Scarecrow","de":"Vogelscheuche","es":"Espantap\u00e1jaros"},"recipe":10038},
+  {"id":94388,"name":{"fr":"\u00c9toile d'Hivernel","en":"Wintersday Star","de":"Wintertag-Stern","es":"Estrella del D\u00eda Invernal"},"recipe":13415},
+  {"id":94445,"name":{"fr":"\u00c9toile d'Hivernel embellie","en":"Embellished Wintersday Star","de":"Versch\u00f6nerter Wintertag-Stern","es":"Estrella del D\u00eda Invernal adornada"},"recipe":13412}
 ]
