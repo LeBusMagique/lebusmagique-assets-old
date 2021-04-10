@@ -69,7 +69,8 @@ var hot_urls = [
       '/guides/guides-jce-avances/support-en-raid-druide.html',
       '/maitre-du-nid.html',
       '/etudiant-prefere-de-zinn.html',
-    	'/expedition-acquerir-son-hall-de-guilde.html'
+    	'/expedition-acquerir-son-hall-de-guilde.html',
+      '/liste-des-points-de-maitrise/coeur-de-maguuma.html'
     ],
     pof_urls = [
       '/maitrises/liste-des-maitrises-1.html',
@@ -102,7 +103,10 @@ var hot_urls = [
       '/le-tissesort.html',
       '/mission-d-attaque',
       '/maitrises-de-l-epopee-du-givre.html',
-      '/missions-d-endiguement/'
+      '/missions-d-endiguement/',
+      '/liste-des-points-de-maitrise/epopee-du-givre.html',
+      '/liste-des-points-de-maitrise/desert-de-cristal.html',
+      '/galerie-des-montures.html'
     ],
     hotpof_urls = [
       '/succes/les-collections/armes-legendaires/',
