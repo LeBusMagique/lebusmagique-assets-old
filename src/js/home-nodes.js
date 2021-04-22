@@ -169,7 +169,7 @@ var _nodes = {
     'item': '<a href="https://v2.lebusmagique.fr/fr/items/87324" target="_blank" class="rarity_rare" data-dbgw2fr-item="87324" data-dbgw2fr-lang="fr"><img src="https://v2.lebusmagique.fr/img/api/items/87324.png" class="dbgw2fr-tooltip-icon">Système de récolte de babioles</a>',
     'tip': 'À acheter au Marchand de la Super Adventure Box à Rata Sum.',
     'source': '%%festival%%',
-    'price': '20&nbsp;&times; <a href="https://v2.lebusmagique.fr/fr/items/41886" target="_blank" class="rarity_basic" data-dbgw2fr-item="41886" data-dbgw2fr-lang="fr"><img src="https://v2.lebusmagique.fr/img/api/items/41886.png" class="dbgw2fr-tooltip-icon">Bulle de babioles</a>',
+    'price': '32&nbsp;&times; <a href="https://v2.lebusmagique.fr/fr/items/41886" target="_blank" class="rarity_basic" data-dbgw2fr-item="41886" data-dbgw2fr-lang="fr"><img src="https://v2.lebusmagique.fr/img/api/items/41886.png" class="dbgw2fr-tooltip-icon">Bulle de babioles</a>',
   },
   'airship_cargo' : {
     'item': '<a href="https://v2.lebusmagique.fr/fr/items/78468" target="_blank" class="rarity_rare" data-dbgw2fr-item="78468" data-dbgw2fr-lang="fr" ><img src="https://v2.lebusmagique.fr/img/api/items/78468.png" class="dbgw2fr-tooltip-icon">Bon de cargaison d\'aéronef personnel</a>',
