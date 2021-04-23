@@ -1808,4 +1808,20 @@ var _titles = {
 		'liencategory': '/pages/expeditions/fractales-des-brumes/pic-de-sunqua/pic-de-sunqua-succes.html',
 		'contenu': 'Fractales',
 	},
+	367: {
+		'name': 'Maître du feu draconique',
+		'achievement': 'Maître du feu draconique',
+		'guide': '/pages/succes/les-collections/collections-rares/apd-maitre-du-feu-draconique.html',
+		'category': 'Collections rares',
+		'liencategory': '/pages/succes/les-collections/collections-rares/',
+		'contenu': 'Épopée du Givre',
+	},
+	368: {
+		'name': 'Maître de la glace draconique',
+		'achievement': 'Maître de la glace draconique',
+		'guide': '/pages/succes/les-collections/collections-rares/apd-maitre-de-la-glace-draconique.html',
+		'category': 'Collections rares',
+		'liencategory': '/pages/succes/les-collections/collections-rares/',
+		'contenu': 'Épopée du Givre',
+	},
 };
