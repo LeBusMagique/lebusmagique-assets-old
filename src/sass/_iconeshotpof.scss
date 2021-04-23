@@ -148,6 +148,8 @@ li.rss_item > a,
   @include hot-pof-icon('/maitrises/comparatif-des-5-montures.html', $pof);
   @include hot-pof-icon('/succes/les-collections/collections-basiques/cbpof', $pof);
   @include hot-pof-icon('/succes/les-collections/collections-rares/crpof', $pof);
+  @include hot-pof-icon('/apd-', $pof);
+  @include hot-pof-icon('/mdt-', $pof);
   @include hot-pof-icon('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisation-elite-pof.html', $pof);
   @include hot-pof-icon('/optimisation-du-deverrouillage-des-maitrises.html', $hot-pof, 1);
   @include hot-pof-icon('/raids/', $hot-pof, 1);
@@ -265,6 +267,8 @@ li.rss_item > a,
   @include hot-pof-icon-content('/maitrises/comparatif-des-5-montures.html', $pof);
   @include hot-pof-icon-content('/succes/les-collections/collections-basiques/cbpof', $pof);
   @include hot-pof-icon-content('/succes/les-collections/collections-rares/crpof', $pof);
+  @include hot-pof-icon-content('/apd-', $pof);
+  @include hot-pof-icon-content('/mdt-', $pof);
   @include hot-pof-icon-content('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisation-elite-pof.html', $pof);
   @include hot-pof-icon-content('/optimisation-du-deverrouillage-des-maitrises.html', $hot-pof, 1);
   @include hot-pof-icon-content('/raids/', $hot-pof, 1);
