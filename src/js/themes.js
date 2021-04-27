@@ -23,7 +23,7 @@
       endpof = new Date("2019-04-14 17:59:59");
       /* Givre */
           startgivre = new Date("2020-05-12 18:00:00"),
-          endgivre = new Date("2021-04-06 17:59:59");
+          endgivre = new Date("2022-04-06 17:59:59");
 
     if(now >= startpof && now <= endpof) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
@@ -68,11 +68,11 @@
 */
     if(now >= starts && now <= ends) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-sab.min.css" />');
-      /* Footer SAB */
+      /* Footer SAB
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />');
           $('#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-pof" class="footer-sab" />');
-      });
+      }); */
     }
     if(now >= starta && now <= enda) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-1avril.min.css" />');
