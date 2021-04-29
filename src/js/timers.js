@@ -10,16 +10,15 @@ if(document.URL.indexOf("/en/") >= 0){
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga'};
 
 var odn = {
-  name: "Eyes of the north - Dragonstorm",
+  name: "Eye of the North",
   link: "en/pages/gw2-pof/l-epopee-du-givre/champions/",
   type: 'givre',
   phases: [
 
-    { duration:  60, bgcolor: "rgb(32,166,208)", name: "" },
-    { duration:  5, bgcolor: "linear-gradient(180deg, #ff5517, #20a6d0)", name: "Join instance", chatlink: "[&BAkMAAA=]" },
-    { duration:  20, bgcolor: "linear-gradient(180deg, #ff5517, #20a6d0)", name: "Dragonstorm", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
-    { duration:  35, bgcolor: "rgb(255,85,23)", name: "" },
-    { duration:  15, bgcolor: "rgba(255,85,23,0.3)", name: "", chatlink: "", link: "", class: "future" },
+    { duration:  60, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
+    { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "", chatlink: "", link: "", class: "future" },
   ]
 };
 
@@ -1147,16 +1146,15 @@ var pofdv = {
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre'};
 
 var odn = {
-  name: "Oeil du nord - Tempête de dragons",
+  name: "Œil du nord",
   link: "pages/gw2-pof/l-epopee-du-givre/champions/",
   type: 'givre',
   phases: [
 
     { duration:  60, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
-    { duration:  5, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Ouvert", chatlink: "[&BAkMAAA=]" },
-    { duration:  20, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons", chatlink: "[&BAkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons", chatlink: "[&BAkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
     { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
-    { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "", chatlink: "", link: "", class: "future" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "", chatlink: "", link: "", class: "future" },
   ]
 };
 
