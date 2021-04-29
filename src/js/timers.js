@@ -9,34 +9,48 @@ if(document.URL.indexOf("/en/") >= 0){
 
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga'};
 
-var fdb = {
-  name: "Bjora Marches",
-  link: "en/pages/gw2-pof/frontiere-de-bjora/",
+var odn = {
+  name: "Eyes of the north - Dragonstorm",
+  link: "en/pages/gw2-pof/l-epopee-du-givre/champions/",
   type: 'givre',
   phases: [
 
-    { duration:  20, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "en/pages/gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  60, bgcolor: "rgb(32,166,208)", name: "" },
+    { duration:  5, bgcolor: "linear-gradient(180deg, #ff5517, #20a6d0)", name: "Join instance", chatlink: "[&BAkMAAA=]" },
+    { duration:  20, bgcolor: "linear-gradient(180deg, #ff5517, #20a6d0)", name: "Dragonstorm", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  35, bgcolor: "rgb(255,85,23)", name: "" },
+    { duration:  15, bgcolor: "rgba(255,85,23,0.3)", name: "", chatlink: "", link: "", class: "future" },
+  ]
+};
+
+var fdb = {
+  name: "Bjora Marches",
+  link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/",
+  type: 'givre',
+  phases: [
+
+    { duration:  20, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
     { duration:  45, bgcolor: "rgb(169,226,243)", name: "" },
-    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/frontiere-de-bjora/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
     { duration:  5, bgcolor: "rgb(169,226,243)", name: "" },
-    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=]", link: "en/pages/gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
     { duration:  15, bgcolor: "rgba(129,247,243,0.3)", name: "", chatlink: "", link: "", class: "future" },
   ]
 };
 
 var cku = {
   name: "Grothmar Valley - Vault of the Khan-Ur",
-  link: "en/pages/gw2-pof/l-epopee-du-givre/",
+  link: "en/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/",
   type: 'givre',
   phases: [
     { duration:  10, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  15, bgcolor: "rgb(142,81,24)", name: "Ceremony of the Sacred Flame (Flame Legion Key)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#effigie" },
+    { duration:  15, bgcolor: "rgb(142,81,24)", name: "Ceremony of the Sacred Flame (Flame Legion Key)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#effigie" },
     { duration:  13, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  20, bgcolor: "rgb(59,72,91)", name: "Doomlore Shrine (Ash Legion Key)", chatlink: "[&BA4MAAA=][&BAUMAAA=][&BAEMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#sanctuaire" },
+    { duration:  20, bgcolor: "rgb(59,72,91)", name: "Doomlore Shrine (Ash Legion Key)", chatlink: "[&BA4MAAA=][&BAUMAAA=][&BAEMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#sanctuaire" },
     { duration:  7, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  18, bgcolor: "rgb(169,51,21)", name: "Ooze Pit (Blood Legion Key)", chatlink: "[&BPgLAAA=][&BP0LAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#fosse" },
+    { duration:  18, bgcolor: "rgb(169,51,21)", name: "Ooze Pit (Blood Legion Key)", chatlink: "[&BPgLAAA=][&BP0LAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#fosse" },
     { duration:  17, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  15, bgcolor: "rgb(91,62,86)", name: "Metal Concert (Iron Legion Key)", chatlink: "[&BPgLAAA=][&BBkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#concert" },
+    { duration:  15, bgcolor: "rgb(91,62,86)", name: "Metal Concert (Iron Legion Key)", chatlink: "[&BPgLAAA=][&BBkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#concert" },
     { duration:  5, bgcolor: "rgb(67,46,19)", name: "" },
     { duration:  10, bgcolor: "rgba(67,46,19,0.3)", name: "", class: "future" },
     { duration:  5, bgcolor: "rgba(142,81,24,0.3)", name: "Ceremony", class: "future" }
@@ -1131,6 +1145,20 @@ var pofdv = {
  */
 
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre'};
+
+var odn = {
+  name: "Oeil du nord - Tempête de dragons",
+  link: "pages/gw2-pof/l-epopee-du-givre/champions/",
+  type: 'givre',
+  phases: [
+
+    { duration:  60, bgcolor: "rgb(32,166,208)", name: "" },
+    { duration:  5, bgcolor: "linear-gradient(180deg, #ff5517, #20a6d0)", name: "Instance ouverte", chatlink: "[&BAkMAAA=]" },
+    { duration:  20, bgcolor: "linear-gradient(180deg, #ff5517, #20a6d0)", name: "Tempête de dragons", chatlink: "[&BAkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  35, bgcolor: "rgb(255,85,23)", name: "" },
+    { duration:  15, bgcolor: "rgba(255,85,23,0.3)", name: "", chatlink: "", link: "", class: "future" },
+  ]
+};
 
 var fdb = {
   name: "Frontière de Bjora",
