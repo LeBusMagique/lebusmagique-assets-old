@@ -57,7 +57,24 @@ function _init_mounts() {
 
     });
 
-    $target.find('table').tablesorter();
+    $target.find('table').tablesorter({
+      headers: {
+        1 : {sorter: false},
+        2 : {sorter: false},
+        3 : {sorter: false},
+        6 : {sorter: false},
+        7 : {sorter: false},
+        8 : {sorter: false},
+      },
+      widgets: ['staticRow', 'zebra'] , widgetOptions : {
+        zebra : [ "", "" ]
+      },
+      textExtraction: {
+        '.type_numeric': function(node){ return $(node).find("span").attr('data-value'); },
+        '.type_date': function(node){ return $(node).find("span").attr('data-value'); },
+        '.type_time': function(node){ return $(node).find("span").attr('data-value'); }
+      }
+    });
 
   }
 
