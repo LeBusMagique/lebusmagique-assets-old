@@ -113,6 +113,10 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
   background-color: $color16; /* couleur foncé de surlignement du menu h */
 }
 
+.event-button, .btntimer {
+  background-color: $color1; /* couleur foncé de surlignement du menu h */
+}
+
 .btn-primary,
 .btn-primary.disabled:hover,
 .btn-primary[disabled],
