@@ -13,6 +13,8 @@ $color12: rgba(255, 255, 255, 0)!important; // Couleur fond du flux rss page d'a
 $color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier + texte sous menu h
 $color14: rgba(255, 255, 255, 1)!important; // Couleur liens dans le menu
 $color15: rgba(21, 28, 41, 0.8)!important; // couleur fond des listes déroulantes de formulaire
+$color16: rgba(43, 61, 95, 1); // Couleur 1 foncée
+$color17: rgba(86, 102, 135, 0.7); // Couleur 2 clair transparente
 // Image footer : https://www.lebusmagique.fr/medias/images/bottom-graphics-givre-tiny.png
 
 body {
@@ -95,7 +97,7 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 .btn:hover,
 .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:hover,
 .next-twitch .twitch-btn:hover {
-  background-color: $color3;
+  background-color: $color17;
 }
 
 .btn,
@@ -108,14 +110,14 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 .input-prepend .add-on,
 .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button,
 .next-twitch .twitch-btn {
-  background-color: $color1; /* couleur foncé de surlignement du menu h */
+  background-color: $color16; /* couleur foncé de surlignement du menu h */
 }
 
 .btn-primary,
 .btn-primary.disabled:hover,
 .btn-primary[disabled],
 .btn-primary[disabled]:hover {
-  background-color: $color1; /* couleur foncé de surlignement du menu h */
+  background-color: $color16; /* couleur foncé de surlignement du menu h */
 	color: $color10;
 }
 
