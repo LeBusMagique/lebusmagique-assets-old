@@ -2474,7 +2474,7 @@ function _init_timers_toolbar_hide_bars() {
                           'Copy waypoints'+
                         '</copy-button>'+
                         '</div><!-- #pact-div -->'+
-                        '<div class="pact-div clearfix"><input type="button" value="Hide titles" class="title-toggle btn btn-small"></div><!-- #titres-div -->';
+                        '<div class="pact-div clearfix"><input type="button" value="Hide titles" class="title-toggle btn btn-small btntimer"></div><!-- #titres-div -->';
           } else {
             var karma_s = (typeof(pact_agents[karma_n]) !== 'undefined') ? pact_agents[karma_n].day : 'Erreur',
                 karma_t = (typeof(pact_agents[karma_n]) !== 'undefined') ? pact_agents[karma_n].loc : 'Positions inconnues';
@@ -2487,7 +2487,7 @@ function _init_timers_toolbar_hide_bars() {
                           'Copier les points de passage'+
                         '</copy-button>'+
                         '</div><!-- #pact-div -->'+
-                        '<div class="pact-div clearfix"><input type="button" value="Masquer les titres" class="title-toggle btn btn-small"></div><!-- #titres-div -->';
+                        '<div class="pact-div clearfix"><input type="button" value="Masquer les titres" class="title-toggle btn btn-small btntimer"></div><!-- #titres-div -->';
           };
 
 
