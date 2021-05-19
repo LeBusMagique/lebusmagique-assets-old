@@ -445,8 +445,13 @@ function loadCustomsDaily() {
       },
       {
         id: 900020,
-        name: "Autre",
+        name: "Chasseur de trésor englouti, du sang dans l'eau : Tuer 10 kraits en 24h",
         tip: achievementsdailytips[900020]
+      },
+      {
+        id: 900021,
+        name: "Autre",
+        tip: achievementsdailytips[900021]
       },
     ]
 
