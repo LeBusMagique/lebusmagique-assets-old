@@ -1,5 +1,9 @@
 module.exports = function(grunt) {
 
+  var megamenu_icons = grunt.file.expand({filter: "isFile", cwd: "src/img/megamenu"}, ["*"]);
+  var megamenu_icons_list = "dist/assets/json/megamenu.json";
+  grunt.file.write(megamenu_icons_list, JSON.stringify(megamenu_icons, null, 2));
+
   grunt.initConfig({
     pkg: grunt.file.readJSON('package.json'),
 
@@ -71,6 +75,7 @@ module.exports = function(grunt) {
           'dist/lebusmagique.farm-cles.min.css': 'src/sass/farm-cles.scss',
           'dist/lebusmagique.documentation.min.css': 'src/sass/documentation.scss',
           'dist/assets/css/jquery.titlesequence.min.css': 'src/sass/jquery.titlesequence.scss',
+          'dist/lebusmagique.megamenu.min.css': 'src/sass/megamenu.scss',
         }
       }
     },
@@ -136,9 +141,26 @@ module.exports = function(grunt) {
         imgPath: '/assets/img/navigation-pages.png',
         padding: 3
       },
+      megamenu: {
+        src: 'src/img/megamenu/*.png',
+        dest: 'dist/assets/img/megamenu.png',
+        destCss: 'src/sass/megamenu.scss',
+        cssTemplate: 'src/tpl/megamenu.handlebars',
+        imgPath: '/assets/img/megamenu.png',
+        pading: 3
+      }
     },
 
-    clean: ['dist/*']
+    clean: [
+      'dist/assets/css/*',
+      'dist/assets/img/*',
+      'dist/assets/js/*',
+      'dist/documentation/*',
+      'dist/*.html',
+      'dist/*.css',
+      'dist/*.map',
+      'dist/*.js'
+    ]
   });
 
   grunt.loadNpmTasks('grunt-contrib-uglify');
