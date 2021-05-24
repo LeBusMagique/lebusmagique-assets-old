@@ -67,7 +67,7 @@
 
 	// Succès > Chroniques
 	@include my-awesome-icon('/chroniques/', 'etoileviollette.png');
-	@include my-awesome-icon('/chroniques/s2/', 'point-of-no-return.png');
+	@include my-awesome-icon('/chroniques/s2/', 'mvs2.png');
 	@include my-awesome-icon('/journal-d-histoire-a-l-oree-de-maguuma.html', 'oreemaguuma.png');
 	@include my-awesome-icon('/journal-d-histoire-emprise-malefique.html', 'entanglement.png');
 	@include my-awesome-icon('/journal-d-histoire-l-ombre-du-dragon-1-partie.html', 'the-dragon-s-reach-part-1.png');
@@ -76,11 +76,19 @@
 	@include my-awesome-icon('/journal-d-histoire-la-voie-des-ronces.html', 'tangled-paths.png');
 	@include my-awesome-icon('/journal-d-histoire-les-graines-de-la-verite.html', 'seeds-of-truth.png');
 	@include my-awesome-icon('/journal-d-histoire-le-point-de-non-retour.html', 'point-of-no-return.png');
-	@include my-awesome-icon('/hot-actes-1-a-4/', 'heart-of-thorns-act-4.png');
-	@include my-awesome-icon('/chroniques/s3/', '1677315.png');
-	@include my-awesome-icon('/pof-actes-1-a-3/', 'pofacte3.png');
+	@include my-awesome-icon('/hot-actes-1-a-4/', 'gw2hotmv.png');
+	@include my-awesome-icon('/chroniques/s3/', 'mvs3.png');
+	@include my-awesome-icon('/pof-actes-1-a-3/', 'gw2pofmv.png');
+  @include my-awesome-icon('/chroniques/s4/', 'mvs4.png');
+  @include my-awesome-icon('/chroniques/s5/', 'mvs5.png');
+  /*
+  @include my-awesome-icon('/chroniques/s2/', 'point-of-no-return.png');
+  @include my-awesome-icon('/hot-actes-1-a-4/', 'heart-of-thorns-act-4.png');
+  @include my-awesome-icon('/chroniques/s3/', '1677315.png');
+  @include my-awesome-icon('/pof-actes-1-a-3/', 'pofacte3.png');
   @include my-awesome-icon('/chroniques/s4/', 'longuevieliche.png');
   @include my-awesome-icon('/chroniques/s5/', 'loliesparlesanggoicone.png');
+  */
 
 	// Succès > Général
 	@include my-awesome-icon('/general/', 'ic.ne-succ.s.png');
