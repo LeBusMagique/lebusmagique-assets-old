@@ -65,6 +65,9 @@
 	// Expeditions
 	@include my-awesome-icon('/expeditions/', '258335iconskritt.png');
 
+  // Succès > Evenement bonus
+  @include my-awesome-icon('/evenements-bonus/', 'evenement-bonus.png');
+
 	// Succès > Chroniques
 	@include my-awesome-icon('/chroniques/', 'etoileviollette.png');
 	@include my-awesome-icon('/chroniques/s2/', 'mvs2.png');
@@ -208,6 +211,7 @@
 	@include my-awesome-icon('/chasseur-de-transferts.html', 'chasseurdetransfert.png');
 	@include my-awesome-icon('/chevalier-de-l-epine.html', 'chevalierdelepine.png');
 	@include my-awesome-icon('/course-de-scaraboule.html', '2069928.png');
+  @include my-awesome-icon('/panique-des-portails.html', 'current-events.png');
 
 	// Succès > Compétition
 	@include my-awesome-icon('/competition/', 'pvplobby.png');
