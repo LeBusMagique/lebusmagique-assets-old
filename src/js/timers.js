@@ -130,10 +130,10 @@ var pa = {
    name: "Dry Top",
    link: "en/pages/mises-a-jour-passees/col-aride/",
    phases: [
-     { duration:  40, bgcolor: "#FCFADC", name: "Crash Site" },
-     { duration:  20, bgcolor: "#DED98A", name: "Sandstorm" },
-     { duration:  40, bgcolor: "#FCFADC", name: "Crash Site" },
-     { duration:  20, bgcolor: "#DED98A", name: "Sandstorm" },
+     { duration:  40, bgcolor: "#FCFADC", name: "Crash Site", link: "en/pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
+     { duration:  20, bgcolor: "#DED98A", name: "Sandstorm", link: "en/pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
+     { duration:  40, bgcolor: "#FCFADC", name: "Crash Site", link: "en/pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
+     { duration:  20, bgcolor: "#DED98A", name: "Sandstorm", link: "en/pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
  		{ duration:  15, bgcolor: "rgba(252,250,220,0.3)", name: "Crash Site", class: "future" }
    ]
  };
@@ -1267,10 +1267,10 @@ var pa = {
    name: "Cimesèche (DT)",
    link: "pages/mises-a-jour-passees/col-aride/",
    phases: [
-     { duration:  40, bgcolor: "#FCFADC", name: "Site de crash" },
-     { duration:  20, bgcolor: "#DED98A", name: "Tempête" },
-     { duration:  40, bgcolor: "#FCFADC", name: "Site de crash" },
-     { duration:  20, bgcolor: "#DED98A", name: "Tempête" },
+     { duration:  40, bgcolor: "#FCFADC", name: "Site de crash", link: "pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
+     { duration:  20, bgcolor: "#DED98A", name: "Tempête", link: "pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
+     { duration:  40, bgcolor: "#FCFADC", name: "Site de crash", link: "pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
+     { duration:  20, bgcolor: "#DED98A", name: "Tempête", link: "pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
  		{ duration:  15, bgcolor: "rgba(252,250,220,0.3)", name: "Site de crash", class: "future" }
    ]
  };
