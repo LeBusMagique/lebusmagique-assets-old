@@ -69,6 +69,7 @@ li.rss_item > a,
   @include hot-pof-icon('/pof-actes-1-a-3/', $pof);
   @include hot-pof-icon('/s4/', $pof);
   @include hot-pof-icon('/s5/', $pof);
+  @include hot-pof-icon('/l-epopee-du-givre/', $pof);
   @include hot-pof-icon('/succes/general/explorateur/esprit-du-tigre.html', $hot);
   @include hot-pof-icon('/succes/heart-of-thorns/', $hot);
   @include hot-pof-icon('/preservation-de-la-magie.html', $hot);
@@ -176,7 +177,8 @@ li.rss_item > a,
   @include hot-pof-icon('/souverrain-ne-des-cieux.html', $pof);
   @include hot-pof-icon('/maitre-du-nid.html', $hot);
   @include hot-pof-icon('/etudiant-prefere-de-zinn.html', $hot);
-  @include hot-pof-icon('tissesort.html', $pof);
+  @include hot-pof-icon('/le-tissesort.html', $pof);
+  @include hot-pof-icon('/le-cataclyste.html', $hot);
   @include hot-pof-icon('/mission-d-attaque', $pof);
   @include hot-pof-icon('/maitrises-de-l-epopee-du-givre.html', $pof);
   @include hot-pof-icon('/missions-d-endiguement/', $pof);
@@ -189,6 +191,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/pof-actes-1-a-3/', $pof);
   @include hot-pof-icon-content('/s4/', $pof);
   @include hot-pof-icon-content('/s5/', $pof);
+  @include hot-pof-icon-content('/l-epopee-du-givre/', $pof);
   @include hot-pof-icon-content('/succes/general/explorateur/esprit-du-tigre.html', $hot);
   @include hot-pof-icon-content('/succes/heart-of-thorns/', $hot);
   @include hot-pof-icon-content('/preservation-de-la-magie.html', $hot);
@@ -295,7 +298,8 @@ li.rss_item > a,
   @include hot-pof-icon-content('/souverrain-ne-des-cieux.html', $pof);
   @include hot-pof-icon-content('/maitre-du-nid.html', $hot);
   @include hot-pof-icon-content('/etudiant-prefere-de-zinn.html', $hot);
-  @include hot-pof-icon-content('tissesort.html', $pof);
+  @include hot-pof-icon-content('/le-tissesort.html', $pof);
+  @include hot-pof-icon-content('/le-cataclyste.html', $hot);
   @include hot-pof-icon-content('/mission-d-attaque', $pof);
   @include hot-pof-icon-content('/maitrises-de-l-epopee-du-givre.html', $pof);
   @include hot-pof-icon-content('/missions-d-endiguement/', $pof);

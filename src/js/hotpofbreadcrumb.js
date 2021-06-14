@@ -67,6 +67,7 @@ var hot_urls = [
       '/m-o-x-pour-votre-instance.html',
       '/guides/guides-jce-avances/guide-jce-avance-le-chronomancien.html',
       '/guides/guides-jce-avances/support-en-raid-druide.html',
+      '/le-cataclyste.html',
       '/maitre-du-nid.html',
       '/etudiant-prefere-de-zinn.html',
     	'/expedition-acquerir-son-hall-de-guilde.html',
@@ -108,7 +109,8 @@ var hot_urls = [
       '/missions-d-endiguement/',
       '/liste-des-points-de-maitrise/epopee-du-givre.html',
       '/liste-des-points-de-maitrise/desert-de-cristal.html',
-      '/galerie-des-montures.html'
+      '/galerie-des-montures.html',
+
     ],
     hotpof_urls = [
       '/succes/les-collections/armes-legendaires/',
