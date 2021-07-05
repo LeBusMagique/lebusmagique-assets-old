@@ -91,6 +91,14 @@
   @include my-awesome-icon('/pof-actes-1-a-3/', 'pofacte3.png');
   @include my-awesome-icon('/chroniques/s4/', 'longuevieliche.png');
   @include my-awesome-icon('/chroniques/s5/', 'loliesparlesanggoicone.png');
+  @include my-awesome-icon('/journal-d-histoire-a-l-oree-de-maguuma.html', 'oreemaguuma.png');
+  @include my-awesome-icon('/journal-d-histoire-emprise-malefique.html', 'entanglement.png');
+  @include my-awesome-icon('/journal-d-histoire-l-ombre-du-dragon-1-partie.html', 'the-dragon-s-reach-part-1.png');
+  @include my-awesome-icon('/journal-d-histoire-l-ombre-du-dragon-2-partie.html', 'the-dragon-s-reach-part-2.png');
+  @include my-awesome-icon('/journal-d-histoire-le-spectre-du-temps.html', 'echoes-of-the-past.png');
+  @include my-awesome-icon('/journal-d-histoire-la-voie-des-ronces.html', 'tangled-paths.png');
+  @include my-awesome-icon('/journal-d-histoire-les-graines-de-la-verite.html', 'seeds-of-truth.png');
+  @include my-awesome-icon('/journal-d-histoire-le-point-de-non-retour.html', 'point-of-no-return.png');
   */
 
 	// Succès > Général
@@ -212,6 +220,20 @@
 	@include my-awesome-icon('/chevalier-de-l-epine.html', 'chevalierdelepine.png');
 	@include my-awesome-icon('/course-de-scaraboule.html', '2069928.png');
   @include my-awesome-icon('/panique-des-portails.html', 'current-events.png');
+  @include my-awesome-icon('/retour-saison-2/', 'oreemaguuma.png');
+  @include my-awesome-icon('/retour-saison-3/', '1677315.png');
+  @include my-awesome-icon('/retour-saison-4/', 'longuevieliche.png');
+  @include my-awesome-icon('/retour-saison-5/', 'loliesparlesanggoicone.png');
+  @include my-awesome-icon('/retour-episode-1-et-2.html', 'oreemaguuma.png');
+  @include my-awesome-icon('/retour-episode-3-et-4.html', 'the-dragon-s-reach-part-1.png');
+  @include my-awesome-icon('/retour-episode-5-et-6.html', 'echoes-of-the-past.png');
+  @include my-awesome-icon('/retour-episode-7-et-8.html', 'seeds-of-truth.png');
+  @include my-awesome-icon('/retour-episode-1.html', '1466306.png');
+  @include my-awesome-icon('/retour-episode-2.html', '1494333.png');
+  @include my-awesome-icon('/retour-episode-3.html', '1601931.png');
+  @include my-awesome-icon('/retour-episode-4.html', '1635142.png');
+  @include my-awesome-icon('/retour-episode-5.html', '1677315.png');
+  @include my-awesome-icon('/retour-episode-6.html', '1730771.png');
 
 	// Succès > Compétition
 	@include my-awesome-icon('/competition/', 'pvplobby.png');
