@@ -1154,7 +1154,7 @@ var odn = {
 
     { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons", chatlink: "[&BAkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
     { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
-    { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "La marionnette détraquée_", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
+    { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "La marionnette détraquée", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
     { duration:  40, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
     { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "Tempête de dragons", class: "future" },
   ]
