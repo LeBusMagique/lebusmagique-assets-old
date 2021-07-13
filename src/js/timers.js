@@ -11,14 +11,15 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Pat
 
 var odn = {
   name: "Eye of the North",
-  link: "en/pages/gw2-pof/l-epopee-du-givre/champions/",
-  type: 'givre',
+  link: "en/pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
+  type: 'wb',
   phases: [
 
-    { duration:  60, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
     { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
     { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
-    { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "", class: "future" },
+    { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "The twisted marionette", chatlink: "[&BAkMAAA=]", link: "en/pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
+    { duration:  40, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "Dragonstorm", class: "future" },
   ]
 };
 
@@ -1147,14 +1148,15 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
 var odn = {
   name: "Œil du nord",
-  link: "pages/gw2-pof/l-epopee-du-givre/champions/",
-  type: 'givre',
+  link: "pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
+  type: 'wb',
   phases: [
 
-    { duration:  60, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
     { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons", chatlink: "[&BAkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
     { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
-    { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "", class: "future" },
+    { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "La marionnette détraquée_", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
+    { duration:  40, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "Tempête de dragons", class: "future" },
   ]
 };
 
