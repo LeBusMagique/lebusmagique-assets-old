@@ -11,8 +11,8 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Pat
 
 var mde = {
   name: "Eye of the North - The twisted marionnette",
-  link: "en/pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
-  type: 'givre',
+  link: "en/pages/succes/histoires-annexes/la-marionnette-detraquee/",
+  type: 'wb',
   phases: [
 
     { duration:  60, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
@@ -1161,7 +1161,7 @@ var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Pat
 
 var mde = {
   name: "Œil du nord - La marionnette détraquée",
-  link: "pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
+  link: "pages/succes/histoires-annexes/la-marionnette-detraquee/",
   type: 'wb',
   phases: [
 
