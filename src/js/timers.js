@@ -9,16 +9,29 @@ if(document.URL.indexOf("/en/") >= 0){
 
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga'};
 
-var odn = {
-  name: "Eye of the North",
+var mde = {
+  name: "Eye of the North - The twisted marionnette",
   link: "en/pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
-  type: 'wb',
+  type: 'givre',
+  phases: [
+
+    { duration:  60, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "The twisted marionette", chatlink: "[&BAkMAAA=]", link: "en/pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
+    { duration:  40, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.3), rgba(210,90,172,0.3))", name: "", class: "future" },
+  ]
+};
+
+var odn = {
+  name: "Eye of the North - Champion",
+  link: "en/pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
+  type: 'givre',
   phases: [
 
     { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
     { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
-    { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "The twisted marionette", chatlink: "[&BAkMAAA=]", link: "en/pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
-    { duration:  40, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
     { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "Dragonstorm", class: "future" },
   ]
 };
@@ -1146,16 +1159,29 @@ var pofdv = {
 
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre'};
 
-var odn = {
-  name: "Œil du nord",
+var mde = {
+  name: "Œil du nord - La marionnette détraquée",
   link: "pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
   type: 'wb',
   phases: [
 
-    { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons", chatlink: "[&BAkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
-    { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
+    { duration:  60, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
     { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "La marionnette détraquée", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
     { duration:  40, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.3), rgba(210,90,172,0.3))", name: "", class: "future" },
+  ]
+};
+
+var odn = {
+  name: "Œil du nord - Champion",
+  link: "pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
+  type: 'givre',
+  phases: [
+
+    { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons", chatlink: "[&BAkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
+    { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons", chatlink: "[&BAkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
     { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "Tempête de dragons", class: "future" },
   ]
 };
