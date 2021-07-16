@@ -1167,7 +1167,7 @@ var mde = {
     { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "La marionnette détraquée", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
     { duration:  40, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
     { duration:  60, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
-    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.3), rgba(210,90,172,0.3))", name: "La marionnette détraquée", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html", class: "future" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.3), rgba(210,90,172,0.3))", name: "La marionnette d.", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html", class: "future" },
   ]
 };
 
