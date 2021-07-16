@@ -18,7 +18,7 @@ var mde = {
     { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "The twisted marionette", chatlink: "[&BAkMAAA=]", link: "en/pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
     { duration:  40, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
     { duration:  60, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
-    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.3), rgba(210,90,172,0.3))", name: "", class: "future" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.3), rgba(210,90,172,0.3))", name: "The twisted marionette", chatlink: "[&BAkMAAA=]", link: "en/pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html", class: "future" },
   ]
 };
 
@@ -31,7 +31,7 @@ var odn = {
     { duration:  60, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
     { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
     { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
-    { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "Dragonstorm", class: "future" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "", class: "future" },
   ]
 };
 
@@ -1167,7 +1167,7 @@ var mde = {
     { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "La marionnette détraquée", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
     { duration:  40, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
     { duration:  60, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
-    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.3), rgba(210,90,172,0.3))", name: "", class: "future" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.3), rgba(210,90,172,0.3))", name: "La marionnette détraquée", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html", class: "future" },
   ]
 };
 
@@ -1180,7 +1180,7 @@ var odn = {
     { duration:  60, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
     { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons", chatlink: "[&BAkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
     { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
-    { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "Tempête de dragons", class: "future" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "", class: "future" },
   ]
 };
 
@@ -1512,7 +1512,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:"[&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
@@ -1576,7 +1576,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
@@ -1640,7 +1640,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
@@ -1703,7 +1703,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
@@ -1767,7 +1767,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
@@ -1829,7 +1829,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
@@ -1894,7 +1894,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
@@ -1957,7 +1957,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
@@ -2020,7 +2020,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
@@ -2084,7 +2084,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
@@ -2148,7 +2148,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
@@ -2210,7 +2210,7 @@ var pofdv = {
          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élémentaire de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
