@@ -693,6 +693,9 @@
   @include my-awesome-icon('/tempete-de-dragon.html', 'tempete-de-dragons.png');
   @include my-awesome-icon('/infusions-oculaires-de-jormag-et-primordius.html', 'infusionocculairejp.png');
 
+  //GW2EOD
+  @include my-awesome-icon('/gw2-eod/', 'endofdrageod24px.png');
+
 	// Fin
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/puzzle', 'jumping-puzzles.png'); // A PLACER EN FIN DE CODE
