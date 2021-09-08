@@ -190,7 +190,7 @@ li.rss_item > a,
   @include hot-pof-icon('/missions-d-endiguement/', $pof);
   @include hot-pof-icon('/galerie-des-montures.html', $pof);
 }
-.column-content div:not(.media-object) {
+.column-content li.media div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
   @include hot-pof-icon-content('/hot-actes-1-a-4/', $hot);
   @include hot-pof-icon-content('/s3/', $hot);
