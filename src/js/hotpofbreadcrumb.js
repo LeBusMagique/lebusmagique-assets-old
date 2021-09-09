@@ -14,6 +14,7 @@ var hot_urls = [
 			'/succes/histoires-annexes/occurrences-d-anomalie.html',
 			'/succes/histoires-annexes/chasseur-de-transferts.html',
 			'/succes/histoires-annexes/chevalier-de-l-epine.html',
+      '/retour-saison-3/',
       '/succes/les-collections/collections-basiques/collection-basique-armure-a-lames-hot.html',
       '/succes/les-collections/collections-basiques/collection-basique-sac-a-dos-d-agent.html',
       '/succes/les-collections/collections-basiques/collection-basique-sac-a-dos-de-croise.html',
@@ -109,7 +110,9 @@ var hot_urls = [
       '/missions-d-endiguement/',
       '/liste-des-points-de-maitrise/epopee-du-givre.html',
       '/liste-des-points-de-maitrise/desert-de-cristal.html',
-      '/galerie-des-montures.html',
+      '/retour-saison-4/',
+      '/retour-saison-5/',
+      '/galerie-des-montures.html'
 
     ],
     eod_urls = [
@@ -131,6 +134,7 @@ var hot_urls = [
       '/meta-evenements-rentables/',
       '/farm-tas-de-graines-de-lin.html',
       '/les-coeurs-a-farmer.html',
+      '/evenements-actuels.html',
       'page-test-3'
     ];
 
