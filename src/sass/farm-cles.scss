@@ -1,3 +1,5 @@
+@use "sass:math";
+
 [data-farm-cles] {
 
   $space: 10px;
@@ -25,7 +27,7 @@
 
     img {
       vertical-align: top;
-      margin-right: $space/2;
+      margin-right: math.div($space, 2);
       margin-top: -2px;
     }
   }
@@ -102,7 +104,7 @@
           margin: 0;
 
           li {
-            margin-bottom: $space/2;
+            margin-bottom: math.div($space, 2);
 
             &:last-of-type {
               margin-bottom: 0;
