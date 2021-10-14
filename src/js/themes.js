@@ -1,10 +1,10 @@
   var now = new Date(),
   /* Theme Halloween*/
-      starth = new Date("2020-10-13 18:00:00"),
-      endh = new Date("2020-11-03 17:59:59");
+      starth = new Date("2021-10-05 18:00:00"),
+      endh = new Date("2021-11-09 20:59:59");
   /* Theme Hivernel */
-      startn = new Date("2020-12-15 18:00:00"),
-      endn = new Date("2021-01-12 17:59:59");
+      startn = new Date("2021-12-14 18:00:00"),
+      endn = new Date("2022-01-04 20:59:59");
     /* Calendrier Hivernel */
       startc = new Date("2020-12-01 00:01:00"),
       endc = new Date("2020-12-26 23:59:59");
@@ -18,12 +18,12 @@
       /* Paques */
       startp = new Date("2019-04-21 00:00:01"),
       endp = new Date("2019-04-21 23:59:59");
-  /* PoF */
+      /* PoF */
       startpof = new Date("2019-04-02 00:00:01"),
       endpof = new Date("2019-04-14 17:59:59");
       /* Givre */
-          startgivre = new Date("2020-05-12 18:00:00"),
-          endgivre = new Date("2022-04-06 17:59:59");
+      startgivre = new Date("2020-05-12 18:00:00"),
+      endgivre = new Date("2022-04-06 17:59:59");
 
     if(now >= startpof && now <= endpof) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
