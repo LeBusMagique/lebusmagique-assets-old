@@ -22,7 +22,7 @@
       startpof = new Date("2019-04-02 00:00:01"),
       endpof = new Date("2019-04-14 17:59:59");
       /* Givre */
-      startgivre = new Date("2021-11-09 21:00:00"),
+      startgivre = new Date("2021-10-09 21:00:00"),
       endgivre = new Date("2022-04-06 17:59:59");
 
     if(now >= startpof && now <= endpof) {
