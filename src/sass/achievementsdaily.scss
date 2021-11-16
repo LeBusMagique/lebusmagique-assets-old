@@ -116,7 +116,7 @@
     &.achievement-2983,
     &.achievement-3880 {
       dt:after {
-        content:'\f005';
+        content:'\e06f';
         display: inline-block;
         font-family: FontAwesome;
         font-weight: normal;
@@ -142,6 +142,16 @@ display: none;
 #tomorrow-content dl dt {
 margin-bottom: 0;
 }
+
+#today-content dl dt .label-HeartOfThorns,
+#tomorrow-content dl dt .label-HeartOfThorns {
+  background-repeat: no-repeat !important;
+  background-position: left center;
+  background-size: 24px 24px;
+  margin-left: 2px;
+  padding-left: 30px !important;
+  background-image: url(https://www.lebusmagique.fr/medias/images/iconehotnews.png) !important;
+} /* label-PathOfFire*/
 
 #today-content dl dd,
 #tomorrow-content dl dd {
