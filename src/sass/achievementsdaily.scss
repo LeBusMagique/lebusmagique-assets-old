@@ -116,7 +116,7 @@
     &.achievement-2983,
     &.achievement-3880 {
       dt:after {
-        content:'\e06f';
+        content:'\f2f2';
         display: inline-block;
         font-family: FontAwesome;
         font-weight: normal;
@@ -151,7 +151,17 @@ margin-bottom: 0;
   margin-left: 2px;
   padding-left: 30px !important;
   background-image: url(https://www.lebusmagique.fr/medias/images/iconehotnews.png) !important;
-} /* label-PathOfFire*/
+}
+
+#today-content dl dt .label-PathOfFire,
+#tomorrow-content dl dt .label-PathOfFire {
+  background-repeat: no-repeat !important;
+  background-position: left center;
+  background-size: 24px 24px;
+  margin-left: 2px;
+  padding-left: 30px !important;
+  background-image: url(https://www.lebusmagique.fr/medias/images/iconepofnews.png) !important;
+}
 
 #today-content dl dd,
 #tomorrow-content dl dd {
