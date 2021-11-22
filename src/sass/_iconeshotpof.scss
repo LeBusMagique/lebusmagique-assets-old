@@ -38,7 +38,7 @@ $hot-pof-eod: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAAHVmk4
 @mixin hot-pof-icon-content($url, $img, $large: 0) {
 
 
-    a[href*="#{$url}"]:not(.pull-left)::after {
+    a[href*="#{$url}"]:not(.pull-left)::before {
 
       @extend %hot-pof-icon;
 
@@ -57,7 +57,7 @@ $hot-pof-eod: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAAHVmk4
       display: none;
     }
 
-    .items-container a[href*="#{$url}"]:not(.pull-left)::after {
+    .items-container a[href*="#{$url}"]:not(.pull-left)::before {
       float: right;
     }
 
