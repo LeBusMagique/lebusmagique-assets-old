@@ -53,7 +53,7 @@ $hot-pof-eod: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAAHVmk4
       }
     }
 
-    a[href*="#{$url}"]:not(.pull-left)::before {
+    a[href*="#{$url}"]:not(.pull-left)::after {
       display: none;
     }
 
