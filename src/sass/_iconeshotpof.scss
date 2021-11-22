@@ -15,8 +15,6 @@ $hot-pof-eod: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAAHVmk4
   vertical-align: middle;
   background-size: 100%;
   margin-right: 0.1em;
-  margin-left: -1em;
-  margin-top: 0.3em;
 }
 
 @mixin hot-pof-icon($url, $img, $large: 0) {
@@ -25,6 +23,8 @@ $hot-pof-eod: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAAHVmk4
     @extend %hot-pof-icon;
 
     background-image: url('#{$img}') !important;
+    margin-left: -1em;
+    margin-top: 0.3em;
 
     @if($large == 1) {
       width: 24px !important;
@@ -43,8 +43,10 @@ $hot-pof-eod: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAgCAYAAAHVmk4
       @extend %hot-pof-icon;
 
       background-image: url('#{$img}') !important;
-      margin-left: .3em;
-      margin-right: 0;
+      /* margin-left: .3em;
+      margin-right: 0; */
+      margin-left: -0.8em;
+      margin-top: 0.45em;
 
       @if($large == 1) {
         width: 24px !important;
