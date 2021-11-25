@@ -450,8 +450,18 @@ function loadCustomsDaily() {
       },
       {
         id: 900021,
-        name: "Autre",
+        name: "Tempête de Dragon",
         tip: achievementsdailytips[900021]
+      },
+      {
+        id: 900022,
+        name: "Marionnette détraquée",
+        tip: achievementsdailytips[900022]
+      },
+      {
+        id: 900023,
+        name: "Autre",
+        tip: achievementsdailytips[900023]
       },
     ]
 
