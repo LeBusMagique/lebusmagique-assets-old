@@ -1,5 +1,8 @@
-$color1: rgba(13, 123, 111, 1)!important; // Couleur 1 foncée 2
-$color2: rgba(8, 197, 182, 1)!important; // Couleur 2 clair
+$color1: rgba(13, 123, 111, 1)!important; // 2022
+$color2: rgba(8, 197, 182, 1)!important; // 2022
+$color18: rgba(25, 163, 174, 1)!important; // 2022
+$color19: rgba(27, 216, 201, 1)!important; // 2022
+$color20: rgba(13, 123, 111, 1)!important; // 2022
 $color3: rgba(86, 102, 135, 0.7)!important; // Couleur 2 clair transparente
 $color4: rgba(128, 135, 218, 1)!important; // Titre H1H2 Clair
 $color5: rgba(87, 116, 157, 1)!important; // Titre H3 -Clair
@@ -18,11 +21,11 @@ $color17: rgba(86, 102, 135, 0.7); // Couleur 2 clair transparente
 // Image footer : https://www.lebusmagique.fr/medias/images/bottom-graphics-givre-tiny.png
 
 body {
-	background: url("https://www.lebusmagique.fr/medias/images/the-alpine-blizzard-compressed.jpg") no-repeat bottom fixed;
+	background: url("https://www.lebusmagique.fr/medias/images/skiffs-compressed.jpg") no-repeat bottom fixed;
 	background-size: cover;
 }
 #header-buttons {
-  background-image: url("https://www.lebusmagique.fr/medias/images/the-alpine-blizzard-compressed.jpg") !important;
+  background-image: url("https://www.lebusmagique.fr/medias/images/skiffs-compressed.jpg") !important;
   background-position: center top;
   background-size: cover;
 }
@@ -45,7 +48,7 @@ body {
 border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche*/
 }
 .navbar-nav .subnav-menu {
-    background-color: $color2; /* 2019 Barre gauche menu déroulé*/
+    background-color: $color18; /* 2022 */
 }
 .navbar .nav > li > a {
   background-color:$color13; /* menu h plus clair lors du passage de la souris */
@@ -259,4 +262,14 @@ select, textarea, input[type="text"], input[type="date"], input[type="password"]
 
 #header {
 	background-image: linear-gradient(to right,transparent,#08C5B6);
+}
+a {
+	color: $color19;
+}
+a:hover, a:focus {
+	color: $color20;
+}
+.navbar-nav .subnav-menu>li>a:hover, .navbar-nav .subnav-menu>li>a:focus, .navbar-nav .subnav-menu>.open>[data-toggle="subnav"], .navbar-nav .subnav-menu>.active>a{
+	background-color: $color20;
+	color: $color19;
 }
