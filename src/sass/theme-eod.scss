@@ -47,16 +47,15 @@ body {
 #header .open [data-toggle="dropdown"]:after {
 border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche*/
 }
+
 .navbar-nav .subnav-menu {
     background-color: $color18; /* 2022 */
 }
-.navbar .nav > li > a {
-  background-color:$color13; /* menu h plus clair lors du passage de la souris */
-}
+
 #readingprogress > div {
     background: $color2; /* couleur qui avance sur la ligne sous menu au defilement */
 }
-/* */
+/*
 .navbar-nav .subnav-menu > li > a {
     color: $color13;
 }
@@ -95,7 +94,7 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 
 .navbar .dropdown-menu {
   background-color: $color2;
-}
+} */
 
 .btn:hover,
 .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:hover,
