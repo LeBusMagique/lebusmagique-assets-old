@@ -237,12 +237,13 @@ a:hover, a:focus {
 	background-color: $color22;
 }
 }
-#header .navbar-search {
+/* Recherche header */
+#header .dropdown-menu {
 	background-color: $color18;
 }
 #header .open [data-toggle="dropdown"]:after {
 border-bottom: 8px solid $color18;
 }
-select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"]{
+select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"] {
 	background-color: $color20;
 }
