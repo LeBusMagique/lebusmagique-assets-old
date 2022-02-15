@@ -3,6 +3,8 @@ $color2: rgba(8, 197, 182, 1)!important; // 2022
 $color18: rgba(25, 163, 174, 1)!important; // 2022
 $color19: rgba(27, 216, 201, 1)!important; // 2022
 $color20: rgba(13, 123, 111, 1)!important; // 2022
+$color21: rgba(0, 0, 0, 0)!important; //2022 BLANC
+$color22: rgba(0, 0, 0, 1)!important; //2022 NOIR
 $color3: rgba(86, 102, 135, 0.7)!important; // Couleur 2 clair transparente
 $color4: rgba(128, 135, 218, 1)!important; // Titre H1H2 Clair
 $color5: rgba(87, 116, 157, 1)!important; // Titre H3 -Clair
@@ -14,7 +16,7 @@ $color10: rgba(100, 155, 189, 1)!important; // Couleur (+) news, date et épingl
 $color11: rgba(86, 102, 135, 0.5)!important; // Couleur 2 plus clair fond des news, événements, twitch
 $color12: rgba(255, 255, 255, 0)!important; // Couleur fond du flux rss page d'accueil
 $color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier + texte sous menu h
-$color14: rgba(255, 255, 255, 1)!important; // Couleur liens dans le menu BLANC
+$color14: rgba(255, 255, 255, 1)!important; // Couleur liens dans le menu BLANC 2022
 $color15: rgba(21, 28, 41, 0.8)!important; // couleur fond des listes déroulantes de formulaire
 $color16: rgba(43, 61, 95, 1); // Couleur 1 foncée
 $color17: rgba(86, 102, 135, 0.7); // Couleur 2 clair transparente
@@ -225,13 +227,17 @@ a {
 a:hover, a:focus {
 	color: $color20;
 }
+.navbar-nav>li>a:hover, .navbar-nav>li>a:focus, .navbar-nav>.active>a, .navbar-nav>.open>[data-toggle="subnav"]{
+	background-color: $color21;
+}
 .navbar-nav .subnav-menu>li>a:hover, .navbar-nav .subnav-menu>li>a:focus, .navbar-nav .subnav-menu>.open>[data-toggle="subnav"], .navbar-nav .subnav-menu>.active>a{
 	background-color: $color20;
 	color: $color19;
 }
-.navbar-nav>li>a, .social-links-list a {
+.navbar-nav>li>a, .navbar-nav .subnav-menu>li>a, .social-links-list a {
 	color: $color14; /* BLANC */
 }
+@media only screen and (min-width: 1200px){
 .navbar-nav>li>a:before {
-	background-color: none !important;
-}
+	background-color: $color22;
+}}
