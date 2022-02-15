@@ -227,11 +227,7 @@ a {
 a:hover, a:focus {
 	color: $color20;
 }
-<<<<<<< HEAD
 .navbar-nav>li>a:hover, .navbar-nav>li>a:focus, .navbar-nav>.active>a, .navbar-nav>.open>[data-toggle="subnav"]{
-=======
-.navbar-nav>li>a:hover, .navbar-nav>li>a:focus, .navbar-nav>.active>a, .navbar-nav>.open>[data-toggle="subnav"]
->>>>>>> 456254e6b5c206096204214320652d00faeba98b
 	background-color: $color21;
 }
 .navbar-nav .subnav-menu>li>a:hover, .navbar-nav .subnav-menu>li>a:focus, .navbar-nav .subnav-menu>.open>[data-toggle="subnav"], .navbar-nav .subnav-menu>.active>a{
@@ -241,7 +237,8 @@ a:hover, a:focus {
 .navbar-nav>li>a, .navbar-nav .subnav-menu>li>a, .social-links-list a {
 	color: $color14; /* BLANC */
 }
-@media only screen and (min-width: 1200px){
+@media only screen and (min-width: 1200px) {
 .navbar-nav>li>a:before {
 	background-color: $color22;
-}}
+}
+}
