@@ -56,6 +56,7 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 #wrapper .btn,
 #wrapper .btn-link,
 #wrapper .btn-primary,
+#wrapper .btn-primary.disabled,
 #wrapper .btn-primary[disabled],
 #wrapper .btn.disabled,
 #wrapper .btn[disabled],
@@ -70,6 +71,7 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 }
 #wrapper .btn:hover,
 #wrapper .btn-link:hover,
+#wrapper .btn-primary:hover,
 #wrapper .btn-primary.disabled:hover,
 #wrapper .btn-primary[disabled]:hover,
 #wrapper .btn.disabled:hover,
