@@ -5,6 +5,7 @@ $color19: rgba(27, 216, 201, 1)!important; // 2022
 $color20: rgba(13, 123, 111, 1)!important; // 2022
 $color21: rgba(0, 0, 0, 0)!important; //2022 BLANC
 $color22: rgba(0, 0, 0, 1)!important; //2022 NOIR
+$color23: rgba(0, 0, 0, 0.5)!important; //2022 NOIR
 $color3: rgba(86, 102, 135, 0.7)!important; // Couleur 2 clair transparente
 $color4: rgba(128, 135, 218, 1)!important; // Titre H1H2 Clair
 $color5: rgba(87, 116, 157, 1)!important; // Titre H3 -Clair
@@ -83,6 +84,9 @@ background-color: $color1;
 color: $color19;
 }
 
+.btn-primary:before {
+    background-color: $color23;
+}
 
 .sidebar .widget-title {
   background-color: $color2; /* test 1502 */
