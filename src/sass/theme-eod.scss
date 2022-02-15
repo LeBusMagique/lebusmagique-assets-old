@@ -1,5 +1,5 @@
-$color1: rgba(43, 61, 95, 1)!important; // Couleur 1 foncée
-$color2: rgba(86, 102, 135, 1)!important; // Couleur 2 clair
+$color1: rgba(13, 123, 111, 1)!important; // Couleur 1 foncée 2
+$color2: rgba(8, 197, 182, 1)!important; // Couleur 2 clair
 $color3: rgba(86, 102, 135, 0.7)!important; // Couleur 2 clair transparente
 $color4: rgba(128, 135, 218, 1)!important; // Titre H1H2 Clair
 $color5: rgba(87, 116, 157, 1)!important; // Titre H3 -Clair
@@ -255,4 +255,8 @@ select, textarea, input[type="text"], input[type="date"], input[type="password"]
 /* fond des lignes et colonne surbrillance*/
 .row-highlighted, .column-highlighted .column, .column-highlighted.column, .bordered.column {
 	background-color: $color3;
+}
+
+#header {
+	background-image: linear-gradient(to right,transparent,#08C5B6);
 }
