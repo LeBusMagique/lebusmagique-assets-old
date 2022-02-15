@@ -41,9 +41,6 @@ body {
 ::-webkit-scrollbar-track {
     background: $color2;
 }
-#header .open [data-toggle="dropdown"]:after {
-border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche*/
-}
 
 .navbar-nav .subnav-menu {
     background-color: $color18; /* 2022 */
@@ -209,10 +206,6 @@ a.rarity_basic {
 .modal-overlay.in .modal {
     background-color: $color2;
 }
-/* Fond des listes déroulantes */
-select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"]{
-	background-color: $color15;
-}
 
 /* fond des lignes et colonne surbrillance*/
 .row-highlighted, .column-highlighted .column, .column-highlighted.column, .bordered.column {
@@ -243,4 +236,13 @@ a:hover, a:focus {
 .navbar-nav>li>a:before {
 	background-color: $color22;
 }
+}
+#header .navbar-search {
+	background-color: $color18;
+}
+#header .open [data-toggle="dropdown"]:after {
+border-bottom: 8px solid $color18;
+}
+select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"]{
+	background-color: $color20;
 }
