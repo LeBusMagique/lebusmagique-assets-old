@@ -1,5 +1,5 @@
-$color1: rgba(13, 123, 111, 1)!important; // 2022
-$color2: rgba(8, 197, 182, 1)!important; // 2022
+$color1: rgba(13, 123, 111, 1)!important; // 2022 FONCE
+$color2: rgba(8, 197, 182, 1)!important; // 2022 CLAIR
 $color18: rgba(25, 163, 174, 1)!important; // 2022
 $color19: rgba(27, 216, 201, 1)!important; // 2022
 $color20: rgba(13, 123, 111, 1)!important; // 2022
@@ -23,12 +23,12 @@ $color17: rgba(86, 102, 135, 0.7); // Couleur 2 clair transparente
 // Image footer : https://www.lebusmagique.fr/medias/images/bottom-graphics-givre-tiny.png
 
 body {
-	background: url("https://www.lebusmagique.fr/medias/images/skiffs-compressed.jpg") no-repeat bottom fixed;
+	background: url("https://www.lebusmagique.fr/medias/images/shingjea-05-concept02-compressed.jpg") no-repeat bottom fixed;
 	background-size: cover;
 }
 #header-buttons {
 	color: $color19;
-  background-image: url("https://www.lebusmagique.fr/medias/images/skiffs-compressed.jpg") !important;
+  background-image: url("https://www.lebusmagique.fr/medias/images/shingjea-05-concept02-compressed.jpg") !important;
   background-position: center top;
   background-size: cover;
 }
@@ -74,7 +74,7 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 }
 
 .event-button, .btntimer {
-  background-color: $color1; /* couleur foncé de surlignement du menu h */
+  background-color: $color2; /* test 1502 */
 }
 
 .btn-primary,
@@ -86,14 +86,14 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 }
 
 .sidebar .widget-title {
-  background-color: $color1; /* couleur foncé de surlignement du menu h */
+  background-color: $color2; /* test 1502 */
 }
 
 .thumbnail .item-infos,
 .view-blog .items-container .item-blog .item-infos,
 .blog-items .item-blog .item-infos,
 .view-pages .widget-blog-bloc .item-infos {
-  background-color: $color1; /* couleur foncé de haut de news */
+  background-color: $color2; /* test 1502 */
 }
 
 /* Titres news et agenda normal et hover */
@@ -101,15 +101,15 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 .view-blog > .items-container .item-blog .media-heading a,
 .blog-items .item-blog .media-heading a,
 .view-pages .widget-blog-bloc .item-blog .media-heading a{
-  color:$color2; /* couleur texte clair de titre news page accueil */
+  color:$color1; /* test 1502 */
 }
 
 .sidebar .media-heading a {
-  color:$color2;
+  color:$color1; /* test 1502 */
 }
 
 .sidebar .media-heading a:hover {
-  color:$color1;
+  color:$color2; /* test 1502 */
 }
 /* 2019 TITRES */
 h1, h1 a, h1 a:hover, h1 a:visited, h3.media-heading a {
