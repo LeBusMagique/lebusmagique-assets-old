@@ -39,12 +39,6 @@ body {
 ::-webkit-scrollbar-track {
     background: $color2;
 }
-.navbar-nav > li > a:before {
-	background-color:  $color2; /* 2019 Barre supérieure menu déroulé*/
-}
-.navbar-nav > .subnav > .subnav-menu:before {
-	border-bottom-color:  $color2; /* 2019 Flêche supérieure menu déroulé */
-}
 #header .open [data-toggle="dropdown"]:after {
 border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche*/
 }
@@ -56,95 +50,182 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 #readingprogress > div {
     background: $color2; /* couleur qui avance sur la ligne sous menu au defilement */
 }
-/*
-.navbar-nav .subnav-menu > li > a {
-    color: $color13;
-}
-.navbar-nav .subnav-menu > li > a:hover, .navbar-nav .subnav-menu > li > a:active {
-    color: $color14;
-}
-.navbar .dropdown-menu > li:hover {
-  background-color:$color3;
+
+.btn:hover,
+.lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:hover,
+.next-twitch .twitch-btn:hover {
+  background-color: $color17;
 }
 
-.navbar .nav > li > a:focus,
-.navbar .nav > li > a:hover,
-.navbar .nav > li:hover > a {
-  background-color: $color10;
+.btn,
+.btn-link,
+.btn.disabled,
+.btn.disabled:hover,
+.btn[disabled],
+.btn[disabled]:hover,
+.input-append .add-on,
+.input-prepend .add-on,
+.lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button,
+.next-twitch .twitch-btn {
+  background-color: $color16; /* couleur foncé de surlignement du menu h */
+	color: $color19;
 }
 
-.navbar .dropdown-menu > li.active,
-.navbar .dropdown-menu > li:hover,
-.navbar .dropdown-menu > li:focus,
-.navbar .dropdown-submenu:hover,
-.navbar .dropdown-submenu:focus{
-  background-color: $color3;
+.event-button, .btntimer {
+  background-color: $color1; /* couleur foncé de surlignement du menu h */
 }
-.navbar .nav > li > a,
-.navbar .nav > li > a {
+
+.btn-primary,
+.btn-primary.disabled:hover,
+.btn-primary[disabled],
+.btn-primary[disabled]:hover {
+  background-color: $color16; /* couleur foncé de surlignement du menu h */
+	color: $color19;
+}
+
+.sidebar .widget-title {
+  background-color: $color1; /* couleur foncé de surlignement du menu h */
+}
+
+.thumbnail .item-infos,
+.view-blog .items-container .item-blog .item-infos,
+.blog-items .item-blog .item-infos,
+.view-pages .widget-blog-bloc .item-infos {
+  background-color: $color1; /* couleur foncé de haut de news */
+}
+
+/* Titres news et agenda normal et hover */
+.content .thumbnail-title a,
+.view-blog > .items-container .item-blog .media-heading a,
+.blog-items .item-blog .media-heading a,
+.view-pages .widget-blog-bloc .item-blog .media-heading a{
+  color:$color2; /* couleur texte clair de titre news page accueil */
+}
+
+.sidebar .media-heading a {
+  color:$color2;
+}
+
+.sidebar .media-heading a:hover {
+  color:$color1;
+}
+/* 2019 TITRES */
+h1, h1 a, h1 a:hover, h1 a:visited, h3.media-heading a {
+  color: $color10;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
+}
+ /* $color1 */
+h2:not(.name), .h2, h2 a, h2 a:hover, h2 a:visited, p.media-heading a, .carousel-caption .h3, .h3 {
+  color: $color4;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
+}
+ /* $color0 */
+h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, .panel-heading a:hover, .panel-heading a:focus, .view-members .media-heading p, .lebusmagique-raidplanner .raidplanner-title, #bottom-site h4 {
+  color: $color5;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
+}
+ /* $color1 */
+#content h4, .h4, h4 a, li.rss_item > a.item_title {
+  color: $color6;
+      text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
+}
+h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-content>p.media-heading {
+  color: $color7;
+}
+/* FIN TITRES */
+table tr > th {
   background-color: $color1;
 }
 
-.navbar .btn-navbar {
-  background-color: $color1;
+table,
+table td,
+.table td {
+  border: 1px solid $color8;
+}
+#content {
+  background-color: $color9; /* 2019 Fond du contenu + sidebar */
+}
+@media only screen and (min-width: 1200px){
+#sidebar-wrapper {
+    padding: 10px 10px 20px 10px!important;
+}
+#main {
+    padding: 20px 10px 20px 10px!important;
+}
+}
+.media-date {
+	color: $color14; /* 2019 Texte date blog */
+}
+.media-object > a > .mask, .badge:not([class*="bg-"]) {
+	background-color: $color10; /* 2019 Couleur (+) news et date */
+}
+.media-blog .media-date:before {
+    border: 12px solid $color10; /* 2019 Couleur news coin date */
+	border-left-color: transparent!important;
+    border-bottom-color: transparent!important;
+}
+.sticky {
+background-color: $color10; /* 2019 Couleur news épingle haut */
+}
+.sticky:after {
+	border: .75rem solid $color10; /* 2019 Couleur news épingle bas */
+	border-bottom-color: transparent!important;
+}
+.media-stacked>.media, .media-stacked>.media:not(:last-child), .lebusmagique-raidplanner, .next-twitch {
+    border: 1px solid $color10;
+}
+.media-blog li.media, .lebusmagique-raidplanner, .next-twitch, #member-toolbar ul.dropdown-menu {
+    background-color: $color11;
+}
+li.rss_item {
+    background-color: $color12;
+}
+/* Fin 2019*/
+.rarity_basic,
+a.rarity_basic {
+  color: $color13; /* ok */
 }
 
-.navbar {
+.widget_tags a:hover{
   background-color: $color1;
 }
+/*Quantcast*/
+.qc-cmp2-persistent-link {
+    background-color:  $color2;
+}
+.qc-cmp2-small-toggle.qc-cmp2-toggle-on,
+.qc-cmp2-toggle.qc-cmp2-toggle-on {
+	    background-color:  $color2;
+	    border-color:  $color2;
+}
+.qc-cmp2-ui {
+	    background-color:  $color2;
+}
+/* Fond des overlay commentaire */
+.modal-overlay.in .modal {
+    background-color: $color2;
+}
+/* Fond des listes déroulantes */
+select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"]{
+	background-color: $color15;
+}
 
-.navbar .dropdown-menu {
-  background-color: $color2;
-} */
+/* fond des lignes et colonne surbrillance*/
+.row-highlighted, .column-highlighted .column, .column-highlighted.column, .bordered.column {
+	background-color: $color3;
+}
 
-:root {
-    --body-bg-color: #19A3AE !important;
-    --body-bg-color-darken: #1798a2 !important;
-    --font-color: #FFF !important;
-    --font-muted: #fff !important;
-    --font-muted-darken: #ededed !important;
-    --font-family: 'Open Sans' !important;
-    --font-size: 16px !important;
-    --line-height-base: 1.42857143 !important;
-    --line-height-computed: 22px !important;
-    --headings-font-color: #1BD8C9 !important;
-    --headings-font-family: 'Bangers' !important;
-    --headings-font-weight: 400 !important;
-    --link-color: #1BD8C9 !important;
-    --link-decoration: none !important;
-    --link-hover-color: #0D7B6F !important;
-    --link-hover-decoration: none !important;
-    --component-bg-color: rgba(0,0,0,0) !important;
-    --component-border-color: #E9E9E9 !important;
-    --component-padding-v: 6px !important;
-    --component-padding-h: 10px !important;
-    --input-bg-color: rgba(0,0,0,0) !important;
-    --input-border-color: #E9E9E9 !important;
-    --input-border-width: 1px !important;
-    --input-color: #FFF !important;
-    --input-placeholder-color: #fff !important;
-    --input-padding-v: 6px !important;
-    --input-padding-h: 10px !important;
-    --input-icon-valid: url(data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='rgba(139,195,74,1)' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e);
-    --input-icon-invalid: url(data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='rgba(244,67,54,1)' viewBox='-2 -2 7 7'%3e%3cpath stroke='rgba(244,67,54,1)' d='M0 0l3 3m0-3L0 3'/%3e%3ccircle r='.5'/%3e%3ccircle cx='3' r='.5'/%3e%3ccircle cy='3' r='.5'/%3e%3ccircle cx='3' cy='3' r='.5'/%3e%3c/svg%3E);
-    --alert-font-color: rgba(255,255,255,1);
-    --info-color: rgba(33,150,243,1);
-    --info-color-darken: rgba(31,140,226,1);
-    --error-color: rgba(244,67,54,1);
-    --error-color-darken: rgba(227,62,50,1);
-    --primary-color: rgba(16,83,143,.64);
-    --primary-color-darken: rgba(15,77,133,.64);
-    --success-color: rgba(139,195,74,1);
-    --success-color-darken: rgba(129,181,69,1);
-    --warning-color: rgba(255,152,0,1);
-    --warning-color-darken: rgba(237,141,0,1);
-    --avatar-format-w: 80px;
-    --thumbnail-format-w: 180px;
-    --carousel-bg: rgba(0,0,0,1);
-    --carousel-height: 500px;
-    --carousel-control-color: var(--font-color);
-    --carousel-caption-color: var(--font-color);
-    --carousel-caption-bg: rgba(0,0,0,.5);
-    --carousel-filmstrip-bg: rgba(0,0,0,1);
-    --carousel-filmstrip-navigation: var(--font-color);
-	}
+#header {
+	background-color: $color1;
+	background-image: linear-gradient(to right,transparent,#08C5B6);
+}
+a {
+	color: $color19;
+}
+a:hover, a:focus {
+	color: $color20;
+}
+.navbar-nav .subnav-menu>li>a:hover, .navbar-nav .subnav-menu>li>a:focus, .navbar-nav .subnav-menu>.open>[data-toggle="subnav"], .navbar-nav .subnav-menu>.active>a{
+	background-color: $color20;
+	color: $color19;
+}
