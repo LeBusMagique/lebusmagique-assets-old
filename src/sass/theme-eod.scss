@@ -25,6 +25,7 @@ body {
 	background-size: cover;
 }
 #header-buttons {
+	color: $color19;
   background-image: url("https://www.lebusmagique.fr/medias/images/skiffs-compressed.jpg") !important;
   background-position: center top;
   background-size: cover;
@@ -113,6 +114,7 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button,
 .next-twitch .twitch-btn {
   background-color: $color16; /* couleur foncé de surlignement du menu h */
+	color: $color19;
 }
 
 .event-button, .btntimer {
@@ -124,7 +126,7 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 .btn-primary[disabled],
 .btn-primary[disabled]:hover {
   background-color: $color16; /* couleur foncé de surlignement du menu h */
-	color: $color10;
+	color: $color19;
 }
 
 .sidebar .widget-title {
@@ -272,3 +274,54 @@ a:hover, a:focus {
 	background-color: $color20;
 	color: $color19;
 }
+:root {
+    --body-bg-color: #19A3AE !important;
+    --body-bg-color-darken: #1798a2!important;
+    --font-color: #FFF!important;
+    --font-muted: #fff!important;
+    --font-muted-darken: #ededed!important;
+    --font-family: 'Open Sans'!important;
+    --font-size: 16px!important;
+    --line-height-base: 1.42857143!important;
+    --line-height-computed: 22px!important;
+    --headings-font-color: #1BD8C9!important;
+    --headings-font-family: 'Bangers'!important;
+    --headings-font-weight: 400!important;
+    --link-color: #1BD8C9!important;
+    --link-decoration: none!important;
+    --link-hover-color: #0D7B6F!important;
+    --link-hover-decoration: none!important;
+    --component-bg-color: rgba(0,0,0,0)!important;
+    --component-border-color: #E9E9E9!important;
+    --component-padding-v: 6px!important;
+    --component-padding-h: 10px!important;
+    --input-bg-color: rgba(0,0,0,0)!important;
+    --input-border-color: #E9E9E9!important;
+    --input-border-width: 1px!important;
+    --input-color: #FFF!important;
+    --input-placeholder-color: #fff!important;
+    --input-padding-v: 6px!important;
+    --input-padding-h: 10px!important;
+    --input-icon-valid: url(data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='rgba(139,195,74,1)' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3e%3c/svg%3e);
+    --input-icon-invalid: url(data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='rgba(244,67,54,1)' viewBox='-2 -2 7 7'%3e%3cpath stroke='rgba(244,67,54,1)' d='M0 0l3 3m0-3L0 3'/%3e%3ccircle r='.5'/%3e%3ccircle cx='3' r='.5'/%3e%3ccircle cy='3' r='.5'/%3e%3ccircle cx='3' cy='3' r='.5'/%3e%3c/svg%3E);
+    --alert-font-color: rgba(255,255,255,1);
+    --info-color: rgba(33,150,243,1);
+    --info-color-darken: rgba(31,140,226,1);
+    --error-color: rgba(244,67,54,1);
+    --error-color-darken: rgba(227,62,50,1);
+    --primary-color: rgba(16,83,143,.64);
+    --primary-color-darken: rgba(15,77,133,.64);
+    --success-color: rgba(139,195,74,1);
+    --success-color-darken: rgba(129,181,69,1);
+    --warning-color: rgba(255,152,0,1);
+    --warning-color-darken: rgba(237,141,0,1);
+    --avatar-format-w: 80px;
+    --thumbnail-format-w: 180px;
+    --carousel-bg: rgba(0,0,0,1);
+    --carousel-height: 500px;
+    --carousel-control-color: var(--font-color);
+    --carousel-caption-color: var(--font-color);
+    --carousel-caption-bg: rgba(0,0,0,.5);
+    --carousel-filmstrip-bg: rgba(0,0,0,1);
+    --carousel-filmstrip-navigation: var(--font-color);
+	}
