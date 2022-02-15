@@ -52,28 +52,38 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
 #readingprogress > div {
     background: $color2; /* couleur qui avance sur la ligne sous menu au defilement */
 }
-
-/*
-.btn:hover,
-.lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:hover,
-.next-twitch .twitch-btn:hover {
-  background-color: $color17;
-}
-
-.btn,
-.btn-link,
-.btn.disabled,
-.btn.disabled:hover,
-.btn[disabled],
-.btn[disabled]:hover,
-.input-append .add-on,
-.input-prepend .add-on,
-.lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button,
-.next-twitch .twitch-btn {
-  background-color: $color16;
+/* bouton 2022 */
+#wrapper .btn,
+#wrapper .btn-link,
+#wrapper .btn-primary,
+#wrapper .btn-primary[disabled],
+#wrapper .btn.disabled,
+#wrapper .btn[disabled],
+#wrapper .btntimer,
+#wrapper .input-append .add-on,
+#wrapper .input-prepend .add-on,
+#wrapper .event-button,
+#wrapper .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button,
+#wrapper .next-twitch .twitch-btn {
+	background-color: $color2;
 	color: $color21;
 }
-*/
+#wrapper .btn:hover,
+#wrapper .btn-link:hover,
+#wrapper .btn-primary.disabled:hover,
+#wrapper .btn-primary[disabled]:hover,
+#wrapper .btn.disabled:hover,
+#wrapper .btn[disabled]:hover,
+#wrapper .btntimer:hover,
+#wrapper .input-append .add-on:hover,
+#wrapper .input-prepend .add-on:hover,
+#wrapper .event-button:hover,
+#wrapper .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:hover,
+#wrapper .next-twitch .twitch-btn:hover {
+background-color: $color1;
+color: $color19;
+}
+
 
 .sidebar .widget-title {
   background-color: $color2; /* test 1502 */
@@ -231,34 +241,4 @@ a:hover, a:focus {
 .navbar-nav>li>a:before {
 	background-color: $color22;
 }
-}
-.btn,
-.btn-link,
-.btn-primary,
-.btn-primary[disabled],
-.btn.disabled,
-.btn[disabled],
-.btntimer,
-.input-append .add-on,
-.input-prepend .add-on,
-.event-button,
-.lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button,
-.next-twitch .twitch-btn {
-	background-color: $color2;
-	color: $color21;
-}
-.btn:hover,
-.btn-link:hover,
-.btn-primary.disabled:hover,
-.btn-primary[disabled]:hover,
-.btn.disabled:hover,
-.btn[disabled]:hover,
-.btntimer:hover,
-.input-append .add-on:hover,
-.input-prepend .add-on:hover,
-.event-button:hover,
-.lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:hover,
-.next-twitch .twitch-btn:hover {
-background-color: $color1;
-color: $color19;
 }
