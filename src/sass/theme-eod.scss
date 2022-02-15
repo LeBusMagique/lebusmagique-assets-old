@@ -14,7 +14,7 @@ $color10: rgba(100, 155, 189, 1)!important; // Couleur (+) news, date et épingl
 $color11: rgba(86, 102, 135, 0.5)!important; // Couleur 2 plus clair fond des news, événements, twitch
 $color12: rgba(255, 255, 255, 0)!important; // Couleur fond du flux rss page d'accueil
 $color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier + texte sous menu h
-$color14: rgba(255, 255, 255, 1)!important; // Couleur liens dans le menu
+$color14: rgba(255, 255, 255, 1)!important; // Couleur liens dans le menu BLANC
 $color15: rgba(21, 28, 41, 0.8)!important; // couleur fond des listes déroulantes de formulaire
 $color16: rgba(43, 61, 95, 1); // Couleur 1 foncée
 $color17: rgba(86, 102, 135, 0.7); // Couleur 2 clair transparente
@@ -214,7 +214,7 @@ select, textarea, input[type="text"], input[type="date"], input[type="password"]
 .row-highlighted, .column-highlighted .column, .column-highlighted.column, .bordered.column {
 	background-color: $color3;
 }
-
+/* 2022 */
 #header {
 	background-color: $color1;
 	background-image: linear-gradient(to right,transparent,#08C5B6);
@@ -228,4 +228,10 @@ a:hover, a:focus {
 .navbar-nav .subnav-menu>li>a:hover, .navbar-nav .subnav-menu>li>a:focus, .navbar-nav .subnav-menu>.open>[data-toggle="subnav"], .navbar-nav .subnav-menu>.active>a{
 	background-color: $color20;
 	color: $color19;
+}
+.navbar-nav>li>a, .social-links-list a {
+	color: $color14; /* BLANC */
+}
+.navbar-nav>li>a:before {
+	background-color: none !important;
 }
