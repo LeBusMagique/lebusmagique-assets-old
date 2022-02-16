@@ -3,9 +3,11 @@ $color2: rgba(8, 197, 182, 1)!important; // 2022 CLAIR
 $color18: rgba(25, 163, 174, 1)!important; // 2022
 $color19: rgba(27, 216, 201, 1)!important; // 2022
 $color20: rgba(13, 123, 111, 1)!important; // 2022
+$color32: rgba(13, 123, 111, 0.7)!important; // 2022
 $color21: rgba(0, 0, 0, 0)!important; //2022 BLANC
 $color22: rgba(0, 0, 0, 1)!important; //2022 NOIR
 $color23: rgba(0, 0, 0, 0.5)!important; //2022 NOIR
+$color24: rgba(236, 183, 254, 1)!important; //2022 NOIR
 $color3: rgba(86, 102, 135, 0.7)!important; // Couleur 2 clair transparente
 $color4: rgba(128, 135, 218, 1)!important; // Titre H1H2 Clair
 $color5: rgba(87, 116, 157, 1)!important; // Titre H3 -Clair
@@ -158,33 +160,7 @@ table td,
     padding: 20px 10px 20px 10px!important;
 }
 }
-.media-date {
-	color: $color14; /* 2019 Texte date blog */
-}
-.media-object > a > .mask, .badge:not([class*="bg-"]) {
-	background-color: $color10; /* 2019 Couleur (+) news et date */
-}
-.media-blog .media-date:before {
-    border: 12px solid $color10; /* 2019 Couleur news coin date */
-	border-left-color: transparent!important;
-    border-bottom-color: transparent!important;
-}
-.sticky {
-background-color: $color10; /* 2019 Couleur news épingle haut */
-}
-.sticky:after {
-	border: .75rem solid $color10; /* 2019 Couleur news épingle bas */
-	border-bottom-color: transparent!important;
-}
-.media-stacked>.media, .media-stacked>.media:not(:last-child), .lebusmagique-raidplanner, .next-twitch {
-    border: 1px solid $color10;
-}
-.media-blog li.media, .lebusmagique-raidplanner, .next-twitch, #member-toolbar ul.dropdown-menu {
-    background-color: $color11;
-}
-li.rss_item {
-    background-color: $color12;
-}
+
 /* Fin 2019*/
 .rarity_basic,
 a.rarity_basic {
@@ -250,4 +226,32 @@ border-bottom: 8px solid $color18;
 }
 select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"] {
 	background-color: $color20;
+}
+/* Page d'accueil news + elements */
+/* Date */
+.media-date {
+	color: $color24;
+}
+.media-object > a > .mask, .badge:not([class*="bg-"]) {
+	background-color: $color24;
+}
+.media-blog .media-date:before {
+    border: 12px solid $color24;
+	border-left-color: transparent!important;
+    border-bottom-color: transparent!important;
+}
+/* Epingle */
+.sticky {
+background-color: $color24;
+}
+.sticky:after {
+	border: .75rem solid $color24;
+	border-bottom-color: transparent!important;
+}
+/* Fond et bordures */
+.media-stacked>.media, .media-stacked>.media:not(:last-child), .lebusmagique-raidplanner, .next-twitch {
+    border: 2px solid $color2;
+}
+.media-blog li.media, .lebusmagique-raidplanner, .next-twitch, li.rss_item, #member-toolbar ul.dropdown-menu {
+    background-color: $color32;
 }
