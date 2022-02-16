@@ -52,6 +52,11 @@ body {
 .navbar-nav .subnav-menu {
     background-color: $color18; /* 2022 */
 }
+@media only screen and (max-width: 1199px) {
+#menu.contains-brand .navbar-nav {
+	background-color: $color2;
+}
+}
 
 #readingprogress > div {
     background: $color2; /* couleur qui avance sur la ligne sous menu au defilement */
