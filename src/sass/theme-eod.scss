@@ -149,11 +149,9 @@ h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-
 }
 /* FIN TITRES */
 /* Fond page */
-#main {
-  background-color: $color9;
-}
-#welcome_index > #main {
-	background-color: transparent!important;
+
+body:not(.default) #main {
+	background-color: $color9;
 }
 
 table tr > th {
