@@ -1,7 +1,7 @@
-$color1: rgba(13, 123, 111, 1)!important; // 2022 FONCE
-$color2: rgba(8, 197, 182, 1)!important; // 2022 CLAIR
-$color18: rgba(25, 163, 174, 1)!important; // 2022
-$color19: rgba(27, 216, 201, 1)!important; // 2022
+$color1: rgba(13, 123, 111, 1)!important; // 2022 FONCE VERT
+$color2: rgba(8, 197, 182, 1)!important; // 2022 CLAIR VERT
+$color18: rgba(25, 163, 174, 1)!important; // 2022 TURQUOISE
+$color19: rgba(27, 216, 201, 1)!important; // 2022 TURQOISE PLUS CLAIR
 $color20: rgba(13, 123, 111, 1)!important; // 2022
 $color32: rgba(13, 123, 111, 0.7)!important; // 2022
 $color21: rgba(0, 0, 0, 0)!important; //2022 BLANC
@@ -124,21 +124,21 @@ h1, h1 a, h1 a:hover, h1 a:visited, h3.media-heading a {
 }
  /* $color1 */
 h2:not(.name), .h2, h2 a, h2 a:hover, h2 a:visited, p.media-heading a, .carousel-caption .h3, .h3 {
-  color: $color2;
+  color: $color25;
       text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* $color0 */
 h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, .panel-heading a:hover, .panel-heading a:focus, .view-members .media-heading p, .lebusmagique-raidplanner .raidplanner-title, #bottom-site h4 {
-  color: $color1;
+  color: $color24;
       text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* $color1 */
 #content h4, .h4, h4 a, li.rss_item > a.item_title {
-  color: $color25;
+  color: $color19;
       text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
 h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-content>p.media-heading {
-  color: $color24;
+  color: $color2;
 }
 /* FIN TITRES */
 table tr > th {
@@ -231,7 +231,7 @@ select, textarea, input[type="text"], input[type="date"], input[type="password"]
 /* Page d'accueil news + elements */
 /* Date */
 .media-date {
-	color: $color24;
+	/* color: $color24; couleur texte date */
 }
 .media-object > a > .mask, .badge:not([class*="bg-"]) {
 	background-color: $color24;
@@ -253,6 +253,6 @@ background-color: $color24;
 .media-stacked>.media, .media-stacked>.media:not(:last-child), .lebusmagique-raidplanner, .next-twitch {
     border: 2px solid $color2;
 }
-.media-blog li.media, .lebusmagique-raidplanner, .next-twitch, li.rss_item, #member-toolbar ul.dropdown-menu {
+.media-blog li.media, .lebusmagique-raidplanner, .next-twitch, li.rss_item, #member-toolbar ul.dropdown-menu, .media-stacked:not(.media-blog)>.media, .media-rss:not(.media-blog)>.media {
     background-color: $color32;
 }
