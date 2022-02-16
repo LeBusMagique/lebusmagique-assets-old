@@ -118,8 +118,8 @@ color: $color19;
   color:$color2; /* test 1502 */
 }
 /* 2019 TITRES */
-h1, h1 a, h1 a:hover, h1 a:visited, h3.media-heading a {
-  color: $color18;
+h1, h1 a, h1 a:hover, h1 a:visited {
+  color: $color24;
       text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* $color1 */
@@ -128,17 +128,17 @@ h2:not(.name), .h2, h2 a, h2 a:hover, h2 a:visited, p.media-heading a, .carousel
       text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* $color0 */
-h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, .panel-heading a:hover, .panel-heading a:focus, .view-members .media-heading p, .lebusmagique-raidplanner .raidplanner-title, #bottom-site h4 {
-  color: $color24;
+h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, .panel-heading a:hover, .panel-heading a:focus, .view-members .media-heading p, .lebusmagique-raidplanner .raidplanner-title, #bottom-site h4, h3.media-heading a {
+  color: $color19;
       text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* $color1 */
 #content h4, .h4, h4 a, li.rss_item > a.item_title {
-  color: $color19;
+  color: $color2;
       text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
 h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-content>p.media-heading {
-  color: $color2;
+  color: $color1;
 }
 /* FIN TITRES */
 table tr > th {
