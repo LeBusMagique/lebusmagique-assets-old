@@ -7,7 +7,8 @@ $color32: rgba(13, 123, 111, 0.7)!important; // 2022
 $color21: rgba(0, 0, 0, 0)!important; //2022 BLANC
 $color22: rgba(0, 0, 0, 1)!important; //2022 NOIR
 $color23: rgba(0, 0, 0, 0.5)!important; //2022 NOIR
-$color24: rgba(236, 183, 254, 1)!important; //2022 NOIR
+$color24: rgba(236, 183, 254, 1)!important; //2022 ROSE
+$color25: rgba(145, 149, 223, 1)!important; //2022 Violet
 $color3: rgba(86, 102, 135, 0.7)!important; // Couleur 2 clair transparente
 $color4: rgba(128, 135, 218, 1)!important; // Titre H1H2 Clair
 $color5: rgba(87, 116, 157, 1)!important; // Titre H3 -Clair
@@ -118,26 +119,26 @@ color: $color19;
 }
 /* 2019 TITRES */
 h1, h1 a, h1 a:hover, h1 a:visited, h3.media-heading a {
-  color: $color10;
+  color: $color18;
       text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* $color1 */
 h2:not(.name), .h2, h2 a, h2 a:hover, h2 a:visited, p.media-heading a, .carousel-caption .h3, .h3 {
-  color: $color4;
+  color: $color2;
       text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* $color0 */
 h3, h3 a, div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, .panel-heading a:hover, .panel-heading a:focus, .view-members .media-heading p, .lebusmagique-raidplanner .raidplanner-title, #bottom-site h4 {
-  color: $color5;
+  color: $color1;
       text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* $color1 */
 #content h4, .h4, h4 a, li.rss_item > a.item_title {
-  color: $color6;
+  color: $color25;
       text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
 h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-content>p.media-heading {
-  color: $color7;
+  color: $color24;
 }
 /* FIN TITRES */
 table tr > th {
