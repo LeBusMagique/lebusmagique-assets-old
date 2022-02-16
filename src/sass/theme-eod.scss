@@ -152,8 +152,8 @@ h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-
 #main {
   background-color: $color9;
 }
-#welcome_index #main {
-	background-color: none!important;
+#welcome_index > #main {
+	background-color: transparent!important;
 }
 
 table tr > th {
