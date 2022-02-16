@@ -120,33 +120,42 @@ color: $color19;
 .sidebar .media-heading a:hover {
   color:$color2; /* test 1502 */
 }
-/* 2019 TITRES */
+/* 2022 TITRES */
 h1, h1 a, h1 a:hover, h1 a:visited {
   color: $color24;
-      text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* $color1 */
 h2:not(.name), .h2, h2 a, h2 a:hover, h2 a:visited, p.media-heading a, .carousel-caption .h3, .h3 {
   color: $color25;
-      text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* h3 */
 h3, h3 a {
 	 color: $color26;
+	 text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
  }
 div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, .panel-heading a:hover, .panel-heading a:focus, .view-members .media-heading p, .lebusmagique-raidplanner .raidplanner-title, h3.media-heading a {
-  color: $color19;
+  color: $color24;
   text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* h4 */
 #content h4, .h4, h4 a, li.rss_item > a.item_title, #bottom-site h4 {
   color: $color27;
-      text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
 h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-content>p.media-heading {
   color: $color28;
 }
 /* FIN TITRES */
+/* Fond page */
+#main {
+  background-color: $color9;
+}
+#welcome_index #main {
+	background-color: none!important;
+}
+
 table tr > th {
   background-color: $color1;
 }
@@ -156,9 +165,7 @@ table td,
 .table td {
   border: 1px solid $color8;
 }
-#content {
-  background-color: $color9; /* 2019 Fond du contenu + sidebar */
-}
+
 @media only screen and (min-width: 1200px){
 #sidebar-wrapper {
     padding: 10px 10px 20px 10px!important;
