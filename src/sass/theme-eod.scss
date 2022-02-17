@@ -4,9 +4,9 @@ $color18: rgba(25, 163, 174, 1)!important; // 2022 TURQUOISE
 $color19: rgba(27, 216, 201, 1)!important; // 2022 TURQOISE PLUS CLAIR
 $color20: rgba(13, 123, 111, 1)!important; // 2022
 $color32: rgba(13, 123, 111, 0.7)!important; // 2022
-$color21: rgba(0, 0, 0, 0)!important; //2022 BLANC
+$color21: rgba(0, 0, 0, 0)!important; //2022 TRANSPARENT
 $color22: rgba(0, 0, 0, 1)!important; //2022 NOIR
-$color23: rgba(0, 0, 0, 0.5)!important; //2022 NOIR
+$color23: rgba(0, 0, 0, 0.5)!important; //2022 NOIR TRANSPARENT
 $color24: rgba(236, 183, 254, 1)!important; //2022 ROSE H1
 $color25: rgba(145, 149, 223, 1)!important; //2022 Violet H2
 $color26: rgba(0, 255, 235, 1)!important; //2022 TURQUOISE TRES TRES CLAIR H3
@@ -18,7 +18,7 @@ $color5: rgba(87, 116, 157, 1)!important; // Titre H3 -Clair
 $color6: rgba(80, 72, 208, 1)!important; // Titre H4 foncé
 $color7: rgba(133, 113, 166, 1)!important; // Titre H5H6 +foncé
 $color8: rgba(102, 102, 102, 1)!important; // Couleur lignes tableau
-$color9: rgba(0, 0, 0, 0.6)!important; // GRIS FONCE Couleur fond du contenu+sidebar
+$color9: rgba(0, 0, 0, 0.7)!important; // NOIR TRANSPARENT Fond Contenu 2022
 $color10: rgba(100, 155, 189, 1)!important; // Couleur (+) news, date et épingles
 $color11: rgba(86, 102, 135, 0.5)!important; // Couleur 2 plus clair fond des news, événements, twitch
 $color12: rgba(255, 255, 255, 0)!important; // Couleur fond du flux rss page d'accueil
@@ -145,7 +145,7 @@ div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus,
   text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* h4 */
-#content h4, .h4, h4 a, li.rss_item > a.item_title, #bottom-site h4 {
+#content h4, .h4, h4 a, li.rss_item > a.item_title {
   color: $color27;
   text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
@@ -270,4 +270,14 @@ background-color: $color24;
 }
 .media-blog li.media, .lebusmagique-raidplanner, .next-twitch, li.rss_item, #member-toolbar ul.dropdown-menu, .media-stacked:not(.media-blog)>.media, .media-rss:not(.media-blog)>.media {
     background-color: $color32;
+}
+
+/*Footer*/
+#footer {
+	background-color: $color14;
+	color: $color22;
+}
+#bottom-site h4 {
+	color: $color1;
+	text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
