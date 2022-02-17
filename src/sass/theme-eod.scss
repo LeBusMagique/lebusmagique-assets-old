@@ -281,3 +281,14 @@ background-color: $color24;
 	color: $color1;
 	text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
+
+/* Breadcum */
+.breadcrumb {
+	text-shadow: 0px 0px 10px black;
+	filter: drop-shadow(2px 4px 2px black);
+}
+.breadcrumb a {
+    color: $color26;
+    text-shadow: 0px 0px 10px black;
+    filter: drop-shadow(2px 4px 2px black);
+}
