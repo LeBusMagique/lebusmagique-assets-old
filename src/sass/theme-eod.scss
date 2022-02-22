@@ -15,7 +15,7 @@ $color28: rgba(173, 173, 173, 1)!important; //2022 GRIS CLAIR H5
 $color9: rgba(0, 0, 0, 0.7)!important; // NOIR TRANSPARENT Fond Contenu 2022
 $color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier GRIS FONCE
 $color14: rgba(255, 255, 255, 1)!important; // BLANC 2022
-// Image footer : https://www.lebusmagique.fr/medias/images/bottom-graphics-givre-tiny.png
+// Image footer : https://www.lebusmagique.fr/medias/images/eod-footer-v4.4.png
 
 body {
 	background: url("https://www.lebusmagique.fr/medias/images/shingjea-05-concept02-compressed.jpg") no-repeat bottom fixed;
@@ -267,7 +267,7 @@ background-color: $color24;
 }
 #bottom-site h4 {
 	color: $color1;
-	text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
+	text-shadow: 1px 1px 5px rgba(255, 255, 255, 1);
 }
 
 /* Breadcum */
@@ -279,4 +279,8 @@ background-color: $color24;
     color: $color26;
     text-shadow: 0px 0px 10px black;
     filter: drop-shadow(2px 4px 2px black);
+}
+#footer .footer-eod {
+		margin-top: -26% !important;
+		filter: drop-shadow(5px -16px 5px black);
 }
