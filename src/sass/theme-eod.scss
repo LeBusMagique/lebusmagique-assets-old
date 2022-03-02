@@ -142,7 +142,7 @@ h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-
 }
 /* FIN TITRES */
 /* Fond page */
-body:not(.default) #main {
+body:not(#welcome_index) #main {
 	background-color: $color9;
 }
 
