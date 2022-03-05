@@ -80,7 +80,11 @@ div[data-timer] {
     }
 
     span.event-name a {
-        color: Black;
+        color: Black !important;
+    }
+
+    #event-wrapper h2 {
+    	line-height: 0.6 !important;
     }
 
     .event-pointer {
