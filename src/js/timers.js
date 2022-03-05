@@ -9,7 +9,7 @@ if(document.URL.indexOf("/en/") >= 0){
 
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons'};
 
-var pds = {
+var eodpds = {
   name: "Seitung province",
   link: "pages/gw2-eod/province-de-seitung/",
   type: 'eod',
@@ -23,7 +23,7 @@ var pds = {
   ]
 };
 
-var nk = {
+var eodnk = {
   name: "New Kaineng City",
   link: "pages/gw2-eod/neo-kaineng/",
   type: 'eod',
@@ -35,7 +35,7 @@ var nk = {
   ]
 };
 
-var tse = {
+var eodtse = {
   name: "The Echovald wilds",
   link: "pages/gw2-eod/terres-sauvages-d-echovald/",
   type: 'eod',
@@ -48,7 +48,7 @@ var tse = {
   ]
 };
 
-var trdr = {
+var eodtrdr = {
   name: "Dragon's End",
   link: "pages/gw2-eod/trepas-du-dragon/",
   type: 'eod',
@@ -60,9 +60,10 @@ var trdr = {
   ]
 };
 
-var ndc = {
+var eodndc = {
   name: "Day and Night - Cantha",
   link: "",
+  type: 'eod',
   phases: [
     { duration:  35, bgcolor: "#1998B6", name: "Night", checkbox: false},
     { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Dawn", checkbox: false },
@@ -1222,7 +1223,7 @@ var pofdv = {
 
 var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons'};
 
-var pds = {
+var eodpds = {
   name: "Province de Seitung",
   link: "pages/gw2-eod/province-de-seitung/",
   type: 'eod',
@@ -1236,7 +1237,7 @@ var pds = {
   ]
 };
 
-var nk = {
+var eodnk = {
   name: "Néo-Kaineng",
   link: "pages/gw2-eod/neo-kaineng/",
   type: 'eod',
@@ -1248,7 +1249,7 @@ var nk = {
   ]
 };
 
-var tse = {
+var eodtse = {
   name: "Terres sauvages d\'Echovald",
   link: "pages/gw2-eod/terres-sauvages-d-echovald/",
   type: 'eod',
@@ -1261,7 +1262,7 @@ var tse = {
   ]
 };
 
-var trdr = {
+var eodtrdr = {
   name: "Trépas du dragon",
   link: "pages/gw2-eod/trepas-du-dragon/",
   type: 'eod',
@@ -1273,9 +1274,10 @@ var trdr = {
   ]
 };
 
-var ndc = {
+var eodndc = {
   name: "Cycle Jour-Nuit - Cantha",
   link: "",
+  type: 'eod',
   phases: [
     { duration:  35, bgcolor: "#1998B6", name: "Nuit", checkbox: false},
     { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Aube", checkbox: false },
