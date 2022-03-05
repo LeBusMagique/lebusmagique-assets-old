@@ -83,10 +83,6 @@ div[data-timer] {
         color: Black !important;
     }
 
-    #event-wrapper h2 {
-    	line-height: 0.6 !important;
-    }
-
     .event-pointer {
         position: absolute;
         height: 102%;
@@ -192,6 +188,7 @@ div[data-timer] {
     }
     h2 {
     text-align: left;
+    line-height: 0.6 !important;
     }
     h2 > img {
       vertical-align: middle;
@@ -247,7 +244,6 @@ div[data-timer] {
       padding-right: .5em !important;
     }
   }
-
 
   @media screen and (max-width: 650px) {
     #pact-div {
