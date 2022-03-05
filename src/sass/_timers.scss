@@ -82,6 +82,9 @@ div[data-timer] {
     span.event-name a {
         color: Black !important;
     }
+    span.event-name a:hover, span.event-name a:focus {
+        color: #6f6f6f !important;
+    }
 
     .event-pointer {
         position: absolute;
