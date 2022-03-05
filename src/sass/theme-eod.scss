@@ -206,6 +206,15 @@ a {
 a:hover, a:focus {
 	color: $color20;
 }
+/* Timer */
+.eventname a {
+	color: $color14;
+}
+#event-wrapper h2 {
+	line-height: 0.6 !important;
+}
+
+/* navbar */
 .navbar-nav>li>a:hover, .navbar-nav>li>a:focus, .navbar-nav>.active>a, .navbar-nav>.open>[data-toggle="subnav"]{
 	background-color: $color21;
 }

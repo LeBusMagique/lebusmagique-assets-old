@@ -7,7 +7,7 @@ if(document.URL.indexOf("/en/") >= 0){
    * DONNÉES EN
    */
 
-var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons'};
+var types = {wb: 'Tyria - World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons'};
 
 var eodpds = {
   name: "Seitung province",
@@ -206,6 +206,7 @@ var pa = {
  var dt = {
    name: "Dry Top",
    link: "en/pages/mises-a-jour-passees/col-aride/",
+   type: 'wb',
    phases: [
      { duration:  40, bgcolor: "#FCFADC", name: "Crash Site", link: "en/pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
      { duration:  20, bgcolor: "#DED98A", name: "Sandstorm", link: "en/pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
@@ -218,6 +219,7 @@ var pa = {
  var nd = {
    name: "Day and Night - Tyrie centrale",
    link: "",
+   type: 'wb',
    phases: [
      { duration:  25, bgcolor: "#1998B6", name: "Night", checkbox: false},
      { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Dawn", checkbox: false },
@@ -243,6 +245,7 @@ var pa = {
  var la = {
    name: "Lion's Arch",
  	link: "en/pages/succes/festivals/halloween/",
+  type: 'wb',
    phases: [
      { duration: 120, bgcolor: "linear-gradient(90deg, #ED9F4F, #efb981)", name: "Mad King" },
      { duration:  15, bgcolor: "rgba(237,159,79,0.3)", name: "Mad King", class: "future" }
@@ -264,7 +267,7 @@ var pa = {
 
   var pofoc = {
    name: "Crystal Oasis",
-   img: "",
+   img: "/medias/images/coffreoasischoixduheros.png",
    link: "en/pages/gw2-pof/oasis-de-cristal/",
    type: 'pof',
    phases: [
@@ -351,6 +354,7 @@ var pofdv = {
  var zeghai = {
  	name: "Zeghai of the Lost",
  	link: "en/pages/guides/equipement-hl/armes-des-brumes.html",
+  type: 'hot',
  	phases: [
  		{ duration:  15, bgcolor: "rgb(217,188,222)", name: "" },
  		{ duration:  25, bgcolor: "rgb(117,106,119)", name: "Zeghai (location)", link: "en/pages/guides/equipement-hl/armes-des-brumes.html#timer" },
@@ -363,6 +367,7 @@ var pofdv = {
  var f4v = {
      name: "Labyrinthine Cliffs",
      link: "en/pages/succes/festivals/festival-des-quatre-vents/",
+     type: 'wb',
        phases: [
             { duration:  10, bgcolor: "rgb(224,54,255)", name: "Dolyak Race" },
             { duration:  20, bgcolor: "rgb(246,194,255)", name: "" },
@@ -376,6 +381,7 @@ var pofdv = {
  var fdr = {
      name: "Dragon Bash",
      link: "en/pages/succes/festivals/foire-du-dragon/",
+     type: 'wb',
        phases: [
             { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Wayfarer Foothills", chatlink: "[&BH0BAAA=]" },
             { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Dredgehaunt Cliffs", chatlink: "[&BGMCAAA=]" },
@@ -1220,7 +1226,7 @@ var pofdv = {
  * DONNÉES FR
  */
 
-var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons'};
+var types = {wb: 'Tyrie Centrale - World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons'};
 
 var eodpds = {
   name: "Province de Seitung",
@@ -1243,7 +1249,7 @@ var eodnk = {
 
     { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/panne-totale-a-kaineng.html" },
     { duration:  90, bgcolor: "rgb(196, 185, 122)", name: "" },
-    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/panne-totale-a-kaineng.html", class: "future" },
+    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/panne-totale-a-kaineng.html", class: "future" },
   ]
 };
 
@@ -1420,6 +1426,7 @@ var pa = {
  var dt = {
    name: "Cimesèche (DT)",
    link: "pages/mises-a-jour-passees/col-aride/",
+   type: 'wb',
    phases: [
      { duration:  40, bgcolor: "#FCFADC", name: "Site de crash", link: "pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
      { duration:  20, bgcolor: "#DED98A", name: "Tempête", link: "pages/mises-a-jour-passees/col-aride/col-aride-guide.html#timer" },
@@ -1432,6 +1439,7 @@ var pa = {
  var nd = {
    name: "Cycle Jour-Nuit - Tyrie centrale",
    link: "",
+   type: 'wb',
    phases: [
      { duration:  25, bgcolor: "#1998B6", name: "Nuit", checkbox: false},
      { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Aube", checkbox: false },
@@ -1457,6 +1465,7 @@ var pa = {
  var la = {
    name: "Arche du Lion",
  	link: "pages/succes/festivals/halloween/",
+  type: 'wb',
    phases: [
      { duration: 120, bgcolor: "linear-gradient(90deg, #ED9F4F, #efb981)", name: "Roi dément" },
      { duration:  15, bgcolor: "rgba(237,159,79,0.3)", name: "Roi dément", class: "future" }
@@ -1478,7 +1487,7 @@ var pa = {
 
   var pofoc = {
    name: "Oasis de cristal",
-   img: "",
+   img: "/medias/images/coffreoasischoixduheros.png",
    link: "pages/gw2-pof/oasis-de-cristal/",
    type: 'pof',
    phases: [
@@ -1578,6 +1587,7 @@ var pofdv = {
  var f4v = {
      name: "Falaises labyrinthiques",
      link: "pages/succes/festivals/festival-des-quatre-vents/",
+     type: 'wb',
        phases: [
             { duration:  10, bgcolor: "rgb(224,54,255)", name: "Course Dolyak" },
             { duration:  20, bgcolor: "rgb(246,194,255)", name: "" },
@@ -1591,6 +1601,7 @@ var pofdv = {
  var fdr = {
      name: "Foire du Dragon",
      link: "pages/succes/festivals/foire-du-dragon/",
+     type: 'wb',
        phases: [
             { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Contreforts du voyageur", chatlink: "[&BH0BAAA=]" },
             { duration:  15, bgcolor: "linear-gradient( 90deg, #55ffea, #569A92 )", name: "Falaises de Hantedraguerre", chatlink: "[&BGMCAAA=]" },
