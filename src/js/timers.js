@@ -7,7 +7,71 @@ if(document.URL.indexOf("/en/") >= 0){
    * DONNÉES EN
    */
 
-var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga'};
+var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons'};
+
+var pds = {
+  name: "Seitung province",
+  link: "pages/gw2-eod/province-de-seitung/",
+  type: 'eod',
+  phases: [
+
+    { duration:  60, bgcolor: "rgb(236, 185, 219)", name: "" },
+    { duration:  30, bgcolor: "rgb(236, 185, 219)", name: "" },
+    { duration:  20, bgcolor: "rgb(44, 241, 163)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/assaut-etherlame.html" },
+    { duration:  10, bgcolor: "rgb(44, 241, 163)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/assaut-etherlame.html" },
+    { duration:  15, bgcolor: "rgba(236, 185, 219,0.3)", name: "", class: "future" },
+  ]
+};
+
+var nk = {
+  name: "New Kaineng City",
+  link: "pages/gw2-eod/neo-kaineng/",
+  type: 'eod',
+  phases: [
+
+    { duration:  30, bgcolor: "rgb(124, 38, 149)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/panne-totale-a-kaineng.html" },
+    { duration:  90, bgcolor: "rgb(196, 185, 122)", name: "" },
+    { duration:  15, bgcolor: "rgba(124, 38, 149, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/panne-totale-a-kaineng.html", class: "future" },
+  ]
+};
+
+var tse = {
+  name: "The Echovald wilds",
+  link: "pages/gw2-eod/terres-sauvages-d-echovald/",
+  type: 'eod',
+  phases: [
+
+    { duration:  30, bgcolor: "rgb(116, 154, 118)", name: "" },
+    { duration:  35, bgcolor: "rgb(39, 176, 45)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/guerre-des-gangs.html" },
+    { duration:  55, bgcolor: "rgb(116, 154, 118)", name: "" },
+    { duration:  15, bgcolor: "rgba(116, 154, 118, 0.3)", name: "", class: "future" },
+  ]
+};
+
+var trdr = {
+  name: "Dragon's End",
+  link: "pages/gw2-eod/trepas-du-dragon/",
+  type: 'eod',
+  phases: [
+
+    { duration:  60, bgcolor: "rgb(118, 225, 75)", name: "Préparation", chatlink: "[&BKIMAAA=]" },
+    { duration:  60, bgcolor: "rgb(75, 204, 225)", name: "The Battle for the Jade Sea", chatlink: "[&BKIMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/bataille-de-la-mer-de-jade.html" },
+    { duration:  15, bgcolor: "rgba(118, 225, 75, 0.3)", name: "", class: "future" },
+  ]
+};
+
+var ndc = {
+  name: "Day and Night - Cantha",
+  link: "",
+  phases: [
+    { duration:  35, bgcolor: "#1998B6", name: "Night", checkbox: false},
+    { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Dawn", checkbox: false },
+    { duration:  55, bgcolor: "#BFEFFF", name: "Day" },
+    { duration:  5, bgcolor: "linear-gradient( 90deg, #BFEFFF, #1998B6 )", name: "Dusk" },
+    { duration:  20, bgcolor: "#1998B6", name: "Night" },
+    { duration:  15, bgcolor: "rgba(25,152,182,0.3)", name: "Night", class: "future" }
+  ]
+};
 
 var mde = {
   name: "Eye of the North - The twisted marionnette",
@@ -152,7 +216,7 @@ var pa = {
  };
 
  var nd = {
-   name: "Day and Night",
+   name: "Day and Night - Tyrie centrale",
    link: "",
    phases: [
      { duration:  25, bgcolor: "#1998B6", name: "Night", checkbox: false},
@@ -1156,7 +1220,71 @@ var pofdv = {
  * DONNÉES FR
  */
 
-var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre'};
+var types = {wb: 'World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons'};
+
+var pds = {
+  name: "Province de Seitung",
+  link: "pages/gw2-eod/province-de-seitung/",
+  type: 'eod',
+  phases: [
+
+    { duration:  60, bgcolor: "rgb(236, 185, 219)", name: "" },
+    { duration:  30, bgcolor: "rgb(236, 185, 219)", name: "" },
+    { duration:  20, bgcolor: "rgb(44, 241, 163)", name: "Assaut étherlame", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/assaut-etherlame.html" },
+    { duration:  10, bgcolor: "rgb(44, 241, 163)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/assaut-etherlame.html" },
+    { duration:  15, bgcolor: "rgba(236, 185, 219,0.3)", name: "", class: "future" },
+  ]
+};
+
+var nk = {
+  name: "Néo-Kaineng",
+  link: "pages/gw2-eod/neo-kaineng/",
+  type: 'eod',
+  phases: [
+
+    { duration:  30, bgcolor: "rgb(124, 38, 149)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/panne-totale-a-kaineng.html" },
+    { duration:  90, bgcolor: "rgb(196, 185, 122)", name: "" },
+    { duration:  15, bgcolor: "rgba(124, 38, 149, 0.3)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/panne-totale-a-kaineng.html", class: "future" },
+  ]
+};
+
+var tse = {
+  name: "Terres sauvages d\'Echovald",
+  link: "pages/gw2-eod/terres-sauvages-d-echovald/",
+  type: 'eod',
+  phases: [
+
+    { duration:  30, bgcolor: "rgb(116, 154, 118)", name: "" },
+    { duration:  35, bgcolor: "rgb(39, 176, 45)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/guerre-des-gangs.html" },
+    { duration:  55, bgcolor: "rgb(116, 154, 118)", name: "" },
+    { duration:  15, bgcolor: "rgba(116, 154, 118, 0.3)", name: "", class: "future" },
+  ]
+};
+
+var trdr = {
+  name: "Trépas du dragon",
+  link: "pages/gw2-eod/trepas-du-dragon/",
+  type: 'eod',
+  phases: [
+
+    { duration:  60, bgcolor: "rgb(118, 225, 75)", name: "Préparation", chatlink: "[&BKIMAAA=]" },
+    { duration:  60, bgcolor: "rgb(75, 204, 225)", name: "Bataille de la mer de jade", chatlink: "[&BKIMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/bataille-de-la-mer-de-jade.html" },
+    { duration:  15, bgcolor: "rgba(118, 225, 75, 0.3)", name: "", class: "future" },
+  ]
+};
+
+var ndc = {
+  name: "Cycle Jour-Nuit - Cantha",
+  link: "",
+  phases: [
+    { duration:  35, bgcolor: "#1998B6", name: "Nuit", checkbox: false},
+    { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Aube", checkbox: false },
+    { duration:  55, bgcolor: "#BFEFFF", name: "Jour" },
+    { duration:  5, bgcolor: "linear-gradient( 90deg, #BFEFFF, #1998B6 )", name: "Soir" },
+    { duration:  20, bgcolor: "#1998B6", name: "Nuit" },
+    { duration:  15, bgcolor: "rgba(25,152,182,0.3)", name: "Nuit", class: "future" }
+  ]
+};
 
 var mde = {
   name: "Œil du nord - La marionnette détraquée",
