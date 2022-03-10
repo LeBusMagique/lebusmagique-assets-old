@@ -208,7 +208,6 @@
 	@include my-awesome-icon('/bassin-aurique/', 'auric-basin.png');
 	@include my-awesome-icon('/profondeurs-verdoyantes/', 'tangled-depths.png');
 	@include my-awesome-icon('/repli-du-dragon/', 'dragon-s-stand.png');
-	@include my-awesome-icon('points-de-maitrise', 'mastery-insights.png');
 	@include my-awesome-icon('/specialisations.html', 'specializations-achievements-.png');
 
 	// Succès > Histoires annexes
@@ -737,6 +736,7 @@
 	@include my-awesome-icon('/metapof', 'casinoblitz.png'); // A PLACER EN FIN DE CODE
   @include my-awesome-icon('/siterq', 'point-of-interest.png'); // A PLACER EN FIN DE CODE
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png'); // A PLACER EN FIN DE CODE
+  @include my-awesome-icon('points-de-maitrise', 'mastery-insights.png'); // A PLACER EN FIN DE CODE
 
 
 	// :hover
