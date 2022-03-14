@@ -11,6 +11,7 @@
   border-style: outset;
   border-color: buttonface;
   display: inline !important;
+  white-space: nowrap;
 
   &:hover,
   &focus {
