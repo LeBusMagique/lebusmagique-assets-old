@@ -16,8 +16,8 @@ var eodpds = {
   phases: [
 
     { duration:  90, bgcolor: "rgb(236, 185, 219)", name: "" },
-    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/assaut-etherlame.html" },
+    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
     { duration:  15, bgcolor: "rgba(236, 185, 219,0.3)", name: "", class: "future" },
   ]
 };
@@ -28,9 +28,9 @@ var eodnk = {
   type: 'eod',
   phases: [
 
-    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/panne-totale-a-kaineng.html" },
+    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html" },
     { duration:  90, bgcolor: "rgb(196, 185, 122)", name: "" },
-    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/panne-totale-a-kaineng.html", class: "future" },
+    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" },
   ]
 };
 
@@ -41,8 +41,9 @@ var eodtse = {
   phases: [
 
     { duration:  30, bgcolor: "rgb(116, 154, 118)", name: "" },
-    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/guerre-des-gangs.html" },
-    { duration:  55, bgcolor: "rgb(116, 154, 118)", name: "" },
+    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html" },
+    { duration:  35, bgcolor: "rgb(116, 154, 118)", name: "" },
+    { duration:  20, bgcolor: "rgb(77, 158, 74)", name: "Aspenwood", chatlink: "[&BNQMAAA=][&BDkNAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-assaut-du-fort-trembleforet.html" },
     { duration:  15, bgcolor: "rgba(116, 154, 118, 0.3)", name: "", class: "future" },
   ]
 };
@@ -53,9 +54,15 @@ var eodtrdr = {
   type: 'eod',
   phases: [
 
-    { duration:  60, bgcolor: "rgb(0, 149, 170)", name: "Préparation", chatlink: "[&BKIMAAA=]" },
-    { duration:  60, bgcolor: "rgb(75, 204, 225)", name: "The Battle for the Jade Sea", chatlink: "[&BKIMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/bataille-de-la-mer-de-jade.html" },
-    { duration:  15, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Préparation", chatlink: "[&BKIMAAA=]", class: "future" },
+    { duration:  5, bgcolor: "rgb(0, 149, 170)", name: "Prep.", chatlink: "[&BKIMAAA=]" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
+    { duration:  32, bgcolor: "rgb(0, 149, 170)", name: "Prep.", chatlink: "[&BKIMAAA=]" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
+    { duration:  7, bgcolor: "rgb(0, 149, 170)", name: "Prep.", chatlink: "[&BKIMAAA=]" },
+    { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "The Battle for the Jade Sea", chatlink: "[&BKAMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html" },
+    { duration:  5, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Prep.", chatlink: "[&BKIMAAA=]", class: "future" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225, 0.3)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html", class: "future" },
+    { duration:  2, bgcolor: "rgb(0, 149, 170, 0.3)", name: "", chatlink: "", class: "future" },
   ]
 };
 
@@ -1235,8 +1242,8 @@ var eodpds = {
   phases: [
 
     { duration:  90, bgcolor: "rgb(236, 185, 219)", name: "" },
-    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Assaut étherlame", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/assaut-etherlame.html" },
+    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Assaut étherlame", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
     { duration:  15, bgcolor: "rgba(236, 185, 219,0.3)", name: "", class: "future" },
   ]
 };
@@ -1247,9 +1254,9 @@ var eodnk = {
   type: 'eod',
   phases: [
 
-    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/panne-totale-a-kaineng.html" },
+    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html" },
     { duration:  90, bgcolor: "rgb(196, 185, 122)", name: "" },
-    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/panne-totale-a-kaineng.html", class: "future" },
+    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" },
   ]
 };
 
@@ -1260,8 +1267,9 @@ var eodtse = {
   phases: [
 
     { duration:  30, bgcolor: "rgb(116, 154, 118)", name: "" },
-    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/guerre-des-gangs.html" },
-    { duration:  55, bgcolor: "rgb(116, 154, 118)", name: "" },
+    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html" },
+    { duration:  35, bgcolor: "rgb(116, 154, 118)", name: "" },
+    { duration:  20, bgcolor: "rgb(77, 158, 74)", name: "Fort de Trembleforêt", chatlink: "[&BNQMAAA=][&BDkNAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-assaut-du-fort-trembleforet.html" },
     { duration:  15, bgcolor: "rgba(116, 154, 118, 0.3)", name: "", class: "future" },
   ]
 };
@@ -1272,9 +1280,15 @@ var eodtrdr = {
   type: 'eod',
   phases: [
 
-    { duration:  60, bgcolor: "rgb(0, 149, 170)", name: "Préparation", chatlink: "[&BKIMAAA=]" },
-    { duration:  60, bgcolor: "rgb(75, 204, 225)", name: "Bataille de la mer de jade", chatlink: "[&BKIMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/bataille-de-la-mer-de-jade.html" },
-    { duration:  15, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Préparation", chatlink: "[&BKIMAAA=]", class: "future" },
+    { duration:  5, bgcolor: "rgb(0, 149, 170)", name: "Prép.", chatlink: "[&BKIMAAA=]" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
+    { duration:  32, bgcolor: "rgb(0, 149, 170)", name: "Prép.", chatlink: "[&BKIMAAA=]" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
+    { duration:  7, bgcolor: "rgb(0, 149, 170)", name: "Prép.", chatlink: "[&BKIMAAA=]" },
+    { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "Bataille de la mer de jade", chatlink: "[&BKIMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html" },
+    { duration:  5, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Prép.", chatlink: "[&BKIMAAA=]", class: "future" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225, 0.3)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html", class: "future" },
+    { duration:  2, bgcolor: "rgb(0, 149, 170, 0.3)", name: "", chatlink: "", class: "future" },
   ]
 };
 
@@ -1288,7 +1302,7 @@ var eodndc = {
     { duration:  55, bgcolor: "#BFEFFF", name: "Jour" },
     { duration:  5, bgcolor: "linear-gradient( 90deg, #BFEFFF, #1998B6 )", name: "Soir" },
     { duration:  20, bgcolor: "#1998B6", name: "Nuit" },
-    { duration:  15, bgcolor: "rgba(25,152,182,0.3)", name: "Nuit", class: "future" }
+    { duration:  15, bgcolor: "rgba(25,152,182,0.3)", name: "Nuit", class: "future" },
   ]
 };
 
