@@ -54,15 +54,15 @@ var eodtrdr = {
   type: 'eod',
   phases: [
 
-    { duration:  5, bgcolor: "rgb(0, 149, 170)", name: "Prep.", chatlink: "[&BKIMAAA=]" },
+    { duration:  5, bgcolor: "rgb(0, 149, 170)", name: "Prep." },
     { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
-    { duration:  32, bgcolor: "rgb(0, 149, 170)", name: "Prep.", chatlink: "[&BKIMAAA=]" },
+    { duration:  32, bgcolor: "rgb(0, 149, 170)", name: "Preparation", chatlink: "[&BKIMAAA=]" },
     { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
-    { duration:  7, bgcolor: "rgb(0, 149, 170)", name: "Prep.", chatlink: "[&BKIMAAA=]" },
+    { duration:  7, bgcolor: "rgb(0, 149, 170)", name: "Prep." },
     { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "The Battle for the Jade Sea", chatlink: "[&BKAMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html" },
-    { duration:  5, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Prep.", chatlink: "[&BKIMAAA=]", class: "future" },
+    { duration:  5, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Prep.", class: "future" },
     { duration:  8, bgcolor: "rgb(75, 204, 225, 0.3)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html", class: "future" },
-    { duration:  2, bgcolor: "rgb(0, 149, 170, 0.3)", name: "", chatlink: "", class: "future" },
+    { duration:  2, bgcolor: "rgb(0, 149, 170, 0.3)", name: "", class: "future" },
   ]
 };
 
@@ -1280,15 +1280,15 @@ var eodtrdr = {
   type: 'eod',
   phases: [
 
-    { duration:  5, bgcolor: "rgb(0, 149, 170)", name: "Prép.", chatlink: "[&BKIMAAA=]" },
+    { duration:  5, bgcolor: "rgb(0, 149, 170)", name: "Prép." },
     { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
-    { duration:  32, bgcolor: "rgb(0, 149, 170)", name: "Prép.", chatlink: "[&BKIMAAA=]" },
+    { duration:  32, bgcolor: "rgb(0, 149, 170)", name: "Préparation", chatlink: "[&BKIMAAA=]" },
     { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
-    { duration:  7, bgcolor: "rgb(0, 149, 170)", name: "Prép.", chatlink: "[&BKIMAAA=]" },
+    { duration:  7, bgcolor: "rgb(0, 149, 170)", name: "Prép." },
     { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "Bataille de la mer de jade", chatlink: "[&BKIMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html" },
-    { duration:  5, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Prép.", chatlink: "[&BKIMAAA=]", class: "future" },
+    { duration:  5, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Prép.", class: "future" },
     { duration:  8, bgcolor: "rgb(75, 204, 225, 0.3)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html", class: "future" },
-    { duration:  2, bgcolor: "rgb(0, 149, 170, 0.3)", name: "", chatlink: "", class: "future" },
+    { duration:  2, bgcolor: "rgb(0, 149, 170, 0.3)", name: "", class: "future" },
   ]
 };
 
