@@ -105,7 +105,6 @@ var hot_urls = [
       '/vision-ii-prevoyance.html',
       '/souverrain-ne-des-cieux.html',
       '/le-tissesort.html',
-      '/mission-d-attaque',
       '/maitrises-de-l-epopee-du-givre.html',
       '/missions-d-endiguement/',
       '/liste-des-points-de-maitrise/epopee-du-givre.html',
@@ -126,7 +125,6 @@ var hot_urls = [
       '/points-de-heros/',
 			'/optimisation-du-deverrouillage-des-maitrises.html',
 			'/raids/',
-      '/outils-gw2/decorations-de-hall-de-guilde.html',
 			'/succes/les-collections/colifichets-legendaires/',
 			'/precurseurs-saison-3.html',
       '/armes-des-brumes.html',
@@ -137,10 +135,11 @@ var hot_urls = [
       'page-test-3'
     ],
     pofeod_urls = [
-
+      '/mission-d-attaque/',
     ],
     hotpofeod_urls = [
       '/halls-de-guilde/',
+      '/outils-gw2/decorations-de-hall-de-guilde.html',
   ];
 
 var tooltips = {

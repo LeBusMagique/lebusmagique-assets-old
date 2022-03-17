@@ -154,7 +154,7 @@ li.rss_item > a,
   @include hot-pof-icon('/pof', $pof);
   @include hot-pof-icon('/saison-4.html', $pof);
   @include hot-pof-icon('/saison-5.html', $pof);
-  @include hot-pof-icon('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof, 1);
+  @include hot-pof-icon('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof-eod, 1);
   @include hot-pof-icon('/maitrises/liste-des-maitrises.html', $hot);
   @include hot-pof-icon('/maitrises/liste-des-maitrises-1.html', $pof);
   @include hot-pof-icon('/liste-des-points-de-maitrise/epopee-du-givre.html', $pof);
@@ -198,7 +198,7 @@ li.rss_item > a,
   @include hot-pof-icon('/etudiant-prefere-de-zinn.html', $hot);
   @include hot-pof-icon('/le-tissesort.html', $pof);
   @include hot-pof-icon('/le-cataclyste.html', $hot);
-  @include hot-pof-icon('/mission-d-attaque', $pof);
+  @include hot-pof-icon('/mission-d-attaque/', $pof-eod, 1);
   @include hot-pof-icon('/maitrises-de-l-epopee-du-givre.html', $pof);
   @include hot-pof-icon('/missions-d-endiguement/', $pof);
   @include hot-pof-icon('/galerie-des-montures.html', $pof);
@@ -282,7 +282,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/pof.html', $pof);
   @include hot-pof-icon-content('/saison-4.html', $pof);
   @include hot-pof-icon-content('/saison-5.html', $pof);
-  @include hot-pof-icon-content('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof, 1);
+  @include hot-pof-icon-content('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof-eod, 1);
   @include hot-pof-icon-content('/maitrises/liste-des-maitrises.html', $hot);
   @include hot-pof-icon-content('/maitrises/liste-des-maitrises-1.html', $pof);
   @include hot-pof-icon-content('/liste-des-points-de-maitrise/epopee-du-givre.html', $pof);
@@ -325,7 +325,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/etudiant-prefere-de-zinn.html', $hot);
   @include hot-pof-icon-content('/le-tissesort.html', $pof);
   @include hot-pof-icon-content('/le-cataclyste.html', $hot);
-  @include hot-pof-icon-content('/mission-d-attaque', $pof);
+  @include hot-pof-icon-content('/mission-d-attaque/', $pof-eod, 1);
   @include hot-pof-icon-content('/maitrises-de-l-epopee-du-givre.html', $pof);
   @include hot-pof-icon-content('/missions-d-endiguement/', $pof);
   @include hot-pof-icon-content('/galerie-des-montures.html', $pof);
