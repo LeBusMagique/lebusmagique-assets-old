@@ -15,6 +15,7 @@ $color28: rgba(173, 173, 173, 1)!important; //2022 GRIS CLAIR H5
 $color9: rgba(0, 0, 0, 0.7)!important; // NOIR TRANSPARENT Fond Contenu 2022
 $color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier GRIS FONCE
 $color14: rgba(255, 255, 255, 1)!important; // BLANC 2022
+$color15: rgba(25, 163, 174, 0.6)!important; // 2022 TURQUOISE TRANSPARENCE HIGHTLIGHT
 // Image footer : https://www.lebusmagique.fr/medias/images/eod-footer-v4.4.png
 
 body {
@@ -193,7 +194,7 @@ a.rarity_basic {
 
 /* fond des lignes et colonne surbrillance*/
 .row-highlighted, .column-highlighted .column, .column-highlighted.column, .bordered.column {
-	background-color: $color18;
+	background-color: $color15;
 }
 /* 2022 */
 #header {
