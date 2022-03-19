@@ -203,6 +203,7 @@ li.rss_item > a,
   @include hot-pof-icon('/missions-d-endiguement/', $pof);
   @include hot-pof-icon('/galerie-des-montures.html', $pof);
   @include hot-pof-icon('/gw2-eod/', $eod);
+  @include hot-pof-icon('/armes-elevees-de-specialisation-elite-eod.html', $eod);
 }
 .column-content li.media div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
@@ -330,4 +331,5 @@ li.rss_item > a,
   @include hot-pof-icon-content('/missions-d-endiguement/', $pof);
   @include hot-pof-icon-content('/galerie-des-montures.html', $pof);
   @include hot-pof-icon-content('/gw2-eod/', $eod);
+  @include hot-pof-icon-content('/armes-elevees-de-specialisation-elite-eod.html', $eod);
 }

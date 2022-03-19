@@ -116,11 +116,11 @@ var hot_urls = [
     ],
     eod_urls = [
       '/gw2-eod/',
+      '/armes-elevees-de-specialisation-elite-eod.html'
 
     ],
     hotpof_urls = [
       '/succes/les-collections/armes-legendaires/',
-			'/succes/les-collections/collections-de-specialisation/',
       '/maitrises/',
       '/points-de-heros/',
 			'/optimisation-du-deverrouillage-des-maitrises.html',
@@ -140,6 +140,7 @@ var hot_urls = [
     hotpofeod_urls = [
       '/halls-de-guilde/',
       '/outils-gw2/decorations-de-hall-de-guilde.html',
+      '/succes/les-collections/collections-de-specialisation/',
   ];
 
 var tooltips = {
