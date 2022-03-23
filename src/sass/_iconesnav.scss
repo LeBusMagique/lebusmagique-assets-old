@@ -208,7 +208,6 @@
 	@include my-awesome-icon('/bassin-aurique/', 'auric-basin.png');
 	@include my-awesome-icon('/profondeurs-verdoyantes/', 'tangled-depths.png');
 	@include my-awesome-icon('/repli-du-dragon/', 'dragon-s-stand.png');
-	@include my-awesome-icon('/specialisations.html', 'specializations-achievements-.png');
 
 	// Succès > Histoires annexes
 	@include my-awesome-icon('/histoires-annexes/', 'current-events.png');
@@ -732,6 +731,7 @@
   @include my-awesome-icon('/terres-sauvages-d-echovald/mini-donjon', 'terres-sauvages-d-echovald-mini-donjon.png');
   @include my-awesome-icon('/trepas-du-dragon/mini-donjon', 'trepas-du-dragon-mini-donjon.png');
   @include my-awesome-icon('/armes-legendaires-end-of-dragons.html', 'espadonlegeod.png');
+  @include my-awesome-icon('/specialisations.html', 'specializations-achievements-.png');
 
 	// Fin
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
