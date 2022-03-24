@@ -116,6 +116,7 @@ var hot_urls = [
     ],
     eod_urls = [
       '/gw2-eod/',
+      '/armes-legendaires-end-of-dragons.html',
       '/armes-elevees-de-specialisation-elite-eod.html'
 
     ],
