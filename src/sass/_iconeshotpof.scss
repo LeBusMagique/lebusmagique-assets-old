@@ -143,7 +143,8 @@ li.rss_item > a,
   @include hot-pof-icon('/coalescence', $pof);
   @include hot-pof-icon('/guides/equipement-hl/armure-legendaire.html', $hot);
   @include hot-pof-icon('/guides/equipement-hl/colifichets-legendaires.html', $hot);
-  @include hot-pof-icon('/guides/equipement-hl/armes-legendaires/precurseurs-saison-3.html', $hot-pof, 1);
+  @include hot-pof-icon('/precurseurs-saison-3.html', $hot-pof, 1);
+  @include hot-pof-icon('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon('/armes-des-brumes.html', $hot-pof, 1);
   @include hot-pof-icon('/maitrises', $hot-pof, 1);
   @include hot-pof-icon('/points-de-heros/', $hot-pof, 1);
@@ -273,7 +274,8 @@ li.rss_item > a,
   @include hot-pof-icon-content('/coalescence', $pof);
   @include hot-pof-icon-content('/guides/equipement-hl/armure-legendaire.html', $hot);
   @include hot-pof-icon-content('/guides/equipement-hl/colifichets-legendaires.html', $hot);
-  @include hot-pof-icon-content('/guides/equipement-hl/armes-legendaires/precurseurs-saison-3.html', $hot-pof, 1);
+  @include hot-pof-icon-content('/precurseurs-saison-3.html', $hot-pof, 1);
+  @include hot-pof-icon-content('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon-content('/armes-des-brumes.html', $hot-pof, 1);
   @include hot-pof-icon-content('/maitrises', $hot-pof, 1);
   @include hot-pof-icon-content('/points-de-heros/', $hot-pof, 1);
