@@ -285,11 +285,14 @@ var achievementsdailytipsfr = {
 	5239: "Retrouvez toutes les informations utiles dans notre guide de la mission d'attaque du <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/mission-d-attaque-col-des-cimefroides.html\">Col de Cimefroides</a>.",
 	5328: "Retrouvez toutes les informations utiles dans notre guide de la mission d'attaque de <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/l-epopee-du-givre/cote-de-bruinebois/mission-d-attaque-guerre-froide.html\">Guerre froide</a>.",
 	5678: "Ce succès est beaucoup plus simple en mode infantile. Pour plus d'information référez-vous à notre guide des <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/succes/festivals/sab/sab-quotidiens.html\">succès quotidiens</a> et à notre guide : <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/succes/festivals/sab/nostalgie/gardien-de-limons.html\">Gardien de limons : Monde 2 - Zone 1</a>",
-	6155: "Vous trouverez facilement beaucoup dans les Terres sauvages d\'Echovald ou durant son méta événement."
+	6155: "Vous trouverez facilement beaucoup dans les Terres sauvages d\'Echovald ou durant son méta événement.",
+	6212: "Participez à une chaîne d\'événements ou à l\'un des deux méta-événement : <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-eod/terres-sauvages-d-echovald/metaeod-assaut-du-fort-trembleforet.html\">L\'assaut du fort de trembleforêt</a> ou <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html\">La guerre des Gangs</a>.",
 	6304: "Vous trouverez facilement beaucoup de pousses pétrifiées dans les Terres sauvages d\'Echovald. Vous pouvez aussi récolter dans un hall de guilde : Île de Reflet.",
-	6307: "Retrouvez toutes les informations utiles dans notre guide de la <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-eod/mission-d-attaque/\">Mission d'attaque</a>."
-	6328: "Terminez 3 des autres succès"
-	6492: "Nous vous conseillons le Rata Novus <copy-button id=\"copy-button\" target-text=\"[&BAMIAAA=]\">[&BAMIAAA=]</copy-button>"
+	6307: "Retrouvez toutes les informations utiles dans notre guide de la <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-eod/mission-d-attaque/\">Mission d'attaque</a>(4).",
+	6328: "Terminez 3 des autres succès",
+	6353: "Retrouvez toutes les informations utiles dans notre guide de la <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-eod/mission-d-attaque/\">Mission d'attaque</a>(1).",
+	6405: "Vous en trouverez facilement au <copy-button id=\"copy-button\" target-text=\"[&BCUNAAA=]\">[&BCUNAAA=]</copy-button> ou durant les événements qui arrivent dans la région",
+	6492: "Nous vous conseillons le Rata Novus <copy-button id=\"copy-button\" target-text=\"[&BAMIAAA=]\">[&BAMIAAA=]</copy-button>",
 	900001: "Ouvrez les 35 coffres des Lanciers du Soleil. <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-pof/domaine-d-istan/le-gouffre-de-l-oubli.html\">Détails et parcours optimisé</a>.",
 	900002: "<strong>Une fois par jour, par carte, par personnage.</strong> Tous les détails et vidéos disponibles dans notre <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/guides/farm/farm-tas-de-graines-de-lin.html\">guide dédié</a>.",
 	900005: "<strong>Une fois par jour, par compte.</strong> Métiers (450) : <img src=\"/medias/images/craft-artificier-icon.png?fx=r_20_20\" alt=\"\" /> Artificier, <img src=\"/medias/images/craft-chasseur-icon.png?fx=r_20_20\" alt=\"\" /> Chasseur, <img src=\"/medias/images/craft-forgeronarmes-icon.png?fx=r_20_20\" alt=\"\" /> Forgeron d\'armes et <img src=\"/medias/images/armorsmith-tango-icon-20px.png?fx=r_20_20\" alt=\"\" /> d\'armures.",
