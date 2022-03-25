@@ -326,7 +326,9 @@
 	@include my-awesome-icon('/les-bijoux-eleves.html', 'marque-des-chambres-de-tethyos.png');
 	@include my-awesome-icon('/objets-de-dos-eleves.html', 'lamesdorsaleselevees.png');
 	@include my-awesome-icon('/armure-legendaire.html', '77302.png');
-	@include my-awesome-icon('/les-armes-legendaires.html', '30689.png');
+	@include my-awesome-icon('/armes-legendaires/', '30689.png');
+  @include my-awesome-icon('/les-armes-legendaires.html', 'propheritechercheurflamme.png');
+  @include my-awesome-icon('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', '30689.png');
 	@include my-awesome-icon('/liste-des-teintures.html', '64px-teinture-rare.png');
 	@include my-awesome-icon('/les-infusions.html', '48px-infusion-de-pr.cision-polyvalente.png');
 	@include my-awesome-icon('/colifichets-legendaires/', '81908.png');
@@ -733,6 +735,7 @@
   @include my-awesome-icon('/trepas-du-dragon/mini-donjon', 'trepas-du-dragon-mini-donjon.png');
   @include my-awesome-icon('/armes-legendaires-end-of-dragons.html', 'espadonlegeod.png');
   @include my-awesome-icon('/specialisations.html', 'specializations-achievements-.png');
+  @include my-awesome-icon('/club-canach.html', 'piece-de-canach.png');
 
 	// Fin
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
