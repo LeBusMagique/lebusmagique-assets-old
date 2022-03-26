@@ -146,7 +146,7 @@ li.rss_item > a,
   @include hot-pof-icon('/precurseurs-saison-3.html', $hot-pof, 1);
   @include hot-pof-icon('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon('/armes-des-brumes.html', $hot-pof, 1);
-  @include hot-pof-icon('/maitrises', $hot-pof, 1);
+  @include hot-pof-icon('/maitrises/', $hot-pof-eod, 1);
   @include hot-pof-icon('/points-de-heros/', $hot-pof, 1);
   @include hot-pof-icon('/hotobus/', $hot);
   @include hot-pof-icon('/pofobus/', $pof);
@@ -161,12 +161,13 @@ li.rss_item > a,
   @include hot-pof-icon('/liste-des-points-de-maitrise/epopee-du-givre.html', $pof);
   @include hot-pof-icon('/liste-des-points-de-maitrise/desert-de-cristal.html', $pof);
   @include hot-pof-icon('/liste-des-points-de-maitrise/coeur-de-maguuma.html', $hot);
+  @include hot-pof-icon('/liste-des-points-de-maitrise/points-de-maitrise-de-end-of-dragons.html', $eod);
   @include hot-pof-icon('/guides/guides-jce-avances/guide-jce-avance-le-chronomancien.html', $hot);
   @include hot-pof-icon('/guides/guides-jce-avances/support-en-raid-druide.html', $hot);
   @include hot-pof-icon('/pages/gw2-pof/', $pof);
   @include hot-pof-icon('/pages/succes/gw2-pof/', $pof);
   @include hot-pof-icon('/maitrises/5-astuces-pour-mieux-profiter-des-montures.html', $pof);
-  @include hot-pof-icon('/maitrises/comparatif-des-5-montures.html', $pof);
+  @include hot-pof-icon('/maitrises/comparatif-des-5-montures.html', $pof-eod, 1);
   @include hot-pof-icon('/succes/les-collections/collections-basiques/cbpof', $pof);
   @include hot-pof-icon('/succes/les-collections/collections-rares/crpof', $pof);
   @include hot-pof-icon('/apd-', $pof);
@@ -277,7 +278,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/precurseurs-saison-3.html', $hot-pof, 1);
   @include hot-pof-icon-content('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon-content('/armes-des-brumes.html', $hot-pof, 1);
-  @include hot-pof-icon-content('/maitrises', $hot-pof, 1);
+  @include hot-pof-icon-content('/maitrises/', $hot-pof-eod, 1);
   @include hot-pof-icon-content('/points-de-heros/', $hot-pof, 1);
   @include hot-pof-icon-content('/hotobus/', $hot);
   @include hot-pof-icon-content('/pofobus/', $pof);
@@ -292,11 +293,12 @@ li.rss_item > a,
   @include hot-pof-icon-content('/liste-des-points-de-maitrise/epopee-du-givre.html', $pof);
   @include hot-pof-icon-content('/liste-des-points-de-maitrise/desert-de-cristal.html', $pof);
   @include hot-pof-icon-content('/liste-des-points-de-maitrise/coeur-de-maguuma.html', $hot);
+  @include hot-pof-icon-content('/liste-des-points-de-maitrise/points-de-maitrise-de-end-of-dragons.html', $eod);
   @include hot-pof-icon-content('/guides/guides-jce-avances/guide-jce-avance-le-chronomancien.html', $hot);
   @include hot-pof-icon-content('/guides/guides-jce-avances/support-en-raid-druide.html', $hot);
   @include hot-pof-icon-content('/pages/gw2-pof/', $pof);
   @include hot-pof-icon-content('/maitrises/5-astuces-pour-mieux-profiter-des-montures.html', $pof);
-  @include hot-pof-icon-content('/maitrises/comparatif-des-5-montures.html', $pof);
+  @include hot-pof-icon-content('/maitrises/comparatif-des-5-montures.html', $pof-eod, 1);
   @include hot-pof-icon-content('/succes/les-collections/collections-basiques/cbpof', $pof);
   @include hot-pof-icon-content('/succes/les-collections/collections-rares/crpof', $pof);
   @include hot-pof-icon-content('/apd-', $pof);

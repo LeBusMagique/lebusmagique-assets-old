@@ -77,7 +77,6 @@ var hot_urls = [
       '/maitrises/liste-des-maitrises-1.html',
   	  '/pofobus/',
       '/maitrises/5-astuces-pour-mieux-profiter-des-montures.html',
-  		'/maitrises/comparatif-des-5-montures.html',
   		'/gw2-pof/',
   		'/succes/les-collections/collections-basiques/cbpof',
   		'/succes/les-collections/collections-rares/crpof',
@@ -116,12 +115,12 @@ var hot_urls = [
     eod_urls = [
       '/gw2-eod/',
       '/armes-legendaires-end-of-dragons.html',
+      '/points-de-maitrise-de-end-of-dragons.html',
       '/armes-elevees-de-specialisation-elite-eod.html'
 
     ],
     hotpof_urls = [
       '/succes/les-collections/armes-legendaires/',
-      '/maitrises/',
       '/points-de-heros/',
 			'/optimisation-du-deverrouillage-des-maitrises.html',
 			'/raids/',
@@ -137,9 +136,11 @@ var hot_urls = [
     ],
     pofeod_urls = [
       '/mission-d-attaque/',
+      '/maitrises/comparatif-des-5-montures.html',
     ],
     hotpofeod_urls = [
       '/halls-de-guilde/',
+      '/maitrises/',
       '/outils-gw2/decorations-de-hall-de-guilde.html',
       '/succes/les-collections/collections-de-specialisation/',
   ];
