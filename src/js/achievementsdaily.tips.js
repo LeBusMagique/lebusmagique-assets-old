@@ -290,6 +290,7 @@ var achievementsdailytipsfr = {
 	6296: "Vous trouverez beaucoup de zone de cueillette dans les jardins à l\'Ouest de la Prison de Seitung <copy-button id=\"copy-button\" target-text=\"[&BMgMAAA=]\">[&BMgMAAA=]</copy-button> ou sur la Place du marché de Lutgardis à l\'Ouest du point de passage du même nom <copy-button id=\"copy-button\" target-text=\"[&BCANAAA=]\">[&BCANAAA=]</copy-button>. Vous pouvez aussi récolter dans un hall de guilde : Île de Reflet.",
 	6304: "Vous trouverez facilement beaucoup de pousses pétrifiées dans les Terres sauvages d\'Echovald. Vous pouvez aussi récolter dans un hall de guilde : Île de Reflet.",
 	6307: "Retrouvez toutes les informations utiles dans notre guide de la <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-eod/mission-d-attaque/\">Mission d'attaque</a>(4).",
+	6327: "Retrouvez toutes les informations utiles dans notre guide de la <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-eod/mission-d-attaque/\">Mission d'attaque</a>(3).",
 	6328: "Terminez 3 des autres succès",
 	6353: "Retrouvez toutes les informations utiles dans notre guide de la <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-eod/mission-d-attaque/\">Mission d'attaque</a>(1).",
 	6405: "Vous en trouverez facilement au <copy-button id=\"copy-button\" target-text=\"[&BCUNAAA=]\">[&BCUNAAA=]</copy-button> ou durant les événements qui arrivent dans la région",
