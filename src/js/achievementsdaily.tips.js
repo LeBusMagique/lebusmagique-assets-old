@@ -295,6 +295,7 @@ var achievementsdailytipsfr = {
 	6353: "Retrouvez toutes les informations utiles dans notre guide de la <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-eod/mission-d-attaque/\">Mission d'attaque</a>(1).",
 	6405: "Vous en trouverez facilement au <copy-button id=\"copy-button\" target-text=\"[&BCUNAAA=]\">[&BCUNAAA=]</copy-button> ou durant les événements qui arrivent dans la région",
 	6420: "Il y a beaucoup de trépassés au Sud-Ouest de Néo-kaineng, près du Cimetière d\'épaves <copy-button id=\"copy-button\" target-text=\"[&BFoNAAA=]\">[&BFoNAAA=]</copy-button>",
+	6450: "De nombreuses veines de jadéite au niveau du Tourbillon de Jade, au pied du Temple des moissons <copy-button id=\"copy-button\" target-text=\"[&BKUMAAA=]\">[&BKUMAAA=]</copy-button> au Trépas du dragon.",
 	6457: "Retrouvez toutes les informations utiles dans notre guide de la <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-eod/mission-d-attaque/\">Mission d'attaque</a>(2).",
 	6483: "C\'est l\'occcasion de faire le méta-événement : <a target=\"_blank\" rel=\"nofollow\" href=\"/pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html\">Assaut étherlame</a>",
 	6492: "Nous vous conseillons le Rata Novus <copy-button id=\"copy-button\" target-text=\"[&BAMIAAA=]\">[&BAMIAAA=]</copy-button>",
