@@ -13,8 +13,8 @@
   /* Poisson avril*/
       starta = new Date("2021-04-01 00:00:01"),
       enda = new Date("2021-04-01 23:59:59");
-      starts = new Date("2022-04-06 18:00:00"),
-      ends = new Date("2022-04-27 20:59:59");
+      startsab = new Date("2022-04-04 00:00:00"),
+      endsab = new Date("2022-04-19 20:59:59");
       /* Paques */
       startp = new Date("2019-04-21 00:00:01"),
       endp = new Date("2019-04-21 23:59:59");
@@ -26,7 +26,7 @@
       endgivre = new Date("2022-02-28 17:59:59");
       /* EoD */
       starteod = new Date("2022-02-28 18:00:00"),
-      endeod = new Date("2022-04-06 17:59:59");
+      endeod = new Date("2022-04-03 23:59:59");
 
     if(now >= startpof && now <= endpof) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
@@ -47,7 +47,7 @@
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-eod.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/eod-footer-v4.4.png" id="footer-pof" class="footer-pof footer-eod" />');
-          $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logo.png" alt="androuw" class="brand-logo">');
+          $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logo.png" alt="logo" class="brand-logo">');
       });
     }
 
@@ -77,13 +77,13 @@
       document.write('<style>#header {background-image: url("https://www.lebusmagique.fr/medias/images/bannierenoel2018.jpg");}</style>');
     }
 */
-    if(now >= starts && now <= ends) {
+    if(now >= startsab && now <= endsab) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-sab.min.css" />');
-      /* Footer SAB
+      /* Footer SAB */
       $( function() {
-          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />');
-          $('#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-pof" class="footer-sab" />');
-      }); */
+          /* $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />'); */
+          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/super-adventure-box-carte3-tiny.png" id="footer-pof" class="footer-sab" />');
+      });
     }
     if(now >= starta && now <= enda) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-1avril.min.css" />');
