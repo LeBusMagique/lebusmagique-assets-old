@@ -275,9 +275,10 @@ blockquote h1, blockquote h2, blockquote h3, blockquote h4 {
   color:black !important;
 }
 /* COuleur de la barre sous le menu */
-@media only screen and (min-width: 1200px)
+@media only screen and (min-width: 1200px){
 .navbar-nav>li>a:before {
 background-color: $color2;
+}
 }
 /* fond des lignes et colonne surbrillance*/
 .row-highlighted, .column-highlighted .column, .column-highlighted.column, .bordered.column {
