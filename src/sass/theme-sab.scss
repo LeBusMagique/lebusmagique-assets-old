@@ -1,4 +1,3 @@
-
 $color0: rgba(1, 132, 198, 1)!important;
 $color1: rgba(79, 191, 247, 1)!important;
 $color2: rgba(186, 12, 19, 0.9)!important;
@@ -12,6 +11,7 @@ $color9: rgba(143, 214, 250, 1)!important;
 $color10: rgba(255, 255, 255, 1)!important;
 $color11: rgba(183, 220, 255, 1)!important;
 $color12: rgba(163, 219, 255, 1)!important;
+$color13: rgba(58, 181, 61, 0.9)!important;
 
 /* Barre tout en haut lebusmagique.theme-sab.min.css */
 /*0 = 255, 0, 127   7= 255, 5, 118*/
@@ -273,4 +273,25 @@ select, input[type="text"], input[type="date"], input[type="password"], input[ty
 /* changement couleur titre dans quote */
 blockquote h1, blockquote h2, blockquote h3, blockquote h4 {
   color:black !important;
+}
+/* COuleur de la barre sous le menu */
+@media only screen and (min-width: 1200px)
+.navbar-nav>li>a:before {
+background-color: $color2;
+}
+/* fond des lignes et colonne surbrillance*/
+.row-highlighted, .column-highlighted .column, .column-highlighted.column, .bordered.column {
+	background-color: $color13;
+}
+/*Quantcast*/
+.qc-cmp2-persistent-link {
+    background-color:  $color0;
+}
+.qc-cmp2-small-toggle.qc-cmp2-toggle-on,
+.qc-cmp2-toggle.qc-cmp2-toggle-on {
+	    background-color:  $color0;
+	    border-color:  $color0;
+}
+.qc-cmp2-ui {
+	    background-color:  $color0;
 }
