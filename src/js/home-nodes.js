@@ -133,7 +133,7 @@ var _nodes = {
     'item': '<a href="https://v2.lebusmagique.fr/fr/items/79646" target="_blank" class="rarity_exotic" data-dbgw2fr-item="79646" data-dbgw2fr-lang="fr" ><img src="https://v2.lebusmagique.fr/img/api/items/79646.png" class="dbgw2fr-tooltip-icon">Grand don de bonbons</a>',
     'tip': 'Disponible durant Halloween contre l\'équivalent de 5&nbsp;000 &times; <a href="https://v2.lebusmagique.fr/fr/items/36041" target="_blank">Morceau de bonbons</a>.',
     'source': '%%festival%%',
-    'price': '5 &times; <a href="https://v2.lebusmagique.fr/fr/items/47909" target="_blank" class="rarity_rare" data-dbgw2fr-item="47909" data-dbgw2fr-lang="fr"><img src="https://v2.lebusmagique.fr/img/api/items/47909.png" class="dbgw2fr-tooltip-icon">Agglomérat de bonbons</a>',
+    'price': '5 &times; <a href="https://v2.lebusmagique.fr/fr/items/47909" target="_blank" class="rarity_rare" data-dbgw2fr-item="47909" data-dbgw2fr-lang="fr"><img src="https://v2.lebusmagique.fr/img/api/items/47909.png" class="dbgw2fr-tooltip-icon">&nbsp;</a>',
   },
   'wintersday_tree' : {
     'item': '<a href="https://v2.lebusmagique.fr/fr/items/68367" target="_blank" class="rarity_exotic" data-dbgw2fr-item="68367" data-dbgw2fr-lang="fr" ><img src="https://v2.lebusmagique.fr/img/api/items/68367.png" class="dbgw2fr-tooltip-icon">Don de magnanimité</a>',
@@ -169,7 +169,7 @@ var _nodes = {
     'item': '<a href="https://v2.lebusmagique.fr/fr/items/87324" target="_blank" class="rarity_rare" data-dbgw2fr-item="87324" data-dbgw2fr-lang="fr"><img src="https://v2.lebusmagique.fr/img/api/items/87324.png" class="dbgw2fr-tooltip-icon">Système de récolte de babioles</a>',
     'tip': 'À acheter au Marchand de la Super Adventure Box à Rata Sum.',
     'source': '%%festival%%',
-    'price': '32&nbsp;&times; <a href="https://v2.lebusmagique.fr/fr/items/41886" target="_blank" class="rarity_basic" data-dbgw2fr-item="41886" data-dbgw2fr-lang="fr"><img src="https://v2.lebusmagique.fr/img/api/items/41886.png" class="dbgw2fr-tooltip-icon">Bulle de babioles</a>',
+    'price': '32&nbsp;&times; <a href="https://v2.lebusmagique.fr/fr/items/41886" target="_blank" class="rarity_basic" data-dbgw2fr-item="41886" data-dbgw2fr-lang="fr"><img src="https://v2.lebusmagique.fr/img/api/items/41886.png" class="dbgw2fr-tooltip-icon">&nbsp;</a>',
   },
   'airship_cargo' : {
     'item': '<a href="https://v2.lebusmagique.fr/fr/items/78468" target="_blank" class="rarity_rare" data-dbgw2fr-item="78468" data-dbgw2fr-lang="fr" ><img src="https://v2.lebusmagique.fr/img/api/items/78468.png" class="dbgw2fr-tooltip-icon">Bon de cargaison d\'aéronef personnel</a>',
@@ -316,16 +316,22 @@ var _nodes = {
   'price': 'Récompense du succès',
   },
   'salvage_pile' : {
-  'item': '<a href="https://v2.lebusmagique.fr/fr/items/93503" target="_blank" class="rarity_rare" data-dbgw2fr-item="93502" data-dbgw2fr-lang="fr" ><img src="https://darthmaim-cdn.de/gw2treasures/icons/090DCF2997042B700DD99764A80ACF13062AFCA7/2292708-64px.png" class="dbgw2fr-tooltip-icon">Tas de matériaux de récupération de zone personnelle</a>',
-  'tip': 'Auprès d\'Annona Frappelierre à la Grotte obscure, sur la Côte de Bruinebois [&BGQMAAA=].',
+  'item': '<a href="https://v2.lebusmagique.fr/fr/items/93503" target="_blank" class="rarity_rare" data-dbgw2fr-item="93503" data-dbgw2fr-lang="fr" ><img src="https://icons-gw2.darthmaim-cdn.com/090DCF2997042B700DD99764A80ACF13062AFCA7/2292708-64px.png" class="dbgw2fr-tooltip-icon">Tas de matériaux de récupération de zone personnelle</a>',
   'source': '%%epopee%%',
+  'tip': 'Auprès d\'Annona Frappelierre à la Grotte obscure, sur la Côte de Bruinebois [&BGQMAAA=].',
   'price': '245000 %%karma%% + 50 %%or%%',
   },
   'commemorative_dragon_pinata' : {
-  'item': '<a href="https://v2.lebusmagique.fr/fr/items/93686" target="_blank" class="rarity_rare" data-dbgw2fr-item="93686" data-dbgw2fr-lang="fr" ><img src="https://darthmaim-cdn.de/gw2treasures/icons/C247F12B1F9454A5CF0D075E6057286DA5C8F8E8/2306760-64px.png" class="dbgw2fr-tooltip-icon">Piñata du Dragon commémorative</a>',
-  'tip': 'Auprès du <a href="https://www.lebusmagique.fr/pages/succes/festivals/foire-du-dragon/les-marchands-de-la-foire-du-dragon.html" target="_blank">[Marchand des prix de la Foire du Dragon]</a>, durant le festival du même nom, à Hoelbrak.',
-  'source': '%%festival%%',
+  'item': '<a href="https://v2.lebusmagique.fr/fr/items/93686" target="_blank" class="rarity_rare" data-dbgw2fr-item="93686" data-dbgw2fr-lang="fr" ><img src="https://icons-gw2.darthmaim-cdn.com/C247F12B1F9454A5CF0D075E6057286DA5C8F8E8/2306760-64px.png" class="dbgw2fr-tooltip-icon">Piñata du Dragon commémorative</a>',
+  'source': '%%dragonbash%%',
+  'tip': 'Auprès du [Marchand des prix de la Foire du Dragon](https://www.lebusmagique.fr/pages/succes/festivals/foire-du-dragon/les-marchands-de-la-foire-du-dragon.html), durant le festival du même nom, à Hoelbrak.',
   'price': '10 %%jorcolat%%',
+    },
+  'prismaticite_node' : {
+  'item': '<a href="https://v2.lebusmagique.fr/fr/items/94286" target="_blank" class="rarity_rare" data-dbgw2fr-item="94286" data-dbgw2fr-lang="fr" ><img src="https://icons-gw2.darthmaim-cdn.com/569D7F4DD8799C44202F2C383FCE057FC03F7720/2351433-64px.png" class="dbgw2fr-tooltip-icon">Ressource de prismaticite pour zone personnelle</a>',
+  'tip': 'Auprès du Tacticien Erlandson au Panthéon des Hauts Faits de l\'Œil du Nord [&BAkMAAA=].',
+  'source': '%%epopee%%',
+  'price': '245000 %%karma%% + 50 %%or%%',
   },
 };
 
