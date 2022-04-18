@@ -84,6 +84,8 @@
 	@include my-awesome-icon('/pof-actes-1-a-3/', 'gw2pofmv.png');
   @include my-awesome-icon('/chroniques/s4/', 'mvs4.png');
   @include my-awesome-icon('/chroniques/l-epopee-du-givre/', 'mvs5.png');
+  @include my-awesome-icon('/chroniques/s1/', 'living-story-recap.png');
+  @include my-awesome-icon('/flamme-et-froid.html', 'flamme-et-froid.png');
   /*
   @include my-awesome-icon('/chroniques/s2/', 'point-of-no-return.png');
   @include my-awesome-icon('/hot-actes-1-a-4/', 'heart-of-thorns-act-4.png');
@@ -319,7 +321,8 @@
 	@include my-awesome-icon('/banque-de-materiaux-et-portefeuille.html', 'guildbanker.png');
 	@include my-awesome-icon('/observatory.html', 'observatory32x32.png');
   @include my-awesome-icon('/pantheon-des-titres.html', 'titre.png');
-  @include my-awesome-icon('/galerie-des-montures.html', '/mount-raptor.png');
+  @include my-awesome-icon('/galerie-des-montures.html', 'mount-raptor.png');
+  @include my-awesome-icon('/calendriergw2.html', 'gw2-1.png');
 
 	// Guides
 	@include my-awesome-icon('/guides/', 'ic.ne-.claireur.png');
