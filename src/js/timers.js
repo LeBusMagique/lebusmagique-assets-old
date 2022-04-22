@@ -1,7 +1,21 @@
-var startHour = new Date();
-startHour = Math.floor(startHour.getUTCHours()/2)*2;
+function getCurrentHour() {
+  var startHour = new Date();
+  startHour = Math.floor(startHour.getUTCHours()/2)*2;
+  return startHour;
+}
 
-if(document.URL.indexOf("/en/") >= 0){
+function isInPreviewMode() {
+  return getCurrentHour() != currentHour;
+}
+
+function isWebPageInEnglish() {
+  return document.URL.indexOf("/en/") >= 0
+}
+
+var currentHour = getCurrentHour();
+var pointerMoveIntervalId = null;
+
+if(isWebPageInEnglish()){
 
   /**
    * DONNÉES EN
@@ -427,768 +441,769 @@ var pofdv = {
         ]
  };
 
-
- switch (startHour) {
-   case 0:
-     var wb = {
-       name: "World boss",
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:"[&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
- 		 { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
+window["changeMetaEventsAccordingToHour"] = function(hour) {
+  switch (currentHour) {
+    case 0:
+      window["wb"] = {
+        name: "World boss",
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:"[&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+       { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
+         ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+       { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
- 		 { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
- 			name : "Side Stories - Anomalous Occurrences",
-
- 		  link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "W & M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Timberline Falls", chatlink:"[&BEwCAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
- 		 { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
- 		  ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Wayfarer Foothills / Metrica Province" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Plains of Ashford / Caledon Forest" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-   break;
-
-   case 2:
-     var wb = {
-       name: "World boss",
-
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
- 		  ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Side Stories - Anomalous Occurrences",
-
-       link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Iron Marches", chatlink:"[&BOYBAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D & W", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Plains of Ashford / Gendarran Fields" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Gendarran Fields / Metrica Province" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 4:
-     var wb = {
-       name: "World boss",
-
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration: 105, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Side Stories - Anomalous Occurrences",
-
-       link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Gendarran Fields", chatlink:"[&BOQAAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S & W", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Plains of Ashford / Metrica Province / Caledon Forest" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Gendarran Fields / Caledon Forest" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 6:
-
-     var wb = {
-       name: "World boss",
-
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Side Stories - Anomalous Occurrences",
-
-       link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Timberline Falls", chatlink:"[&BEwCAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Wayfarer Foothills / Metrica Province" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Plains of Ashford / Caledon Forest" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 8:
-     var wb = {
-       name: "World boss",
-
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration: 105, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Side Stories - Anomalous Occurrences",
-
-       link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Iron Marches", chatlink:"[&BOYBAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Plains of Ashford / Gendarran Fields" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Gendarran Fields / Metrica Province" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 10:
-     var wb = {
-       name: "World boss",
-
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  30, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Side Stories - Anomalous Occurrences",
-
-       link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Gendarran Fields", chatlink:"[&BOQAAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "W", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Plains of Ashford / Metrica Province / Caledon Forest" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Gendarran Fields / Caledon Forest" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 12:
-     var wb = {
-       name: "World boss",
-
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  30, bgcolor: "#E99AB8",  name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  75, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Side Stories - Anomalous Occurrences",
-
-       link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Timberline Falls", chatlink:"[&BEwCAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Wayfarer Foothills / Metrica Province" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Plains of Ashford / Caledon Forest" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 14:
-     var wb = {
-       name: "World boss",
-
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  60, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" } /* verifier */
-       ]
-     };
-
-     var ean = {
-       name : "Side Stories - Anomalous Occurrences",
-
-       link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Iron Marches", chatlink:"[&BOYBAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Plains of Ashford / Metrica Province / Caledon Forest" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Gendarran Fields / Caledon Forest" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 16:
-     var wb = {
-       name: "World boss",
-
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Side Stories - Anomalous Occurrences",
-
-       link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Gendarran Fields", chatlink:"[&BOQAAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "W", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Plains of Ashford / Metrica Province / Caledon Forest" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Gendarran Fields / Caledon Forest" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 18:
-     var wb = {
-       name: "World boss",
-
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Side Stories - Anomalous Occurrences",
-
-       link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Timberline Falls", chatlink:"[&BEwCAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Wayfarer Foothills / Metrica Province" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Plains of Ashford / Caledon Forest" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 20:
-     var wb = {
-       name: "World boss",
-
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration: 105, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Side Stories - Anomalous Occurrences",
-
-       link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Iron Marches", chatlink:"[&BOYBAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Plains of Ashford / Gendarran Fields" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Gendarran Fields / Metrica Province" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 22:
-     var wb = {
-       name: "World boss",
-
-       link: "en/pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  60, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Side Stories - Anomalous Occurrences",
-
-       link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Gendarran Fields", chatlink:"[&BOQAAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "W", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Current Events",
-
-       link: "en/pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Plains of Ashford / Metrica Province / Caledon Forest" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Gendarran Fields / Caledon Forest" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
- }
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "W & M & D" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Timberline Falls", chatlink:"[&BEwCAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
+       { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Wayfarer Foothills / Metrica Province" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Plains of Ashford / Caledon Forest" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+    break;
+ 
+    case 2:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Iron Marches", chatlink:"[&BOYBAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D & W", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Plains of Ashford / Gendarran Fields" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Gendarran Fields / Metrica Province" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 4:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration: 105, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Gendarran Fields", chatlink:"[&BOQAAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S & W", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Plains of Ashford / Metrica Province / Caledon Forest" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Gendarran Fields / Caledon Forest" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 6:
+ 
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Timberline Falls", chatlink:"[&BEwCAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Wayfarer Foothills / Metrica Province" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Plains of Ashford / Caledon Forest" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 8:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration: 105, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Iron Marches", chatlink:"[&BOYBAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Plains of Ashford / Gendarran Fields" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Gendarran Fields / Metrica Province" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 10:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  30, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Gendarran Fields", chatlink:"[&BOQAAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "W", class: "future" }
+        ]
+      };
+ 
+     window["awbs"] = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Plains of Ashford / Metrica Province / Caledon Forest" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Gendarran Fields / Caledon Forest" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 12:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  30, bgcolor: "#E99AB8",  name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  75, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Timberline Falls", chatlink:"[&BEwCAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Wayfarer Foothills / Metrica Province" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Plains of Ashford / Caledon Forest" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 14:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  60, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" } /* verifier */
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Iron Marches", chatlink:"[&BOYBAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Plains of Ashford / Metrica Province / Caledon Forest" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Gendarran Fields / Caledon Forest" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 16:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Gendarran Fields", chatlink:"[&BOQAAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "W", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Plains of Ashford / Metrica Province / Caledon Forest" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Gendarran Fields / Caledon Forest" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 18:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Timberline Falls", chatlink:"[&BEwCAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Wayfarer Foothills / Metrica Province" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Plains of Ashford / Caledon Forest" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 20:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Megadestroyer", chatlink:"[&BM0CAAA=]", link: "en/pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration: 105, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Iron Marches", chatlink:"[&BOYBAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Plains of Ashford / Gendarran Fields" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Wayfarer Foothills / Gendarran Fields / Metrica Province" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 22:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "en/pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Svanir Shaman", chatlink:"[&BH4BAAA=]", link: "en/pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Modniir Ulgoth", chatlink:" [&BLEAAAA=]", link: "en/pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Fire Elemental", chatlink:"[&BEcAAAA=]", link: "en/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Great Jungle Wurm", chatlink:"[&BEEFAAA=]", link: "en/pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Claw of Jormag", chatlink:"[&BHoCAAA=]", link: "en/pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Behemoth", chatlink:"[&BPcAAAA=]", link: "en/pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  60, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Side Stories - Anomalous Occurrences",
+ 
+        link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomaly : Gendarran Fields", chatlink:"[&BOQAAAA=]", link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & S" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & S & W" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "W", class: "future" }
+        ]
+      };
+ 
+      var awbs = {
+        name : "Current Events",
+ 
+        link: "en/pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Plains of Ashford / Metrica Province / Caledon Forest" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portals (Duration 5 minutes) : Queensdale / Gendarran Fields / Caledon Forest" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+  }
+}
 
  /**
   * DONNÉES AGENTS DU PACTE EN
@@ -1654,773 +1669,769 @@ var pofdv = {
         ]
  };
 
-
- switch (startHour) {
-   case 0:
-     var wb = {
-       name: "World boss",
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:"[&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
- 		 { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
+ window["changeMetaEventsAccordingToHour"] = function(hour) {
+  switch (currentHour) {
+    case 0:
+      window["wb"] = {
+        name: "World boss",
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:"[&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+       { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
+         ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+       { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
- 		 { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
- 			name : "Histoires secondaires - Occurrences d'anomalie",
-
- 		  link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "V & M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
- 		 { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
- 		  ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-   break;
-
-   case 2:
-     var wb = {
-       name: "World boss",
-
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
- 		  ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Histoires secondaires - Occurrences d'anomalie",
-
-       link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D & V", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Plaine d'Ashford / Champs de Gendarran" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Champs de Gendarran / Province de metrica" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 4:
-     var wb = {
-       name: "World boss",
-
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration: 105, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Histoires secondaires - Occurrences d'anomalie",
-
-       link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R & V", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 6:
-
-     var wb = {
-       name: "World boss",
-
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Histoires secondaires - Occurrences d'anomalie",
-
-       link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 8:
-     var wb = {
-       name: "World boss",
-
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration: 105, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Histoires secondaires - Occurrences d'anomalie",
-
-       link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Plaine d'Ashford / Champs de Gendarran" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Champs de Gendarran / Province de metrica" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 10:
-     var wb = {
-       name: "World boss",
-
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  30, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Histoires secondaires - Occurrences d'anomalie",
-
-       link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 12:
-     var wb = {
-       name: "World boss",
-
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  30, bgcolor: "#E99AB8",  name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  75, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Histoires secondaires - Occurrences d'anomalie",
-
-       link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 14:
-     var wb = {
-       name: "World boss",
-
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  60, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" } /* verifier */
-       ]
-     };
-
-     var ean = {
-       name : "Histoires secondaires - Occurrences d'anomalie",
-
-       link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 16:
-     var wb = {
-       name: "World boss",
-
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Histoires secondaires - Occurrences d'anomalie",
-
-       link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 18:
-     var wb = {
-       name: "World boss",
-
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Histoires secondaires - Occurrences d'anomalie",
-
-       link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 20:
-     var wb = {
-       name: "World boss",
-
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration: 105, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Histoires secondaires - Occurrences d'anomalie",
-
-       link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Plaine d'Ashford / Champs de Gendarran" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Champs de Gendarran / Province de metrica" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
-
-   case 22:
-     var wb = {
-       name: "World boss",
-
-       link: "pages/expeditions/world-boss/",
-       type: 'wb',
-       phases: [
-         { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var hwb = {
-       type: 'wb',
-       phases: [
-         { duration:  60, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
-         { duration:  45, bgcolor: "#E99AB8", name: "" },
-         { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" }
-       ]
-     };
-
-     var ean = {
-       name : "Histoires secondaires - Occurrences d'anomalie",
-
-       link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
-       type: 's3',
-       phases: [
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
-         { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
-         { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
-       ]
-     };
-
-     var awbs = {
-       name : "Événements actuels",
-
-       link: "pages/succes/histoires-annexes/",
-       type: 's4',
-       phases: [
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
-         { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
-         { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
-         { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
-       ]
-     };
-     break;
- }
-
-
-
-
-
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "V & M & D" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
+       { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+    break;
+ 
+    case 2:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D & V", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Plaine d'Ashford / Champs de Gendarran" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Champs de Gendarran / Province de metrica" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 4:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration: 105, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R & V", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 6:
+ 
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 8:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration: 105, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Plaine d'Ashford / Champs de Gendarran" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Champs de Gendarran / Province de metrica" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 10:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  30, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 12:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  30, bgcolor: "#E99AB8",  name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  75, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 14:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  60, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" } /* verifier */
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 16:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 18:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Chutes de la canopée", chatlink:"[&BEwCAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Contreforts du Voyageur / Province de metrica" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Plaine d'Ashford / Forêt de Caledon" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 20:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Mégadestructeur", chatlink:"[&BM0CAAA=]", link: "pages/expeditions/world-boss/le-megadestructeur.html", wb_key: "megadestroyer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#EA568F", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration: 105, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Marais de fer", chatlink:"[&BOYBAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Plaine d'Ashford / Champs de Gendarran" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Contreforts du Voyageur / Champs de Gendarran / Province de metrica" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+ 
+    case 22:
+      window["wb"] = {
+        name: "World boss",
+ 
+        link: "pages/expeditions/world-boss/",
+        type: 'wb',
+        phases: [
+          { duration:  15, bgcolor: "#B9D0D5", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Ch. de Svanir", chatlink:"[&BH4BAAA=]", link: "pages/expeditions/world-boss/gouffre-gele.html", wb_key: "svanir_shaman_chief", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Ulgoth le Modniir", chatlink:" [&BLEAAAA=]", link: "pages/expeditions/world-boss/ulgoth-le-modniir.html", wb_key: "modniir_ulgoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Élém. de feu", chatlink:"[&BEcAAAA=]", link: "pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html", wb_key: "fire_elemental", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Guivre de la jungle", chatlink:"[&BEEFAAA=]", link: "pages/expeditions/world-boss/guivre-de-la-jungle.html", wb_key: "great_jungle_wurm", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#B9D0D5", name: "Griffe de Jormag", chatlink:"[&BHoCAAA=]", link: "pages/expeditions/world-boss/griffe-de-jormag.html", wb_key: "claw_of_jormag", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "#D7DFE1", name: "Béhémoth", chatlink:"[&BPcAAAA=]", link: "pages/expeditions/world-boss/behemoth-des-ombres.html", wb_key: "shadow_behemoth", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["hwb"] = {
+        type: 'wb',
+        phases: [
+          { duration:  60, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "#EA568F", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png" },
+          { duration:  45, bgcolor: "#E99AB8", name: "" },
+          { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" }
+        ]
+      };
+ 
+      window["ean"] = {
+        name : "Histoires secondaires - Occurrences d'anomalie",
+ 
+        link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
+        type: 's3',
+        phases: [
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  5, bgcolor: "rgb(113,134,135)", name: "M & D" },
+          { duration:  15, bgcolor: "rgb(190,135,70)", name: "Anomalie : Champs de Gandarran", chatlink:"[&BOQAAAA=]", link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html#accumule" },
+          { duration:  10, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "M & D & A & R" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgb(113,134,135)", name: "A & R & V" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
+        ]
+      };
+ 
+      window["awbs"] = {
+        name : "Événements actuels",
+ 
+        link: "pages/succes/histoires-annexes/",
+        type: 's4',
+        phases: [
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Plaine d'Ashford / Province de metrica / Forêt de Caledon" },
+          { duration:  30, bgcolor: "rgb(113,134,135)", name: "" },
+          { duration:  30, bgcolor: "linear-gradient(90deg, #BE8746, #718687)", name: "Portails (Durée 5 minutes) : Vallée de la reine / Champs de Gendarran / Forêt de Caledon" },
+          { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "", class: "future" }
+        ]
+      };
+      break;
+  }
+}
 
 
 
@@ -2463,6 +2474,15 @@ var pofdv = {
 };
 
 
+/**
+ * 
+ * Calculate the metaEvent (with changing phases)
+ * The function has different impl. depending of language (en or fr)
+ * (see above jsons) 
+ * 
+ *  */
+window["changeMetaEventsAccordingToHour"](getCurrentHour());
+
 
 /**
  * SCRIPT TIMERS
@@ -2472,6 +2492,7 @@ var pofdv = {
    function pad (s) {
      return (s < 10 ? '0' : '') + s;
    }
+
    [].forEach.call(document.querySelectorAll('.utc-auto-convert2'), function(v, i) {
      var time = v.innerHTML.match(/(\d?\d):(\d\d)/);
      if (!time) {
@@ -2491,7 +2512,26 @@ var pofdv = {
        };
      }
    });
- }
+  }
+
+  function updateTimesToHour(wantedHour) {
+    $('.event-bar-segment').each(function () {
+      var offset = $(this).data('offset');
+      var offsetHours = 0;
+ 
+      if (offset > 119){
+          offsetHours = 2;
+      } else if (offset > 59){
+          offsetHours = 1;
+      }
+      var correctedTime = ""+(wantedHour + offsetHours);
+ 
+      var hour = ("00" + correctedTime).slice(-2);
+      var minute = ("00" + (offset%60)).slice(-2);
+ 
+      $(this).find('.event-time').text(hour + ":" + minute);
+    });
+  }
 
  function updateTimes() {
    $('.event-bar-segment').each(function () {
@@ -2514,21 +2554,25 @@ var pofdv = {
    });
  }
 
- function movePointer(document,showLocalTime) {
+ function movePointerToBase() {
+  $('.event-pointer').css('left', "0%");
+ }
+
+ function movePointerToHour(moment) {
    var now = new Date();
    var hour = ("00" + now.getUTCHours()).slice(-2);
    var minute = ("00" + now.getUTCMinutes()).slice(-2);
-   var currentLocalTime = moment();
+   var currentLocalTime = moment;
    var localHour = ("00" + currentLocalTime.hour()).slice(-2);
    var localMinute = ("00" + currentLocalTime.minute()).slice(-2);
    var percentOfTwoHours = (((hour % 2) + (minute / 60)) * 50 ) * (120/135);
 
    $('.event-pointer .server span').text(hour + ":" + minute);
- 	 $('.event-pointer .local span').text(localHour + ":" + localMinute);
+ 	 $('.event-pointer .local.hour span').text(localHour + ":" + localMinute);
    $('.event-pointer').css('left', percentOfTwoHours + "%");
 
    var currentStartHour = Math.floor(now.getUTCHours()/2)*2;
-   if (currentStartHour != startHour){
+   if (currentStartHour != currentHour){
      window.location.reload(true);
    }
  }
@@ -2628,6 +2672,7 @@ function _init_timers_toolbar_hide_bars() {
              html = '';
 
 
+        // toolbar
         if(typeof($timer.data('toolbar')) !== 'undefined') {
 
           var karma_d = new Date(),
@@ -2693,29 +2738,34 @@ function _init_timers_toolbar_hide_bars() {
           refreshAtUTC(reset_UTC_hour,0,0);
           _init_timers_toolbar();
         }
+
+        // timers pre-requisites
         if(document.URL.indexOf("/en/") >= 0){
           html += '<div class="timers-wrapper" id="event-wrapper">' +
-                   '<div class="event-limit">' +
-                     '<span class="event-limit-text">Next hour</span>' +
+                   '<div class="event-limit" onclick=\"seeNextHour()\" style="cursor: pointer">' +
+                     '<span class="event-limit-text" style="user-select: none;">Next hour</span>' +
                    '</div>' +
                    '<div class="event-pointer">' +
-                     '<span class="server event-pointer-time utc-auto-convert"><strong>Server time</strong><span>00:00</span></span>' +
-                     '<span class="local event-pointer-time utc-auto-convert"><strong>Local time</strong><span>00:00</span></span>' +
+                     '<span class="server event-pointer-time utc-auto-convert" style="user-select: none;"><strong>Server time</strong><span>00:00</span></span>' +
+                     '<span class="local event-pointer-time utc-auto-convert hour" style="user-select: none;"><strong>Local time</strong><span>00:00</span></span>' +
+                     '<span hidden class="local event-pointer-time" id="return-to-live-button" onclick="resetHour()" style="cursor: pointer"><span>Back to live</span></span>' +
                    '</div>' +
                    '<div class="spacer"></div>';
         } else {
           html += '<div class="timers-wrapper" id="event-wrapper">' +
-                   '<div class="event-limit">' +
-                     '<span class="event-limit-text">Heure suivante</span>' +
-                   '</div>' +
+                   '<div class="event-limit" onclick=\"seeNextHour()\" style="cursor: pointer">' +
+                     '<span class="event-limit-text" style="user-select: none;">Heure suivante</span>' +
+                    '</div>' +
                    '<div class="event-pointer">' +
-                     '<span class="server event-pointer-time utc-auto-convert"><strong>Heure serveur</strong><span>00:00</span></span>' +
-                     '<span class="local event-pointer-time utc-auto-convert"><strong>Votre heure</strong><span>00:00</span></span>' +
+                     '<span class="server event-pointer-time utc-auto-convert" style="user-select: none;"><strong>Heure serveur</strong><span>00:00</span></span>' +
+                     '<span class="local event-pointer-time utc-auto-convert hour" style="user-select: none;"><strong>Votre heure</strong><span>00:00</span></span>' +
+                     '<span hidden class="local event-pointer-time" id="return-to-live-button" onclick="resetHour()" style="cursor: pointer"><span>Retour en temps réel</span></span>' +
                    '</div>' +
                    '<div class="spacer"></div>';
         };
 
-
+        html += '<div id="event-timers-wrapper">'
+        // timers (for each data meta event (see jsons above))
         $.each(ids, function(i, k) {
 
           k = k.trim();
@@ -2745,12 +2795,10 @@ function _init_timers_toolbar_hide_bars() {
                 html += '<div class="spacer"></div>';
               }
 
-
-
               html += '<div class="event-bar '+type+'">';
 
+              // for each phases of the meta event
               $.each(metaEvent.phases, function(i, metaPhase) {
-
 
                 var segmentClass = (typeof(metaPhase.class) !== 'undefined' ? metaPhase.class : '');
                 var segmentLabel = (typeof(metaPhase.link) !== 'undefined' ? '<a href="/' + metaPhase.link + '" title="' + metaPhase.name + '">' + metaPhase.name + '</a>' : metaPhase.name);
@@ -2776,14 +2824,12 @@ function _init_timers_toolbar_hide_bars() {
               });
 
               html += '</div><!-- .event-bar -->';
-
             }
-
           }
-
         });
 
-         html += '</div><!-- .event-wrapper -->';
+        html += '</div><!-- .event-timers-wrapper -->';
+        html += '</div><!-- .event-wrapper -->';
 
          $timer.html(html);
 
@@ -2794,11 +2840,10 @@ function _init_timers_toolbar_hide_bars() {
        }
      });
 
-     movePointer(document,0);
+     movePointerToHour(moment());
      updateTimes();
      autoConvertUTC2(document);
-     setInterval(movePointer,10000,document,1);
-
+     pointerMoveIntervalId = setInterval(movePointerToHour,10000,moment());
    }
 
  var achievements_api_key = localStorage.getItem("achievements_api_key");
@@ -2824,7 +2869,111 @@ function _init_timers_toolbar_hide_bars() {
       });
     });
  }
+}
 
+function clearTimers() {
+  $('#content').find('#event-timers-wrapper').html('');
+}
+
+function rewriteTimers() {
+  clearTimers();
+  var $timer = $('#content').find('div[data-timer]');
+  if($timer.length > 0) {
+    $('#content div[data-timer]').each(function() {
+      var $timer = $(this);
+      var eventTimerWrapperDiv = $('#event-timers-wrapper')
+
+      if(typeof($timer.data('id')) !== 'undefined') {
+        var tid = $timer.data('id'),
+            inner = $timer.html(),
+            ids = tid.split(','),
+            html = '';
+
+        // timers (for each data meta event (see jsons above))
+       $.each(ids, function(i, k) {
+         k = k.trim();
+         if(typeof(window[k]) !== 'undefined') {
+
+           var metaEvent = window[k];
+           var segmentimg = '';
+
+           if(metaEvent.phases) {
+             var offset = 0;
+             var type = (typeof(metaEvent.type) !== 'undefined') ? 'type-' + metaEvent.type : '' ;
+
+             if(typeof($timer.data('notitle')) == 'undefined') {
+               if (typeof(metaEvent.name) !== 'undefined') {
+                 html += '<h2 class="'+type+'">'+
+                           '<span class="mw-headline" id="' + metaEvent.name + '">'+
+                             '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>'+
+                           '</span>'+ segmentimg +
+                         '</h2>';
+               } else {
+                 html += '<div class="spacer"></div>';
+               }
+             } else {
+               html += '<div class="spacer"></div>';
+             }
+
+             html += '<div class="event-bar '+type+'">';
+
+             // for each phases of the meta event
+             $.each(metaEvent.phases, function(i, metaPhase) {
+
+               var segmentClass = (typeof(metaPhase.class) !== 'undefined' ? metaPhase.class : '');
+               var segmentLabel = (typeof(metaPhase.link) !== 'undefined' ? '<a href="/' + metaPhase.link + '" title="' + metaPhase.name + '">' + metaPhase.name + '</a>' : metaPhase.name);
+               var segmentLink = (typeof(metaPhase.chatlink) !== 'undefined' ? '<copy-button target-text="' + metaPhase.name + ' - ' + metaPhase.chatlink + '" id="copy-button"><img src="https://www.lebusmagique.fr/medias/images/waypointicon.png" width="15px" height="15px" valign="bottom" ></copy-button>' : '');
+
+               if(document.URL.indexOf("/en/") >= 0){
+                 var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/amalgemstone"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
+                 var phaseSegmentimgWb = (typeof(metaPhase.wb_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros wb event'+ (metaPhase.wb_key != undefined ? ' '+metaPhase.wb_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Daily reward chest : You get this chest once per worldboss, per day and per account" width="24px"/></a>' : '');
+               } else {
+                 var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
+                 var phaseSegmentimgWb = (typeof(metaPhase.wb_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros wb event'+ (metaPhase.wb_key != undefined ? ' '+metaPhase.wb_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre de récompense quotidien : Vous obtenez ce coffre une fois par worldboss, par jour et par compte" width="24px"/></a>' : '');
+               };
+
+               html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
+                       '<span class="event-time utc-auto-convert2"></span>'+ segmentLink + phaseSegmentimg + phaseSegmentimgWb +
+                       '<span class="event-name">'+ segmentLabel +'</span>';
+
+               html += '</div><!-- .event-bar-segment -->';
+
+               offset += metaPhase.duration;
+             });
+
+             html += '</div><!-- .event-bar -->';
+           }
+         }
+       });
+        eventTimerWrapperDiv.html(html);
+      }
+    })
+  };
+
+}
+
+function seeNextHour() {
+  currentHour = currentHour == 22 ? 0 : currentHour + 2;
+  window["changeMetaEventsAccordingToHour"](currentHour);
+  $('#return-to-live-button').show();
+  $('.local.event-pointer-time.utc-auto-convert').hide();
+  rewriteTimers();
+  movePointerToBase();
+  updateTimesToHour(currentHour);
+  autoConvertUTC2(document);
+  clearInterval(pointerMoveIntervalId);
+}
+
+function resetHour() {
+  currentHour = getCurrentHour();
+  window["changeMetaEventsAccordingToHour"](currentHour);
+  $('#return-to-live-button').hide();
+  $('.local.event-pointer-time.utc-auto-convert').show();
+  rewriteTimers();
+  movePointerToHour(moment());
+  updateTimes();
+  autoConvertUTC2(document);
+  pointerMoveIntervalId = setInterval(movePointerToHour,10000,moment());
 }
 
  $(document).ready(function() {
