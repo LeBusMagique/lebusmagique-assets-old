@@ -464,6 +464,11 @@ function loadCustomsDaily() {
         tip: achievementsdailytips[900023]
       },
       {
+        id: 900024,
+        name: "End of Dragons : Écrit sur le Trépas du dragon quotidien",
+        tip: achievementsdailytips[900024]
+      },
+      {
         id: 900050,
         name: "Autre",
         tip: achievementsdailytips[900050]
