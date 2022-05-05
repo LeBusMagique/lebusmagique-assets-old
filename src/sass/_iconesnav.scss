@@ -728,7 +728,7 @@
   @include my-awesome-icon('/pierre-arborea/', 'icpierrearbo.png');
   @include my-awesome-icon('/peche/', 'icpeche.png');
   @include my-awesome-icon('/maitrises-eod/', 'eodmaitrise.png');
-  @include my-awesome-icon('/maitrises-end-of-dragons-peche.html', 'fishing.png');
+  @include my-awesome-icon('/maitrises-end-of-dragons-peche.html', 'maitrisepeche32px.png');
   @include my-awesome-icon('/maitrises-end-of-dragons-esquif.html', 'esqui.png');
   @include my-awesome-icon('/maitrises-end-of-dragons-revitalisation-de-pierre-arborea.html', 'kuunavang.png');
   @include my-awesome-icon('/maitrises-end-of-dragons-drones-de-jade.html', 'dronejad.png');
@@ -743,6 +743,7 @@
   @include my-awesome-icon('/capture-du-hall-de-guilde-ile-du-reflet.html', 'hallreflet.png');
   @include my-awesome-icon('/specialisations-eod.html', 'icon-harbinger-compressed.png');
   @include my-awesome-icon('/terres-sauvages-d-echovald/mini-donjon', 'terres-sauvages-d-echovald-mini-donjon.png');
+  @include my-awesome-icon('/vers-des-hauteurs-vertigineuses.html', 'heuteurvertuf32px.png');
   @include my-awesome-icon('/trepas-du-dragon/mini-donjon', 'trepas-du-dragon-mini-donjon.png');
   @include my-awesome-icon('/armes-legendaires-end-of-dragons.html', 'espadonlegeod.png');
   @include my-awesome-icon('/specialisations.html', 'specializations-achievements-.png');
@@ -756,6 +757,8 @@
   @include my-awesome-icon('/metaeod-assaut-du-fort-trembleforet.html', 'vengeancedivine2.png');
   @include my-awesome-icon('/metaeod-abime-de-jade.html', 'abimedejadetd2.png');
   @include my-awesome-icon('/metaeod-bataille-de-la-mer-de-jade.html', 'soowon.png');
+  @include my-awesome-icon('/liste-des-poissons.html', 'fishing.png');
+  @include my-awesome-icon('/appats-et-leurres.html', 'materielpeche32px.png');
 
 	// Fin
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
