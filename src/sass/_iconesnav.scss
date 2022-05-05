@@ -334,7 +334,7 @@
 	@include my-awesome-icon('/les-bijoux-eleves.html', 'marque-des-chambres-de-tethyos.png');
 	@include my-awesome-icon('/objets-de-dos-eleves.html', 'lamesdorsaleselevees.png');
 	@include my-awesome-icon('/armure-legendaire.html', '77302.png');
-	@include my-awesome-icon('/equipement-hl/armes-legendaires/', '30689.png');
+	@include my-awesome-icon('/armurerie-legendaire/armes-legendaires/', '30689.png');
   @include my-awesome-icon('/les-armes-legendaires.html', 'propheritechercheurflamme.png');
   @include my-awesome-icon('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', 'xiuquatl.png');
   @include my-awesome-icon('/precurseurs-saison-3.html', 'naviredeguerre.png');
@@ -348,6 +348,7 @@
   @include my-awesome-icon('/runes-et-cachets-legendaires/', 'legendary-rune.png');
   @include my-awesome-icon('/les-cachets-d-armes.html', 'cachetexemple.png');
   @include my-awesome-icon('/auras-cosmetiques.html', '84871.png');
+  @include my-awesome-icon('/objets-de-dos-legendaires/', 'objetdosleg.png');
 
 	// Guide > Tutobus
 	@include my-awesome-icon('/tutobus/', '041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png');
