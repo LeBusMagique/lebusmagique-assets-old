@@ -460,7 +460,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
        { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
          ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -471,10 +471,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
        { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -490,10 +490,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -505,11 +505,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         ]
       };
     break;
- 
+
     case 2:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "en/pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -524,7 +524,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -535,10 +535,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -554,10 +554,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D & W", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -569,11 +569,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         ]
       };
       break;
- 
+
     case 4:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "en/pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -588,7 +588,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -597,10 +597,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -616,10 +616,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S & W", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -631,12 +631,12 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         ]
       };
       break;
- 
+
     case 6:
- 
+
       window["wb"] = {
         name: "World boss",
- 
+
         link: "en/pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -651,7 +651,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -662,10 +662,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -681,10 +681,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -696,11 +696,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         ]
       };
       break;
- 
+
     case 8:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "en/pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -715,7 +715,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -724,10 +724,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -743,10 +743,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -758,11 +758,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         ]
       };
       break;
- 
+
     case 10:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "en/pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -777,7 +777,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -789,10 +789,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -808,10 +808,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "W", class: "future" }
         ]
       };
- 
+
      window["awbs"] = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -823,11 +823,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         ]
       };
       break;
- 
+
     case 12:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "en/pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -842,7 +842,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -852,10 +852,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -871,10 +871,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -886,11 +886,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         ]
       };
       break;
- 
+
     case 14:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "en/pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -905,7 +905,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -915,10 +915,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" } /* verifier */
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -934,10 +934,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -949,11 +949,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         ]
       };
       break;
- 
+
     case 16:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "en/pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -968,7 +968,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -979,10 +979,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Karka Queen", chatlink:"[&BNAGAAA=]", link: "en/pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -998,10 +998,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "W", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -1013,11 +1013,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         ]
       };
       break;
- 
+
     case 18:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "en/pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -1032,7 +1032,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Mark II", chatlink:"[&BNQCAAA=]", link: "en/pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -1043,10 +1043,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple Trouble", chatlink:"[&BKoBAAA=]", link: "en/pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -1062,10 +1062,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & S", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -1077,11 +1077,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         ]
       };
       break;
- 
+
     case 20:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "en/pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -1096,7 +1096,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "The Shatterer", chatlink:"[&BE4DAAA=]", link: "en/pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -1105,10 +1105,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -1124,10 +1124,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -1139,11 +1139,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         ]
       };
       break;
- 
+
     case 22:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "en/pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -1158,7 +1158,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "en/pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -1168,10 +1168,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "en/pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Side Stories - Anomalous Occurrences",
- 
+
         link: "en/pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -1187,10 +1187,10 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "W", class: "future" }
         ]
       };
- 
+
       var awbs = {
         name : "Current Events",
- 
+
         link: "en/pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -1368,13 +1368,13 @@ var cku = {
   type: 'givre',
   phases: [
     { duration:  10, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  15, bgcolor: "rgb(142,81,24)", name: "C. de l'effigie en feu (Clé. de Flammes)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#effigie" },
+    { duration:  15, bgcolor: "rgb(142,81,24)", name: "C. de l'effigie en feu (Clé. de Flammes)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#effigie" },
     { duration:  13, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  20, bgcolor: "rgb(59,72,91)", name: "S. de la légende funeste (Clé. des Cendres)", chatlink: "[&BA4MAAA=][&BAUMAAA=][&BAEMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#sanctuaire" },
+    { duration:  20, bgcolor: "rgb(59,72,91)", name: "S. de la légende funeste (Clé. des Cendres)", chatlink: "[&BA4MAAA=][&BAUMAAA=][&BAEMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#sanctuaire" },
     { duration:  7, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  18, bgcolor: "rgb(169,51,21)", name: "Fosse à limons (Clé. Sanglante)", chatlink: "[&BPgLAAA=][&BP0LAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#fosse" },
+    { duration:  18, bgcolor: "rgb(169,51,21)", name: "Fosse à limons (Clé. Sanglante)", chatlink: "[&BPgLAAA=][&BP0LAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#fosse" },
     { duration:  17, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  15, bgcolor: "rgb(91,62,86)", name: "Concert de Métal légion (Clé. de Fer)", chatlink: "[&BPgLAAA=][&BBkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/metapof-caveau-de-khan-ur.html#concert" },
+    { duration:  15, bgcolor: "rgb(91,62,86)", name: "Concert de Métal légion (Clé. de Fer)", chatlink: "[&BPgLAAA=][&BBkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#concert" },
     { duration:  5, bgcolor: "rgb(67,46,19)", name: "" },
     { duration:  10, bgcolor: "rgba(67,46,19,0.3)", name: "", class: "future" },
     { duration:  5, bgcolor: "rgba(142,81,24,0.3)", name: "Effigie", class: "future" }
@@ -1688,7 +1688,7 @@ var pofdv = {
        { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
          ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -1699,10 +1699,10 @@ var pofdv = {
        { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -1718,10 +1718,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -1733,11 +1733,11 @@ var pofdv = {
         ]
       };
     break;
- 
+
     case 2:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -1752,7 +1752,7 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -1763,10 +1763,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -1782,10 +1782,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D & V", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -1797,11 +1797,11 @@ var pofdv = {
         ]
       };
       break;
- 
+
     case 4:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -1816,7 +1816,7 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -1825,10 +1825,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -1844,10 +1844,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R & V", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -1859,12 +1859,12 @@ var pofdv = {
         ]
       };
       break;
- 
+
     case 6:
- 
+
       window["wb"] = {
         name: "World boss",
- 
+
         link: "pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -1879,7 +1879,7 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -1890,10 +1890,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -1909,10 +1909,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -1924,11 +1924,11 @@ var pofdv = {
         ]
       };
       break;
- 
+
     case 8:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -1943,7 +1943,7 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -1952,10 +1952,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -1971,10 +1971,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -1986,11 +1986,11 @@ var pofdv = {
         ]
       };
       break;
- 
+
     case 10:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -2005,7 +2005,7 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -2017,10 +2017,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -2036,10 +2036,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -2051,11 +2051,11 @@ var pofdv = {
         ]
       };
       break;
- 
+
     case 12:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -2070,7 +2070,7 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -2080,10 +2080,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -2099,10 +2099,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -2114,11 +2114,11 @@ var pofdv = {
         ]
       };
       break;
- 
+
     case 14:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -2133,7 +2133,7 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -2143,10 +2143,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" } /* verifier */
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -2162,10 +2162,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -2177,11 +2177,11 @@ var pofdv = {
         ]
       };
       break;
- 
+
     case 16:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -2196,7 +2196,7 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -2207,10 +2207,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Reine Karka", chatlink:"[&BNAGAAA=]", link: "pages/expeditions/world-boss/reine-karka.html", wb_key: "karka_queen", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -2226,10 +2226,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -2241,11 +2241,11 @@ var pofdv = {
         ]
       };
       break;
- 
+
     case 18:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -2260,7 +2260,7 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Golem Marque II", chatlink:"[&BNQCAAA=]", link: "pages/expeditions/world-boss/golem-marque-ii.html", wb_key: "inquest_golem_mark_ii", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -2271,10 +2271,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Triple terreur", chatlink:"[&BKoBAAA=]", link: "pages/expeditions/world-boss/triple-terreur/", wb_key: "triple_trouble_wurm", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -2290,10 +2290,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "A & R", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -2305,11 +2305,11 @@ var pofdv = {
         ]
       };
       break;
- 
+
     case 20:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -2324,7 +2324,7 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Le Destructeur", chatlink:"[&BE4DAAA=]", link: "pages/expeditions/world-boss/le-destructeur.html", wb_key: "the_shatterer", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -2333,10 +2333,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(233,154,184,0.3)", name: "", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -2352,10 +2352,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "M & D", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -2367,11 +2367,11 @@ var pofdv = {
         ]
       };
       break;
- 
+
     case 22:
       window["wb"] = {
         name: "World boss",
- 
+
         link: "pages/expeditions/world-boss/",
         type: 'wb',
         phases: [
@@ -2386,7 +2386,7 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(185,208,213,0.3)", name: "Taidha Covington", chatlink:"[&BKgBAAA=]", link: "pages/expeditions/world-boss/taidha-covington.html", wb_key: "admiral_taidha_covington", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["hwb"] = {
         type: 'wb',
         phases: [
@@ -2396,10 +2396,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(234, 86,143,0.3)", name: "Tequatl", chatlink:"[&BNABAAA=]", link: "pages/expeditions/world-boss/tequatl-le-sans-soleil.html", wb_key: "tequatl_the_sunless", chest_img: "/medias/images/coffre-1.png", class: "future" }
         ]
       };
- 
+
       window["ean"] = {
         name : "Histoires secondaires - Occurrences d'anomalie",
- 
+
         link: "pages/succes/histoires-annexes/occurrences-d-anomalie.html",
         type: 's3',
         phases: [
@@ -2415,10 +2415,10 @@ var pofdv = {
           { duration:  15, bgcolor: "rgba(113,134,135,0.3)", name: "V", class: "future" }
         ]
       };
- 
+
       window["awbs"] = {
         name : "Événements actuels",
- 
+
         link: "pages/succes/histoires-annexes/",
         type: 's4',
         phases: [
@@ -2475,11 +2475,11 @@ var pofdv = {
 
 
 /**
- * 
+ *
  * Calculate the metaEvent (with changing phases)
  * The function has different impl. depending of language (en or fr)
- * (see above jsons) 
- * 
+ * (see above jsons)
+ *
  *  */
 window["changeMetaEventsAccordingToHour"](getCurrentHour());
 
@@ -2518,17 +2518,17 @@ window["changeMetaEventsAccordingToHour"](getCurrentHour());
     $('.event-bar-segment').each(function () {
       var offset = $(this).data('offset');
       var offsetHours = 0;
- 
+
       if (offset > 119){
           offsetHours = 2;
       } else if (offset > 59){
           offsetHours = 1;
       }
       var correctedTime = ""+(wantedHour + offsetHours);
- 
+
       var hour = ("00" + correctedTime).slice(-2);
       var minute = ("00" + (offset%60)).slice(-2);
- 
+
       $(this).find('.event-time').text(hour + ":" + minute);
     });
   }
