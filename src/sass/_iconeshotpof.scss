@@ -207,6 +207,7 @@ li.rss_item > a,
   @include hot-pof-icon('/gw2-eod/', $eod);
   @include hot-pof-icon('/armes-elevees-de-specialisation-elite-eod.html', $eod);
   @include hot-pof-icon('/armes-legendaires-end-of-dragons.html', $eod);
+  @include hot-pof-icon('/la-facette-de-la-flore-et-de-l-esprit.html', $hot-eod);
 }
 .column-content li.media div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
@@ -338,4 +339,5 @@ li.rss_item > a,
   @include hot-pof-icon-content('/gw2-eod/', $eod);
   @include hot-pof-icon-content('/armes-elevees-de-specialisation-elite-eod.html', $eod);
   @include hot-pof-icon-content('/armes-legendaires-end-of-dragons.html', $eod);
+  @include hot-pof-icon-content('/la-facette-de-la-flore-et-de-l-esprit.html', $hot-eod);
 }
