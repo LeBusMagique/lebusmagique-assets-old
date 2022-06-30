@@ -139,7 +139,7 @@ var hot_urls = [
       '/maitrises/comparatif-des-5-montures.html',
     ],
     hoteod_urls = [
-      '/la-facette-de-la-flore-et-de-l-esprit.html',
+      '/la-facette-de-la-flore-et-de-l-esprit.html'
     ],
     hotpofeod_urls = [
       '/halls-de-guilde/',
