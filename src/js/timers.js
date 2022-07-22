@@ -23,6 +23,19 @@ if(isWebPageInEnglish()){
 
 var types = {wb: 'Tyria - World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons'};
 
+var vanillas1cm = {
+  name: "Gendarran Fields - Clockwork Chaos",
+  link: "pages/succes/chroniques/s1/",
+  type: 'wb',
+  phases: [
+
+    { duration:  60, bgcolor: "rgb(64,52,56)", name: "" },
+    { duration:  10, bgcolor: "rgb(148,124,161)", name: "Clockwork Invasion", chatlink: "[&BI8BAAA=]", link: "pages/succes/chroniques/s1/chaos-mecanique.html#explo" },
+    { duration:  50, bgcolor: "rgb(64,52,56)", name: "" },
+    { duration:  15, bgcolor: "rgba(64,52,56,0.3)", name: "", class: "future" },
+  ]
+};
+
 var eodpds = {
   name: "Seitung province",
   link: "pages/gw2-eod/province-de-seitung/",
@@ -1249,6 +1262,19 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
  */
 
 var types = {wb: 'Tyrie Centrale - World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons'};
+
+var vanillas1cm = {
+  name: "Champs de Gendarran - Chaos mécanique",
+  link: "pages/succes/chroniques/s1/",
+  type: 'wb',
+  phases: [
+
+    { duration:  60, bgcolor: "rgb(64,52,56)", name: "" },
+    { duration:  10, bgcolor: "rgb(148,124,161)", name: "Invasion mécanique", chatlink: "[&BI8BAAA=]", link: "pages/succes/chroniques/s1/chaos-mecanique.html#explo" },
+    { duration:  50, bgcolor: "rgb(64,52,56)", name: "" },
+    { duration:  15, bgcolor: "rgba(64,52,56,0.3)", name: "", class: "future" },
+  ]
+};
 
 var eodpds = {
   name: "Province de Seitung",
