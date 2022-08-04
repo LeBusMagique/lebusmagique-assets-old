@@ -403,13 +403,18 @@ var pofdv = {
      link: "en/pages/succes/festivals/festival-des-quatre-vents/",
      type: 'wb',
        phases: [
-            { duration:  10, bgcolor: "rgb(224,54,255)", name: "Dolyak Race" },
+            { duration:  10, bgcolor: "rgb(224,54,255)", name: "Skiff Race" },
             { duration:  20, bgcolor: "rgb(246,194,255)", name: "" },
             { duration:  30, bgcolor: "rgb(224,54,255)", name: "Treasure Hunt" },
-            { duration:  30, bgcolor: "rgb(246,194,255)", name: "" },
+            { duration:  15, bgcolor: "rgb(246,194,255)", name: "" },
             { duration:  10, bgcolor: "rgb(224,54,255)", name: "Skimmer Race" },
-            { duration:  20, bgcolor: "rgb(246,194,255)", name: "" },
-            { duration:  15, bgcolor: "rgba(224,54,255,0.3)", name: "Dolyak Race", class: "future" }
+            { duration:  5, bgcolor: "rgb(246,194,255)", name: "" },
+            { duration:  10, bgcolor: "rgb(224,54,255)", name: "Fishing" },
+            { duration:  5, bgcolor: "rgb(246,194,255)", name: "" },
+            { duration:  10, bgcolor: "rgb(224,54,255)", name: "Dolyak Race" },
+            { duration:  5, bgcolor: "rgb(246,194,255)", name: "" },
+            { duration:  10, bgcolor: "rgba(224,54,255,0.3)", name: "Skiff Race", class: "future" }
+            { duration:  5, bgcolor: "rgba(246,194,255,0.3)", name: "", class: "future" }
         ]
  };
  var fdr = {
@@ -1644,13 +1649,18 @@ var pofdv = {
      link: "pages/succes/festivals/festival-des-quatre-vents/",
      type: 'wb',
        phases: [
-            { duration:  10, bgcolor: "rgb(224,54,255)", name: "Course Dolyak" },
+            { duration:  10, bgcolor: "rgb(224,54,255)", name: "Course d'esquif" },
             { duration:  20, bgcolor: "rgb(246,194,255)", name: "" },
             { duration:  30, bgcolor: "rgb(224,54,255)", name: "Chasse au trésor" },
-            { duration:  30, bgcolor: "rgb(246,194,255)", name: "" },
+            { duration:  15, bgcolor: "rgb(246,194,255)", name: "" },
             { duration:  10, bgcolor: "rgb(224,54,255)", name: "Course Voldécume" },
-            { duration:  20, bgcolor: "rgb(246,194,255)", name: "" },
-            { duration:  15, bgcolor: "rgba(224,54,255,0.3)", name: "Course Dolyak", class: "future" }
+            { duration:  5, bgcolor: "rgb(246,194,255)", name: "" },
+            { duration:  10, bgcolor: "rgb(224,54,255)", name: "Pêche" },
+            { duration:  5, bgcolor: "rgb(246,194,255)", name: "" },
+            { duration:  10, bgcolor: "rgb(224,54,255)", name: "Course Dolyak" },
+            { duration:  5, bgcolor: "rgb(246,194,255)", name: "" },
+            { duration:  10, bgcolor: "rgba(224,54,255,0.3)", name: "Course d'esquif", class: "future" }
+            { duration:  5, bgcolor: "rgba(246,194,255,0.3)", name: "", class: "future" }
         ]
  };
  var fdr = {
