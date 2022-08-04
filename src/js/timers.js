@@ -413,7 +413,7 @@ var pofdv = {
             { duration:  5, bgcolor: "rgb(246,194,255)", name: "" },
             { duration:  10, bgcolor: "rgb(224,54,255)", name: "Dolyak Race" },
             { duration:  5, bgcolor: "rgb(246,194,255)", name: "" },
-            { duration:  10, bgcolor: "rgba(224,54,255,0.3)", name: "Skiff Race", class: "future" }
+            { duration:  10, bgcolor: "rgba(224,54,255,0.3)", name: "Skiff Race", class: "future" },
             { duration:  5, bgcolor: "rgba(246,194,255,0.3)", name: "", class: "future" }
         ]
  };
@@ -1659,7 +1659,7 @@ var pofdv = {
             { duration:  5, bgcolor: "rgb(246,194,255)", name: "" },
             { duration:  10, bgcolor: "rgb(224,54,255)", name: "Course Dolyak" },
             { duration:  5, bgcolor: "rgb(246,194,255)", name: "" },
-            { duration:  10, bgcolor: "rgba(224,54,255,0.3)", name: "Course d'esquif", class: "future" }
+            { duration:  10, bgcolor: "rgba(224,54,255,0.3)", name: "Course d'esquif", class: "future" },
             { duration:  5, bgcolor: "rgba(246,194,255,0.3)", name: "", class: "future" }
         ]
  };
