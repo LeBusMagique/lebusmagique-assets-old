@@ -169,6 +169,15 @@ blockquote.genshin span{
     background-size: 80px;
         box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
 }
+.quotea h4 {
+    text-shadow: none !important;
+}
+.quotea h3 {
+    text-shadow: none !important;
+}
+.quotea h2 {
+    text-shadow: none !important;
+}
 
 .quotea::before{
   font-family:Arial;
@@ -327,7 +336,7 @@ body {
   background: url("https://www.lebusmagique.fr/medias/images/fondsitepossiblegris-cmp.jpg") no-repeat bottom fixed;
   -webkit-background-size: cover;
   -moz-background-size: cover;
-  -o-background-size: cover; 
+  -o-background-size: cover;
   background-size: cover;
 } */
 /************************************************
