@@ -48,6 +48,7 @@ color: $color12;
 /* Header */
 .navbar {
 	background-color: $color2;
+	background-image: none !important;
 }
 /* Couleur des liens visité/hiver/focus */
 a:hover, a:focus, .dropdown-inverse li>a:active {
@@ -115,9 +116,6 @@ background-color: rgba(61, 6, 63, 1) !important;
 
 .navbar .btn-navbar,
 .navbar .btn-navbar:visited {
-	background-color: $color2; /* couleur foncé de surlignement du menu h */
-}
-.navbar {
 	background-color: $color2; /* couleur foncé de surlignement du menu h */
 }
 /*
@@ -215,4 +213,7 @@ color: rgba(255, 255, 255, 1);
 /* FOND TITRE NEWS */
 #view-item.view-blog .view-title {
 	background-color: $color0;
+}
+a {
+    color: #d4c5a6;
 }
