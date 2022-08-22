@@ -19,7 +19,11 @@ $color18: rgba(171, 171, 171, 1)!important;
 $color19: rgba(206, 160, 87, 1)!important;
 $color20: rgba(206, 160, 87, 0.5)!important;
 $color21: rgba(212, 197, 166, 1)!important;
+$color22: rgba(241, 225, 187, 1)!important;
 
+a {
+    color: $color21;
+}
 body {
 	background: url("https://www.lebusmagique.fr/medias/images/texture-sand-s-compressed4-compressed-1.jpg") no-repeat bottom fixed;
 	background-size: cover;
@@ -214,7 +218,4 @@ color: rgba(255, 255, 255, 1);
 /* FOND TITRE NEWS */
 #view-item.view-blog .view-title {
 	background-color: $color0;
-}
-a {
-    color: $color21;
 }
