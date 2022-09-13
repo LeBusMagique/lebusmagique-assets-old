@@ -142,6 +142,7 @@ var hot_urls = [
       '/la-facette-de-la-flore-et-de-l-esprit.html'
     ],
     hotpofeod_urls = [
+      '/decennie-des-dragons.html',
       '/halls-de-guilde/',
       '/maitrises/',
       '/outils-gw2/decorations-de-hall-de-guilde.html',

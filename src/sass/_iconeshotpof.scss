@@ -96,6 +96,7 @@ li.rss_item > a,
   @include hot-pof-icon('/retour-saison-4/', $pof);
   @include hot-pof-icon('/retour-saison-5/', $pof);
   @include hot-pof-icon('/evenements-actuels.html', $hot-pof, 1);
+  @include hot-pof-icon('/decennie-des-dragons.html', $hot-pof-eod, 1);
   @include hot-pof-icon('/hspof', $pof);
   @include hot-pof-icon('/succes/les-collections/collections-basiques/collection-basique-armure-a-lames-hot.html', $hot);
   @include hot-pof-icon('/succes/les-collections/collections-basiques/collection-basique-sac-a-dos-d-agent.html', $hot);
@@ -229,6 +230,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/retour-saison-4/', $pof);
   @include hot-pof-icon-content('/retour-saison-5/', $pof);
   @include hot-pof-icon-content('/evenements-actuels.html', $hot-pof, 1);
+  @include hot-pof-icon-content('/decennie-des-dragons.html', $hot-pof-eod, 1);
   @include hot-pof-icon-content('/hspof', $pof);
   @include hot-pof-icon-content('/succes/les-collections/collections-basiques/collection-basique-armure-a-lames-hot.html', $hot);
   @include hot-pof-icon-content('/succes/les-collections/collections-basiques/collection-basique-sac-a-dos-d-agent.html', $hot);
