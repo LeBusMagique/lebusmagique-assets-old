@@ -12,6 +12,8 @@ $color11: rgba(154, 51, 156, 0.5)!important; // Couleur 2 plus clair fond des ne
 $color12: rgba(255, 255, 255, 0)!important; // Couleur fond du flux rss page d'accueil
 $color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier + texte sous menu h
 $color14: rgba(255, 255, 255, 1)!important; // Couleur liens dans le menu
+$color15: rgba(224, 174, 225, 1)!important; // Couleur a
+$color16: rgba(155, 107, 222, 1)!important; // Couleur a hover
 // Image footer : https://www.lebusmagique.fr/medias/images/bottom-graphics-givre-tiny.png
 
 body {
@@ -22,6 +24,15 @@ body {
   background-image: url("https://www.lebusmagique.fr/medias/images/fondsitehalloween.jpg") !important;
   background-position: center top;
   background-size: cover;
+}
+#header-buttons .header-btn {
+	color: $color7;
+}
+a {
+	color: $color15;
+}
+a:hover, a:focus {
+	color: $color16;
 }
 .dropdown-inverse li > a:active {
 	font-weight: bold !important;
@@ -91,7 +102,11 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
   background-color: $color2;
 }
 
-.btn:hover,
+#header {
+background-image: linear-gradient(to right,transparent,transparent) !important;
+}
+
+.btn:hover, .btn-primary:before,
 .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:hover,
 .next-twitch .twitch-btn:hover {
   background-color: $color3;
@@ -110,7 +125,7 @@ border-bottom: 8px solid $color2; /* 2019 Flêche supérieure champ de recherche
   background-color: $color1; /* couleur foncé de surlignement du menu h */
 }
 
-.btn-primary,
+.btn-primary, .btn-link,
 .btn-primary.disabled:hover,
 .btn-primary[disabled],
 .btn-primary[disabled]:hover {
