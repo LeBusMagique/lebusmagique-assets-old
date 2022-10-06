@@ -148,6 +148,7 @@ li.rss_item > a,
   @include hot-pof-icon('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon('/armes-des-brumes.html', $hot-pof, 1);
   @include hot-pof-icon('/maitrises/', $hot-pof-eod, 1);
+  @include hot-pof-icon('/maitrises-eod/', $eod);
   @include hot-pof-icon('/points-de-heros/', $hot-pof, 1);
   @include hot-pof-icon('/hotobus/', $hot);
   @include hot-pof-icon('/pofobus/', $pof);
@@ -174,7 +175,7 @@ li.rss_item > a,
   @include hot-pof-icon('/apd-', $pof);
   @include hot-pof-icon('/mdt-', $pof);
   @include hot-pof-icon('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisation-elite-pof.html', $pof);
-  @include hot-pof-icon('/optimisation-du-deverrouillage-des-maitrises.html', $hot-pof, 1);
+  @include hot-pof-icon('/optimisation-du-deverrouillage-des-maitrises.html', $hot-pof-eod, 1);
   @include hot-pof-icon('/raids/', $hot-pof, 1);
   @include hot-pof-icon('/raids/vallee-des-esprits', $hot);
   @include hot-pof-icon('/raids/forteresse-des-fideles', $hot);
@@ -282,6 +283,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon-content('/armes-des-brumes.html', $hot-pof, 1);
   @include hot-pof-icon-content('/maitrises/', $hot-pof-eod, 1);
+  @include hot-pof-icon-content('/maitrises-eod/', $eod);
   @include hot-pof-icon-content('/points-de-heros/', $hot-pof, 1);
   @include hot-pof-icon-content('/hotobus/', $hot);
   @include hot-pof-icon-content('/pofobus/', $pof);
@@ -307,7 +309,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/apd-', $pof);
   @include hot-pof-icon-content('/mdt-', $pof);
   @include hot-pof-icon-content('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisation-elite-pof.html', $pof);
-  @include hot-pof-icon-content('/optimisation-du-deverrouillage-des-maitrises.html', $hot-pof, 1);
+  @include hot-pof-icon-content('/optimisation-du-deverrouillage-des-maitrises.html', $hot-pof-eod, 1);
   @include hot-pof-icon-content('/raids/', $hot-pof, 1);
   @include hot-pof-icon-content('/raids/vallee-des-esprits', $hot);
   @include hot-pof-icon-content('/raids/forteresse-des-fideles', $hot);

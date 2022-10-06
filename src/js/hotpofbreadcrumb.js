@@ -116,13 +116,13 @@ var hot_urls = [
       '/gw2-eod/',
       '/armes-legendaires-end-of-dragons.html',
       '/points-de-maitrise-de-end-of-dragons.html',
+      '/maitrises-eod/',
       '/armes-elevees-de-specialisation-elite-eod.html'
 
     ],
     hotpof_urls = [
       '/succes/les-collections/armes-legendaires/',
       '/points-de-heros/',
-			'/optimisation-du-deverrouillage-des-maitrises.html',
 			'/raids/',
 			'/succes/les-collections/colifichets-legendaires/',
       '/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html',
@@ -145,6 +145,7 @@ var hot_urls = [
       '/decennie-des-dragons.html',
       '/halls-de-guilde/',
       '/maitrises/',
+      '/optimisation-du-deverrouillage-des-maitrises.html',
       '/outils-gw2/decorations-de-hall-de-guilde.html',
       '/succes/les-collections/collections-de-specialisation/',
   ];
