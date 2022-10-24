@@ -44,7 +44,7 @@ var eodpds = {
 
     { duration:  90, bgcolor: "rgb(236, 185, 219)", name: "" },
     { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", wb_key: "6321", chest_img: "/medias/images/coffre-1.png" },
     { duration:  15, bgcolor: "rgba(236, 185, 219,0.3)", name: "", class: "future" },
   ]
 };
@@ -55,7 +55,7 @@ var eodnk = {
   type: 'eod',
   phases: [
 
-    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html" },
+    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", wb_key: "6366", chest_img: "/medias/images/coffre-1.png" },
     { duration:  90, bgcolor: "rgb(196, 185, 122)", name: "" },
     { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" },
   ]
@@ -98,8 +98,8 @@ var eodndc = {
   link: "",
   type: 'eod',
   phases: [
-    { duration:  35, bgcolor: "#1998B6", name: "Night", checkbox: false},
-    { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Dawn", checkbox: false },
+    { duration:  35, bgcolor: "#1998B6", name: "Night" },
+    { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Dawn" },
     { duration:  55, bgcolor: "#BFEFFF", name: "Day" },
     { duration:  5, bgcolor: "linear-gradient( 90deg, #BFEFFF, #1998B6 )", name: "Dusk" },
     { duration:  20, bgcolor: "#1998B6", name: "Night" },
@@ -184,6 +184,20 @@ var pa = {
     { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
   ]
 };
+var pa2 = {
+  name: "Amalgamated Gemstone 2",
+  link: "en/pages/guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre",
+  phases: [
+    { duration:  15, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html" },
+    { duration:  15, bgcolor: "#6DAC2F", name: "Night Bosses", chest_key: "verdant_brink_heros_choice_chest", chest_img: "/medias/images/coffreoreeechoixduheros.png" },
+    { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html" },
+    { duration:  20, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm (ou Drakkar)", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak" },
+    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" }
+  ]
+};
 
  var vb = {
    name: "Verdant Brink",
@@ -255,8 +269,8 @@ var pa = {
    link: "",
    type: 'wb',
    phases: [
-     { duration:  25, bgcolor: "#1998B6", name: "Night", checkbox: false},
-     { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Dawn", checkbox: false },
+     { duration:  25, bgcolor: "#1998B6", name: "Night" },
+     { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Dawn" },
      { duration:  70, bgcolor: "#BFEFFF", name: "Day" },
      { duration:  5, bgcolor: "linear-gradient( 90deg, #BFEFFF, #1998B6 )", name: "Dusk" },
  		{ duration:  15, bgcolor: "#1998B6", name: "Night" },
@@ -376,9 +390,9 @@ var pofdv = {
    link: "en/pages/gw2-pof/domaine-d-istan/",
    type: 's4',
    phases: [
-     { duration:  10, bgcolor: "#6b5a2a", name: "Palawadan", checkbox: false},
-     { duration:  15, bgcolor: "#b3a16d", name: "Night", checkbox: false},
-     { duration:  5, bgcolor: "linear-gradient( 90deg, #b3a16d, #bfa324 )", name: "Dawn", checkbox: false },
+     { duration:  10, bgcolor: "#6b5a2a", name: "Palawadan" },
+     { duration:  15, bgcolor: "#b3a16d", name: "Night" },
+     { duration:  5, bgcolor: "linear-gradient( 90deg, #b3a16d, #bfa324 )", name: "Dawn" },
      { duration:  70, bgcolor: "#bfa324", name: "Great Hall (every 15 minutes after completion)", link: "en/pages/gw2-pof/domaine-d-istan/meta-grand-salle-du-croissant-mordant.html" },
      { duration:  20, bgcolor: "#6b5a2a", name: "Palawadan", link: "en/pages/gw2-pof/domaine-d-istan/meta-palawadan.html" },
      { duration:  10, bgcolor: "rgba(107,90,42,0.3)", name: "Palawadan", class: "future" },
@@ -1343,8 +1357,8 @@ var eodndc = {
   link: "",
   type: 'eod',
   phases: [
-    { duration:  35, bgcolor: "#1998B6", name: "Nuit", checkbox: false},
-    { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Aube", checkbox: false },
+    { duration:  35, bgcolor: "#1998B6", name: "Nuit"},
+    { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Aube"},
     { duration:  55, bgcolor: "#BFEFFF", name: "Jour" },
     { duration:  5, bgcolor: "linear-gradient( 90deg, #BFEFFF, #1998B6 )", name: "Soir" },
     { duration:  20, bgcolor: "#1998B6", name: "Nuit" },
@@ -1431,6 +1445,21 @@ var pa = {
   ]
 };
 
+var pa2 = {
+  name: "Pierres amalgamées 2",
+  link: "en/pages/guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre",
+  phases: [
+    { duration:  15, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html" },
+    { duration:  15, bgcolor: "#6DAC2F", name: "Canopée de nuit", chest_key: "verdant_brink_heros_choice_chest", chest_img: "/medias/images/coffreoreeechoixduheros.png" },
+    { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html" },
+    { duration:  20, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons (ou Drakkar)", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Assaut étherlame", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak" },
+    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" }
+  ]
+};
+
  var vb = {
    name: "Orée d'émeraude (VB)",
    link: "pages/gw2-heart-of-thorns/oree-d-emeraude/",
@@ -1501,8 +1530,8 @@ var pa = {
    link: "",
    type: 'wb',
    phases: [
-     { duration:  25, bgcolor: "#1998B6", name: "Nuit", checkbox: false},
-     { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Aube", checkbox: false },
+     { duration:  25, bgcolor: "#1998B6", name: "Nuit" },
+     { duration:  5, bgcolor: "linear-gradient( 90deg, #1998B6, #BFEFFF )", name: "Aube" },
      { duration:  70, bgcolor: "#BFEFFF", name: "Jour" },
      { duration:  5, bgcolor: "linear-gradient( 90deg, #BFEFFF, #1998B6 )", name: "Soir" },
  		{ duration:  15, bgcolor: "#1998B6", name: "Nuit" },
@@ -1622,9 +1651,9 @@ var pofdv = {
    link: "pages/gw2-pof/domaine-d-istan/",
    type: 's4',
    phases: [
-     { duration:  10, bgcolor: "#6b5a2a", name: "Palawadan", checkbox: false},
-     { duration:  15, bgcolor: "#b3a16d", name: "Nuit", checkbox: false},
-     { duration:  5, bgcolor: "linear-gradient( 90deg, #b3a16d, #bfa324 )", name: "Aube", checkbox: false },
+     { duration:  10, bgcolor: "#6b5a2a", name: "Palawadan" },
+     { duration:  15, bgcolor: "#b3a16d", name: "Nuit" },
+     { duration:  5, bgcolor: "linear-gradient( 90deg, #b3a16d, #bfa324 )", name: "Aube" },
      { duration:  70, bgcolor: "#bfa324", name: "Grand-salle (toutes les 15 minutes après complétion)", link: "pages/gw2-pof/domaine-d-istan/meta-grand-salle-du-croissant-mordant.html" },
      { duration:  20, bgcolor: "#6b5a2a", name: "Palawadan", link: "pages/gw2-pof/domaine-d-istan/meta-palawadan.html" },
      { duration:  10, bgcolor: "rgba(107,90,42,0.3)", name: "Palawadan", class: "future" },
@@ -2843,14 +2872,16 @@ function _init_timers_toolbar_hide_bars() {
                 if(document.URL.indexOf("/en/") >= 0){
                   var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/amalgemstone"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
                   var phaseSegmentimgWb = (typeof(metaPhase.wb_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros wb event'+ (metaPhase.wb_key != undefined ? ' '+metaPhase.wb_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Daily reward chest : You get this chest once per worldboss, per day and per account" width="24px"/></a>' : '');
+                  var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros ac event'+ (metaPhase.ac_key != undefined ? ' '+metaPhase.ac_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
                 } else {
                   var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
                   var phaseSegmentimgWb = (typeof(metaPhase.wb_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros wb event'+ (metaPhase.wb_key != undefined ? ' '+metaPhase.wb_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre de récompense quotidien : Vous obtenez ce coffre une fois par worldboss, par jour et par compte" width="24px"/></a>' : '');
+                  var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros ac event'+ (metaPhase.ac_key != undefined ? ' '+metaPhase.ac_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
                 };
 
 
                 html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
-                        '<span class="event-time utc-auto-convert2"></span>'+ segmentLink + phaseSegmentimg + phaseSegmentimgWb +
+                        '<span class="event-time utc-auto-convert2"></span>'+ segmentLink + phaseSegmentimg + phaseSegmentimgWb + phaseSegmentimgac +
                         '<span class="event-name">'+ segmentLabel +'</span>';
 
                 html += '</div><!-- .event-bar-segment -->';
@@ -2902,6 +2933,15 @@ function _init_timers_toolbar_hide_bars() {
       $.each(result, function(index, value) {
         $('.coffreheros.wb.'+value).parents('.coffreheros-wrapper').addClass('check achievement_');
         $('.coffreheros.wb.'+value).parent().append('<i class="fa fa-check"></i>');
+      });
+    });
+    $.ajax({
+      type: 'GET',
+      url:'https://api.guildwars2.com/v2/account/achievements?access_token=' + achievements_api_key
+    }).done(function(result) {
+      $.each(result, function(index, value) {
+        $('.coffreheros.ac.'+value).parents('.coffreheros-wrapper').addClass('check achievement_');
+        $('.coffreheros.ac.'+value).parent().append('<i class="fa fa-check"></i>');
       });
     });
  }
@@ -2963,13 +3003,15 @@ function rewriteTimers() {
                if(document.URL.indexOf("/en/") >= 0){
                  var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/amalgemstone"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
                  var phaseSegmentimgWb = (typeof(metaPhase.wb_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros wb event'+ (metaPhase.wb_key != undefined ? ' '+metaPhase.wb_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Daily reward chest : You get this chest once per worldboss, per day and per account" width="24px"/></a>' : '');
+                 var phaseSegmentimgWb = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros ac event'+ (metaPhase.ac_key != undefined ? ' '+metaPhase.ac_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
                } else {
                  var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
-                 var phaseSegmentimgWb = (typeof(metaPhase.wb_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros wb event'+ (metaPhase.wb_key != undefined ? ' '+metaPhase.wb_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre de récompense quotidien : Vous obtenez ce coffre une fois par worldboss, par jour et par compte" width="24px"/></a>' : '');
+                 var phaseSegmentimgwb = (typeof(metaPhase.wb_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros wb event'+ (metaPhase.wb_key != undefined ? ' '+metaPhase.wb_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre de récompense quotidien : Vous obtenez ce coffre une fois par worldboss, par jour et par compte" width="24px"/></a>' : '');
+                 var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros ac event'+ (metaPhase.ac_key != undefined ? ' '+metaPhase.ac_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
                };
 
                html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
-                       '<span class="event-time utc-auto-convert2"></span>'+ segmentLink + phaseSegmentimg + phaseSegmentimgWb +
+                       '<span class="event-time utc-auto-convert2"></span>'+ segmentLink + phaseSegmentimg + phaseSegmentimgWb + phaseSegmentimgac +
                        '<span class="event-name">'+ segmentLabel +'</span>';
 
                html += '</div><!-- .event-bar-segment -->';
