@@ -139,11 +139,10 @@ li.rss_item > a,
   @include hot-pof-icon('/succes/les-collections/collections-de-specialisation/armure-veillebrumes.html', $hot);
   @include hot-pof-icon('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisations-elites.html', $hot);
   @include hot-pof-icon('/succes/les-collections/armure-legendaire/', $hot);
-  @include hot-pof-icon('/succes/les-collections/colifichets-legendaires/', $hot-pof, 1);
+  @include hot-pof-icon('/colifichets-legendaires/', $hot-pof, 1);
   @include hot-pof-icon('/aurora', $hot);
   @include hot-pof-icon('/coalescence', $pof);
-  @include hot-pof-icon('/guides/equipement-hl/armure-legendaire.html', $hot);
-  @include hot-pof-icon('/guides/equipement-hl/colifichets-legendaires.html', $hot);
+  @include hot-pof-icon('/armure-legendaire.html', $hot);
   @include hot-pof-icon('/precurseurs-saison-3.html', $hot-pof, 1);
   @include hot-pof-icon('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon('/armes-des-brumes.html', $hot-pof, 1);
@@ -274,11 +273,10 @@ li.rss_item > a,
   @include hot-pof-icon-content('/succes/les-collections/collections-de-specialisation/armure-veillebrumes.html', $hot);
   @include hot-pof-icon-content('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisations-elites.html', $hot);
   @include hot-pof-icon-content('/succes/les-collections/armure-legendaire/', $hot);
-  @include hot-pof-icon-content('/succes/les-collections/colifichets-legendaires/', $hot-pof, 1);
+  @include hot-pof-icon-content('/colifichets-legendaires/', $hot-pof, 1);
   @include hot-pof-icon-content('/aurora', $hot);
   @include hot-pof-icon-content('/coalescence', $pof);
-  @include hot-pof-icon-content('/guides/equipement-hl/armure-legendaire.html', $hot);
-  @include hot-pof-icon-content('/guides/equipement-hl/colifichets-legendaires.html', $hot);
+  @include hot-pof-icon-content('/armure-legendaire.html', $hot);
   @include hot-pof-icon-content('/precurseurs-saison-3.html', $hot-pof, 1);
   @include hot-pof-icon-content('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon-content('/armes-des-brumes.html', $hot-pof, 1);
