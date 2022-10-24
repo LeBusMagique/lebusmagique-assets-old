@@ -44,7 +44,7 @@ var eodpds = {
 
     { duration:  90, bgcolor: "rgb(236, 185, 219)", name: "" },
     { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", wb_key: "6321", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", ac_key: "6321", chest_img: "/medias/images/coffre-1.png" },
     { duration:  15, bgcolor: "rgba(236, 185, 219,0.3)", name: "", class: "future" },
   ]
 };
@@ -55,7 +55,7 @@ var eodnk = {
   type: 'eod',
   phases: [
 
-    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", wb_key: "6366", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", ac_key: "6366", chest_img: "/medias/images/coffre-1.png" },
     { duration:  90, bgcolor: "rgb(196, 185, 122)", name: "" },
     { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" },
   ]
