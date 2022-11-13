@@ -21,7 +21,7 @@ if(isWebPageInEnglish()){
    * DONNÉES EN
    */
 
-var types = {wb: 'Tyria - World Boss', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons'};
+var types = {wb: 'Tyria - World Boss - Season 1', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons'};
 
 var vanillas1cm = {
   name: "Gendarran Fields - Clockwork Chaos",
@@ -30,8 +30,8 @@ var vanillas1cm = {
   phases: [
 
     { duration:  60, bgcolor: "rgb(64,52,56)", name: "" },
-    { duration:  10, bgcolor: "rgb(148,124,161)", name: "Clockwork Invasion", chatlink: "[&BI8BAAA=]", link: "pages/succes/chroniques/s1/chaos-mecanique.html#explo" },
-    { duration:  50, bgcolor: "rgb(64,52,56)", name: "" },
+    { duration:  15, bgcolor: "rgb(148,124,161)", name: "Clockwork Invasion", chatlink: "[&BI8BAAA=]", link: "pages/succes/chroniques/s1/chaos-mecanique.html#explo" },
+    { duration:  45, bgcolor: "rgb(64,52,56)", name: "" },
     { duration:  15, bgcolor: "rgba(64,52,56,0.3)", name: "", class: "future" },
   ]
 };
@@ -107,15 +107,19 @@ var eodndc = {
   ]
 };
 
-var mde = {
-  name: "Eye of the North - The twisted marionnette",
-  link: "en/pages/succes/histoires-annexes/la-marionnette-detraquee/",
+var odn2 = {
+  name: "Eye of the North",
+  link: "en/pages/succes/chroniques/s1/",
   type: 'wb',
   phases: [
 
     { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "The twisted marionette", chatlink: "[&BAkMAAA=]", link: "en/pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
-    { duration:  40, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
-    { duration:  60, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  10, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  15, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "The Battle For Lion's Arch", chatlink: "[&BOMAAAA=]", link: "en/pages/succes/chroniques/s1/la-bataille-pour-l-arche-du-lion.html" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  30, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  15, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "The Tower of Nightmares", chatlink: "[&BAYAAAA=]", link: "en/pages/succes/chroniques/s1/tour-des-cauchemars.html" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
     { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.3), rgba(210,90,172,0.3))", name: "The twisted marionette", chatlink: "[&BAkMAAA=]", link: "en/pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html", class: "future" },
   ]
 };
@@ -1280,7 +1284,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
  * DONNÉES FR
  */
 
-var types = {wb: 'Tyrie Centrale - World Boss', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons'};
+var types = {wb: 'Tyrie Centrale - World Boss - Saison 1', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons'};
 
 var vanillas1cm = {
   name: "Champs de Gendarran - Chaos mécanique",
@@ -1289,8 +1293,8 @@ var vanillas1cm = {
   phases: [
 
     { duration:  60, bgcolor: "rgb(64,52,56)", name: "" },
-    { duration:  10, bgcolor: "rgb(148,124,161)", name: "Invasion mécanique", chatlink: "[&BI8BAAA=]", link: "pages/succes/chroniques/s1/chaos-mecanique.html#explo" },
-    { duration:  50, bgcolor: "rgb(64,52,56)", name: "" },
+    { duration:  15, bgcolor: "rgb(148,124,161)", name: "Invasion mécanique", chatlink: "[&BI8BAAA=]", link: "pages/succes/chroniques/s1/chaos-mecanique.html#explo" },
+    { duration:  45, bgcolor: "rgb(64,52,56)", name: "" },
     { duration:  15, bgcolor: "rgba(64,52,56,0.3)", name: "", class: "future" },
   ]
 };
@@ -1366,15 +1370,19 @@ var eodndc = {
   ]
 };
 
-var mde = {
-  name: "Œil du nord - La marionnette détraquée",
-  link: "pages/succes/histoires-annexes/la-marionnette-detraquee/",
+var odn2 = {
+  name: "Œil du nord",
+  link: "pages/succes/chroniques/s1/",
   type: 'wb',
   phases: [
 
-    { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "La marionnette détraquée", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
-    { duration:  40, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
-    { duration:  60, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  20, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "Marionnette détraquée", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html" },
+    { duration:  10, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  15, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "Bataille pour l'Arche du Lion", chatlink: "[&BOMAAAA=]", link: "pages/succes/chroniques/s1/la-bataille-pour-l-arche-du-lion.html" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  30, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
+    { duration:  15, bgcolor: "linear-gradient(#9F5AD2, #D25AAC)", name: "Tour des Cauchemars", chatlink: "[&BAYAAAA=]", link: "pages/succes/chroniques/s1/tour-des-cauchemars.html" },
+    { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.7), rgba(210,90,172,0.7))", name: "" },
     { duration:  15, bgcolor: "linear-gradient(rgba(159,90,210,0.3), rgba(210,90,172,0.3))", name: "La marionnette d.", chatlink: "[&BAkMAAA=]", link: "pages/succes/histoires-annexes/la-marionnette-detraquee/la-marionnette-detraquee.html", class: "future" },
   ]
 };
