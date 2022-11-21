@@ -44,7 +44,7 @@ var eodpds = {
 
     { duration:  90, bgcolor: "rgb(236, 185, 219)", name: "" },
     { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", ac_key: "6321", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", ac_key: "539", chest_img: "/medias/images/coffre-1.png" },
     { duration:  15, bgcolor: "rgba(236, 185, 219,0.3)", name: "", class: "future" },
   ]
 };
@@ -2881,6 +2881,8 @@ function _init_timers_toolbar_hide_bars() {
                   var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/amalgemstone"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
                   var phaseSegmentimgWb = (typeof(metaPhase.wb_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros wb event'+ (metaPhase.wb_key != undefined ? ' '+metaPhase.wb_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Daily reward chest : You get this chest once per worldboss, per day and per account" width="24px"/></a>' : '');
                   var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros ac event'+ (metaPhase.ac_key != undefined ? ' '+metaPhase.ac_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
+                  var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/amalgemstone"><span class="tier check achievement_'+ (metaPhase.ac_key != undefined ? metaPhase.ac_key : '') +'" style="background-image: url(https://www.lebusmagique.fr' + metaPhase.chest_img + '); background-size: 24px 20px;">&nbsp;</span>' : '');
+                  //var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros ac event'+ (metaPhase.ac_key != undefined ? ' '+metaPhase.ac_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
                 } else {
                   var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
                   var phaseSegmentimgWb = (typeof(metaPhase.wb_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros wb event'+ (metaPhase.wb_key != undefined ? ' '+metaPhase.wb_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre de récompense quotidien : Vous obtenez ce coffre une fois par worldboss, par jour et par compte" width="24px"/></a>' : '');
@@ -2941,15 +2943,6 @@ function _init_timers_toolbar_hide_bars() {
       $.each(result, function(index, value) {
         $('.coffreheros.wb.'+value).parents('.coffreheros-wrapper').addClass('check achievement_');
         $('.coffreheros.wb.'+value).parent().append('<i class="fa fa-check"></i>');
-      });
-    });
-    $.ajax({
-      type: 'GET',
-      url:'https://api.guildwars2.com/v2/account/achievements?access_token=' + achievements_api_key
-    }).done(function(result) {
-      $.each(result, function(index, value) {
-        $('.coffreheros.ac.'+value).parents('.coffreheros-wrapper').addClass('check achievement_');
-        $('.coffreheros.ac.'+value).parent().append('<i class="fa fa-check"></i>');
       });
     });
  }
