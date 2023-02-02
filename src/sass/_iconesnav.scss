@@ -276,11 +276,11 @@
   @include my-awesome-icon('/retour-s5-episode-5.html', 'championdragon.png');
   @include my-awesome-icon('/decennie-des-dragons.html', 'decenniedrago.png');
 
+  // Succès > McM
+  @include my-awesome-icon('/succes/mcm/', 'succ.s-du-monde-contre-monde.png');
 	// Succès > Compétition
 	@include my-awesome-icon('/competition/', 'pvplobby.png');
 	@include my-awesome-icon('/annee-de-l-ascension-i-a-iv', 'legendary-backpacks.png');
-	@include my-awesome-icon('succes-mcm-la-lisiere-des-brumes.html', 'succ.s-du-monde-contre-monde.png');
-  @include my-awesome-icon('/monde-contre-monde.html', 'succ.s-du-monde-contre-monde.png');
 	@include my-awesome-icon('/succes/activites/', 'activit.s.png');
 	@include my-awesome-icon('course-du-sanctuaire.html', '48px-sanctum-sprint.png');
 	@include my-awesome-icon('lancer-de-crabe.html', 'crab-toss.png');
