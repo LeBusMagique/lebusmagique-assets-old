@@ -789,9 +789,9 @@
   @include my-awesome-icon('/les-facettes-legendaires-d-aurene/', 'legendary-weapons.png');
   @include my-awesome-icon('/obtenir-des-notes-de-recherche.html', '20px-research-note.png');
   @include my-awesome-icon('/fosse-de-gyala/', 'plongeedanslabrume.png');
-  @include my-awesome-icon('#mauvaise', 'unemauvaiseaffaire.png');
-  @include my-awesome-icon('#coup', 'surlecoup.png');
-  @include my-awesome-icon('#probleme', 'degrosprobleme.png');
+  @include my-awesome-icon('/plongee-dans-la-brume.html#mauvaise', 'unemauvaiseaffaire.png');
+  @include my-awesome-icon('/plongee-dans-la-brume.html#coup', 'surlecoup.png');
+  @include my-awesome-icon('/plongee-dans-la-brume.html#probleme', 'degrosprobleme.png');
 
   // Succès > Missions d'attaques
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
