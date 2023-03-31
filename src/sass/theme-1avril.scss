@@ -33,21 +33,21 @@ body {
 #overlay {
   background-color: $color12;
 }
-/* menu h plus clair lors du passage de la souris
+/* menu h plus clair lors du passage de la souris */
 #header nav#menu ul.nav a:visited,
 #header nav#menu ul.nav a.subnav-toggle:visited,
 .navbar-nav > .active > a, .navbar-nav > .open > [data-toggle="subnav"],
 div#header-main, #header nav#menu ul.nav {
   background-color: $color12;
 }
-/* couleur foncé de surlignement du menu h *
+/* couleur foncé de surlignement du menu h */
 #header nav#menu ul.nav a:hover,
 #header nav#menu ul.nav a.subnav-toggle:hover {
   background-color: $color0;
 }
 .navbar-nav > li > a:before {
-	background-color:  $color2; /* 2019 Barre supérieure menu déroulé
-}*/
+	background-color:  $color2; /* 2019 Barre supérieure menu déroulé*/
+}
 .navbar-nav > .subnav > .subnav-menu:before {
 	border-bottom-color:  $color0; /* 2019 Flêche supérieure menu déroulé */
 }
