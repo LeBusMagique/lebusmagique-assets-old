@@ -14,7 +14,7 @@
       starta = new Date("2021-04-01 00:00:01"),
       enda = new Date("2021-04-01 23:59:59");
       startsab = new Date("2023-04-02 00:00:00"),
-      endsab = new Date("2022-04-18 20:59:59");
+      endsab = new Date("2023-04-18 20:59:59");
       /* Paques */
       startp = new Date("2019-04-21 00:00:01"),
       endp = new Date("2019-04-21 23:59:59");
