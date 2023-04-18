@@ -25,8 +25,8 @@
       startgivre = new Date("2021-10-09 21:00:00"),
       endgivre = new Date("2022-02-28 17:59:59");
       /* EoD */
-      starteod = new Date("2022-11-08 21:00:00"),
-      endeod = new Date("2023-04-02 00:00:00");
+      starteod = new Date("2023-04-17 21:00:00"),
+      endeod = new Date("2024-04-02 00:00:00");
 
     if(now >= startpof && now <= endpof) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
