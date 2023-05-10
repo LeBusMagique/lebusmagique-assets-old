@@ -9,13 +9,14 @@ $('input:checkbox').bind('ifToggled', function() {
   $(this).click();
 });
 
+@import "quantcast.js";
+
 @import "cclnprix.js";
 @import "sommaire.js";
 @import "copybutton.js";
 @import "aidecapturehall.js";
 @import "themes.js"
 @import "hotpofbreadcrumb.js";
-@import "quantcast.js";
 @import "raidplanner.js";
 @import "discord-events.js";
 @import "lity.js";
