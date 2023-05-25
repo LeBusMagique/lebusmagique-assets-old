@@ -634,7 +634,6 @@
 	@include my-awesome-icon('/profondeurs-verdoyantes-guide.html', 'oypf7nw.png');
 	@include my-awesome-icon('/repli-du-dragon-guide.html', 'oypf7nw.png');
   @include my-awesome-icon('/meta-la-bouche-de-mordremoth.html', 'mordremoth.png');
-	@include my-awesome-icon('-aventures.html', 'adventure.png');
 
 	// GW2HoT > Autre
 	@include my-awesome-icon('/equipement-hot/', 'equipementhot2.png');
@@ -811,6 +810,7 @@
   @include my-awesome-icon('/metapof-la-bataille-de-la-chute-draconique.html', 'kralkatorrik.png');
   @include my-awesome-icon('/siterq', 'point-of-interest.png'); // A PLACER EN FIN DE CODE
   @include my-awesome-icon('points-de-maitrise', 'mastery-insights.png'); // A PLACER EN FIN DE CODE
+  @include my-awesome-icon('-aventures.html', 'adventure.png');
 
 
 	// :hover
