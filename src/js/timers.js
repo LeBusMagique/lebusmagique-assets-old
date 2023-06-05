@@ -143,11 +143,11 @@ var fdb = {
   type: 'givre',
   phases: [
 
-    { duration:  20, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  20, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
     { duration:  45, bgcolor: "rgb(169,226,243)", name: "" },
-    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
     { duration:  5, bgcolor: "rgb(169,226,243)", name: "" },
-    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
     { duration:  15, bgcolor: "rgba(129,247,243,0.3)", name: "", chatlink: "", link: "", class: "future" },
   ]
 };
@@ -196,7 +196,7 @@ var pa2 = {
     { duration:  15, bgcolor: "#6DAC2F", name: "Night Bosses", chest_key: "verdant_brink_heros_choice_chest", chest_img: "/medias/images/coffreoreeechoixduheros.png" },
     { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", ac_key: "6380", chest_img: "/medias/images/coffre-1.png" },
     { duration:  20, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm (ou Drakkar)", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
-    { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
     { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
     { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", ac_key: "6321", chest_img: "/medias/images/coffre-1.png" },
     { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" }
@@ -1406,11 +1406,11 @@ var fdb = {
   type: 'givre',
   phases: [
 
-    { duration:  20, bgcolor: "rgb(129,247,243)", name: "Tempêtes hivernales", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "pages/gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  20, bgcolor: "rgb(129,247,243)", name: "Tempêtes hivernales", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
     { duration:  45, bgcolor: "rgb(169,226,243)", name: "" },
-    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "pages/gw2-pof/frontiere-de-bjora/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
     { duration:  5, bgcolor: "rgb(169,226,243)", name: "" },
-    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Tempêtes hivernales", chatlink: "[&BCAMAAA=]", link: "pages/gw2-pof/frontiere-de-bjora/metapof-tempetes-hivernales.html" },
+    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Tempêtes hivernales", chatlink: "[&BCAMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
     { duration:  15, bgcolor: "rgba(129,247,243,0.3)", name: "", chatlink: "", link: "", class: "future" },
   ]
 };
@@ -1461,7 +1461,7 @@ var pa2 = {
     { duration:  15, bgcolor: "#6DAC2F", name: "Canopée de nuit", chest_key: "verdant_brink_heros_choice_chest", chest_img: "/medias/images/coffreoreeechoixduheros.png" },
     { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", ac_key: "6380", chest_img: "/medias/images/coffre-1.png" },
     { duration:  20, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons (ou Drakkar)", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
-    { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
     { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Assaut étherlame", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
     { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", ac_key: "6321", chest_img: "/medias/images/coffre-1.png" },
     { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" }
