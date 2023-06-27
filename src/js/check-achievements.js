@@ -107,7 +107,7 @@ function check_achievements() {
                     .html('<span class="inpr">(' + v.current + '<small>/' + v.max + '</small>)</span>');
                 }
 
-                if('undefined' != typeof(v.bits) && 'undefined' != typeof(achievements[v.id].bits)) {
+                if('undefined' !== typeof(v.bits) && 'undefined' !== typeof(achievements[v.id].bits)) {
                   $.each(v.bits, function(i, b) {
                     var bid = achievements[v.id].bits[b].id;
                     var btype = achievements[v.id].bits[b].type;
