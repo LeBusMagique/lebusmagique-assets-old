@@ -787,6 +787,7 @@
   @include my-awesome-icon('/appats-et-leurres.html', 'materielpeche32px.png');
   @include my-awesome-icon('/les-facettes-legendaires-d-aurene/', 'legendary-weapons.png');
   @include my-awesome-icon('/obtenir-des-notes-de-recherche.html', '20px-research-note.png');
+  @include my-awesome-icon('/end-of-dragons-interlude.html', 'icact5.png');
   // EOD > S6
   @include my-awesome-icon('/fosse-de-gyala/', 'plongeedanslabrume.png');
   @include my-awesome-icon('#mauvaise', 'unemauvaiseaffaire.png');
@@ -794,6 +795,9 @@
   @include my-awesome-icon('#probleme', 'degrosprobleme.png');
   @include my-awesome-icon('/missions-de-requisition-du-lion-noir.html', 'black-lion-requisition-missions.png');
   @include my-awesome-icon('/for-interieur.html', 'icforinterieurr.png');
+
+  // SOTO
+  @include my-awesome-icon('/gw2-soto/', 'sotoicon-32px.png');
 
   // Succès > Missions d'attaques
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
