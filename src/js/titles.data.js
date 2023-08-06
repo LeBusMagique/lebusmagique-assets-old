@@ -1875,6 +1875,14 @@ var _titles = {
 		'liencategory': '/pages/succes/histoires-annexes/',
 		'contenu': 'Histoires secondaires',
 	},
+	370: {
+		'name': 'Maîtrise des virages communautaire',
+		'achievement': 'Maîtrise des virages communautaire',
+		'guide': '/pages/succes/general/communaute/',
+		'category': 'Communauté',
+		'liencategory': '/pages/succes/general/communaute/',
+		'contenu': 'Général',
+	},
 	372: {
 		'name': 'Héroïsme communautaire',
 		'achievement': 'Héroïsme communautaire',
