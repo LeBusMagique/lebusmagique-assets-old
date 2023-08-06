@@ -2089,7 +2089,7 @@ var _titles = {
 		'guide': '/pages/expeditions/fractales-des-brumes/fractale-du-ressac-silencieux.html',
 		'category': 'Fractale du Ressac silencieux',
 		'liencategory': '/pages/expeditions/fractales-des-brumes/fractale-du-ressac-silencieux.html',
-		'contenu': 'Fractales',
+		'contenu': 'Fractale',
 	},
 	400: {
 		'name': 'Chasseur de démons',
