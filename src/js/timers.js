@@ -23,6 +23,31 @@ if(isWebPageInEnglish()){
 
 var types = {wb: 'Tyria - World Boss - Season 1', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons', soto: 'Secrets of the Obscure'};
 
+var sotoaoc = {
+  name: "Skywatch Archipelago",
+  link: "pages/gw2-soto/",
+  type: 'soto',
+  phases: [
+
+    { duration:  60, bgcolor: "rgb(255,216,140)", name: "" },
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Unlocking the Wizard's Tower", chatlink: "[&BL4NAAA=]", link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/metasoto-deverrouiller-la-tour-du-sorcier.html" },
+    { duration:  35, bgcolor: "rgb(255,216,140)", name: "" },
+    { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+  ]
+};
+
+var sotoa = {
+  name: "Amnytas",
+  link: "pages/gw2-soto/",
+  type: 'soto',
+  phases: [
+
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Defense of Amnytas", chatlink: "[&BDQOAAA=]", link: "pages/gw2-soto/amnytas/metasoto-la-defense-d-amnytas.html" },
+    { duration:  95, bgcolor: "rgb(255,216,140)", name: "" },
+    { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "Defense of Amnytas", class: "future" },
+  ]
+};
+
 var vanillas1cm = {
   name: "Gendarran Fields - Clockwork Chaos",
   link: "pages/succes/chroniques/s1/",
@@ -1284,7 +1309,32 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
  * DONNÉES FR
  */
 
-var types = {wb: 'Tyrie Centrale - World Boss - Saison 1', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons'};
+var types = {wb: 'Tyrie Centrale - World Boss - Saison 1', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons', soto: 'Secrets of the Obscure'};
+
+var sotoaoc = {
+  name: "Archipel de l'observatoire céleste",
+  link: "pages/gw2-soto/",
+  type: 'soto',
+  phases: [
+
+    { duration:  60, bgcolor: "rgb(255,216,140)", name: "" },
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Déverrouiller la Tour du sorcier", chatlink: "[&BL4NAAA=]", link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/metasoto-deverrouiller-la-tour-du-sorcier.html" },
+    { duration:  35, bgcolor: "rgb(255,216,140)", name: "" },
+    { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+  ]
+};
+
+var sotoa = {
+  name: "Amnytas",
+  link: "pages/gw2-soto/",
+  type: 'soto',
+  phases: [
+
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "La défense d'Amnytas", chatlink: "[&BDQOAAA=]", link: "pages/gw2-soto/amnytas/metasoto-la-defense-d-amnytas.html" },
+    { duration:  95, bgcolor: "rgb(255,216,140)", name: "" },
+    { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "La défense d'Amnytas", class: "future" },
+  ]
+};
 
 var vanillas1cm = {
   name: "Champs de Gendarran - Chaos mécanique",
