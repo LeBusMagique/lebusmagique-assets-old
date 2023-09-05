@@ -21,7 +21,7 @@ if(isWebPageInEnglish()){
    * DONNÉES EN
    */
 
-var types = {wb: 'Tyria - World Boss - Season 1', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons'};
+var types = {wb: 'Tyria - World Boss - Season 1', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons', soto: 'Secrets of the Obscure'};
 
 var vanillas1cm = {
   name: "Gendarran Fields - Clockwork Chaos",
