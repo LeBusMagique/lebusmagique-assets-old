@@ -708,7 +708,6 @@
 	@include my-awesome-icon('/armes-de-sang-de-dragon.html', 'boucliersangdragon.png');
 	@include my-awesome-icon('/razziafelis-en-monde-contre-monde.html', 'warclicone.png');
 	@include my-awesome-icon('/chute-draconique/', 'ep6chutedraconique.png');
-	@include my-awesome-icon('/acquisition-du-dracaille/', 'iconedracaille.png');
   @include my-awesome-icon('/gw2-pof/l-epopee-du-givre/', 'icones5news.png');
   @include my-awesome-icon('/vallee-de-grothmar/', 'loliesparlesanggoicone.png');
   @include my-awesome-icon('/frontiere-de-bjora/', 'ombredslaglace.png');
@@ -798,10 +797,23 @@
 
   // SOTO
   @include my-awesome-icon('/gw2-soto/', 'sotoicon-64px.png');
+  @include my-awesome-icon('/gw2-soto/chroniques/', 'etoileviollette.png');
+  @include my-awesome-icon('/maitrises-soto/', 'sotomasterypoint.png');
+  @include my-awesome-icon('/secrets-of-the-obscure-acte-1.html', 'secrets-of-the-obscure-acte-1.png');
+  @include my-awesome-icon('/secrets-of-the-obscure-acte-2.html', 'secrets-of-the-obscure-acte-2.png');
+  @include my-awesome-icon('/secrets-of-the-obscure-acte-3.html', 'secrets-of-the-obscure-acte-3.png');
+  @include my-awesome-icon('/cieux-de-la-tyrie/', 'cieux-de-la-tyrie.png');
+  @include my-awesome-icon('/archipel-de-l-observatoire-celeste/', 'archipel-de-l-observatoire-celeste.png');
+  @include my-awesome-icon('/la-tour-du-sorcier/', 'la-tour-du-sorcier.png');
+  @include my-awesome-icon('/amnytas/', 'amnytas.png');
+  @include my-awesome-icon('/chasse-aux-breches/', 'chasse-aux-breches.png');
+  @include my-awesome-icon('/acquisition-du-dracaille/', 'iconedracaille.png');
 
   // Succès > Missions d'attaques
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
+  @include my-awesome-icon('/missions-d-attaque', 'missiondattaque.png');
   @include my-awesome-icon('/succes-des-missions-d-attaques-d-end-of-dragons.html', 'strikeeodd.png');
+  @include my-awesome-icon('/succes-des-missions-d-attaque-de-secrets-of-the-obscure.html', 'strikeeodd.png');
 
 	// Fin
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
