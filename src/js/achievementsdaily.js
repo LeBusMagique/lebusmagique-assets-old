@@ -1,27 +1,27 @@
 var gw2_api_url = 'https://api.guildwars2.com/v2';
-if(document.URL.indexOf("/en/") >= 0){
-var lang = 'en';
-var achievementsdailytips = achievementsdailytipsen ;
+if (document.URL.indexOf("/en/") >= 0) {
+  var lang = 'en';
+  var achievementsdailytips = achievementsdailytipsen;
 } else {
   var lang = 'fr';
-  var achievementsdailytips = achievementsdailytipsfr ;
+  var achievementsdailytips = achievementsdailytipsfr;
 };
 
-function loadAchievementsDaily( type ) {
+function loadAchievementsDaily(type) {
   $('#today-content').html('<i class="fa fa-spinner fa-spin fa-fw"></i> <span>Chargement en cours...</span>');
 
-  $.getJSON(gw2_api_url+'/achievements/daily', function(data) {
+  $.getJSON(gw2_api_url + '/achievements/daily', function (data) {
 
     var list = [];
     var names = [],
-        requirements = [],
-        icons = [],
-        achievements = [],
-        tiers = [],
-        duplicates = [];
+      requirements = [],
+      icons = [],
+      achievements = [],
+      tiers = [],
+      duplicates = [];
 
-    $.each(data, function(i, j) {
-      $.each(j, function(k, l) {
+    $.each(data, function (i, j) {
+      $.each(j, function (k, l) {
         list.push(l.id);
       });
     });
@@ -30,7 +30,7 @@ function loadAchievementsDaily( type ) {
     var high_level = 80;
     var account_access = '';
 
-    $.getJSON(gw2_api_url+'/achievements?lang='+lang+'&ids='+ids, function(d) {
+    $.getJSON(gw2_api_url + '/achievements?lang=' + lang + '&ids=' + ids, function (d) {
       var cueilleur = 0;
       var expert = 0;
       var bucheron = 0;
@@ -39,71 +39,71 @@ function loadAchievementsDaily( type ) {
       var amateur = 0;
       var mineur = 0;
 
-      $.each(d, function(m, n) {
-          names[n.id] = n.name;
-          requirements[n.id] = n.requirement;
-          icons[n.id] = n.icon;
-          tiers[n.id] = n.tiers;
+      $.each(d, function (m, n) {
+        names[n.id] = n.name;
+        requirements[n.id] = n.requirement;
+        icons[n.id] = n.icon;
+        tiers[n.id] = n.tiers;
 
-          if(n.name.startsWith('Cueilleur')) {
-            if(cueilleur > 0) {
-              duplicates.push(n.id);
-            }
-            cueilleur++;
+        if (n.name.startsWith('Cueilleur')) {
+          if (cueilleur > 0) {
+            duplicates.push(n.id);
           }
+          cueilleur++;
+        }
 
-          if(n.name.startsWith('Amateur')) {
-            if(amateur > 0) {
-              duplicates.push(n.id);
-            }
-            amateur++;
+        if (n.name.startsWith('Amateur')) {
+          if (amateur > 0) {
+            duplicates.push(n.id);
           }
+          amateur++;
+        }
 
-          if(n.name.startsWith('Expert')) {
-            if(expert > 0) {
-              duplicates.push(n.id);
-            }
-            expert++;
+        if (n.name.startsWith('Expert')) {
+          if (expert > 0) {
+            duplicates.push(n.id);
           }
+          expert++;
+        }
 
-          if(n.name.startsWith('Bûcheron quotidien')) {
-            if(bucheron > 0) {
-              duplicates.push(n.id);
-            }
-            bucheron++;
+        if (n.name.startsWith('Bûcheron quotidien')) {
+          if (bucheron > 0) {
+            duplicates.push(n.id);
           }
+          bucheron++;
+        }
 
-          if(n.name.startsWith('Mini donjon')) {
-            if(miniDonjon > 0) {
-              duplicates.push(n.id);
-            }
-            miniDonjon++;
+        if (n.name.startsWith('Mini donjon')) {
+          if (miniDonjon > 0) {
+            duplicates.push(n.id);
           }
+          miniDonjon++;
+        }
 
-          if(n.name.startsWith('Manoir') || n.name.startsWith('Catacombes')) {
-            if(donjon > 0) {
-              duplicates.push(n.id);
-            }
-            donjon++;
+        if (n.name.startsWith('Manoir') || n.name.startsWith('Catacombes')) {
+          if (donjon > 0) {
+            duplicates.push(n.id);
           }
+          donjon++;
+        }
 
-          if(n.name.startsWith('Mineur quotidien')) {
-            if(mineur > 0) {
-              duplicates.push(n.id);
-            }
-            mineur++;
+        if (n.name.startsWith('Mineur quotidien')) {
+          if (mineur > 0) {
+            duplicates.push(n.id);
           }
+          mineur++;
+        }
       });
 
-      $.each(data, function(i, j) {
-        $.each(j, function(k, l) {
+      $.each(data, function (i, j) {
+        $.each(j, function (k, l) {
           var id = data[i][k]['id'];
           data[i][k]['name'] = names[id];
           data[i][k]['icon'] = icons[id];
           data[i][k]['requirement'] = requirements[id];
           var quantity = requirements[id].match(/\s\s+/ig);
-          if(quantity) {
-            $.each(quantity, function(qk, qv) {
+          if (quantity) {
+            $.each(quantity, function (qk, qv) {
               data[i][k]['requirement'] = data[i][k]['requirement'].replace(/\s\s+/, ' ' + tiers[id][qk]['count'] + ' ');
             });
 
@@ -111,24 +111,24 @@ function loadAchievementsDaily( type ) {
 
           data[i][k]['tip'] = achievementsdailytips[id];
 
-          if(duplicates.indexOf(id) >= 0) {
+          if (duplicates.indexOf(id) >= 0) {
             var lvlDuplicate = ' level-duplicate';
           } else {
             var lvlDuplicate = '';
           }
 
-          if(high_level) {
-            if(high_level >= data[i][k].level.min && high_level <= data[i][k].level.max) {
+          if (high_level) {
+            if (high_level >= data[i][k].level.min && high_level <= data[i][k].level.max) {
               data[i][k]['display_level'] = 'level-show' + lvlDuplicate;
             } else {
               data[i][k]['display_level'] = 'level-hide' + lvlDuplicate;
             }
           }
 
-          if(account_access) {
+          if (account_access) {
             var required_access = data[i][k].required_access;
 
-            if(required_access.indexOf(account_access) >= 0) {
+            if (required_access.indexOf(account_access) >= 0) {
               data[i][k]['display_access'] = 'access-show';
             } else {
               data[i][k]['display_access'] = 'access-hide';
@@ -141,19 +141,19 @@ function loadAchievementsDaily( type ) {
       achievements['achievements'] = data[type];
 
 
-      if(type == 'pve') {
+      if (type == 'pve') {
         achievements['title'] = 'Succès JcE quotidien';
-      } else if(type == 'pvp') {
+      } else if (type == 'pvp') {
         achievements['title'] = 'Succès JcJ quotidien';
-      } else if(type == 'wvw') {
+      } else if (type == 'wvw') {
         achievements['title'] = 'Succès McM quotidien';
-      } else if(type == 'special') {
+      } else if (type == 'special') {
         achievements['title'] = 'Succès spéciaux quotidien';
       }
 
-      var source   = $("#daily-tpl").html();
+      var source = $("#daily-tpl").html();
       var template = Handlebars.compile(source);
-      var html    = template(achievements);
+      var html = template(achievements);
       $('#today-content').html(html);
 
       achievements_done();
@@ -163,21 +163,21 @@ function loadAchievementsDaily( type ) {
   });
 };
 
-function loadAchievementsTomorrow( type ) {
+function loadAchievementsTomorrow(type) {
   $('#tomorrow-content').html('<i class="fa fa-spinner fa-spin fa-fw"></i> <span>Chargement en cours...</span>');
 
-  $.getJSON(gw2_api_url+'/achievements/daily/tomorrow', function(data) {
+  $.getJSON(gw2_api_url + '/achievements/daily/tomorrow', function (data) {
 
     var list = [];
     var names = [],
-        requirements = [],
-        icons = [],
-        achievements = [],
-        tiers = [],
-        duplicates = [];
+      requirements = [],
+      icons = [],
+      achievements = [],
+      tiers = [],
+      duplicates = [];
 
-    $.each(data, function(i, j) {
-      $.each(j, function(k, l) {
+    $.each(data, function (i, j) {
+      $.each(j, function (k, l) {
         list.push(l.id);
       });
     });
@@ -186,7 +186,7 @@ function loadAchievementsTomorrow( type ) {
     var high_level = 80;
     var account_access = '';
 
-    $.getJSON(gw2_api_url+'/achievements?lang='+lang+'&ids='+ids, function(d) {
+    $.getJSON(gw2_api_url + '/achievements?lang=' + lang + '&ids=' + ids, function (d) {
       var cueilleur = 0;
       var expert = 0;
       var bucheron = 0;
@@ -195,95 +195,95 @@ function loadAchievementsTomorrow( type ) {
       var amateur = 0;
       var mineur = 0;
 
-      $.each(d, function(m, n) {
-          names[n.id] = n.name;
-          requirements[n.id] = n.requirement;
-          icons[n.id] = n.icon;
-          tiers[n.id] = n.tiers;
+      $.each(d, function (m, n) {
+        names[n.id] = n.name;
+        requirements[n.id] = n.requirement;
+        icons[n.id] = n.icon;
+        tiers[n.id] = n.tiers;
 
-          if(n.name.startsWith('Cueilleur')) {
-            if(cueilleur > 0) {
-              duplicates.push(n.id);
-            }
-            cueilleur++;
+        if (n.name.startsWith('Cueilleur')) {
+          if (cueilleur > 0) {
+            duplicates.push(n.id);
           }
+          cueilleur++;
+        }
 
-          if(n.name.startsWith('Amateur')) {
-            if(amateur > 0) {
-              duplicates.push(n.id);
-            }
-            amateur++;
+        if (n.name.startsWith('Amateur')) {
+          if (amateur > 0) {
+            duplicates.push(n.id);
           }
+          amateur++;
+        }
 
-          if(n.name.startsWith('Expert')) {
-            if(expert > 0) {
-              duplicates.push(n.id);
-            }
-            expert++;
+        if (n.name.startsWith('Expert')) {
+          if (expert > 0) {
+            duplicates.push(n.id);
           }
+          expert++;
+        }
 
-          if(n.name.startsWith('Bûcheron quotidien')) {
-            if(bucheron > 0) {
-              duplicates.push(n.id);
-            }
-            bucheron++;
+        if (n.name.startsWith('Bûcheron quotidien')) {
+          if (bucheron > 0) {
+            duplicates.push(n.id);
           }
+          bucheron++;
+        }
 
-          if(n.name.startsWith('Mini donjon')) {
-            if(miniDonjon > 0) {
-              duplicates.push(n.id);
-            }
-            miniDonjon++;
+        if (n.name.startsWith('Mini donjon')) {
+          if (miniDonjon > 0) {
+            duplicates.push(n.id);
           }
+          miniDonjon++;
+        }
 
-          if(n.name.startsWith('Manoir') || n.name.startsWith('Catacombes')) {
-            if(donjon > 0) {
-              duplicates.push(n.id);
-            }
-            donjon++;
+        if (n.name.startsWith('Manoir') || n.name.startsWith('Catacombes')) {
+          if (donjon > 0) {
+            duplicates.push(n.id);
           }
+          donjon++;
+        }
 
-          if(n.name.startsWith('Mineur quotidien')) {
-            if(mineur > 0) {
-              duplicates.push(n.id);
-            }
-            mineur++;
+        if (n.name.startsWith('Mineur quotidien')) {
+          if (mineur > 0) {
+            duplicates.push(n.id);
           }
+          mineur++;
+        }
       });
 
-      $.each(data, function(i, j) {
-        $.each(j, function(k, l) {
+      $.each(data, function (i, j) {
+        $.each(j, function (k, l) {
           var id = data[i][k]['id'];
           data[i][k]['name'] = names[id];
           data[i][k]['icon'] = icons[id];
           data[i][k]['requirement'] = requirements[id];
           var quantity = requirements[id].match(/\s\s+/ig);
-          if(quantity) {
-            $.each(quantity, function(qk, qv) {
+          if (quantity) {
+            $.each(quantity, function (qk, qv) {
               data[i][k]['requirement'] = data[i][k]['requirement'].replace(/\s\s+/, ' ' + tiers[id][qk]['count'] + ' ');
             });
 
           }
           data[i][k]['tip'] = achievementsdailytips[id];
 
-          if(duplicates.indexOf(id) >= 0) {
+          if (duplicates.indexOf(id) >= 0) {
             var lvlDuplicate = ' level-duplicate';
           } else {
             var lvlDuplicate = '';
           }
 
-          if(high_level) {
-            if(high_level >= data[i][k].level.min && high_level <= data[i][k].level.max) {
+          if (high_level) {
+            if (high_level >= data[i][k].level.min && high_level <= data[i][k].level.max) {
               data[i][k]['display_level'] = 'level-show' + lvlDuplicate;
             } else {
               data[i][k]['display_level'] = 'level-hide' + lvlDuplicate;
             }
           }
 
-          if(account_access) {
+          if (account_access) {
             var required_access = data[i][k].required_access;
 
-            if(required_access.indexOf(account_access) >= 0) {
+            if (required_access.indexOf(account_access) >= 0) {
               data[i][k]['display_access'] = 'access-show';
             } else {
               data[i][k]['display_access'] = 'access-hide';
@@ -296,19 +296,19 @@ function loadAchievementsTomorrow( type ) {
       achievements['achievements'] = data[type];
 
 
-      if(type == 'pve') {
+      if (type == 'pve') {
         achievements['title'] = 'Succès JcE quotidien';
-      } else if(type == 'pvp') {
+      } else if (type == 'pvp') {
         achievements['title'] = 'Succès JcJ quotidien';
-      } else if(type == 'wvw') {
+      } else if (type == 'wvw') {
         achievements['title'] = 'Succès McM quotidien';
-      } else if(type == 'special') {
+      } else if (type == 'special') {
         achievements['title'] = 'Succès spéciaux quotidien';
       }
 
-      var source   = $("#tomorrow-tpl").html();
+      var source = $("#tomorrow-tpl").html();
       var template = Handlebars.compile(source);
-      var html    = template(achievements);
+      var html = template(achievements);
       $('#tomorrow-content').html(html);
 
     });
@@ -320,7 +320,7 @@ function loadAchievementsTomorrow( type ) {
 function loadAchievementsCategory(catid) {
   $('#today-content').html('<i class="fa fa-spinner fa-spin fa-fw"></i> <span>Chargement en cours...</span>');
 
-  $.getJSON(gw2_api_url+'/achievements/categories/'+catid+'?lang='+lang, function(data) {
+  $.getJSON(gw2_api_url + '/achievements/categories/' + catid + '?lang=' + lang, function (data) {
 
     var list = data.achievements;
     var icon = data.icon;
@@ -329,29 +329,29 @@ function loadAchievementsCategory(catid) {
 
     var ids = list.join(',');
 
-    $.getJSON(gw2_api_url+'/achievements?lang='+lang+'&ids='+ids, function(d) {
-      $.each(d, function(m, n) {
-        if(typeof(n.icon) !== "undefined") {
+    $.getJSON(gw2_api_url + '/achievements?lang=' + lang + '&ids=' + ids, function (d) {
+      $.each(d, function (m, n) {
+        if (typeof (n.icon) !== "undefined") {
           icon = n.icon;
         }
 
         var quantity = n.requirement.match(/\s\s+/ig);
-        if(quantity) {
-          $.each(quantity, function(qk, qv) {
+        if (quantity) {
+          $.each(quantity, function (qk, qv) {
             n.requirement = n.requirement.replace(/\s\s+/, ' ' + n.tiers[qk]['count'] + ' ');
           });
 
         }
 
-          data[m] = { "id":  n.id, "name": n.name, "icon": icon, "requirement": n.requirement };
-          data[m]['tip'] = achievementsdailytips[n.id];
+        data[m] = { "id": n.id, "name": n.name, "icon": icon, "requirement": n.requirement };
+        data[m]['tip'] = achievementsdailytips[n.id];
       });
 
-      data = {"category": data, "id": catid, "title": title, "icon": icon};
+      data = { "category": data, "id": catid, "title": title, "icon": icon };
 
-      var source   = $("#daily-category-tpl").html();
+      var source = $("#daily-category-tpl").html();
       var template = Handlebars.compile(source);
-      var html    = template(data);
+      var html = template(data);
       $('#today-content').html(html);
 
       achievements_done();
@@ -478,9 +478,9 @@ function loadCustomsDaily() {
 
   };
 
-  var source   = $("#custom-tpl").html();
+  var source = $("#custom-tpl").html();
   var template = Handlebars.compile(source);
-  var html    = template(achievements);
+  var html = template(achievements);
   $('#today-content').html(html);
 
   achievements_done();
@@ -492,13 +492,13 @@ function achievements_done() {
   var date = new Date();
   var today = date.getFullYear() + '-' + date.getMonth() + '-' + date.getDate();
 
-  if(done_today && done_today != today) {
+  if (done_today && done_today != today) {
     setConfig('achievements_done_today', today);
     deleteConfig('achievements_done_list');
-  } else if(done_today && done_list) {
+  } else if (done_today && done_list) {
     var done_list = done_list.split(',');
-    $.each(done_list, function(i, j) {
-      $('.achievement.achievement-'+j).addClass('checked');
+    $.each(done_list, function (i, j) {
+      $('.achievement.achievement-' + j).addClass('checked');
     });
   } else {
     setConfig('achievements_done_today', today);
@@ -506,8 +506,8 @@ function achievements_done() {
   }
 };
 
-function setConfig(key, value){
-  if(typeof(value) !== 'string') {
+function setConfig(key, value) {
+  if (typeof (value) !== 'string') {
     value = JSON.stringify(value);
   }
   localStorage.setItem(key, value);
@@ -519,12 +519,12 @@ function getConfig(key) {
 };
 
 function deleteConfig(key) {
-  if(getConfig(key)) {
+  if (getConfig(key)) {
     localStorage.removeItem(key);
   }
 };
 
-$(document).on("click",'#today-menu a[data-daily]', function(e){
+$(document).on("click", '#today-menu a[data-daily]', function (e) {
   e.preventDefault();
 
   var daily = $(this).data('daily');
@@ -535,7 +535,7 @@ $(document).on("click",'#today-menu a[data-daily]', function(e){
   loadAchievementsDaily(daily);
 });
 
-$(document).on("click",'#today-menu a[data-custom]', function(e){
+$(document).on("click", '#today-menu a[data-custom]', function (e) {
   e.preventDefault();
 
   $('#today-menu li.active').removeClass('active');
@@ -544,7 +544,7 @@ $(document).on("click",'#today-menu a[data-custom]', function(e){
   loadCustomsDaily();
 });
 
-$(document).on("click",'#tomorrow-menu a[data-daily]', function(e){
+$(document).on("click", '#tomorrow-menu a[data-daily]', function (e) {
   e.preventDefault();
 
   var daily = $(this).data('daily');
@@ -555,7 +555,7 @@ $(document).on("click",'#tomorrow-menu a[data-daily]', function(e){
   loadAchievementsTomorrow(daily);
 });
 
-$(document).on("click",'#today-menu a[data-category]', function(e){
+$(document).on("click", '#today-menu a[data-category]', function (e) {
   e.preventDefault();
 
   var category = $(this).data('category');
@@ -566,31 +566,31 @@ $(document).on("click",'#today-menu a[data-category]', function(e){
   loadAchievementsCategory(category);
 });
 
-$(document).on("click",'dl.achievement.level-show dt', function(){
-    var dl = $(this).parent();
-    var id = dl.data('id');
-    var done_list = getConfig('achievements_done_list');
+$(document).on("click", 'dl.achievement.level-show dt', function () {
+  var dl = $(this).parent();
+  var id = dl.data('id');
+  var done_list = getConfig('achievements_done_list');
 
-    if(dl.hasClass('checked')) {
-      done_list = done_list.split(',').map(Number);
-      done_list.splice(done_list.indexOf(id), 1);
-      if(done_list.length > 0) {
-        setConfig('achievements_done_list', done_list.join());
-      } else {
-        deleteConfig('achievements_done_list');
-      }
+  if (dl.hasClass('checked')) {
+    done_list = done_list.split(',').map(Number);
+    done_list.splice(done_list.indexOf(id), 1);
+    if (done_list.length > 0) {
+      setConfig('achievements_done_list', done_list.join());
     } else {
-      if(!done_list) {
-        setConfig('achievements_done_list', id);
-      } else {
-        setConfig('achievements_done_list', done_list+','+id);
-      }
+      deleteConfig('achievements_done_list');
     }
+  } else {
+    if (!done_list) {
+      setConfig('achievements_done_list', id);
+    } else {
+      setConfig('achievements_done_list', done_list + ',' + id);
+    }
+  }
 
-    dl.toggleClass('checked');
+  dl.toggleClass('checked');
 });
 
-$(document).ready(function() {
-  loadAchievementsDaily('pve');
+$(document).ready(function () {
+  loadAchievementsDaily('88');
   loadAchievementsTomorrow('pve');
 });
