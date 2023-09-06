@@ -338,7 +338,8 @@
   @include my-awesome-icon('/cartelbm', 'exploration.png');
   @include my-awesome-icon('/spots-recolte.html', 'logolbmtransp16x16.png');
 	@include my-awesome-icon('/decorations-de-hall-de-guilde.html', 'scribe-tango-icon-20px.png');
-  @include my-awesome-icon('/succes-quotidiens.html', 'quotidien.png');
+	@include my-awesome-icon('/succes-quotidiens.html', 'chambrefortesorcier.png');
+ /* @include my-awesome-icon('/succes-quotidiens.html', 'quotidien.png'); */
 	@include my-awesome-icon('/tactical-overlay.html', 'markertaco.png');
 	@include my-awesome-icon('/or-par-heure.html', 'piecedor.png');
 	@include my-awesome-icon('/banque-de-materiaux-et-portefeuille.html', 'guildbanker.png');
@@ -810,6 +811,7 @@
   @include my-awesome-icon('/amnytas/', 'amnytas.png');
   @include my-awesome-icon('/chasse-aux-breches/', 'chasse-aux-breches.png');
   @include my-awesome-icon('/acquisition-du-dracaille/', 'iconedracaille.png');
+  @include my-awesome-icon('/chambre-forte-du-sorcier.html', 'astral-acclaim-service-.png');
 
   // Succès > Missions d'attaques
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
