@@ -811,7 +811,7 @@
 
   // Succès > Missions d'attaques
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
-  @include my-awesome-icon('/missions-d-attaque', 'missiondattaque.png');
+  @include my-awesome-icon('/missions-d-attaque/', 'missiondattaque.png');
   @include my-awesome-icon('/succes-des-missions-d-attaques-d-end-of-dragons.html', 'strikeeodd.png');
   @include my-awesome-icon('/succes-des-missions-d-attaque-de-secrets-of-the-obscure.html', 'strikeeodd.png');
 
