@@ -161,7 +161,7 @@ li.rss_item > a,
   @include hot-pof-icon('/saison-5.html', $pof);
   @include hot-pof-icon('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof-eod, 1);
   @include hot-pof-icon('/maitrises/liste-des-maitrises.html', $hot);
-  @include hot-pof-icon('/maitrises/liste-des-maitrises-1.html', $pof);
+  @include hot-pof-icon('/maitrises-pof/', $pof);
   @include hot-pof-icon('/liste-des-points-de-maitrise/epopee-du-givre.html', $pof);
   @include hot-pof-icon('/liste-des-points-de-maitrise/desert-de-cristal.html', $pof);
   @include hot-pof-icon('/liste-des-points-de-maitrise/coeur-de-maguuma.html', $hot);
@@ -302,7 +302,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/saison-5.html', $pof);
   @include hot-pof-icon-content('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof-eod, 1);
   @include hot-pof-icon-content('/maitrises/liste-des-maitrises.html', $hot);
-  @include hot-pof-icon-content('/maitrises/liste-des-maitrises-1.html', $pof);
+  @include hot-pof-icon-content('/maitrises-pof/', $pof);
   @include hot-pof-icon-content('/liste-des-points-de-maitrise/epopee-du-givre.html', $pof);
   @include hot-pof-icon-content('/liste-des-points-de-maitrise/desert-de-cristal.html', $pof);
   @include hot-pof-icon-content('/liste-des-points-de-maitrise/coeur-de-maguuma.html', $hot);

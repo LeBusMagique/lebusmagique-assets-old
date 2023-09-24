@@ -74,7 +74,7 @@ var hot_urls = [
       '/liste-des-points-de-maitrise/coeur-de-maguuma.html'
     ],
     pof_urls = [
-      '/maitrises/liste-des-maitrises-1.html',
+      '/maitrises-pof/',
   	  '/pofobus/',
       '/maitrises/5-astuces-pour-mieux-profiter-des-montures.html',
   		'/gw2-pof/',
