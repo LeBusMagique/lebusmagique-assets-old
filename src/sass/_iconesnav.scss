@@ -345,7 +345,7 @@
 	@include my-awesome-icon('/banque-de-materiaux-et-portefeuille.html', 'guildbanker.png');
 	@include my-awesome-icon('/observatory.html', 'observatory32x32.png');
   @include my-awesome-icon('/pantheon-des-titres.html', 'titre.png');
-  @include my-awesome-icon('/galerie-des-montures.html', 'mount-raptor.png');
+  @include my-awesome-icon('/galerie-des-montures.html', 'galeriemontures.png');
   @include my-awesome-icon('/calendriergw2.html', 'gw2-1.png');
 
 	// Guides
@@ -516,12 +516,13 @@
 	@include my-awesome-icon('/la-forge-mystique-fonction-loterie.html', 'trefle.jpg');
 	@include my-awesome-icon('/la-forge-mystique-manipuler-les-materiaux.html', 'gw090.jpg');
 
-  // GW2HoT > Maitrises
+  // Guides > Maitrises
   @include my-awesome-icon('/maitrises/', 'rang-de-maitrise.png');
   @include my-awesome-icon('/liste-des-maitrises.html', '20px-mastery-maguuma.png');
   @include my-awesome-icon('/le-reseau-des-agents-du-pacte.html', '20px-mastery-tyrie.png');
   @include my-awesome-icon('/liste-des-maitrises-tyrie-centrale.html', '20px-mastery-tyrie.png');
   @include my-awesome-icon('/augmenter-son-experience-recue.html', 'gain-d-xp.png');
+  @include my-awesome-icon('/montures/', 'raptordracaille.png');
 
 	// Guides > Garde-Robe
 	@include my-awesome-icon('/garde-robe/', 'reserve-de-garde-robe.png');
