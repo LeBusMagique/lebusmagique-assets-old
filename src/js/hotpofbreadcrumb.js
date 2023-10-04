@@ -122,6 +122,8 @@ var hot_urls = [
       '/gw2-soto/',
       '/maitrises-soto/',
       '/points-de-maitrise-de-secrets-of-the-obscure.html',
+      '/succes/les-collections/collections-basiques/cbsoto',
+      '/succes/les-collections/collections-rares/crsoto',
       '/armure-legendaire-pve.html'
     ],
     hotpof_urls = [

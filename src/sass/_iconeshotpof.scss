@@ -226,6 +226,8 @@ li.rss_item > a,
   @include hot-pof-icon('/maitrises-soto/', $soto);
   @include hot-pof-icon('/points-de-maitrise-de-secrets-of-the-obscure.html', $soto);
   @include hot-pof-icon('/armure-legendaire-pve.html', $soto);
+  @include hot-pof-icon('/succes/les-collections/collections-basiques/cbsoto', $soto);
+  @include hot-pof-icon('/succes/les-collections/collections-rares/crsoto', $soto);
 }
 .column-content li.media div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
@@ -371,4 +373,6 @@ li.rss_item > a,
   @include hot-pof-icon-content('/maitrises-soto/', $soto);
   @include hot-pof-icon-content('/points-de-maitrise-de-secrets-of-the-obscure.html', $soto);
   @include hot-pof-icon-content('/armure-legendaire-pve.html', $soto);
+  @include hot-pof-icon-content('/succes/les-collections/collections-basiques/cbsoto', $soto);
+  @include hot-pof-icon-content('/succes/les-collections/collections-rares/crsoto', $soto);
 }
