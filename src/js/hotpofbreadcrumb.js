@@ -53,7 +53,7 @@ var hot_urls = [
     	'/succes/les-collections/armes-legendaires/chuka-et-champawat-iv-guide-d-entrainement-du-tigre.html',
       '/succes/les-collections/collections-de-specialisation/armure-veillebrumes.html',
       '/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisations-elites.html',
-      '/succes/les-collections/armure-legendaire/',
+      '/armure-d-emissaire',
       '/hot-actes-1-a-4/',
       '/s3/',
     	'/aurora-eveil.html',
@@ -124,7 +124,10 @@ var hot_urls = [
       '/points-de-maitrise-de-secrets-of-the-obscure.html',
       '/succes/les-collections/collections-basiques/cbsoto',
       '/succes/les-collections/collections-rares/crsoto',
-      '/armure-legendaire-pve.html'
+      '/succes/les-collections/collections-rares/crsoto',
+      '-astrale.html',
+      '-astrales.html',
+      '/armure-legendaire-jce.html'
     ],
     hotpof_urls = [
       '/succes/les-collections/armes-legendaires/',

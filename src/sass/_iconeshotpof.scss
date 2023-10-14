@@ -143,7 +143,7 @@ li.rss_item > a,
   @include hot-pof-icon('/collections-de-specialisation/', $hot-pof, 1);
   @include hot-pof-icon('/succes/les-collections/collections-de-specialisation/armure-veillebrumes.html', $hot);
   @include hot-pof-icon('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisations-elites.html', $hot);
-  @include hot-pof-icon('/succes/les-collections/armure-legendaire/', $hot);
+  @include hot-pof-icon('/armure-d-emissaire', $hot);
   @include hot-pof-icon('/colifichets-legendaires/', $hot-pof, 1);
   @include hot-pof-icon('/aurora', $hot);
   @include hot-pof-icon('/coalescence', $pof);
@@ -225,9 +225,11 @@ li.rss_item > a,
   @include hot-pof-icon('/gw2-soto/', $soto);
   @include hot-pof-icon('/maitrises-soto/', $soto);
   @include hot-pof-icon('/points-de-maitrise-de-secrets-of-the-obscure.html', $soto);
-  @include hot-pof-icon('/armure-legendaire-pve.html', $soto);
+  @include hot-pof-icon('/armure-legendaire-jce.html', $soto);
   @include hot-pof-icon('/succes/les-collections/collections-basiques/cbsoto', $soto);
   @include hot-pof-icon('/succes/les-collections/collections-rares/crsoto', $soto);
+  @include hot-pof-icon('-astrale.html', $soto);
+  @include hot-pof-icon('-astrales.html', $soto);
 }
 .column-content li.media div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
@@ -291,7 +293,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/collections-de-specialisation/', $hot-pof, 1);
   @include hot-pof-icon-content('/succes/les-collections/collections-de-specialisation/armure-veillebrumes.html', $hot);
   @include hot-pof-icon-content('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisations-elites.html', $hot);
-  @include hot-pof-icon-content('/succes/les-collections/armure-legendaire/', $hot);
+  @include hot-pof-icon-content('/armure-d-emissaire', $hot);
   @include hot-pof-icon-content('/colifichets-legendaires/', $hot-pof, 1);
   @include hot-pof-icon-content('/aurora', $hot);
   @include hot-pof-icon-content('/coalescence', $pof);
@@ -372,7 +374,9 @@ li.rss_item > a,
   @include hot-pof-icon-content('/gw2-soto/', $soto);
   @include hot-pof-icon-content('/maitrises-soto/', $soto);
   @include hot-pof-icon-content('/points-de-maitrise-de-secrets-of-the-obscure.html', $soto);
-  @include hot-pof-icon-content('/armure-legendaire-pve.html', $soto);
+  @include hot-pof-icon-content('/armure-legendaire-jce.html', $soto);
   @include hot-pof-icon-content('/succes/les-collections/collections-basiques/cbsoto', $soto);
   @include hot-pof-icon-content('/succes/les-collections/collections-rares/crsoto', $soto);
+  @include hot-pof-icon-content('-astrale.html', $soto);
+  @include hot-pof-icon-content('-astrales.html', $soto);
 }
