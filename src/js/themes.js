@@ -1,7 +1,7 @@
   var now = new Date(),
   /* Theme Halloween*/
-      starth = new Date("2022-10-05 18:00:00"),
-      endh = new Date("2022-11-08 20:59:59");
+      starth = new Date("2023-10-17 18:00:00"),
+      endh = new Date("2023-11-07 20:59:59");
   /* Theme Hivernel */
       startn = new Date("2023-12-13 18:00:00"),
       endn = new Date("2024-01-10 20:59:59");
@@ -26,7 +26,7 @@
       endgivre = new Date("2022-02-28 17:59:59");
       /* EoD */
       starteod = new Date("2023-04-17 21:00:00"),
-      endeod = new Date("2024-04-02 00:00:00");
+      endeod = new Date("2023-10-17 17:59:59");
 
     if(now >= startpof && now <= endpof) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');

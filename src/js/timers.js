@@ -320,12 +320,12 @@ var pa2 = {
    ]
  };
  var la = {
-   name: "Lion's Arch",
+   name: "Halloween - Lion's Arch",
  	link: "en/pages/succes/festivals/halloween/",
   type: 'wb',
    phases: [
-     { duration: 120, bgcolor: "linear-gradient(90deg, #ED9F4F, #efb981)", name: "Mad King" },
-     { duration:  15, bgcolor: "rgba(237,159,79,0.3)", name: "Mad King", class: "future" }
+     { duration: 120, bgcolor: "linear-gradient(90deg, #ED9F4F, #efb981)", name: "Your Mad King says..." },
+     { duration:  15, bgcolor: "rgba(237,159,79,0.3)", name: "Your Mad King says...", class: "future" }
    ]
  };
 
@@ -1610,12 +1610,12 @@ var pa2 = {
    ]
  };
  var la = {
-   name: "Arche du Lion",
+   name: "Halloween - Arche du Lion",
  	link: "pages/succes/festivals/halloween/",
   type: 'wb',
    phases: [
-     { duration: 120, bgcolor: "linear-gradient(90deg, #ED9F4F, #efb981)", name: "Roi dément" },
-     { duration:  15, bgcolor: "rgba(237,159,79,0.3)", name: "Roi dément", class: "future" }
+     { duration: 120, bgcolor: "linear-gradient(90deg, #ED9F4F, #efb981)", name: "Votre Roi Dément a dit...", chatlink: "[&BBEEAAA=]", link: "pages/succes/festivals/halloween/activites/activite-votre-roi-dement-a-dit.html" },
+     { duration:  15, bgcolor: "rgba(237,159,79,0.3)", name: "Votre Roi Dément a dit...", class: "future" }
    ]
  };
 
@@ -2931,7 +2931,7 @@ function _init_timers_toolbar_hide_bars() {
                   var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/amalgemstone"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
                   var phaseSegmentimgWb = (typeof(metaPhase.wb_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros wb event'+ (metaPhase.wb_key != undefined ? ' '+metaPhase.wb_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Daily reward chest : You get this chest once per worldboss, per day and per account" width="24px"/></a>' : '');
                   var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros ac event'+ (metaPhase.ac_key != undefined ? ' '+metaPhase.ac_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
-                  var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/amalgemstone"><span class="tier check achievement_'+ (metaPhase.ac_key != undefined ? metaPhase.ac_key : '') +'" style="background-image: url(https://www.lebusmagique.fr' + metaPhase.chest_img + '); background-size: 24px 20px;">&nbsp;</span></a>' : '');
+                  //var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/amalgemstone"><span class="tier check achievement_'+ (metaPhase.ac_key != undefined ? metaPhase.ac_key : '') +'" style="background-image: url(https://www.lebusmagique.fr' + metaPhase.chest_img + '); background-size: 24px 20px;">&nbsp;</span></a>' : '');
                   //var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="#"><img class="coffreheros ac event'+ (metaPhase.ac_key != undefined ? ' '+metaPhase.ac_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Hero\'s Choice Chest : You get this chest and therefore an Amalgamated Gemstone once per map, per day and per account" width="24px"/></a>' : '');
                 } else {
                   var phaseSegmentimg = (typeof(metaPhase.chest_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/pierreamalgamee"><img class="coffreheros event'+ (metaPhase.chest_key != undefined ? ' '+metaPhase.chest_key : '') +'" data-placement="top" data-toggle="tooltip" height="20" onmouseover="this.src="https://www.lebusmagique.fr' + metaPhase.chest_img + '";" src="https://www.lebusmagique.fr' + metaPhase.chest_img + '" title="Coffre au choix du héros : Vous obtenez ce coffre et donc une Pierre précieuse amalgamée une fois par carte, par jour et par compte" width="24px"/></a>' : '');
