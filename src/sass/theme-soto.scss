@@ -7,10 +7,10 @@ $color32: rgba(18, 18, 18, 0.7)!important; // 2022
 $color21: rgba(0, 0, 0, 0)!important; //2022 TRANSPARENT
 $color22: rgba(0, 0, 0, 1)!important; //2022 NOIR
 $color23: rgba(0, 0, 0, 0.5)!important; //2022 NOIR TRANSPARENT
-$color24: rgba(162, 197, 196, 1)!important; //2022 ROSE H1
-$color25: rgba(133, 230, 217, 1)!important; //2022 Turquoise très clair rgba(145, 149, 223, 1) H2
-$color26: rgb(133, 186, 230)!important; //2022 TURQUOISE TRES TRES CLAIR H3
-$color27: rgb(114, 156, 184)!important; //2022 TURQUOISE FONCE H4
+$color24: rgba(162, 163, 197, 1)!important; //2022 ROSE H1
+$color25: rgba(133, 148, 230, 1)!important; //2022 Turquoise très clair rgba(145, 149, 223, 1) H2
+$color26: rgba(133, 148, 230, 1)!important; //2022 TURQUOISE TRES TRES CLAIR H3
+$color27: rgba(114, 156, 184, 1)!important; //2022 TURQUOISE FONCE H4
 $color28: rgba(173, 173, 173, 1)!important; //2022 GRIS CLAIR H5
 $color9: rgba(0, 0, 0, 0.7)!important; // NOIR TRANSPARENT Fond Contenu 2022
 $color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier GRIS FONCE
@@ -199,7 +199,7 @@ a.rarity_basic {
 /* 2022 */
 #header {
 	background-color: $color1;
-	background-image: linear-gradient(to right,rgb(92 71 13),rgb(197, 147, 8));
+	background-image: linear-gradient(to right,#5c470d,#c59308)!important;
 }
 a {
 	color: $color19;
