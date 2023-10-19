@@ -5,7 +5,7 @@ $color19: rgba(241, 203, 75, 1)!important; // 2022 TURQOISE PLUS CLAIR
 $color20: rgba(182, 139, 3, 0.7)!important; // 2022
 $color32: rgba(18, 18, 18, 0.7)!important; // 2022
 $color21: rgba(0, 0, 0, 0)!important; //2022 TRANSPARENT
-$color22: rgba(0, 0, 0, 1)!important; //2022 NOIR
+$color22: rgba(255, 255, 255, 1)!important; //2022 NOIR > blanc
 $color23: rgba(0, 0, 0, 0.5)!important; //2022 NOIR TRANSPARENT
 $color24: rgba(162, 163, 197, 1)!important; //2022 ROSE H1
 $color25: rgba(133, 148, 230, 1)!important; //2022 Turquoise très clair rgba(145, 149, 223, 1) H2
@@ -27,6 +27,9 @@ body {
   background-image: url("https://www.lebusmagique.fr/medias/images/astral-ward-without-wiz-rift.2c0e1807.jpg") !important;
   background-position: center top;
   background-size: cover;
+}
+#header-buttons .header-btn {
+	color: $color2;
 }
 .dropdown-inverse li > a:active {
 	font-weight: bold !important;
@@ -264,12 +267,12 @@ background-color: $color24;
 
 /*Footer*/
 #footer {
-	background-color: $color14;
+	background-color: $color1;
 	color: $color22;
 }
 #bottom-site h4 {
-	color: $color1;
-	text-shadow: 1px 1px 5px rgba(255, 255, 255, 1);
+	color: $color22;
+	text-shadow: 1px 1px 5px rgba(182, 139, 3, 1);
 }
 
 /* Breadcum */
