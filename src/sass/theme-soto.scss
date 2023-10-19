@@ -235,10 +235,9 @@ select, textarea, input[type="text"], input[type="date"], input[type="password"]
 	background-color: $color20;
 }
 /* Page d'accueil news + elements */
-/* Date */
-.media-date {
+/* Date 
+.media-date { */
 	/* color: $color24; couleur texte date */
-}
 .media-object > a > .mask, .badge:not([class*="bg-"]) {
 	background-color: $color24;
 }
