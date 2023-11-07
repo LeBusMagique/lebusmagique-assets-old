@@ -19,12 +19,12 @@ $color15: rgba(221, 177, 30, 0.5)!important; // 2022 TURQUOISE TRANSPARENCE HIGH
 // Image footer : https://www.lebusmagique.fr/medias/images/eod-footer-v4.4.png
 
 body {
-	background: url("https://www.lebusmagique.fr/medias/images/astral-ward-without-wiz-rift.2c0e1807.jpg") no-repeat bottom fixed;
+	background: url("https://www.lebusmagique.fr/medias/images/astral-ward-without-wiz-rift.2c0e18076.jpg") no-repeat bottom fixed;
 	background-size: cover;
 }
 #header-buttons {
 	color: $color19;
-  background-image: url("https://www.lebusmagique.fr/medias/images/astral-ward-without-wiz-rift.2c0e1807.jpg") !important;
+  background-image: url("https://www.lebusmagique.fr/medias/images/astral-ward-without-wiz-rift.2c0e18076.jpg") !important;
   background-position: center top;
   background-size: cover;
 }
@@ -229,13 +229,13 @@ a:hover, a:focus {
 }
 /* Recherche header */
 #header .dropdown-menu {
-	background-color: $color18;
+	background-color: $color2;
 }
 #header .open [data-toggle="dropdown"]:after {
-border-bottom: 8px solid $color18;
+border-bottom: 8px solid $color2;
 }
 select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"] {
-	background-color: $color20;
+	background-color: $color2;
 }
 /* Page d'accueil news + elements */
 /* Date 

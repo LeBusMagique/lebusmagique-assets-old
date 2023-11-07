@@ -27,6 +27,9 @@
       /* EoD */
       starteod = new Date("2023-04-17 21:00:00"),
       endeod = new Date("2023-10-17 17:59:59");
+      /* SotO */
+      startsoto = new Date("2023-11-07 18:00:00"),
+      endsoto = new Date("2023-12-13 17:59:59");
 
     if(now >= startpof && now <= endpof) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
@@ -48,6 +51,13 @@
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/eod-footer-v4.4.png" id="footer-pof" class="footer-pof footer-eod" />');
           $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logo.png" alt="logo" class="brand-logo">');
+      });
+    }
+    
+    if(now >= startsoto && now <= endsoto) {
+      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-soto.min.css" />');
+      $( function() {
+          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/testbannieresoto.png" id="footer-pof" class="footer-pof footer-eod" />');
       });
     }
 
