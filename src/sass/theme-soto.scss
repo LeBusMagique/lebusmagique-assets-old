@@ -229,10 +229,10 @@ a:hover, a:focus {
 }
 /* Recherche header */
 #header .dropdown-menu {
-	background-color: $color2;
+	background-color: $color1;
 }
 #header .open [data-toggle="dropdown"]:after {
-border-bottom: 8px solid $color2;
+border-bottom: 8px solid $color1;
 }
 select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"] {
 	background-color: $color2;
