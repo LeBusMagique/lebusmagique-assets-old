@@ -36,6 +36,21 @@ var sotoaoc = {
   ]
 };
 
+var sototds = {
+  name: "Wizard's Tower",
+  link: "pages/gw2-soto/",
+  type: 'soto',
+  phases: [
+
+    { duration:  20, bgcolor: "rgb(255,187,51)", name: "Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  40, bgcolor: "rgb(255,216,140)", name: "" },
+    { duration:  40, bgcolor: "rgb(255,187,51)", name: "Target Practice", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  15, bgcolor: "rgb(255,187,51)", name: "Target Practice & Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  5, bgcolor: "rgb(255,187,51)", name: "Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "Fly by Night", class: "future" },
+  ]
+};
+
 var sotoa = {
   name: "Amnytas",
   link: "pages/gw2-soto/",
@@ -505,6 +520,18 @@ var pofdv = {
 window["changeMetaEventsAccordingToHour"] = function(hour) {
   switch (currentHour) {
     case 0:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
         link: "en/pages/expeditions/world-boss/",
@@ -568,6 +595,16 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     break;
 
     case 2:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -632,6 +669,18 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 4:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -694,6 +743,17 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 6:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
 
       window["wb"] = {
         name: "World boss",
@@ -759,6 +819,16 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 8:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -821,6 +891,18 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 10:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -886,6 +968,18 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 12:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -949,6 +1043,16 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 14:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -1012,6 +1116,18 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 16:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -1076,6 +1192,18 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 18:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -1140,6 +1268,16 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 20:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -1202,6 +1340,18 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 22:
+      window["conv"] = {
+        name: "Convergences",
+        link: "en/pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -1321,6 +1471,21 @@ var sotoaoc = {
     { duration:  25, bgcolor: "rgb(255,187,51)", name: "Déverrouiller la Tour du sorcier", chatlink: "[&BL4NAAA=]", link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/metasoto-deverrouiller-la-tour-du-sorcier.html" },
     { duration:  35, bgcolor: "rgb(255,216,140)", name: "" },
     { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+  ]
+};
+
+var sototds = {
+  name: "Tour du sorcier",
+  link: "pages/gw2-soto/",
+  type: 'soto',
+  phases: [
+
+    { duration:  20, bgcolor: "rgb(255,187,51)", name: "Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  40, bgcolor: "rgb(255,216,140)", name: "" },
+    { duration:  40, bgcolor: "rgb(255,187,51)", name: "Cible de dracaille", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  15, bgcolor: "rgb(255,187,51)", name: "Cible & Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  5, bgcolor: "rgb(255,187,51)", name: "Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "Vol de nuit", class: "future" },
   ]
 };
 
@@ -1795,6 +1960,19 @@ var pofdv = {
  window["changeMetaEventsAccordingToHour"] = function(hour) {
   switch (currentHour) {
     case 0:
+
+    window["conv"] = {
+      name: "Convergences",
+      link: "pages/gw2-soto/convergences/",
+      type: 'soto',
+      phases: [
+        { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
+        { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+        { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
+        { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+      ]
+    };
+
       window["wb"] = {
         name: "World boss",
         link: "pages/expeditions/world-boss/",
@@ -1858,6 +2036,16 @@ var pofdv = {
     break;
 
     case 2:
+      window["conv"] = {
+        name: "Convergences",
+        link: "pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -1922,6 +2110,18 @@ var pofdv = {
       break;
 
     case 4:
+      window["conv"] = {
+        name: "Convergences",
+        link: "pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -1984,6 +2184,17 @@ var pofdv = {
       break;
 
     case 6:
+      window["conv"] = {
+        name: "Convergences",
+        link: "pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
 
       window["wb"] = {
         name: "World boss",
@@ -2049,6 +2260,16 @@ var pofdv = {
       break;
 
     case 8:
+      window["conv"] = {
+        name: "Convergences",
+        link: "pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -2111,6 +2332,18 @@ var pofdv = {
       break;
 
     case 10:
+      window["conv"] = {
+        name: "Convergences",
+        link: "pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -2176,6 +2409,18 @@ var pofdv = {
       break;
 
     case 12:
+      window["conv"] = {
+        name: "Convergences",
+        link: "pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -2239,6 +2484,16 @@ var pofdv = {
       break;
 
     case 14:
+      window["conv"] = {
+        name: "Convergences",
+        link: "pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -2302,6 +2557,18 @@ var pofdv = {
       break;
 
     case 16:
+      window["conv"] = {
+        name: "Convergences",
+        link: "pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -2366,6 +2633,18 @@ var pofdv = {
       break;
 
     case 18:
+      window["conv"] = {
+        name: "Convergences",
+        link: "pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -2430,6 +2709,16 @@ var pofdv = {
       break;
 
     case 20:
+      window["conv"] = {
+        name: "Convergences",
+        link: "pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
@@ -2492,6 +2781,18 @@ var pofdv = {
       break;
 
     case 22:
+      window["conv"] = {
+        name: "Convergences",
+        link: "pages/gw2-soto/convergences/",
+        type: 'soto',
+        phases: [
+          { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["wb"] = {
         name: "World boss",
 
