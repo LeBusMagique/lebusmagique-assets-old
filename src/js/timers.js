@@ -46,7 +46,7 @@ var sototds = {
     { duration:  40, bgcolor: "rgb(255,216,140)", name: "" },
     { duration:  40, bgcolor: "rgb(255,187,51)", name: "Target Practice", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
     { duration:  15, bgcolor: "rgb(255,187,51)", name: "Target Practice & Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
-    { duration:  5, bgcolor: "rgb(255,187,51)", name: "Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  5, bgcolor: "rgb(255,187,51)", name: "Fly", link: "pages/gw2-soto/la-tour-du-sorcier/" },
     { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "Fly by Night", class: "future" },
   ]
 };
@@ -1484,7 +1484,7 @@ var sototds = {
     { duration:  40, bgcolor: "rgb(255,216,140)", name: "" },
     { duration:  40, bgcolor: "rgb(255,187,51)", name: "Cible de dracaille", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
     { duration:  15, bgcolor: "rgb(255,187,51)", name: "Cible & Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
-    { duration:  5, bgcolor: "rgb(255,187,51)", name: "Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  5, bgcolor: "rgb(255,187,51)", name: "V", link: "pages/gw2-soto/la-tour-du-sorcier/" },
     { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "Vol de nuit", class: "future" },
   ]
 };
