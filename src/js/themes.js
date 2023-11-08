@@ -57,7 +57,7 @@
     if(now >= startsoto && now <= endsoto) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-soto.min.css" />');
       $( function() {
-          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/testbannieresoto.png" id="footer-pof" class="footer-pof footer-eod" />');
+          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/testbannieresoto.png" id="footer-pof" class="footer-pof footer-eod footer-soto" />');
       });
     }
 
