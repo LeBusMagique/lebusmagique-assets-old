@@ -813,6 +813,7 @@
 
   // SOTO
   @include my-awesome-icon('/gw2-soto/', 'sotoicon-64px.png');
+  @include my-awesome-icon('/soto-actes-1-a-3/', 'gw2sotomv.png');
   @include my-awesome-icon('/gw2-soto/chroniques/', 'etoileviollette.png');
   @include my-awesome-icon('/maitrises-soto/', 'sotomasterypoint.png');
   @include my-awesome-icon('/secrets-of-the-obscure-acte-1.html', 'secrets-of-the-obscure-acte-1.png');
@@ -828,6 +829,9 @@
   @include my-awesome-icon('/chambre-forte-du-sorcier.html', 'astral-acclaim-service-.png');
   @include my-awesome-icon('/systeme-de-reliques.html', 'relique-de-la-tour-du-sorcier.png');
   @include my-awesome-icon('/garde-astrale-honoraire/', '1824200.png');
+  @include my-awesome-icon('/par-dela-le-voile.html', 'par-dela-le-voile.png');
+  @include my-awesome-icon('/nayos-interieur/', 'par-dela-le-voile.png');
+  @include my-awesome-icon('/convergences/', 'chasse-aux-breches.png');
 
   // Succès > Missions d'attaques
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
