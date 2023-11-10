@@ -25,7 +25,7 @@ var types = {wb: 'Tyria - World Boss - Season 1', hot: 'Heart of Thorns', s3: 'S
 
 var sotoaoc = {
   name: "Skywatch Archipelago",
-  link: "pages/gw2-soto/",
+  link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/",
   type: 'soto',
   phases: [
 
@@ -38,22 +38,22 @@ var sotoaoc = {
 
 var sototds = {
   name: "Wizard's Tower",
-  link: "pages/gw2-soto/",
+  link: "pages/gw2-soto/la-tour-du-sorcier/",
   type: 'soto',
   phases: [
 
-    { duration:  20, bgcolor: "rgb(255,187,51)", name: "Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  20, bgcolor: "rgb(255,187,51)", name: "Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
     { duration:  40, bgcolor: "rgb(255,216,140)", name: "" },
-    { duration:  40, bgcolor: "rgb(255,187,51)", name: "Target Practice", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
-    { duration:  15, bgcolor: "rgb(255,187,51)", name: "Target Practice & Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
-    { duration:  5, bgcolor: "rgb(255,187,51)", name: "Fly", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  40, bgcolor: "rgb(255,187,51)", name: "Target Practice", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
+    { duration:  15, bgcolor: "rgb(255,187,51)", name: "Target Practice & Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
+    { duration:  5, bgcolor: "rgb(255,187,51)", name: "Fly", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
     { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "Fly by Night", class: "future" },
   ]
 };
 
 var sotoa = {
   name: "Amnytas",
-  link: "pages/gw2-soto/",
+  link: "pages/gw2-soto/amnytas/",
   type: 'soto',
   phases: [
 
@@ -600,7 +600,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         link: "en/pages/gw2-soto/convergences/",
         type: 'soto',
         phases: [
-          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "Prochaines convergences dans 2h30..." },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
       };
@@ -824,7 +824,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         link: "en/pages/gw2-soto/convergences/",
         type: 'soto',
         phases: [
-          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "Next convergences in 2h30..." },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
       };
@@ -1048,7 +1048,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         link: "en/pages/gw2-soto/convergences/",
         type: 'soto',
         phases: [
-          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "Next convergences in 2h30..." },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
       };
@@ -1273,7 +1273,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         link: "en/pages/gw2-soto/convergences/",
         type: 'soto',
         phases: [
-          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "Next convergences in 2h30..." },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
       };
@@ -1463,7 +1463,7 @@ var types = {wb: 'Tyrie Centrale - World Boss - Saison 1', hot: 'Heart of Thorns
 
 var sotoaoc = {
   name: "Archipel de l'observatoire céleste",
-  link: "pages/gw2-soto/",
+  link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/",
   type: 'soto',
   phases: [
 
@@ -1476,14 +1476,14 @@ var sotoaoc = {
 
 var sototds = {
   name: "Tour du sorcier",
-  link: "pages/gw2-soto/",
+  link: "pages/gw2-soto/la-tour-du-sorcier/",
   type: 'soto',
   phases: [
 
-    { duration:  20, bgcolor: "rgb(255,187,51)", name: "Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  20, bgcolor: "rgb(255,187,51)", name: "Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
     { duration:  40, bgcolor: "rgb(255,216,140)", name: "" },
-    { duration:  40, bgcolor: "rgb(255,187,51)", name: "Cible de dracaille", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
-    { duration:  15, bgcolor: "rgb(255,187,51)", name: "Cible & Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/" },
+    { duration:  40, bgcolor: "rgb(255,187,51)", name: "Cible de dracaille", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
+    { duration:  15, bgcolor: "rgb(255,187,51)", name: "Cible & Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
     { duration:  5, bgcolor: "rgb(255,187,51)", name: "V", link: "pages/gw2-soto/la-tour-du-sorcier/" },
     { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "Vol de nuit", class: "future" },
   ]
@@ -1491,7 +1491,7 @@ var sototds = {
 
 var sotoa = {
   name: "Amnytas",
-  link: "pages/gw2-soto/",
+  link: "pages/gw2-soto/amnytas/",
   type: 'soto',
   phases: [
 
@@ -2041,7 +2041,7 @@ var pofdv = {
         link: "pages/gw2-soto/convergences/",
         type: 'soto',
         phases: [
-          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "Prochaines convergences dans 2h30..." },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
       };
@@ -2265,7 +2265,7 @@ var pofdv = {
         link: "pages/gw2-soto/convergences/",
         type: 'soto',
         phases: [
-          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "Prochaines convergences dans 2h30..." },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
       };
@@ -2489,7 +2489,7 @@ var pofdv = {
         link: "pages/gw2-soto/convergences/",
         type: 'soto',
         phases: [
-          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "Prochaines convergences dans 2h30..." },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
       };
@@ -2714,7 +2714,7 @@ var pofdv = {
         link: "pages/gw2-soto/convergences/",
         type: 'soto',
         phases: [
-          { duration:  120, bgcolor: "rgb(255,216,140)", name: "" },
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "Prochaines convergences dans 2h30..." },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
       };

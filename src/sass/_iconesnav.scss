@@ -832,6 +832,9 @@
   @include my-awesome-icon('/par-dela-le-voile.html', 'par-dela-le-voile.png');
   @include my-awesome-icon('/nayos-interieur/', 'par-dela-le-voile.png');
   @include my-awesome-icon('/convergences/', 'chasse-aux-breches.png');
+  @include my-awesome-icon('/metasoto-deverrouiller-la-tour-du-sorcier.html', 'metaarchipel.png');
+  @include my-awesome-icon('/metasoto-la-defense-d-amnytas.html', 'metaamnytas32x32.png');
+  @include my-awesome-icon('/metasoto-chemin-vers-heitor.html', 'par-dela-le-voile.png');
 
   // Succès > Missions d'attaques
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
@@ -851,6 +854,7 @@
   @include my-awesome-icon('/siterq', 'point-of-interest.png'); // A PLACER EN FIN DE CODE
   @include my-awesome-icon('points-de-maitrise', 'mastery-insights.png'); // A PLACER EN FIN DE CODE
   @include my-awesome-icon('-aventures.html', 'adventure.png');
+  @include my-awesome-icon('.html#aventures', 'adventure.png');
 
 
 	// :hover
