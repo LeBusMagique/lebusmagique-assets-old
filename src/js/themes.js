@@ -3,8 +3,8 @@
       starth = new Date("2023-10-17 18:00:00"),
       endh = new Date("2023-11-07 17:59:59");
   /* Theme Hivernel */
-      startn = new Date("2023-12-13 18:00:00"),
-      endn = new Date("2024-01-10 20:59:59");
+      startn = new Date("2022-12-13 18:00:00"),
+      endn = new Date("2023-01-10 20:59:59");
     /* Calendrier Hivernel */
       startc = new Date("2020-12-01 00:01:00"),
       endc = new Date("2020-12-26 23:59:59");
@@ -13,8 +13,8 @@
   /* Poisson avril*/
       starta = new Date("2021-04-01 00:00:01"),
       enda = new Date("2021-04-01 23:59:59");
-      startsab = new Date("2023-04-02 00:00:00"),
-      endsab = new Date("2023-04-18 20:59:59");
+      startsab = new Date("2024-04-01 18:00:00"),
+      endsab = new Date("2024-04-18 20:59:59");
       /* Paques */
       startp = new Date("2019-04-21 00:00:01"),
       endp = new Date("2019-04-21 23:59:59");
@@ -29,7 +29,7 @@
       endeod = new Date("2023-10-17 17:59:59");
       /* SotO */
       startsoto = new Date("2023-11-07 18:00:00"),
-      endsoto = new Date("2023-12-13 17:59:59");
+      endsoto = new Date("2024-04-01 17:59:59");
 
     if(now >= startpof && now <= endpof) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
@@ -53,7 +53,7 @@
           $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logo.png" alt="logo" class="brand-logo">');
       });
     }
-    
+
     if(now >= startsoto && now <= endsoto) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-soto.min.css" />');
       $( function() {
