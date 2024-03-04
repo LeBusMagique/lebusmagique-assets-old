@@ -127,7 +127,8 @@ var hot_urls = [
       '/succes/les-collections/collections-rares/crsoto',
       '-astrale.html',
       '-astrales.html',
-      '/armure-legendaire-jce.html'
+      '/armure-legendaire-jce.html',
+      '/relique-legendaire.html'
     ],
     hotpof_urls = [
       '/succes/les-collections/armes-legendaires/',

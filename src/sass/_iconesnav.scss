@@ -72,6 +72,7 @@
   @include my-awesome-icon('/recuperation-de-biens-voles-du-lion-noir.html', 'black-lion-requisition-missions.png');
   @include my-awesome-icon('/course-monde-contre-monde.html', 'quotimcm48px.png');
   @include my-awesome-icon('/course-aux-donjons.html', 'succes-donjon.png');
+  @include my-awesome-icon('/retour-dans-la-saison-1.html', 'bataillearche.png');
 
   // Succès > Guide d'aventures de personnage
   @include my-awesome-icon('/guide-d-aventures-de-personnage/', 'tutoaventure.png');
@@ -832,10 +833,15 @@
   @include my-awesome-icon('/garde-astrale-honoraire/', '1824200.png');
   @include my-awesome-icon('/par-dela-le-voile.html', 'par-dela-le-voile.png');
   @include my-awesome-icon('/nayos-interieur/', 'par-dela-le-voile.png');
+  @include my-awesome-icon('/nayos-interieur-territoire-de-heitor/', 'par-dela-le-voile.png');
   @include my-awesome-icon('/convergences/', 'chasse-aux-breches.png');
   @include my-awesome-icon('/metasoto-deverrouiller-la-tour-du-sorcier.html', 'metaarchipel.png');
   @include my-awesome-icon('/metasoto-la-defense-d-amnytas.html', 'metaamnytas32x32.png');
   @include my-awesome-icon('/metasoto-chemin-vers-heitor.html', 'metacheminversheitor32x32.png');
+  @include my-awesome-icon('/environs-de-nyedra/', 'le-royaume-des-songes.png');
+  @include my-awesome-icon('/nayos-interieur-environs-de-nyedra/', 'le-royaume-des-songes.png');
+  @include my-awesome-icon('/le-royaume-des-songes.html', 'le-royaume-des-songes.png');
+  @include my-awesome-icon('/relique-legendaire.html', 'relique-legendaire.png');
 
   // Succès > Missions d'attaques
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');

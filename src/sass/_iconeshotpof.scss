@@ -230,6 +230,7 @@ li.rss_item > a,
   @include hot-pof-icon('/succes/les-collections/collections-rares/crsoto', $soto);
   @include hot-pof-icon('-astrale.html', $soto);
   @include hot-pof-icon('-astrales.html', $soto);
+  @include hot-pof-icon('/relique-legendaire.html', $soto);
 }
 .column-content li.media div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-heart-of-thorns/', $hot);
@@ -379,4 +380,5 @@ li.rss_item > a,
   @include hot-pof-icon-content('/succes/les-collections/collections-rares/crsoto', $soto);
   @include hot-pof-icon-content('-astrale.html', $soto);
   @include hot-pof-icon-content('-astrales.html', $soto);
+  @include hot-pof-icon-content('/relique-legendaire.html', $soto);
 }
