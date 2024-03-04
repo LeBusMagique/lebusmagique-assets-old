@@ -2139,4 +2139,21 @@ var _titles = {
 		'liencategory': '/pages/gw2-soto/cieux-de-la-tyrie',
 		'contenu': 'Secrets of the Obscure',
 	},
+	417: {
+		'name': 'Ouah. Ça, c\'est de l\'armure de qualité.',
+		'achievement': 'Ça, c\'est de l\'armure de qualité.',
+		'guide': '/pages/succes/les-collections/armure-legendaire/',
+		'category': 'Armure légendaire',
+		'liencategory': '/pages/succes/les-collections/armure-legendaire/',
+		'contenu': 'Collections',
+	},
+	419: {
+		'name': 'Fléau mental',
+		'achievement': 'Anxiété précise',
+		'guide': '/pages/gw2-soto/missions-d-attaque/mission-d-attaque-observatoire-cosmique.html',
+		'category': 'Missions d\'attaque',
+		'liencategory': '/pages/gw2-soto/missions-d-attaque/',
+		'contenu': 'Secrets of the Obscure',
+	};
+},
 };
