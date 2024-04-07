@@ -67,12 +67,16 @@
 
   // Succès > Evenement bonus
   @include my-awesome-icon('/evenements-bonus/', 'evenement-bonus.png');
+  @include my-awesome-icon('/indisponible-actuellement/', 'evenement-bonus-indispo.png');
   @include my-awesome-icon('/pulsion-genereuse-extra-life.html', 'extra-life-karma-booster.png');
   @include my-awesome-icon('/course-aux-fractales.html', 'fractales-des-brumes-succ.s-.png');
   @include my-awesome-icon('/recuperation-de-biens-voles-du-lion-noir.html', 'black-lion-requisition-missions.png');
   @include my-awesome-icon('/course-monde-contre-monde.html', 'quotimcm48px.png');
   @include my-awesome-icon('/course-aux-donjons.html', 'succes-donjon.png');
   @include my-awesome-icon('/retour-dans-la-saison-1.html', 'bataillearche.png');
+  @include my-awesome-icon('/retour-dans-la-saison-2.html', 'echoes-of-the-past.png');
+  @include my-awesome-icon('/retour-dans-hot.html', 'heart-of-thorns-act-1.png');
+  @include my-awesome-icon('/sommets-glorieux.html', 'somglorieu.png');
 
   // Succès > Guide d'aventures de personnage
   @include my-awesome-icon('/guide-d-aventures-de-personnage/', 'tutoaventure.png');
@@ -219,7 +223,6 @@
   @include my-awesome-icon('/poisson-d-avril/', 'golden-sink.png');
   @include my-awesome-icon('/guerres-des-choyas-2.html', 'guerres-des-choyas-2.png');
   @include my-awesome-icon('/vie-de-chien.html', 'vie-de-chien.png');
-
 
 	// Succès > PoF
 	@include my-awesome-icon('/pages/gw2-pof/', 'iconepofnews.png');
