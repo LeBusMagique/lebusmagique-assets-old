@@ -2154,6 +2154,5 @@ var _titles = {
 		'category': 'Missions d\'attaque',
 		'liencategory': '/pages/gw2-soto/missions-d-attaque/',
 		'contenu': 'Secrets of the Obscure',
-	};
-},
+	},
 };
