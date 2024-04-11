@@ -14,7 +14,7 @@
       starta = new Date("2021-04-01 00:00:01"),
       enda = new Date("2021-04-01 23:59:59");
       startsab = new Date("2024-04-01 18:00:00"),
-      endsab = new Date("2024-04-18 20:59:59");
+      endsab = new Date("2024-05-07 20:59:59");
       /* Paques */
       startp = new Date("2019-04-21 00:00:01"),
       endp = new Date("2019-04-21 23:59:59");
@@ -28,8 +28,8 @@
       starteod = new Date("2023-04-17 21:00:00"),
       endeod = new Date("2023-10-17 17:59:59");
       /* SotO */
-      startsoto = new Date("2023-11-07 18:00:00"),
-      endsoto = new Date("2024-04-01 17:59:59");
+      startsoto = new Date("2024-05-07 21:00:00"),
+      endsoto = new Date("2025-04-01 17:59:59");
 
     if(now >= startpof && now <= endpof) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');

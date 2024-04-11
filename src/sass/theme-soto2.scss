@@ -3,7 +3,7 @@ $color2: rgba(182, 139, 3, 1)!important; // 2022 CLAIR VERT
 $color18: rgba(221, 177, 30, 1)!important; // 2022 TURQUOISE
 $color19: rgba(241, 203, 75, 1)!important; // 2022 TURQOISE PLUS CLAIR
 $color20: rgba(182, 139, 3, 0.7)!important; // 2022
-$color32: rgba(118, 84, 34, 0.6)!important; // 2022 FOND NEWS & AUTRE
+$color32: rgba(118, 84, 34, 0.9)!important; // 2022 FOND NEWS & AUTRE
 $color21: rgba(0, 0, 0, 0)!important; //2022 TRANSPARENT
 $color22: rgba(255, 255, 255, 1)!important; //2022 NOIR > blanc
 $color23: rgba(0, 0, 0, 0.5)!important; //2022 NOIR TRANSPARENT
@@ -12,7 +12,7 @@ $color25: rgba(133, 148, 230, 1)!important; //2022 Turquoise très clair rgba(14
 $color26: rgba(133, 148, 230, 1)!important; //2022 TURQUOISE TRES TRES CLAIR H3
 $color27: rgba(114, 156, 184, 1)!important; //2022 TURQUOISE FONCE H4
 $color28: rgba(173, 173, 173, 1)!important; //2022 GRIS CLAIR H5
-$color9: rgba(0, 0, 0, 0.7)!important; // NOIR TRANSPARENT Fond Contenu 2022
+$color9: rgba(0, 0, 0, 0.9)!important; // NOIR TRANSPARENT Fond Contenu 2022
 $color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier GRIS FONCE
 $color14: rgba(255, 255, 255, 1)!important; // BLANC 2022
 $color15: rgba(221, 177, 30, 0.5)!important; // 2022 TURQUOISE TRANSPARENCE HIGHTLIGHT
@@ -238,7 +238,7 @@ select, textarea, input[type="text"], input[type="date"], input[type="password"]
 	background-color: $color20;
 }
 /* Page d'accueil news + elements */
-/* Date 
+/* Date
 .media-date { */
 	/* color: $color24; couleur texte date */
 .media-object > a > .mask, .badge:not([class*="bg-"]) {
