@@ -77,6 +77,7 @@
   @include my-awesome-icon('/retour-dans-la-saison-2.html', 'echoes-of-the-past.png');
   @include my-awesome-icon('/retour-dans-hot.html', 'heart-of-thorns-act-1.png');
   @include my-awesome-icon('/sommets-glorieux.html', 'somglorieu.png');
+  @include my-awesome-icon('/retour-dans-heart-of-thorns.html', 'heart-of-thorns-act-1.png');
 
   // Succès > Guide d'aventures de personnage
   @include my-awesome-icon('/guide-d-aventures-de-personnage/', 'tutoaventure.png');
@@ -636,7 +637,9 @@
 	@include my-awesome-icon('/obtenir-les-decorations-de-la-s03e04.html', 'scribe-tango-icon-20px.png');
 
 	// GW2HoT > Cartes
-	@include my-awesome-icon('/acte-1-succes.html', 'heart-of-thorns-act-1.png');
+  @include my-awesome-icon('/gw2-hot/chroniques/', 'etoileviollette.png');
+  @include my-awesome-icon('/maitrises-hot/', '20px-mastery-maguuma.png');
+  @include my-awesome-icon('/acte-1-succes.html', 'heart-of-thorns-act-1.png');
 	@include my-awesome-icon('/acte-2-succes.html', 'heart-of-thorns-act-2.png');
 	@include my-awesome-icon('/acte-3-succes.html', 'heart-of-thorns-act-3.png');
 	@include my-awesome-icon('/acte-4-succes.html', 'heart-of-thorns-act-4.png');
@@ -680,6 +683,7 @@
 	@include my-awesome-icon('/joueur-legendaire-de-tempete-de-sable.html', 'marchand-succes.png');
 
 	// GW2POF
+  @include my-awesome-icon('/gw2-pof/chroniques/', 'etoileviollette.png');
   @include my-awesome-icon('/gw2-pof/s4/', 'living-story-recap-pof.png');
 	@include my-awesome-icon('/capture-hall-guilde-refuge-de-chassevent.html', 'expeditionpofhall.png');
 	@include my-awesome-icon('/sac-de-32-emplacements.html', 'sac32empla.png');
