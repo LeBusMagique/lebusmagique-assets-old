@@ -120,6 +120,7 @@ var hot_urls = [
     ],
     soto_urls = [
       '/gw2-soto/',
+      '/soto-actes-1-a-3/',
       '/maitrises-soto/',
       '/points-de-maitrise-de-secrets-of-the-obscure.html',
       '/succes/les-collections/collections-basiques/cbsoto',
