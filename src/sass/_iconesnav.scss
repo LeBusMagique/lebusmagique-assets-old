@@ -616,9 +616,10 @@
 	@include my-awesome-icon('/missions-mcm.html', 'mission23.png');
 	@include my-awesome-icon('/evenements-mondiaux-de-guilde.html', 'guild-world-event-guild-storage-.png');
 
-	// GW2HoT
+	// EXTENSION
+  @include my-awesome-icon('/extension/', 'extensionn.png');
 
-	// GW2HoT > Dossiers
+  // GW2HoT > Dossiers
 	@include my-awesome-icon('/dossiers/', 'bestiaire-icone.png');
 	@include my-awesome-icon('/le-revenant/', 'revenant-tango-icon-20px.png');
 	@include my-awesome-icon('/gw2hot.html', 'iconehotnews.png');

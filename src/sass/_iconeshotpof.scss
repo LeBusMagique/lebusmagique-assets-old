@@ -82,6 +82,7 @@ li.rss_item > a,
 #menu .nav .subnav .nav li > a,
 #menu .nav .subnav .nav .subnav > a.subnav-toggle {
   /* HoT */
+  @include hot-pof-icon('/extension/', $hot-pof-eod-soto, 1);
   @include hot-pof-icon('/gw2-hot/', $hot);
   @include hot-pof-icon('/hot-actes-1-a-4/', $hot);
   @include hot-pof-icon('/s3/', $hot);
@@ -233,6 +234,7 @@ li.rss_item > a,
   @include hot-pof-icon('/relique-legendaire.html', $soto);
 }
 .column-content li.media div:not(.media-object) {
+  @include hot-pof-icon-content('/extension/', $hot-pof-eod-soto, 1);
   @include hot-pof-icon-content('/gw2-hot/', $hot);
   @include hot-pof-icon-content('/hot-actes-1-a-4/', $hot);
   @include hot-pof-icon-content('/s3/', $hot);

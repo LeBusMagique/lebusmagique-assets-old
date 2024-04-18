@@ -172,6 +172,7 @@ var hot_urls = [
       '/raptor.html'
     ],
     hotpofeodsoto_urls = [
+      '/extension/',
       '/maitrises/',
       '/optimisation-du-deverrouillage-des-maitrises.html'
   ];
