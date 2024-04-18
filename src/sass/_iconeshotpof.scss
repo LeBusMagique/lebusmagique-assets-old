@@ -171,8 +171,7 @@ li.rss_item > a,
   @include hot-pof-icon('/liste-des-points-de-maitrise/points-de-maitrise-de-end-of-dragons.html', $eod);
   @include hot-pof-icon('/guides/guides-jce-avances/guide-jce-avance-le-chronomancien.html', $hot);
   @include hot-pof-icon('/guides/guides-jce-avances/support-en-raid-druide.html', $hot);
-  @include hot-pof-icon('/pages/gw2-pof/', $pof);
-  @include hot-pof-icon('/pages/succes/gw2-pof/', $pof);
+  @include hot-pof-icon('/gw2-pof/', $pof);
   @include hot-pof-icon('/maitrises/5-astuces-pour-mieux-profiter-des-montures.html', $pof);
   @include hot-pof-icon('/maitrises/comparatif-des-5-montures.html', $pof-eod, 1);
   @include hot-pof-icon('/succes/les-collections/collections-basiques/cbpof', $pof);
@@ -323,7 +322,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/liste-des-points-de-maitrise/points-de-maitrise-de-end-of-dragons.html', $eod);
   @include hot-pof-icon-content('/guides/guides-jce-avances/guide-jce-avance-le-chronomancien.html', $hot);
   @include hot-pof-icon-content('/guides/guides-jce-avances/support-en-raid-druide.html', $hot);
-  @include hot-pof-icon-content('/pages/gw2-pof/', $pof);
+  @include hot-pof-icon-content('/gw2-pof/', $pof);
   @include hot-pof-icon-content('/maitrises/5-astuces-pour-mieux-profiter-des-montures.html', $pof);
   @include hot-pof-icon-content('/maitrises/comparatif-des-5-montures.html', $pof-eod, 1);
   @include hot-pof-icon-content('/succes/les-collections/collections-basiques/cbpof', $pof);

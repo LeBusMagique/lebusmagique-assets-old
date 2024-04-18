@@ -226,8 +226,7 @@
   @include my-awesome-icon('/vie-de-chien.html', 'vie-de-chien.png');
 
 	// Succès > PoF
-	@include my-awesome-icon('/pages/gw2-pof/', 'iconepofnews.png');
-	@include my-awesome-icon('/succes/gw2-pof/', 'iconepofnews.png');
+	@include my-awesome-icon('/gw2-pof/', 'iconepofnews.png');
 	@include my-awesome-icon('/oasis-de-cristal/', 'pofoasisdecrystal.png');
 	@include my-awesome-icon('/hautes-terres-du-desert/', '1769810.png');
 	@include my-awesome-icon('/rives-de-l-elon/', '1769813.png');
