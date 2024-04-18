@@ -2,7 +2,7 @@ var hot_pof_url_check = window.location.href;
 
 var hot_urls = [
       'hotpofbreadcrumb.html', // Test case
-      '/gw2-heart-of-thorns/',
+      '/gw2-hot/',
 			'/hotobus/',
     	'/raids/vallee-des-esprits',
     	'/raids/forteresse-des-fideles',
