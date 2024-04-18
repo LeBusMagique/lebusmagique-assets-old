@@ -47,6 +47,9 @@
   // Annuaire
   @include my-awesome-icon('/course-de-scaraboule/', 'roller-beetle-map-icon-.png');
 
+  // EXTENSION
+  @include my-awesome-icon('/extension/', 'extensionn.png');
+
 	// Qui sommes nous
 	@include my-awesome-icon('/infos/', 'icane-13.png');
 	@include my-awesome-icon('/les-activites.html', 'ic.ne-coeur-vide.png');
@@ -615,9 +618,6 @@
 	@include my-awesome-icon('/missions-jcj.html', 'lbm1-1.png');
 	@include my-awesome-icon('/missions-mcm.html', 'mission23.png');
 	@include my-awesome-icon('/evenements-mondiaux-de-guilde.html', 'guild-world-event-guild-storage-.png');
-
-	// EXTENSION
-  @include my-awesome-icon('/extension/', 'extensionn.png');
 
   // GW2HoT > Dossiers
 	@include my-awesome-icon('/dossiers/', 'bestiaire-icone.png');
