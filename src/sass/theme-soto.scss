@@ -296,3 +296,8 @@ background-color: $color24;
 .quotea h3 {
 	color: $color20;
 }
+/* Fond menu extension 12052024 */
+[data-id="widget_menu"] {
+    background-color: $color9;
+    padding: 10px;
+}
