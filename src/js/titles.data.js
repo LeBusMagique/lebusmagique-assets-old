@@ -1543,6 +1543,14 @@ var _titles = {
 		'liencategory': '/pages/gw2-pof/pics-de-chef-tonnerre/',
 		'contenu': 'Saison 4',
 	},
+	324: {
+        'name': 'Compagnon de la forge',
+        'achievement': 'Compagnon de la forge',
+        'guide': '/pages/gw2-pof/pics-de-chef-tonnerre/armes-de-sang-de-dragon.html',
+        'category': 'Quitte ou double',
+        'liencategory': '/pages/gw2-pof/pics-de-chef-tonnerre/',
+        'contenu': 'Saison 4',
+    },
 	325: {
 		'name': 'Souverain des cieux',
 		'achievement': 'Souverain des cieux',
