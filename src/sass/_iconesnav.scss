@@ -18,7 +18,9 @@
 #content #main #view-page a,
 #content #main #view-category .media-body a
 {
-	// Mises à jour passées
+
+	@include my-awesome-icon('/pages/', 'icane-13.png');
+  // Mises à jour passées
 	@include my-awesome-icon('/reconstruction-arche/', 'icone-explorateur.png');
 	@include my-awesome-icon('/supporteur-de-tarrktun-legendaire.html', 'marchand-succes.png');
 	@include my-awesome-icon('/la-vengeance-du-troll.html', 'jumping-puzzles.png');
@@ -51,7 +53,7 @@
   @include my-awesome-icon('/extension/', 'extensionn.png');
 
 	// Qui sommes nous
-	@include my-awesome-icon('/infos/', 'icane-13.png');
+	@include my-awesome-icon('/infos/', 'logo-rouge-1.png');
 	@include my-awesome-icon('/les-activites.html', 'ic.ne-coeur-vide.png');
 	@include my-awesome-icon('/comment-nous-rejoindre.html', '041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png');
 	@include my-awesome-icon('/l-equipe-staff-lbm.html', 'commandantrouge.png');
@@ -873,7 +875,8 @@
 
 	// :hover
 	&:hover {
-		@include my-awesome-icon('/infos/', '157354.png');
+    @include my-awesome-icon('/pages/', '157354.png');
+		@include my-awesome-icon('/infos/', 'logo-rouge-1.png');
 		@include my-awesome-icon('/les-activites.html', 'ic.ne-coeur-plein.png');
     @include my-awesome-icon('/comment-nous-rejoindre.html', '041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png');
     @include my-awesome-icon('/l-equipe-staff-lbm.html', 'commandantrouge.png');
