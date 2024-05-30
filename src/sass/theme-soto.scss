@@ -149,7 +149,7 @@ h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-
 /* FIN TITRES */
 /* Fond page */
 body:not(#welcome_index) #main {
-	background-color: $color30;
+	background-color: $color29;
 }
 
 /* Tableaux */
@@ -283,12 +283,11 @@ background-color: $color24;
 	filter: drop-shadow(2px 4px 2px black);
 }
 .breadcrumb a {
-    color: $color20;
-    text-shadow: 0px 0px 10px black;
-    filter: drop-shadow(2px 4px 2px black);
+  text-shadow: 0px 0px 10px black;
+  filter: drop-shadow(2px 4px 2px black);
 }
 #footer .footer-soto {
-		margin-top: -25% !important;
+	margin-top: -25% !important;
 		/* filter: drop-shadow(5px -16px 5px black); */
 }
 /* Fond des overlay commentaire */
