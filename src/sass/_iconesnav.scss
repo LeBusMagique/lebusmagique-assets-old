@@ -836,6 +836,8 @@
   @include my-awesome-icon('/amnytas/', 'amnytas.png');
   @include my-awesome-icon('/chasse-aux-breches/', 'chasse-aux-breches.png');
   @include my-awesome-icon('/acquisition-du-dracaille/', 'iconedracaille.png');
+  @include my-awesome-icon('/illumination-de-l-archipel-de-l-observatoire-celeste.html', 'starlight-lantern-icon-.png');
+  @include my-awesome-icon('/lumiere-sur-amnnytas.html', 'starlight-lantern-icon-.png');
   @include my-awesome-icon('/chasse-aux-breches-kryptis.html', 'first-hunter-rian.png');
   @include my-awesome-icon('/chambre-forte-du-sorcier.html', 'astral-acclaim-service-.png');
   @include my-awesome-icon('/systeme-de-reliques.html', 'relique-de-la-tour-du-sorcier.png');
@@ -851,6 +853,7 @@
   @include my-awesome-icon('/nayos-interieur-environs-de-nyedra/', 'le-royaume-des-songes.png');
   @include my-awesome-icon('/le-royaume-des-songes.html', 'le-royaume-des-songes.png');
   @include my-awesome-icon('/relique-legendaire.html', 'relique-legendaire.png');
+  @include my-awesome-icon('/metasoto-les-crocs-qui-grincent.html', 'lifeblood-of-knaebelag-the-terror.png');
   @include my-awesome-icon('/nayos-interieur-citadelle-de-zakiros/', 'le-roi-de-minuit.png');
   @include my-awesome-icon('/le-roi-de-minuit.html', 'le-roi-de-minuit.png');
 
@@ -873,6 +876,11 @@
   @include my-awesome-icon('points-de-maitrise', 'mastery-insights.png'); // A PLACER EN FIN DE CODE
   @include my-awesome-icon('-aventures.html', 'adventure.png');
   @include my-awesome-icon('.html#aventures', 'adventure.png');
+  @include my-awesome-icon('#aventures', 'adventure.png');
+  @include my-awesome-icon('#explo', 'exploration.png');
+  @include my-awesome-icon('#puzzle', 'jumping-puzzles.png');
+  @include my-awesome-icon('#event', 'icone-2.png');
+  @include my-awesome-icon('#meta', 'casinoblitz.png');
 
 
 	// :hover
