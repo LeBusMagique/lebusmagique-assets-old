@@ -70,6 +70,7 @@ module.exports = function(grunt) {
           'dist/lebusmagique.theme-eod.min.css': 'src/sass/theme-eod.scss',
           'dist/lebusmagique.theme-soto.min.css': 'src/sass/theme-soto.scss',
           'dist/lebusmagique.theme-soto2.min.css': 'src/sass/theme-soto2.scss',
+          'dist/lebusmagique.theme-jw.min.css': 'src/sass/theme-jw.scss',
           'dist/lebusmagique.theme-paques.min.css': 'src/sass/theme-paques.scss',
           'dist/lebusmagique.achievementsdaily.min.css': 'src/sass/achievementsdaily.scss',
           'dist/lebusmagique.timersworldboss.min.css': 'src/sass/timersworldboss.scss',
