@@ -2,7 +2,7 @@ $color51: rgba(0, 0, 0, 1)!important;
 $color52: rgba(76, 104, 162, 1)!important; // San Marino H3 + Hightlight ligne
 $color53: rgba(157, 192, 224, 1)!important; // Pale Cerulean Titres H1 & a hover + fond bouton
 // $color54: rgba(39, 52, 111, 1)!important; // Sodalite Blue Menu gauche
-$color54: rgba(56, 87, 152, 1)!important; // Muted Lavender H4NEW + bordure tableau
+$color54: rgba(56, 87, 152, 1)!important; // Muted Lavender H4NEW + bordure tableau + Fond menu
 $color55: rgba(80, 122, 170, 1)!important; // Sage Blossom Blue Menu droite H2 + texte bouton + fond news accueil
 $color555: rgba(80, 122, 170, 0.5)!important; // Sage Blossom Blue Transparent Fond news accueil
 $color56: rgba(190, 202, 218, 1)!important; // Light Pearl Soft Blue lien hypertexte a
@@ -20,9 +20,9 @@ body {
 }
 #header-buttons {
 	color: $color56;
-  background-image: url("https://www.lebusmagique.fr/medias/images/img-product-detail-bg-jw.jpg") !important;
-  background-position: center top;
-  background-size: cover;
+  // background-image: url("https://www.lebusmagique.fr/medias/images/img-product-detail-bg-jw.jpg") !important;
+  // background-position: center top;
+  // background-size: cover;
 }
 #header-buttons .header-btn {
 	color: $color53;
@@ -38,7 +38,7 @@ body {
 }
 
 .navbar-nav .subnav-menu {
-    background-color: $color55; /* 18 */
+    background-color: $color54; /* 18 */
 }
 @media only screen and (max-width: 1199px) {
 #menu.contains-brand .navbar-nav {
@@ -209,7 +209,7 @@ a:hover, a:focus {
 
 /* navbar */
 .navbar-nav>li>a:hover, .navbar-nav>li>a:focus, .navbar-nav>.active>a, .navbar-nav>.open>[data-toggle="subnav"]{
-	background-color: $color52;
+	background-color: $color55;
 }
 .navbar-nav .subnav-menu>li>a:hover, .navbar-nav .subnav-menu>li>a:focus, .navbar-nav .subnav-menu>.open>[data-toggle="subnav"], .navbar-nav .subnav-menu>.active>a{
 	background-color: $color55;
