@@ -1,57 +1,50 @@
-$color1: rgba(0, 0, 0, 1)!important; // 2022 FONCE VERT
-$color2: rgba(182, 139, 3, 1)!important; // 2022 CLAIR VERT
-$color18: rgba(221, 177, 30, 1)!important; // 2022 TURQUOISE
-$color19: rgba(241, 203, 75, 1)!important; // 2022 TURQOISE PLUS CLAIR
-$color20: rgba(182, 139, 3, 0.7)!important; // 2022
-$color32: rgba(118, 84, 34, 0.9)!important; // 2022 FOND NEWS & AUTRE
-$color21: rgba(0, 0, 0, 0)!important; //2022 TRANSPARENT
-$color22: rgba(255, 255, 255, 1)!important; //2022 NOIR > blanc
-$color23: rgba(0, 0, 0, 0.5)!important; //2022 NOIR TRANSPARENT
-$color24: rgba(162, 163, 197, 1)!important; //2022 ROSE H1
-$color25: rgba(133, 148, 230, 1)!important; //2022 Turquoise très clair rgba(145, 149, 223, 1) H2
-$color26: rgba(133, 148, 230, 1)!important; //2022 TURQUOISE TRES TRES CLAIR H3
-$color27: rgba(114, 156, 184, 1)!important; //2022 TURQUOISE FONCE H4
-$color28: rgba(173, 173, 173, 1)!important; //2022 GRIS CLAIR H5
+$color51: rgba(0, 0, 0, 1)!important;
+$color52: rgba(56, 87, 152, 1)!important; // Muted Lavender Menu gauche H3 + Hightlight ligne
+$color53: rgba(157, 192, 224, 1)!important; // Pale Cerulean Titres H1 & a hover + fond bouton
+$color54: rgba(39, 52, 111, 1)!important; // Sodalite Blue H4 + bordure tableau
+$color55: rgba(80, 122, 170, 1)!important; // Sage Blossom Blue Menu droite H2 + texte bouton + fond news accueil
+$color56: rgba(190, 202, 218, 1)!important; // Light Pearl Soft Blue lien hypertexte a
+$color57: rgba(58, 62, 64, 1)!important; // Seaplane Grey + fond tableau th
+$color58: rgba(255, 0, 0, 1)!important; // VERIFIER
+$color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier GRIS
+$color14: rgba(255, 255, 255, 1)!important; // BLANC
 $color9: rgba(0, 0, 0, 0.9)!important; // NOIR TRANSPARENT Fond Contenu 2022
-$color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier GRIS FONCE
-$color14: rgba(255, 255, 255, 1)!important; // BLANC 2022
-$color15: rgba(221, 177, 30, 0.5)!important; // 2022 TURQUOISE TRANSPARENCE HIGHTLIGHT
 // Image footer : https://www.lebusmagique.fr/medias/images/eod-footer-v4.4.png
 
 body {
-	background: url("https://web-billing.staticwars.com/gw2-buysite/240604-16-ba3ad849/images/store/bg/img-product-detail-bg-jw.jpg") no-repeat top fixed;
+	background: url("https://www.lebusmagique.fr/medias/images/img-product-detail-bg-jw.jpg") no-repeat top fixed;
 	background-size: cover;
 }
 #header-buttons {
-	color: $color19;
-  background-image: url("https://www.lebusmagique.fr/medias/images/rewards-bg.6ef8a6e5.jpg") !important;
+	color: $color56;
+  background-image: url("https://www.lebusmagique.fr/medias/images/img-product-detail-bg-jw.jpg") !important;
   background-position: center top;
   background-size: cover;
 }
 #header-buttons .header-btn {
-	color: $color2;
+	color: $color53;
 }
 .dropdown-inverse li > a:active {
 	font-weight: bold !important;
 }
 ::-webkit-scrollbar-thumb {
-    background: $color1;
+    background: $color57;
 }
 ::-webkit-scrollbar-track {
-    background: $color2;
+    background: $color53;
 }
 
 .navbar-nav .subnav-menu {
-    background-color: $color18; /* 2022 */
+    background-color: $color55; /* 18 */
 }
 @media only screen and (max-width: 1199px) {
 #menu.contains-brand .navbar-nav {
-	background-color: $color2;
+	background-color: $color53;
 }
 }
 
 #readingprogress > div {
-    background: $color2; /* couleur qui avance sur la ligne sous menu au defilement */
+    background: $color53; /* couleur qui avance sur la ligne sous menu au defilement */
 }
 /* bouton 2022 */
 #wrapper .btn,
@@ -67,8 +60,8 @@ body {
 #wrapper .event-button,
 #wrapper .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button,
 #wrapper .next-twitch .twitch-btn {
-	background-color: $color2;
-	color: $color14;
+	background-color: $color53;
+	color: $color55;
 }
 #wrapper .btn:hover,
 #wrapper .btn-link:hover,
@@ -83,23 +76,23 @@ body {
 #wrapper .event-button:hover,
 #wrapper .lebusmagique-raidplanner .raidplanner-event .event-infos .event-details .event-button:hover,
 #wrapper .next-twitch .twitch-btn:hover {
-background-color: $color1;
-color: $color19;
+background-color: $color57;
+color: $color56;
 }
 
 .btn-primary:before {
-    background-color: $color23;
+    background-color: $color58;
 }
 
 .sidebar .widget-title {
-  background-color: $color2; /* test 1502 */
+  background-color: $color53; /* test 1502 */
 }
 
 .thumbnail .item-infos,
 .view-blog .items-container .item-blog .item-infos,
 .blog-items .item-blog .item-infos,
 .view-pages .widget-blog-bloc .item-infos {
-  background-color: $color2; /* test 1502 */
+  background-color: $color53; /* test 1502 */
 }
 
 /* Titres news et agenda normal et hover */
@@ -107,57 +100,57 @@ color: $color19;
 .view-blog > .items-container .item-blog .media-heading a,
 .blog-items .item-blog .media-heading a,
 .view-pages .widget-blog-bloc .item-blog .media-heading a{
-  color:$color1; /* test 1502 */
+  color:$color57; /* test 1502 */
 }
 
 .sidebar .media-heading a {
-  color:$color1; /* test 1502 */
+  color:$color57; /* test 1502 */
 }
 
 .sidebar .media-heading a:hover {
-  color:$color2; /* test 1502 */
+  color:$color53; /* test 1502 */
 }
 /* 2022 TITRES */
 h1, h1 a, h1 a:hover, h1 a:visited {
-  color: $color24;
+  color: $color53;
   text-shadow: 1px 1px 10px rgba(0, 0, 0, 1);
 }
- /* $color1 */
+ /* h2 */
 h2:not(.name), .h2, h2 a, h2 a:hover, h2 a:visited, p.media-heading a, .carousel-caption .h3, .h3 {
-  color: $color25;
+  color: $color55;
   text-shadow: 1px 1px 10px rgba(0, 0, 0, 1);
 }
  /* h3 */
 h3, h3 a {
-	 color: $color26;
+	 color: $color52;
 	 text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
  }
 div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus, .panel-heading a:hover, .panel-heading a:focus, .view-members .media-heading p, .lebusmagique-raidplanner .raidplanner-title, h3.media-heading a {
-  color: $color24;
+  color: $color53;
   text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
  /* h4 */
 #content h4, .h4, h4 a, li.rss_item > a.item_title {
-  color: $color27;
+  color: $color54;
   text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
 h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-content>p.media-heading {
-  color: $color28;
+  color: $color57; //garder $color28 ?
 }
 /* FIN TITRES */
-/* Fond page */
+/* Fond page
 body:not(#welcome_index) #main {
-	background-color: $color9;
+	background-color: $color29;
 }
-
+ */
 /* Tableaux */
 table tr > th {
-  background-color: $color1;
+  background-color: $color57;
 }
 table,
 table td,
 .table td {
-  border: 1px solid $color13;
+  border: 1px solid $color54;
 }
 
 @media only screen and (min-width: 1200px){
@@ -176,102 +169,102 @@ a.rarity_basic {
 }
 
 .widget_tags a:hover{
-  background-color: $color1;
+  background-color: $color57;
 }
 /*Quantcast*/
 .qc-cmp2-persistent-link {
-    background-color:  $color2;
+    background-color:  $color53;
 }
 .qc-cmp2-small-toggle.qc-cmp2-toggle-on,
 .qc-cmp2-toggle.qc-cmp2-toggle-on {
-	    background-color:  $color2;
-	    border-color:  $color2;
+	    background-color:  $color53;
+	    border-color:  $color53;
 }
 .qc-cmp2-ui {
-	    background-color:  $color2;
+	    background-color:  $color53;
 }
 /* Fond des overlay commentaire */
 .modal-overlay.in .modal {
-    background-color: $color2;
+    background-color: $color53;
 }
 
 /* fond des lignes et colonne surbrillance*/
 .row-highlighted, .column-highlighted .column, .column-highlighted.column, .bordered.column {
-	background-color: $color15;
+	background-color: $color52;
 }
 /* 2022 */
 #header {
-	background-color: $color1;
-	background-image: linear-gradient(to right, #728589, #4d5255) !important
+	background-color: $color57;
+	background-image: linear-gradient(to right,transparent,#c59308)!important;
 }
 a {
-	color: $color19;
+	color: $color56;
 }
 a:hover, a:focus {
-	color: $color20;
+	color: $color53;
 }
 
 /* navbar */
 .navbar-nav>li>a:hover, .navbar-nav>li>a:focus, .navbar-nav>.active>a, .navbar-nav>.open>[data-toggle="subnav"]{
-	background-color: $color21;
+	background-color: $color52;
 }
 .navbar-nav .subnav-menu>li>a:hover, .navbar-nav .subnav-menu>li>a:focus, .navbar-nav .subnav-menu>.open>[data-toggle="subnav"], .navbar-nav .subnav-menu>.active>a{
-	background-color: $color20;
-	color: $color19;
+	background-color: $color55;
+	color: $color56;
 }
 .navbar-nav>li>a, .navbar-nav .subnav-menu>li>a, .social-links-list a {
 	color: $color14; /* BLANC */
 }
 @media only screen and (min-width: 1200px) {
 .navbar-nav>li>a:before {
-	background-color: $color22;
+	background-color: $color14;
 }
 }
 /* Recherche header */
 #header .dropdown-menu {
-	background-color: $color18;
+	background-color: $color57;
 }
 #header .open [data-toggle="dropdown"]:after {
-border-bottom: 8px solid $color18;
+border-bottom: 8px solid $color57;
 }
 select, textarea, input[type="text"], input[type="date"], input[type="password"], input[type="number"], input[type="email"], input[type="url"] {
-	background-color: $color20;
+	background-color: $color53;
 }
 /* Page d'accueil news + elements */
 /* Date
 .media-date { */
-	/* color: $color24; couleur texte date */
+	/* color: $color53; couleur texte date */
 .media-object > a > .mask, .badge:not([class*="bg-"]) {
-	background-color: $color24;
+	background-color: $color53;
 }
 .media-blog .media-date:before {
-    border: 12px solid $color24;
+    border: 12px solid $color53;
 	border-left-color: transparent!important;
     border-bottom-color: transparent!important;
 }
 /* Epingle */
 .sticky {
-background-color: $color24;
+background-color: $color53;
 }
 .sticky:after {
-	border: .75rem solid $color24;
+	border: .75rem solid $color53;
 	border-bottom-color: transparent!important;
 }
 /* Fond et bordures */
 .media-stacked>.media, .media-stacked>.media:not(:last-child), .lebusmagique-raidplanner, .next-twitch {
-    border: 2px solid $color2;
+    border: 2px solid $color53;
 }
 .media-blog li.media, .lebusmagique-raidplanner, .next-twitch, li.rss_item, #member-toolbar ul.dropdown-menu, .media-stacked:not(.media-blog)>.media, .media-rss:not(.media-blog)>.media {
-    background-color: $color32;
+    background-color: $color55; //verifier si utile ?
 }
 
 /*Footer*/
 #footer {
-	background-color: $color1;
-	color: $color22;
+	background-color: $color57;
+	color: $color14;
 }
 #bottom-site h4 {
-	color: $color22;
+	color: $color54;
 	text-shadow: 1px 1px 5px rgba(182, 139, 3, 1);
 }
 
@@ -281,18 +274,22 @@ background-color: $color24;
 	filter: drop-shadow(2px 4px 2px black);
 }
 .breadcrumb a {
-    color: $color26;
-    text-shadow: 0px 0px 10px black;
-    filter: drop-shadow(2px 4px 2px black);
+  text-shadow: 0px 0px 10px black;
+  filter: drop-shadow(2px 4px 2px black);
 }
-#footer .footer-eod {
-		margin-top: -22% !important;
+#footer .footer-soto {
+	margin-top: -25% !important;
 		/* filter: drop-shadow(5px -16px 5px black); */
 }
 /* Fond des overlay commentaire */
 .modal-overlay.in .modal .modal-footer {
-    background-color: $color1;
+    background-color: $color57;
 }
 .quotea h3 {
-	color: $color20;
+	color: $color53;
+}
+/* Fond menu extension 12052024 */
+[data-id="widget_menu"] {
+    background-color: $color9;
+    padding: 10px;
 }
