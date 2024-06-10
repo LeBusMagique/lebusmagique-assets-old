@@ -1,13 +1,16 @@
 $color51: rgba(0, 0, 0, 1)!important;
-$color52: rgba(56, 87, 152, 1)!important; // Muted Lavender Menu gauche H3 + Hightlight ligne
+$color52: rgba(76, 104, 162, 1)!important; // San Marino H3 + Hightlight ligne
 $color53: rgba(157, 192, 224, 1)!important; // Pale Cerulean Titres H1 & a hover + fond bouton
-$color54: rgba(39, 52, 111, 1)!important; // Sodalite Blue H4 + bordure tableau
+// $color54: rgba(39, 52, 111, 1)!important; // Sodalite Blue Menu gauche
+$color54: rgba(56, 87, 152, 1)!important; // Muted Lavender H4NEW + bordure tableau
 $color55: rgba(80, 122, 170, 1)!important; // Sage Blossom Blue Menu droite H2 + texte bouton + fond news accueil
+$color555: rgba(80, 122, 170, 0.5)!important; // Sage Blossom Blue Transparent Fond news accueil
 $color56: rgba(190, 202, 218, 1)!important; // Light Pearl Soft Blue lien hypertexte a
 $color57: rgba(58, 62, 64, 1)!important; // Seaplane Grey + fond tableau th
 $color58: rgba(255, 0, 0, 1)!important; // VERIFIER
 $color13: rgba(165, 165, 165, 1)!important; // Couleur db basique à ne pas modifier GRIS
 $color14: rgba(255, 255, 255, 1)!important; // BLANC
+$color28: rgba(173, 173, 173, 1)!important; //2022 GRIS CLAIR H5
 $color9: rgba(0, 0, 0, 0.9)!important; // NOIR TRANSPARENT Fond Contenu 2022
 // Image footer : https://www.lebusmagique.fr/medias/images/eod-footer-v4.4.png
 
@@ -135,7 +138,7 @@ div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus,
   text-shadow: 1px 1px 5px rgba(0, 0, 0, 1);
 }
 h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-content>p.media-heading {
-  color: $color57; //garder $color28 ?
+  color: $color28;
 }
 /* FIN TITRES */
 /* Fond page
@@ -195,7 +198,7 @@ a.rarity_basic {
 /* 2022 */
 #header {
 	background-color: $color57;
-	background-image: linear-gradient(to right,transparent,#c59308)!important;
+	background-image: linear-gradient(to right,#27346f,#507aaa)!important;
 }
 a {
 	color: $color56;
@@ -255,7 +258,7 @@ background-color: $color53;
     border: 2px solid $color53;
 }
 .media-blog li.media, .lebusmagique-raidplanner, .next-twitch, li.rss_item, #member-toolbar ul.dropdown-menu, .media-stacked:not(.media-blog)>.media, .media-rss:not(.media-blog)>.media {
-    background-color: $color55; //verifier si utile ?
+    background-color: $color555; //verifier si utile ?
 }
 
 /*Footer*/
