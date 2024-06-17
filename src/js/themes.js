@@ -29,7 +29,10 @@
       endeod = new Date("2023-10-17 17:59:59");
       /* SotO */
       startsoto = new Date("2024-05-07 21:00:00"),
-      endsoto = new Date("2025-04-01 17:59:59");
+      endsoto = new Date("2024-06-20 13:59:59");
+      /* JW */
+      startjw = new Date("2024-06-20 14:00:00"),
+      endjw = new Date("2025-04-01 17:59:59");
 
     if(now >= startpof && now <= endpof) {
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
@@ -58,6 +61,13 @@
       document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-soto.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/testbannieresoto4.png" id="footer-pof" class="footer-pof footer-eod footer-soto" />');
+      });
+    }
+
+    if(now >= startjw && now <= endjw) {
+      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-jw.min.css" />');
+      $( function() {
+          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/testfooterjw2-7comp.png" id="footer-pof" class="footer-pof footer-eod footer-soto" />');
       });
     }
 
