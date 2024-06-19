@@ -85,6 +85,7 @@ var hot_urls = [
   		'/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisation-elite-pof.html',
       '/pof-actes-1-a-3/',
       '/s4/',
+      '/l-epopee-du-givre/',
       '/s5/',
   		'/hspof',
       '/pof.html',
