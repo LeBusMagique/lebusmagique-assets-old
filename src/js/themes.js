@@ -29,9 +29,9 @@
       endeod = new Date("2023-10-17 17:59:59");
       /* SotO */
       startsoto = new Date("2024-05-07 21:00:00"),
-      endsoto = new Date("2024-06-20 13:59:59");
+      endsoto = new Date("2024-06-19 15:59:59");
       /* JW */
-      startjw = new Date("2024-06-20 14:00:00"),
+      startjw = new Date("2024-06-19 16:00:00"),
       endjw = new Date("2025-04-01 17:59:59");
 
     if(now >= startpof && now <= endpof) {
