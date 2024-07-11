@@ -881,11 +881,13 @@
   @include my-awesome-icon('points-de-maitrise', 'mastery-insights.png'); // A PLACER EN FIN DE CODE
   @include my-awesome-icon('-aventures.html', 'adventure.png');
   @include my-awesome-icon('.html#aventures', 'adventure.png');
-  @include my-awesome-icon('#aventures', 'adventure.png');
+  @include my-awesome-icon('#aventure', 'adventure.png');
   @include my-awesome-icon('#explo', 'exploration.png');
   @include my-awesome-icon('#puzzle', 'jumping-puzzles.png');
   @include my-awesome-icon('#event', 'icone-2.png');
   @include my-awesome-icon('#meta', 'casinoblitz.png');
+  @include my-awesome-icon('#lunette', 'lunette.png');
+  @include my-awesome-icon('#plonge', 'lunette.png');
 
 
 	// :hover
