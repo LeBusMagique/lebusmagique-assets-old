@@ -84,7 +84,7 @@ li.rss_item > a,
 #menu .nav .subnav .nav li > a,
 #menu .nav .subnav .nav .subnav > a.subnav-toggle {
   /* HoT */
-  @include hot-pof-icon('/extension/', $allext, 1);
+  @include hot-pof-icon('/extension/', $allext);
   @include hot-pof-icon('/gw2-hot/', $hot);
   @include hot-pof-icon('/hot-actes-1-a-4/', $hot);
   @include hot-pof-icon('/s3/', $hot);
@@ -154,7 +154,7 @@ li.rss_item > a,
   @include hot-pof-icon('/precurseurs-saison-3.html', $hot-pof, 1);
   @include hot-pof-icon('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon('/armes-des-brumes.html', $hot-pof, 1);
-  @include hot-pof-icon('/maitrises/', $allext, 1);
+  @include hot-pof-icon('/maitrises/', $allext);
   @include hot-pof-icon('/maitrises-hot/', $hot);
   @include hot-pof-icon('/maitrises-givre/', $pof);
   @include hot-pof-icon('/maitrises-eod/', $eod);
@@ -184,7 +184,7 @@ li.rss_item > a,
   @include hot-pof-icon('/apd-', $pof);
   @include hot-pof-icon('/mdt-', $pof);
   @include hot-pof-icon('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisation-elite-pof.html', $pof);
-  @include hot-pof-icon('/optimisation-du-deverrouillage-des-maitrises.html', $allext, 1);
+  @include hot-pof-icon('/optimisation-du-deverrouillage-des-maitrises.html', $allext);
   @include hot-pof-icon('/raids/', $hot-pof, 1);
   @include hot-pof-icon('/raids/vallee-des-esprits', $hot);
   @include hot-pof-icon('/raids/forteresse-des-fideles', $hot);
@@ -239,7 +239,7 @@ li.rss_item > a,
   @include hot-pof-icon('/gw2-jw/', $jw);
 }
 .column-content li.media div:not(.media-object) {
-  @include hot-pof-icon-content('/extension/', $allext, 1);
+  @include hot-pof-icon-content('/extension/', $allext);
   @include hot-pof-icon-content('/gw2-hot/', $hot);
   @include hot-pof-icon-content('/hot-actes-1-a-4/', $hot);
   @include hot-pof-icon-content('/s3/', $hot);
@@ -309,7 +309,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/precurseurs-saison-3.html', $hot-pof, 1);
   @include hot-pof-icon-content('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon-content('/armes-des-brumes.html', $hot-pof, 1);
-  @include hot-pof-icon-content('/maitrises/', $allext, 1);
+  @include hot-pof-icon-content('/maitrises/', $allext);
   @include hot-pof-icon-content('/maitrises-hot/', $hot);
   @include hot-pof-icon-content('/maitrises-givre/', $pof);
   @include hot-pof-icon-content('/maitrises-eod/', $eod);
@@ -339,7 +339,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/apd-', $pof);
   @include hot-pof-icon-content('/mdt-', $pof);
   @include hot-pof-icon-content('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisation-elite-pof.html', $pof);
-  @include hot-pof-icon-content('/optimisation-du-deverrouillage-des-maitrises.html', $allext, 1);
+  @include hot-pof-icon-content('/optimisation-du-deverrouillage-des-maitrises.html', $allext);
   @include hot-pof-icon-content('/raids/', $hot-pof, 1);
   @include hot-pof-icon-content('/raids/vallee-des-esprits', $hot);
   @include hot-pof-icon-content('/raids/forteresse-des-fideles', $hot);
