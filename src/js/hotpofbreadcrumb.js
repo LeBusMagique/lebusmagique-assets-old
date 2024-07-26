@@ -3,6 +3,7 @@ var hot_pof_url_check = window.location.href;
 var hot_urls = [
       'hotpofbreadcrumb.html', // Test case
       '/gw2-hot/',
+      '/maitrises-hot/',
 			'/hotobus/',
     	'/raids/vallee-des-esprits',
     	'/raids/forteresse-des-fideles',
@@ -86,6 +87,7 @@ var hot_urls = [
       '/pof-actes-1-a-3/',
       '/s4/',
       '/l-epopee-du-givre/',
+      '/maitrises-givre/',
       '/s5/',
   		'/hspof',
       '/pof.html',

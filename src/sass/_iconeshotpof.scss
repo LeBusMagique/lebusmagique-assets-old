@@ -154,6 +154,8 @@ li.rss_item > a,
   @include hot-pof-icon('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon('/armes-des-brumes.html', $hot-pof, 1);
   @include hot-pof-icon('/maitrises/', $hot-pof-eod-soto, 1);
+  @include hot-pof-icon('/maitrises-hot/', $hot);
+  @include hot-pof-icon('/maitrises-givre/', $pof);
   @include hot-pof-icon('/maitrises-eod/', $eod);
   @include hot-pof-icon('/points-de-heros/', $hot-pof, 1);
   @include hot-pof-icon('/hotobus/', $hot);
@@ -307,6 +309,8 @@ li.rss_item > a,
   @include hot-pof-icon-content('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
   @include hot-pof-icon-content('/armes-des-brumes.html', $hot-pof, 1);
   @include hot-pof-icon-content('/maitrises/', $hot-pof-eod-soto, 1);
+  @include hot-pof-icon-content('/maitrises-hot/', $hot);
+  @include hot-pof-icon-content('/maitrises-givre/', $pof);
   @include hot-pof-icon-content('/maitrises-eod/', $eod);
   @include hot-pof-icon-content('/points-de-heros/', $hot-pof, 1);
   @include hot-pof-icon-content('/hotobus/', $hot);
