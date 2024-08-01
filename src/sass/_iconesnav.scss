@@ -213,6 +213,8 @@
 
 	// Succès > Festivals > Festival des 4 vents
 	@include my-awesome-icon('/festival-des-quatre-vents/', 'bazaar-of-the-four-winds.png');
+  @include my-awesome-icon('/festival-des-quatre-vents/activites/', 'activit.s.png');
+  @include my-awesome-icon('/chasse-aux-tresors.html', 'casinoblitz.png');
 	@include my-awesome-icon('/boss-en-folie.html', 'event-boss-map-icon--1.png');
 	@include my-awesome-icon('/defi-de-la-reine.html', 'le-d.fi-de-la-reine.png');
 	@include my-awesome-icon('/recolteur-d-aspects.html', 'zephyrite-aspect-helm-pack2.png');
