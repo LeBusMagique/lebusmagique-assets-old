@@ -158,7 +158,7 @@ li.rss_item > a,
   @include hot-pof-icon('/maitrises-hot/', $hot);
   @include hot-pof-icon('/maitrises-givre/', $pof);
   @include hot-pof-icon('/maitrises-eod/', $eod);
-  @include hot-pof-icon('/points-de-heros/', $hot-pof, 1);
+  @include hot-pof-icon('/points-de-heros/', $allext);
   @include hot-pof-icon('/hotobus/', $hot);
   @include hot-pof-icon('/pofobus/', $pof);
   @include hot-pof-icon('/hot.html', $hot);
@@ -314,7 +314,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/maitrises-hot/', $hot);
   @include hot-pof-icon-content('/maitrises-givre/', $pof);
   @include hot-pof-icon-content('/maitrises-eod/', $eod);
-  @include hot-pof-icon-content('/points-de-heros/', $hot-pof, 1);
+  @include hot-pof-icon-content('/points-de-heros/', $allext);
   @include hot-pof-icon-content('/hotobus/', $hot);
   @include hot-pof-icon-content('/pofobus/', $pof);
   @include hot-pof-icon-content('/hot.html', $hot);
