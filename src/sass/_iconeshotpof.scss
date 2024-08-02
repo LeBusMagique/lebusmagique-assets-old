@@ -166,10 +166,10 @@ li.rss_item > a,
   @include hot-pof-icon('/pof', $pof);
   @include hot-pof-icon('/saison-4.html', $pof);
   @include hot-pof-icon('/saison-5.html', $pof);
-  @include hot-pof-icon('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof-eod, 1);
+  @include hot-pof-icon('/outils-gw2/decorations-de-hall-de-guilde.html', $allext);
   @include hot-pof-icon('/maitrises/liste-des-maitrises.html', $hot);
   @include hot-pof-icon('/maitrises-pof/', $pof);
-  @include hot-pof-icon('/montures/', $pof-eod-soto, 1);
+  @include hot-pof-icon('/montures/', $allext);
   @include hot-pof-icon('/liste-des-points-de-maitrise/epopee-du-givre.html', $pof);
   @include hot-pof-icon('/liste-des-points-de-maitrise/desert-de-cristal.html', $pof);
   @include hot-pof-icon('/liste-des-points-de-maitrise/coeur-de-maguuma.html', $hot);
@@ -193,8 +193,9 @@ li.rss_item > a,
   @include hot-pof-icon('/raids/salle-des-chaines', $pof);
   @include hot-pof-icon('/raids/gambit-de-forgeconte', $pof);
   @include hot-pof-icon('/raids/la-cle-d-ahdashim', $pof);
+  @include hot-pof-icon('/equipe-de-raid-prete-a-l-emploi.html', $allext);
   @include hot-pof-icon('/chasses-a-la-prime/', $pof);
-  @include hot-pof-icon('/halls-de-guilde/', $hot-pof-eod, 1);
+  @include hot-pof-icon('/halls-de-guilde/', $allext);
   @include hot-pof-icon('/expedition-acquerir-son-hall-de-guilde.html', $hot);
   @include hot-pof-icon('/capture-hall-guilde-refuge-de-chassevent.html', $pof);
   @include hot-pof-icon('/farm-tas-de-graines-de-lin.html', $hot-pof, 1);
@@ -214,7 +215,7 @@ li.rss_item > a,
   @include hot-pof-icon('/mission-d-attaque/', $pof-eod-soto, 1);
   @include hot-pof-icon('/maitrises-de-l-epopee-du-givre.html', $pof);
   @include hot-pof-icon('/missions-d-endiguement/', $pof);
-  @include hot-pof-icon('/galerie-des-montures.html', $pof);
+  @include hot-pof-icon('/galerie-des-montures.html', $allext);
   @include hot-pof-icon('/raptor.html', $pof-eod-soto, 1);
   @include hot-pof-icon('/frappesol.html', $pof-eod, 1);
   @include hot-pof-icon('/dracaille.html', $pof-soto, 1);
@@ -321,10 +322,10 @@ li.rss_item > a,
   @include hot-pof-icon-content('/pof.html', $pof);
   @include hot-pof-icon-content('/saison-4.html', $pof);
   @include hot-pof-icon-content('/saison-5.html', $pof);
-  @include hot-pof-icon-content('/outils-gw2/decorations-de-hall-de-guilde.html', $hot-pof-eod, 1);
+  @include hot-pof-icon-content('/outils-gw2/decorations-de-hall-de-guilde.html', $allext);
   @include hot-pof-icon-content('/maitrises/liste-des-maitrises.html', $hot);
   @include hot-pof-icon-content('/maitrises-pof/', $pof);
-  @include hot-pof-icon-content('/montures/', $pof-eod-soto, 1);
+  @include hot-pof-icon-content('/montures/', $allext);
   @include hot-pof-icon-content('/liste-des-points-de-maitrise/epopee-du-givre.html', $pof);
   @include hot-pof-icon-content('/liste-des-points-de-maitrise/desert-de-cristal.html', $pof);
   @include hot-pof-icon-content('/liste-des-points-de-maitrise/coeur-de-maguuma.html', $hot);
@@ -348,8 +349,9 @@ li.rss_item > a,
   @include hot-pof-icon-content('/raids/salle-des-chaines', $pof);
   @include hot-pof-icon-content('/raids/gambit-de-forgeconte', $pof);
   @include hot-pof-icon-content('/raids/la-cle-d-ahdashim', $pof);
+  @include hot-pof-icon-content('/equipe-de-raid-prete-a-l-emploi.html', $allext);
   @include hot-pof-icon-content('/chasses-a-la-prime/', $pof);
-  @include hot-pof-icon-content('/halls-de-guilde/', $hot-pof-eod, 1);
+  @include hot-pof-icon-content('/halls-de-guilde/', $allext);
   @include hot-pof-icon-content('/expedition-acquerir-son-hall-de-guilde.html', $hot);
   @include hot-pof-icon-content('/capture-hall-guilde-refuge-de-chassevent.html', $pof);
   @include hot-pof-icon-content('/farm-tas-de-graines-de-lin.html', $hot-pof, 1);
@@ -369,7 +371,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/mission-d-attaque/', $pof-eod-soto, 1);
   @include hot-pof-icon-content('/maitrises-de-l-epopee-du-givre.html', $pof);
   @include hot-pof-icon-content('/missions-d-endiguement/', $pof);
-  @include hot-pof-icon-content('/galerie-des-montures.html', $pof);
+  @include hot-pof-icon-content('/galerie-des-montures.html', $allext);
   @include hot-pof-icon-content('/raptor.html', $pof-eod-soto, 1);
   @include hot-pof-icon-content('/frappesol.html', $pof-eod, 1);
   @include hot-pof-icon-content('/dracaille.html', $pof-soto, 1);
