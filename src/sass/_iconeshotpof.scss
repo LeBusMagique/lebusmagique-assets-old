@@ -166,7 +166,7 @@ li.rss_item > a,
   @include hot-pof-icon('/pof', $pof);
   @include hot-pof-icon('/saison-4.html', $pof);
   @include hot-pof-icon('/saison-5.html', $pof);
-  @include hot-pof-icon('/outils-gw2/decorations-de-hall-de-guilde.html', $allext);
+  @include hot-pof-icon('/outils-gw2/decorations.html', $allext);
   @include hot-pof-icon('/maitrises/liste-des-maitrises.html', $hot);
   @include hot-pof-icon('/maitrises-pof/', $pof);
   @include hot-pof-icon('/montures/', $allext);
@@ -322,7 +322,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/pof.html', $pof);
   @include hot-pof-icon-content('/saison-4.html', $pof);
   @include hot-pof-icon-content('/saison-5.html', $pof);
-  @include hot-pof-icon-content('/outils-gw2/decorations-de-hall-de-guilde.html', $allext);
+  @include hot-pof-icon-content('/outils-gw2/decorations.html', $allext);
   @include hot-pof-icon-content('/maitrises/liste-des-maitrises.html', $hot);
   @include hot-pof-icon-content('/maitrises-pof/', $pof);
   @include hot-pof-icon-content('/montures/', $allext);
