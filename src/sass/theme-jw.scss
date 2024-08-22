@@ -1,8 +1,8 @@
 $color51: rgba(0, 0, 0, 1)!important;
 $color52: rgba(76, 104, 162, 1)!important; // San Marino H3 + Hightlight ligne
-$color53: rgba(157, 192, 224, 1)!important; // Pale Cerulean Titres H1 & a hover + fond bouton
+$color53: rgba(157, 192, 224, 1)!important; // Pale Cerulean Titres H1old & a hover + fond bouton + h4new
 // $color54: rgba(39, 52, 111, 1)!important; // Sodalite Blue Menu gauche
-$color54: rgba(56, 87, 152, 1)!important; // Muted Lavender H4NEW + bordure tableau + Fond menu
+$color54: rgba(56, 87, 152, 1)!important; // Muted Lavender H4old + bordure tableau + Fond menu + H1 new
 $color55: rgba(80, 122, 170, 1)!important; // Sage Blossom Blue Menu droite H2 + texte bouton + fond news accueil
 $color555: rgba(80, 122, 170, 0.5)!important; // Sage Blossom Blue Transparent Fond news accueil
 $color56: rgba(190, 202, 218, 1)!important; // Light Pearl Soft Blue lien hypertexte a
@@ -117,7 +117,7 @@ color: $color56;
 }
 /* 2022 TITRES */
 h1, h1 a, h1 a:hover, h1 a:visited {
-  color: $color53;
+  color: $color54;
   text-shadow: 2px 2px 2px rgba(0, 0, 0, 1);
 }
  /* h2 */
@@ -136,7 +136,7 @@ div.widget-title, .widget-title a, .widget-title a:hover, .widget-title a:focus,
 }
  /* h4 */
 #content h4, .h4, h4 a, li.rss_item > a.item_title {
-  color: $color54;
+  color: $color53;
   text-shadow: 1px 1px 2px rgba(0, 0, 0, 1);
 }
 h5, h6, h7, h5 a, h5 a:visited, h6 a, h6 a:visited, h5.media-heading a, .column-content>p.media-heading {
