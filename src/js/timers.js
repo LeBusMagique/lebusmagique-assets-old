@@ -21,7 +21,20 @@ if(isWebPageInEnglish()){
    * DONNÉES EN
    */
 
-var types = {wb: 'Tyria - World Boss - Season 1', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons', soto: 'Secrets of the Obscure'};
+var types = {wb: 'Tyria - World Boss - Season 1', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons', soto: 'Secrets of the Obscure', jw: 'Janthir Wilds'};
+
+var jwjs = {
+  name: "Janthir Syntri",
+  link: "pages/extension/gw2-jw/syntri-de-janthir/",
+  type: 'soto',
+  phases: [
+
+    { duration:  30, bgcolor: "rgb(80,122,170)", name: "" },
+    { duration:  25, bgcolor: "rgb(39,52,111)", name: "Of Mists and Monsters", chatlink: "[&BCoPAAA=]", link: "pages/extension/gw2-jw/syntri-de-janthir/metajw-brume-et-monstres.html" },
+    { duration:  65, bgcolor: "rgb(80,122,170)", name: "" },
+    { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+  ]
+};
 
 var sotoaoc = {
   name: "Skywatch Archipelago",
@@ -1459,7 +1472,20 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
  * DONNÉES FR
  */
 
-var types = {wb: 'Tyrie Centrale - World Boss - Saison 1', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons', soto: 'Secrets of the Obscure'};
+var types = {wb: 'Tyrie Centrale - World Boss - Saison 1', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons', soto: 'Secrets of the Obscure', jw: 'Janthir Wilds'};
+
+var jwjs = {
+  name: "Syntri de Janthir",
+  link: "pages/extension/gw2-jw/syntri-de-janthir/",
+  type: 'soto',
+  phases: [
+
+    { duration:  30, bgcolor: "rgb(80,122,170)", name: "" },
+    { duration:  25, bgcolor: "rgb(39,52,111)", name: "Brûme et monstres", chatlink: "[&BCoPAAA=]", link: "pages/extension/gw2-jw/syntri-de-janthir/metajw-brume-et-monstres.html" },
+    { duration:  65, bgcolor: "rgb(80,122,170)", name: "" },
+    { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+  ]
+};
 
 var sotoaoc = {
   name: "Archipel de l'observatoire céleste",
