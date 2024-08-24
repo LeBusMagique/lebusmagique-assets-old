@@ -26,7 +26,7 @@ var types = {wb: 'Tyria - World Boss - Season 1', hot: 'Heart of Thorns', s3: 'S
 var jwjs = {
   name: "Janthir Syntri",
   link: "pages/extension/gw2-jw/syntri-de-janthir/",
-  type: 'soto',
+  type: 'jw',
   phases: [
 
     { duration:  30, bgcolor: "rgb(80,122,170)", name: "" },
@@ -1477,7 +1477,7 @@ var types = {wb: 'Tyrie Centrale - World Boss - Saison 1', hot: 'Heart of Thorns
 var jwjs = {
   name: "Syntri de Janthir",
   link: "pages/extension/gw2-jw/syntri-de-janthir/",
-  type: 'soto',
+  type: 'jw',
   phases: [
 
     { duration:  30, bgcolor: "rgb(80,122,170)", name: "" },
