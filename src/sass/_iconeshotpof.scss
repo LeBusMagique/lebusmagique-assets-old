@@ -202,7 +202,7 @@ li.rss_item > a,
   @include hot-pof-icon('/les-coeurs-a-farmer.html', $hot-pof, 1);
   @include hot-pof-icon('/m-o-x-pour-votre-instance.html', $hot);
   @include hot-pof-icon('/montures.html', $pof);
-  @include hot-pof-icon('/razziafelis-en-monde-contre-monde.html', $pof);
+  @include hot-pof-icon('/razziafelis-en-monde-contre-monde.html', $hot-pof, 1);
   @include hot-pof-icon('/meta-evenements-rentables/', $hot-pof, 1);
   @include hot-pof-icon('/vision-i-eveil/', $pof);
   @include hot-pof-icon('/vision-i-eveil.html', $pof);
@@ -216,8 +216,8 @@ li.rss_item > a,
   @include hot-pof-icon('/maitrises-de-l-epopee-du-givre.html', $pof);
   @include hot-pof-icon('/missions-d-endiguement/', $pof);
   @include hot-pof-icon('/galerie-des-montures.html', $allext);
-  @include hot-pof-icon('/raptor.html', $pof-eod-soto, 1);
-  @include hot-pof-icon('/frappesol.html', $pof-eod, 1);
+  @include hot-pof-icon('/raptor.html', $allext);
+  @include hot-pof-icon('/frappesol.html', $allext);
   @include hot-pof-icon('/dracaille.html', $pof-soto, 1);
   @include hot-pof-icon('/gw2-eod/', $eod);
   @include hot-pof-icon('/armes-elevees-de-specialisation-elite-eod.html', $eod);
@@ -238,6 +238,7 @@ li.rss_item > a,
   @include hot-pof-icon('-astrales.html', $soto);
   @include hot-pof-icon('/relique-legendaire.html', $soto);
   @include hot-pof-icon('/gw2-jw/', $jw);
+  @include hot-pof-icon('/razziafelis.html', $allext);
 }
 .column-content li.media div:not(.media-object) {
   @include hot-pof-icon-content('/extension/', $allext);
@@ -358,7 +359,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/les-coeurs-a-farmer.html', $hot-pof, 1);
   @include hot-pof-icon-content('/m-o-x-pour-votre-instance.html', $hot);
   @include hot-pof-icon-content('/montures.html', $pof);
-  @include hot-pof-icon-content('/razziafelis-en-monde-contre-monde.html', $pof);
+  @include hot-pof-icon-content('/razziafelis-en-monde-contre-monde.html', $hot-pof, 1);
   @include hot-pof-icon-content('/meta-evenements-rentables/', $hot-pof, 1);
   @include hot-pof-icon-content('/vision-i-eveil/', $pof);
   @include hot-pof-icon-content('/vision-i-eveil.html', $pof);
@@ -372,8 +373,8 @@ li.rss_item > a,
   @include hot-pof-icon-content('/maitrises-de-l-epopee-du-givre.html', $pof);
   @include hot-pof-icon-content('/missions-d-endiguement/', $pof);
   @include hot-pof-icon-content('/galerie-des-montures.html', $allext);
-  @include hot-pof-icon-content('/raptor.html', $pof-eod-soto, 1);
-  @include hot-pof-icon-content('/frappesol.html', $pof-eod, 1);
+  @include hot-pof-icon-content('/raptor.html', $allext);
+  @include hot-pof-icon-content('/frappesol.html', $allext);
   @include hot-pof-icon-content('/dracaille.html', $pof-soto, 1);
   @include hot-pof-icon-content('/gw2-eod/', $eod);
   @include hot-pof-icon-content('/armes-elevees-de-specialisation-elite-eod.html', $eod);
@@ -394,4 +395,5 @@ li.rss_item > a,
   @include hot-pof-icon-content('-astrales.html', $soto);
   @include hot-pof-icon-content('/relique-legendaire.html', $soto);
   @include hot-pof-icon-content('/gw2-jw/', $jw);
+  @include hot-pof-icon-content('/razziafelis.html', $allext);
 }
