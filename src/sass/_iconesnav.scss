@@ -702,7 +702,6 @@
 	@include my-awesome-icon('/voldecume.html', 'mount-skimmer.png');
 	@include my-awesome-icon('/chacal.html', 'mount-jackal.png');
 	@include my-awesome-icon('/griffon.html', 'mount-griffon.png');
-	@include my-awesome-icon('/razziafelis.html', 'warclicone.png');
 	@include my-awesome-icon('/scaraboule.html', 'roller-beetle-map-icon-.png');
 	@include my-awesome-icon('/dracaille.html', 'iconedracaille.png');
 	@include my-awesome-icon('/comparatif-des-5-montures.html', 'pofmaitrise.png');
@@ -869,6 +868,7 @@
   @include my-awesome-icon('/gw2-jw/chroniques/', 'etoileviollette.png');
   @include my-awesome-icon('/maitrises-jw/', 'point-de-maitrise-janthir-wilds.png');
   @include my-awesome-icon('/maitrises-jw-amenagement-de-pavillon.html', 'pavillonicon.png');
+  @include my-awesome-icon('/razziafelis.html', 'warclicone.png');
   @include my-awesome-icon('/coeurs-de-renommee.html', 'coeuraniveau3.png');
   @include my-awesome-icon('/janthir-wilds-acte-1.html', 'janthirwildsact1.png');
   @include my-awesome-icon('/janthir-wilds-acte-2.html', 'janthirwildsact2.png');
@@ -904,6 +904,9 @@
   @include my-awesome-icon('#meta', 'casinoblitz.png');
   @include my-awesome-icon('#lunette', 'lunette.png');
   @include my-awesome-icon('#plonge', 'lunette.png');
+  @include my-awesome-icon('#autre', 'icone-instructeur-elementaliste.png');
+  @include my-awesome-icon('#autres', 'icone-instructeur-elementaliste.png');
+  @include my-awesome-icon('#guides', 'icone-instructeur-elementaliste.png');
 
 
 	// :hover
