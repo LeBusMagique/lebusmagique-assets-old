@@ -30,7 +30,7 @@ var jwjs = {
   phases: [
 
     { duration:  30, bgcolor: "rgb(80,122,170)", name: "" },
-    { duration:  25, bgcolor: "rgb(39,52,111)", name: "Of Mists and Monsters", chatlink: "[&BCoPAAA=]", link: "pages/extension/gw2-jw/syntri-de-janthir/metajw-brume-et-monstres.html" },
+    { duration:  25, bgcolor: "rgb(39,52,111)", name: "Of Mists and Monsters", chatlink: "[&BCoPAAA=]", link: "pages/extension/gw2-jw/syntri-de-janthir/metajw-brume-et-monstres.html", wb_key: "mists_and_monsters_titans", chest_img: "/medias/images/coffresyntrichoixduheros.png" },
     { duration:  65, bgcolor: "rgb(80,122,170)", name: "" },
     { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
   ]
@@ -43,7 +43,7 @@ var sotoaoc = {
   phases: [
 
     { duration:  60, bgcolor: "rgb(255,216,140)", name: "" },
-    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Unlocking the Wizard's Tower", chatlink: "[&BL4NAAA=]", link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/metasoto-deverrouiller-la-tour-du-sorcier.html" },
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Unlocking the Wizard's Tower", chatlink: "[&BL4NAAA=]", link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/metasoto-deverrouiller-la-tour-du-sorcier.html", chest_key: "skywatch_archipelago_heros_choice_chest", chest_img: "/medias/images/coffrearchipelchoixduheros.png" },
     { duration:  35, bgcolor: "rgb(255,216,140)", name: "" },
     { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
   ]
@@ -70,7 +70,7 @@ var sotoa = {
   type: 'soto',
   phases: [
 
-    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Defense of Amnytas", chatlink: "[&BDQOAAA=]", link: "pages/gw2-soto/amnytas/metasoto-la-defense-d-amnytas.html" },
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Defense of Amnytas", chatlink: "[&BDQOAAA=]", link: "pages/gw2-soto/amnytas/metasoto-la-defense-d-amnytas.html", chest_key: "amnytas_heros_choice_chest", chest_img: "/medias/images/coffreamnitaschoixduheros.png" },
     { duration:  95, bgcolor: "rgb(255,216,140)", name: "" },
     { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "Defense of Amnytas", class: "future" },
   ]
@@ -97,7 +97,7 @@ var eodpds = {
 
     { duration:  90, bgcolor: "rgb(236, 185, 219)", name: "" },
     { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", ac_key: "6321", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  15, bgcolor: "rgba(236, 185, 219,0.3)", name: "", class: "future" },
   ]
 };
@@ -108,7 +108,7 @@ var eodnk = {
   type: 'eod',
   phases: [
 
-    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", ac_key: "6188", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  90, bgcolor: "rgb(196, 185, 122)", name: "" },
     { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" },
   ]
@@ -121,7 +121,7 @@ var eodtse = {
   phases: [
 
     { duration:  30, bgcolor: "rgb(116, 154, 118)", name: "" },
-    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", ac_key: "6380", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  35, bgcolor: "rgb(116, 154, 118)", name: "" },
     { duration:  20, bgcolor: "rgb(77, 158, 74)", name: "Aspenwood", chatlink: "[&BNQMAAA=][&BDkNAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-assaut-du-fort-trembleforet.html" },
     { duration:  15, bgcolor: "rgba(116, 154, 118, 0.3)", name: "", class: "future" },
@@ -139,7 +139,7 @@ var eodtrdr = {
     { duration:  32, bgcolor: "rgb(0, 149, 170)", name: "Preparation", chatlink: "[&BKIMAAA=]" },
     { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
     { duration:  7, bgcolor: "rgb(0, 149, 170)", name: "Prep." },
-    { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "The Battle for the Jade Sea", chatlink: "[&BKAMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html", ac_key: "6511", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "The Battle for the Jade Sea", chatlink: "[&BKAMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html", chest_key: "dragons_end_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  5, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Prep.", class: "future" },
     { duration:  8, bgcolor: "rgb(75, 204, 225, 0.3)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html", class: "future" },
     { duration:  2, bgcolor: "rgb(0, 149, 170, 0.3)", name: "", class: "future" },
@@ -245,13 +245,13 @@ var pa2 = {
   name: "Amalgamated Gemstone 2",
   link: "en/pages/guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre",
   phases: [
-    { duration:  15, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", ac_key: "6188", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  15, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  15, bgcolor: "#6DAC2F", name: "Night Bosses", chest_key: "verdant_brink_heros_choice_chest", chest_img: "/medias/images/coffreoreeechoixduheros.png" },
-    { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", ac_key: "6380", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  20, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm (ou Drakkar)", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
     { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
     { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", ac_key: "6321", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" }
   ]
 };
@@ -539,7 +539,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -688,7 +688,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -762,7 +762,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -910,7 +910,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -987,7 +987,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -1135,7 +1135,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -1211,7 +1211,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -1359,7 +1359,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -1481,7 +1481,7 @@ var jwjs = {
   phases: [
 
     { duration:  30, bgcolor: "rgb(80,122,170)", name: "" },
-    { duration:  25, bgcolor: "rgb(39,52,111)", name: "Brûme et monstres", chatlink: "[&BCoPAAA=]", link: "pages/extension/gw2-jw/syntri-de-janthir/metajw-brume-et-monstres.html" },
+    { duration:  25, bgcolor: "rgb(39,52,111)", name: "Brûme et monstres", chatlink: "[&BCoPAAA=]", link: "pages/extension/gw2-jw/syntri-de-janthir/metajw-brume-et-monstres.html", wb_key: "mists_and_monsters_titans", chest_img: "/medias/images/coffresyntrichoixduheros.png" },
     { duration:  65, bgcolor: "rgb(80,122,170)", name: "" },
     { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
   ]
@@ -1494,7 +1494,7 @@ var sotoaoc = {
   phases: [
 
     { duration:  60, bgcolor: "rgb(255,216,140)", name: "" },
-    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Déverrouiller la Tour du sorcier", chatlink: "[&BL4NAAA=]", link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/metasoto-deverrouiller-la-tour-du-sorcier.html" },
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Déverrouiller la Tour du sorcier", chatlink: "[&BL4NAAA=]", link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/metasoto-deverrouiller-la-tour-du-sorcier.html", chest_key: "skywatch_archipelago_heros_choice_chest", chest_img: "/medias/images/coffrearchipelchoixduheros.png" },
     { duration:  35, bgcolor: "rgb(255,216,140)", name: "" },
     { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
   ]
@@ -1521,7 +1521,7 @@ var sotoa = {
   type: 'soto',
   phases: [
 
-    { duration:  25, bgcolor: "rgb(255,187,51)", name: "La défense d'Amnytas", chatlink: "[&BDQOAAA=]", link: "pages/gw2-soto/amnytas/metasoto-la-defense-d-amnytas.html" },
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "La défense d'Amnytas", chatlink: "[&BDQOAAA=]", link: "pages/gw2-soto/amnytas/metasoto-la-defense-d-amnytas.html", chest_key: "amnytas_heros_choice_chest", chest_img: "/medias/images/coffreamnitaschoixduheros.png" },
     { duration:  95, bgcolor: "rgb(255,216,140)", name: "" },
     { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "La défense d'Amnytas", class: "future" },
   ]
@@ -1548,7 +1548,7 @@ var eodpds = {
 
     { duration:  90, bgcolor: "rgb(236, 185, 219)", name: "" },
     { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Assaut étherlame", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", ac_key: "6321", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  15, bgcolor: "rgba(236, 185, 219,0.3)", name: "", class: "future" },
   ]
 };
@@ -1559,7 +1559,7 @@ var eodnk = {
   type: 'eod',
   phases: [
 
-    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", ac_key: "6188", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  90, bgcolor: "rgb(196, 185, 122)", name: "" },
     { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" },
   ]
@@ -1572,7 +1572,7 @@ var eodtse = {
   phases: [
 
     { duration:  30, bgcolor: "rgb(116, 154, 118)", name: "" },
-    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", ac_key: "6380", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  35, bgcolor: "rgb(116, 154, 118)", name: "" },
     { duration:  20, bgcolor: "rgb(77, 158, 74)", name: "Fort de Trembleforêt", chatlink: "[&BNQMAAA=][&BDkNAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-assaut-du-fort-trembleforet.html" },
     { duration:  15, bgcolor: "rgba(116, 154, 118, 0.3)", name: "", class: "future" },
@@ -1590,7 +1590,7 @@ var eodtrdr = {
     { duration:  32, bgcolor: "rgb(0, 149, 170)", name: "Préparation", chatlink: "[&BKIMAAA=]" },
     { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
     { duration:  7, bgcolor: "rgb(0, 149, 170)", name: "Prép." },
-    { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "Bataille de la Mer de Jade", chatlink: "[&BKIMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html", ac_key: "6511", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "Bataille de la Mer de Jade", chatlink: "[&BKIMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html", chest_key: "dragons_end_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  5, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Prép.", class: "future" },
     { duration:  8, bgcolor: "rgb(75, 204, 225, 0.3)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html", class: "future" },
     { duration:  2, bgcolor: "rgb(0, 149, 170, 0.3)", name: "", class: "future" },
@@ -1698,13 +1698,13 @@ var pa2 = {
   name: "Pierres amalgamées 2",
   link: "en/pages/guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre",
   phases: [
-    { duration:  15, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", ac_key: "6188", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  15, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  15, bgcolor: "#6DAC2F", name: "Canopée de nuit", chest_key: "verdant_brink_heros_choice_chest", chest_img: "/medias/images/coffreoreeechoixduheros.png" },
-    { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", ac_key: "6380", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  20, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons (ou Drakkar)", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
     { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
     { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Assaut étherlame", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", ac_key: "6321", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" }
   ]
 };
@@ -1993,7 +1993,7 @@ var pofdv = {
       type: 'soto',
       phases: [
         { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-        { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+        { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
         { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
         { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
       ]
@@ -2142,7 +2142,7 @@ var pofdv = {
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2216,7 +2216,7 @@ var pofdv = {
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2364,7 +2364,7 @@ var pofdv = {
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2441,7 +2441,7 @@ var pofdv = {
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2589,7 +2589,7 @@ var pofdv = {
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2665,7 +2665,7 @@ var pofdv = {
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2813,7 +2813,7 @@ var pofdv = {
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
