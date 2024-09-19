@@ -38,12 +38,12 @@ var jwjs = {
 
 var sotoaoc = {
   name: "Skywatch Archipelago",
-  link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/",
+  link: "pages/extension/gw2-soto/archipel-de-l-observatoire-celeste/",
   type: 'soto',
   phases: [
 
     { duration:  60, bgcolor: "rgb(255,216,140)", name: "" },
-    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Unlocking the Wizard's Tower", chatlink: "[&BL4NAAA=]", link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/metasoto-deverrouiller-la-tour-du-sorcier.html", chest_key: "skywatch_archipelago_heros_choice_chest", chest_img: "/medias/images/coffrearchipelchoixduheros.png" },
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Unlocking the Wizard's Tower", chatlink: "[&BL4NAAA=]", link: "pages/extension/gw2-soto/archipel-de-l-observatoire-celeste/metasoto-deverrouiller-la-tour-du-sorcier.html", chest_key: "skywatch_archipelago_heros_choice_chest", chest_img: "/medias/images/coffrearchipelchoixduheros.png" },
     { duration:  35, bgcolor: "rgb(255,216,140)", name: "" },
     { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
   ]
@@ -51,28 +51,41 @@ var sotoaoc = {
 
 var sototds = {
   name: "Wizard's Tower",
-  link: "pages/gw2-soto/la-tour-du-sorcier/",
+  link: "pages/extension/gw2-soto/la-tour-du-sorcier/",
   type: 'soto',
   phases: [
 
-    { duration:  20, bgcolor: "rgb(255,187,51)", name: "Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
+    { duration:  20, bgcolor: "rgb(255,187,51)", name: "Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/extension/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
     { duration:  40, bgcolor: "rgb(255,216,140)", name: "" },
-    { duration:  40, bgcolor: "rgb(255,187,51)", name: "Target Practice", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
-    { duration:  15, bgcolor: "rgb(255,187,51)", name: "Target Practice & Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
-    { duration:  5, bgcolor: "rgb(255,187,51)", name: "Fly", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
+    { duration:  40, bgcolor: "rgb(255,187,51)", name: "Target Practice", chatlink: "[&BB8OAAA=]", link: "pages/extension/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
+    { duration:  15, bgcolor: "rgb(255,187,51)", name: "Target Practice & Fly by Night", chatlink: "[&BLUNAAA=]", link: "pages/extension/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
+    { duration:  5, bgcolor: "rgb(255,187,51)", name: "Fly", link: "pages/extension/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
     { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "Fly by Night", class: "future" },
   ]
 };
 
 var sotoa = {
   name: "Amnytas",
-  link: "pages/gw2-soto/amnytas/",
+  link: "pages/extension/gw2-soto/amnytas/",
   type: 'soto',
   phases: [
 
-    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Defense of Amnytas", chatlink: "[&BDQOAAA=]", link: "pages/gw2-soto/amnytas/metasoto-la-defense-d-amnytas.html", chest_key: "amnytas_heros_choice_chest", chest_img: "/medias/images/coffreamnitaschoixduheros.png" },
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Defense of Amnytas", chatlink: "[&BDQOAAA=]", link: "pages/extension/gw2-soto/amnytas/metasoto-la-defense-d-amnytas.html", chest_key: "amnytas_heros_choice_chest", chest_img: "/medias/images/coffreamnitaschoixduheros.png" },
     { duration:  95, bgcolor: "rgb(255,216,140)", name: "" },
     { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "Defense of Amnytas", class: "future" },
+  ]
+};
+
+var soton = {
+  name: "Inner Nayos",
+  link: "pages/extension/gw2-soto/nayos-interieur/",
+  type: 'soto',
+  phases: [
+
+    { duration:  25, bgcolor: "rgb(127,100,158)", name: "The Road to Heitor (No timer, Complete 20 events, ∞)", chatlink: "[&BGYOAAA=]", link: "pages/extension/gw2-soto/nayos-interieur/metasoto-chemin-vers-heitor.html", chest_key: "inner_nayos_heros_choice_chest", chest_img: "/medias/images/coffreinnerchoixduheros.png" },
+    { duration:  25, bgcolor: "rgb(90,33,44)", name: "The Fangs That Gnash (No timer, Need The Road to Heitor completed)", chatlink: "[&BHYOAAA=]", link: "pages/extension/gw2-soto/environs-de-nyedra/metasoto-les-crocs-qui-grincent.html", chest_key: "inner_nayos_heros_choice_chest", chest_img: "/medias/images/coffreinnerchoixduheros.png" },
+    { duration:  70, bgcolor: "rgb(127,34,21)", name: "Into the Spider's Lair (No timer, Need The Fangs That Gnash completed)", chatlink: "[&BHYOAAA=]", link: "pages/extension/gw2-soto/nayos-interieur-citadelle-de-zakiros/metasoto-dans-l-antre-de-l-araignee.html", chest_key: "citadel_of_zakiros_heros_choice_chest", chest_img: "/medias/images/coffreinnerchoixduheros.png" },
+    { duration:  15, bgcolor: "rgba(127,100,158,0.3)", name: "", class: "future" },
   ]
 };
 
@@ -91,58 +104,69 @@ var vanillas1cm = {
 
 var eodpds = {
   name: "Seitung province",
-  link: "pages/gw2-eod/province-de-seitung/",
+  link: "pages/extension/gw2-eod/province-de-seitung/",
   type: 'eod',
   phases: [
 
     { duration:  90, bgcolor: "rgb(236, 185, 219)", name: "" },
-    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/extension/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/extension/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  15, bgcolor: "rgba(236, 185, 219,0.3)", name: "", class: "future" },
   ]
 };
 
 var eodnk = {
   name: "New Kaineng City",
-  link: "pages/gw2-eod/neo-kaineng/",
+  link: "pages/extension/gw2-eod/neo-kaineng/",
   type: 'eod',
   phases: [
 
-    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/extension/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  90, bgcolor: "rgb(196, 185, 122)", name: "" },
-    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" },
+    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/extension/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" },
   ]
 };
 
 var eodtse = {
   name: "The Echovald wilds",
-  link: "pages/gw2-eod/terres-sauvages-d-echovald/",
+  link: "pages/extension/gw2-eod/terres-sauvages-d-echovald/",
   type: 'eod',
   phases: [
 
     { duration:  30, bgcolor: "rgb(116, 154, 118)", name: "" },
-    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/extension/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  35, bgcolor: "rgb(116, 154, 118)", name: "" },
-    { duration:  20, bgcolor: "rgb(77, 158, 74)", name: "Aspenwood", chatlink: "[&BNQMAAA=][&BDkNAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-assaut-du-fort-trembleforet.html" },
+    { duration:  20, bgcolor: "rgb(77, 158, 74)", name: "Aspenwood", chatlink: "[&BNQMAAA=][&BDkNAAA=]", link: "pages/extension/gw2-eod/terres-sauvages-d-echovald/metaeod-assaut-du-fort-trembleforet.html" },
     { duration:  15, bgcolor: "rgba(116, 154, 118, 0.3)", name: "", class: "future" },
   ]
 };
 
 var eodtrdr = {
   name: "Dragon's End",
-  link: "pages/gw2-eod/trepas-du-dragon/",
+  link: "pages/extension/gw2-eod/trepas-du-dragon/",
   type: 'eod',
   phases: [
 
     { duration:  5, bgcolor: "rgb(0, 149, 170)", name: "Prep." },
-    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/extension/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
     { duration:  32, bgcolor: "rgb(0, 149, 170)", name: "Preparation", chatlink: "[&BKIMAAA=]" },
-    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/extension/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
     { duration:  7, bgcolor: "rgb(0, 149, 170)", name: "Prep." },
-    { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "The Battle for the Jade Sea", chatlink: "[&BKAMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html", chest_key: "dragons_end_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "The Battle for the Jade Sea", chatlink: "[&BKAMAAA=]", link: "pages/extension/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html", chest_key: "dragons_end_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  5, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Prep.", class: "future" },
-    { duration:  8, bgcolor: "rgb(75, 204, 225, 0.3)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html", class: "future" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225, 0.3)", name: "Jade Maw", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/extension/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html", class: "future" },
     { duration:  2, bgcolor: "rgb(0, 149, 170, 0.3)", name: "", class: "future" },
+  ]
+};
+
+var eodfg = {
+  name: "Gyala delve",
+  link: "pages/extension/gw2-eod/fosse-de-gyala/",
+  type: 'eod',
+  phases: [
+
+    { duration:  120, bgcolor: "rgb(42,147,47)", name: "The Jade Crisis (No timer,∞)", chatlink: "[&BKoNAAA=]", link: "pages/extension/gw2-eod/fosse-de-gyala/fosse-de-gyala-meta-evenement.html", chest_key: "gyala_delve_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  15, bgcolor: "rgba(42,147,47,0.3)", name: "", class: "future" },
   ]
 };
 
@@ -179,12 +203,12 @@ var odn2 = {
 
 var odn = {
   name: "Eye of the North - Champion",
-  link: "en/pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
+  link: "en/pages/extension/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
   type: 'givre',
   phases: [
 
     { duration:  60, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
-    { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm", chatlink: "[&BAkMAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
     { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
     { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "", class: "future" },
   ]
@@ -192,32 +216,32 @@ var odn = {
 
 var fdb = {
   name: "Bjora Marches",
-  link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/",
+  link: "en/pages/extension/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/",
   type: 'givre',
   phases: [
 
-    { duration:  20, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
+    { duration:  20, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
     { duration:  45, bgcolor: "rgb(169,226,243)", name: "" },
-    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
     { duration:  5, bgcolor: "rgb(169,226,243)", name: "" },
-    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
+    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Storms of Winter", chatlink: "[&BCAMAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
     { duration:  15, bgcolor: "rgba(129,247,243,0.3)", name: "", chatlink: "", link: "", class: "future" },
   ]
 };
 
 var cku = {
   name: "Grothmar Valley - Vault of the Khan-Ur",
-  link: "en/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/",
+  link: "en/pages/extension/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/",
   type: 'givre',
   phases: [
     { duration:  10, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  15, bgcolor: "rgb(142,81,24)", name: "Ceremony of the Sacred Flame (Flame Legion Key)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#effigie" },
+    { duration:  15, bgcolor: "rgb(142,81,24)", name: "Ceremony of the Sacred Flame (Flame Legion Key)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#effigie" },
     { duration:  13, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  20, bgcolor: "rgb(59,72,91)", name: "Doomlore Shrine (Ash Legion Key)", chatlink: "[&BA4MAAA=][&BAUMAAA=][&BAEMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#sanctuaire" },
+    { duration:  20, bgcolor: "rgb(59,72,91)", name: "Doomlore Shrine (Ash Legion Key)", chatlink: "[&BA4MAAA=][&BAUMAAA=][&BAEMAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#sanctuaire" },
     { duration:  7, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  18, bgcolor: "rgb(169,51,21)", name: "Ooze Pit (Blood Legion Key)", chatlink: "[&BPgLAAA=][&BP0LAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#fosse" },
+    { duration:  18, bgcolor: "rgb(169,51,21)", name: "Ooze Pit (Blood Legion Key)", chatlink: "[&BPgLAAA=][&BP0LAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#fosse" },
     { duration:  17, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  15, bgcolor: "rgb(91,62,86)", name: "Metal Concert (Iron Legion Key)", chatlink: "[&BPgLAAA=][&BBkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#concert" },
+    { duration:  15, bgcolor: "rgb(91,62,86)", name: "Metal Concert (Iron Legion Key)", chatlink: "[&BPgLAAA=][&BBkMAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#concert" },
     { duration:  5, bgcolor: "rgb(67,46,19)", name: "" },
     { duration:  10, bgcolor: "rgba(67,46,19,0.3)", name: "", class: "future" },
     { duration:  5, bgcolor: "rgba(142,81,24,0.3)", name: "Ceremony", class: "future" }
@@ -228,15 +252,15 @@ var pa = {
   link: "en/pages/guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre",
   phases: [
     { duration:  5, bgcolor: "rgb(61,86,110)", name: "" },
-    { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino Blitz", chatlink: "[&BLsKAAA=]", link: "en/pages/gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_key: "crystal_oasis_heros_choice_chest", chest_img: "/medias/images/coffreoasischoixduheros.png" },
+    { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino Blitz", chatlink: "[&BLsKAAA=]", link: "en/pages/extension/gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_key: "crystal_oasis_heros_choice_chest", chest_img: "/medias/images/coffreoasischoixduheros.png" },
     { duration:   5, bgcolor: "#ffbdbd", name: "Prep" },
-    { duration:  20, bgcolor: "#f99", name: "Chak Gerent", chatlink: "[&BPUHAAA=]", link: "en/pages/gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html", chest_key: "tangled_depths_heros_choice_chest", chest_img: "/medias/images/coffrebprofchoixduheros.png" },
+    { duration:  20, bgcolor: "#f99", name: "Chak Gerent", chatlink: "[&BPUHAAA=]", link: "en/pages/extension/gw2-hot/profondeurs-verdoyantes/le-regent-chak.html", chest_key: "tangled_depths_heros_choice_chest", chest_img: "/medias/images/coffrebprofchoixduheros.png" },
     { duration:  10, bgcolor: "rgb(166,107,190)", name: "" },
-    { duration:  10, bgcolor: "rgb(73,34,88)", name: "Forged with Fire", chatlink: "[&BEoKAAA=]", link: "en/pages/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
-    { duration:  10, bgcolor: "#EAB700", name: "Octovine", chatlink: "[&BMYHAAA=]", link: "en/pages/gw2-heart-of-thorns/bassin-aurique/bassin-aurique-guide.html", chest_key: "auric_basin_heros_choice_chest", chest_img: "/medias/images/coffrebassinchoixduheros.png" },
+    { duration:  10, bgcolor: "rgb(73,34,88)", name: "Forged with Fire", chatlink: "[&BEoKAAA=]", link: "en/pages/extension/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  10, bgcolor: "#EAB700", name: "Octovine", chatlink: "[&BMYHAAA=]", link: "en/pages/extension/gw2-hot/bassin-aurique/bassin-aurique-guide.html", chest_key: "auric_basin_heros_choice_chest", chest_img: "/medias/images/coffrebassinchoixduheros.png" },
     { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-    { duration:  20, bgcolor: "rgb(173,41,13)", name: "Junundu Rising", chatlink: "[&BMEKAAA=]", link: "en/pages/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
-    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Doppelganger", chatlink: "[&BFMKAAA=]", link: "en/pages/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_key: "elon_riverlands_heros_choice_chest", chest_img: "/medias/images/coffreelonchoixduheros.png" },
+    { duration:  20, bgcolor: "rgb(173,41,13)", name: "Junundu Rising", chatlink: "[&BMEKAAA=]", link: "en/pages/extension/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Doppelganger", chatlink: "[&BFMKAAA=]", link: "en/pages/extension/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_key: "elon_riverlands_heros_choice_chest", chest_img: "/medias/images/coffreelonchoixduheros.png" },
     { duration:  5, bgcolor: "rgba(61,86,110,0.3)", name: "", class: "future" },
     { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
   ]
@@ -245,20 +269,20 @@ var pa2 = {
   name: "Amalgamated Gemstone 2",
   link: "en/pages/guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre",
   phases: [
-    { duration:  15, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  15, bgcolor: "rgb(141, 132, 72)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/extension/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  15, bgcolor: "#6DAC2F", name: "Night Bosses", chest_key: "verdant_brink_heros_choice_chest", chest_img: "/medias/images/coffreoreeechoixduheros.png" },
-    { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
-    { duration:  20, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm (ou Drakkar)", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
-    { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
-    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
-    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" }
+    { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Gang war", chatlink: "[&BMwMAAA=]", link: "pages/extension/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  20, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Dragonstorm (ou Drakkar)", chatlink: "[&BAkMAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Aetherblade assault", chatlink: "[&BGUNAAA=]", link: "pages/extension/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/extension/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Kaineng Blackout", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/extension/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" }
   ]
 };
 
  var vb = {
    name: "Verdant Brink",
-   link: "en/pages/gw2-heart-of-thorns/oree-d-emeraude/",
+   link: "en/pages/extension/gw2-hot/oree-d-emeraude/",
    type: 'hot',
    phases: [
      { duration:  10, bgcolor: "#84C147", name: "" },
@@ -272,12 +296,12 @@ var pa2 = {
 
  var ab = {
    name: "Auric Basin",
-   link: "en/pages/gw2-heart-of-thorns/bassin-aurique/",
+   link: "en/pages/extension/gw2-hot/bassin-aurique/",
    type: 'hot',
    phases: [
      { duration:  45, bgcolor: "#FFE37F", name: "" },
      { duration:  15, bgcolor: "#FFD53D", name: "Challenges", chatlink: "[&BMYHAAA=]" },
-     { duration:  20, bgcolor: "#EAB700", name: "Octovine", chatlink: "[&BMYHAAA=]", link: "en/pages/gw2-heart-of-thorns/bassin-aurique/bassin-aurique-guide.html", chest_key: "auric_basin_heros_choice_chest", chest_img: "/medias/images/coffrebassinchoixduheros.png" },
+     { duration:  20, bgcolor: "#EAB700", name: "Octovine", chatlink: "[&BMYHAAA=]", link: "en/pages/extension/gw2-hot/bassin-aurique/bassin-aurique-guide.html", chest_key: "auric_basin_heros_choice_chest", chest_img: "/medias/images/coffrebassinchoixduheros.png" },
      { duration:  10, bgcolor: "#FFF1C1", name: "Reset" },
      { duration:  30, bgcolor: "#FFE37F", name: "Pylons" },
  		{ duration:  15, bgcolor: "rgba(255,227,127,0.3)", name: "Pylons", class: "future" }
@@ -286,12 +310,12 @@ var pa2 = {
 
  var td = {
    name: "Tangled Depths",
-   link: "en/pages/gw2-heart-of-thorns/profondeurs-verdoyantes/",
+   link: "en/pages/extension/gw2-hot/profondeurs-verdoyantes/",
    type: 'hot',
    phases: [
      { duration:  25, bgcolor: "#FFD7D7", name: "" },
      { duration:   5, bgcolor: "#ffbdbd", name: "Prep" },
-     { duration:  20, bgcolor: "#f99", name: "Chak Gerent", chatlink: "[&BPUHAAA=]", link: "en/pages/gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html", chest_key: "tangled_depths_heros_choice_chest", chest_img: "/medias/images/coffrebprofchoixduheros.png" },
+     { duration:  20, bgcolor: "#f99", name: "Chak Gerent", chatlink: "[&BPUHAAA=]", link: "en/pages/extension/gw2-hot/profondeurs-verdoyantes/le-regent-chak.html", chest_key: "tangled_depths_heros_choice_chest", chest_img: "/medias/images/coffrebprofchoixduheros.png" },
      { duration:  70, bgcolor: "#FFD7D7", name: "Help the Outposts" },
  		{ duration:  15, bgcolor: "rgba(255,215,215,0.3)", name: "Help the Outposts", class: "future" }
    ]
@@ -299,11 +323,11 @@ var pa2 = {
 
  var ds = {
    name: "Dragon's Stand",
-   link: "en/pages/gw2-heart-of-thorns/repli-du-dragon/",
+   link: "en/pages/extension/gw2-hot/repli-du-dragon/",
    type: 'hot',
    phases: [
      { duration:  90, bgcolor: "linear-gradient(90deg, #bfbbdd, #cfcce6)", name: "" },
-     { duration:  30, bgcolor: "linear-gradient(90deg, #9f99cc, #afaad5)", name: "Start", chatlink: "[&BBAIAAA=]", link: "en/pages/gw2-heart-of-thorns/repli-du-dragon/meta-la-bouche-de-mordremoth.html", chest_key: "dragons_stand_heros_choice_chest", chest_img: "/medias/images/coffrereplichoixduheros.png" },
+     { duration:  30, bgcolor: "linear-gradient(90deg, #9f99cc, #afaad5)", name: "Start", chatlink: "[&BBAIAAA=]", link: "en/pages/extension/gw2-hot/repli-du-dragon/meta-la-bouche-de-mordremoth.html", chest_key: "dragons_stand_heros_choice_chest", chest_img: "/medias/images/coffrereplichoixduheros.png" },
  		{ duration:  15, bgcolor: "linear-gradient(90deg, rgba(175,170,213,0.3), rgba(191,187,221,0.3))", name: "", class: "future" }
    ]
  };
@@ -359,7 +383,7 @@ var pa2 = {
 
  var ld = {
    name: "Lake Doric",
-   link: "en/pages/gw2-heart-of-thorns/lac-doric/",
+   link: "en/pages/extension/gw2-hot/lac-doric/",
    type: 's3',
    phases: [
      { duration:  30, bgcolor: "rgb(240,156, 86)", name: "" },
@@ -373,11 +397,11 @@ var pa2 = {
   var pofoc = {
    name: "Crystal Oasis",
    img: "/medias/images/coffreoasischoixduheros.png",
-   link: "en/pages/gw2-pof/oasis-de-cristal/",
+   link: "en/pages/extension/gw2-pof/oasis-de-cristal/",
    type: 'pof',
    phases: [
      { duration:  5, bgcolor: "rgb(61,86,110)", name: "" },
-     { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino Blitz", chatlink: "[&BLsKAAA=]", link: "en/pages/gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_key: "crystal_oasis_heros_choice_chest", chest_img: "/medias/images/coffreoasischoixduheros.png" },
+     { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino Blitz", chatlink: "[&BLsKAAA=]", link: "en/pages/extension/gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_key: "crystal_oasis_heros_choice_chest", chest_img: "/medias/images/coffreoasischoixduheros.png" },
      { duration:  95, bgcolor: "rgb(61,86,110)", name: "" },
      { duration:  5, bgcolor: "rgba(61,86,110,0.3)", name: "", class: "future" },
      { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
@@ -386,11 +410,11 @@ var pa2 = {
 
  var pofht = {
    name: "Desert Highlands",
-   link: "en/pages/gw2-pof/hautes-terres-du-desert/",
+   link: "en/pages/extension/gw2-pof/hautes-terres-du-desert/",
    type: 'pof',
    phases: [
      { duration:  60, bgcolor: "rgb(203,208,211)", name: "" },
-     { duration:  20, bgcolor: "rgb(127,140,141)", name: "Buried Treasure", link: "en/pages/gw2-pof/hautes-terres-du-desert/metapof-tresor-enfoui.html" },
+     { duration:  20, bgcolor: "rgb(127,140,141)", name: "Buried Treasure", link: "en/pages/extension/gw2-pof/hautes-terres-du-desert/metapof-tresor-enfoui.html" },
      { duration:  40, bgcolor: "rgb(203,208,211)", name: "" },
      { duration:  15, bgcolor: "rgba(203,208,211,0.3)", name: "", class: "future" }
    ]
@@ -399,13 +423,13 @@ var pa2 = {
  var pofre = {
   name: "Elon Riverlands",
   img: "/medias/images/coffreelonchoixduheros.png",
-  link: "en/pages/gw2-pof/rives-de-l-elon/",
+  link: "en/pages/extension/gw2-pof/rives-de-l-elon/",
   type: 'pof',
   phases: [
     { duration:  90, bgcolor: "rgb(240,128,128)", name: "" },
-    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Path of Ascension", chatlink: "[&BFMKAAA=]", link: "en/pages/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
+    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Path of Ascension", chatlink: "[&BFMKAAA=]", link: "en/pages/extension/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
     { duration:  10, bgcolor: "rgb(240,128,128)", name: "" },
-    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Doppelganger", chatlink: "[&BFMKAAA=]", link: "en/pages/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_key: "elon_riverlands_heros_choice_chest", chest_img: "/medias/images/coffreelonchoixduheros.png" },
+    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Doppelganger", chatlink: "[&BFMKAAA=]", link: "en/pages/extension/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_key: "elon_riverlands_heros_choice_chest", chest_img: "/medias/images/coffreelonchoixduheros.png" },
     { duration:  15, bgcolor: "rgba(240,128,128,0.3)", name: "", class: "future" }
   ]
 };
@@ -413,15 +437,15 @@ var pa2 = {
 var pofd = {
  name: "The Desolation",
  img: "/medias/images/coffredesolationchoixduheros.png",
- link: "en/pages/gw2-pof/la-desolation/",
+ link: "en/pages/extension/gw2-pof/la-desolation/",
  type: 'pof',
  phases: [
    { duration:  30, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Junundu Rising", chatlink: "[&BMEKAAA=]", link: "en/pages/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Junundu Rising", chatlink: "[&BMEKAAA=]", link: "en/pages/extension/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(120,67,56)", name: "Maws of Torment", chatlink: "[&BKMKAAA=]", link: "en/pages/gw2-pof/la-desolation/metapof-les-gueules-du-tourment.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+   { duration:  20, bgcolor: "rgb(120,67,56)", name: "Maws of Torment", chatlink: "[&BKMKAAA=]", link: "en/pages/extension/gw2-pof/la-desolation/metapof-les-gueules-du-tourment.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Junundu Rising", chatlink: "[&BMEKAAA=]", link: "en/pages/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Junundu Rising", chatlink: "[&BMEKAAA=]", link: "en/pages/extension/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
    { duration:  15, bgcolor: "rgba(240,178,122,0.3)", name: "", class: "future" }
  ]
@@ -430,13 +454,13 @@ var pofd = {
 var pofdv = {
   name: "Domain of Vabbi",
   img: "/medias/images/coffrevabbichoixduheros.png",
-  link: "en/pages/gw2-pof/domaine-de-vabbi/",
+  link: "en/pages/extension/gw2-pof/domaine-de-vabbi/",
   type: 'pof',
   phases: [
-    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forged with Fire", chatlink: "[&BEoKAAA=]", link: "en/pages/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forged with Fire", chatlink: "[&BEoKAAA=]", link: "en/pages/extension/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
     { duration:  15, bgcolor: "rgb(166,107,190)", name: "" },
-    { duration:  30, bgcolor: "rgb(142,68,173)", name: "Serpents' Ire", chatlink: "[&BHQKAAA=]", link: "en/pages/gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
-    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forged with Fire", chatlink: "[&BEoKAAA=]", link: "en/pages/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  30, bgcolor: "rgb(142,68,173)", name: "Serpents' Ire", chatlink: "[&BHQKAAA=]", link: "en/pages/extension/gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forged with Fire", chatlink: "[&BEoKAAA=]", link: "en/pages/extension/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
     { duration:  45, bgcolor: "rgb(166,107,190)", name: "" },
     { duration:  15, bgcolor: "rgba(73,34,88,0.3)", name: "Forged with Fire", class: "future" }
   ]
@@ -444,14 +468,14 @@ var pofdv = {
 
  var pofdi = {
    name: "Domain of Istan",
-   link: "en/pages/gw2-pof/domaine-d-istan/",
+   link: "en/pages/extension/gw2-pof/domaine-d-istan/",
    type: 's4',
    phases: [
      { duration:  10, bgcolor: "#6b5a2a", name: "Palawadan" },
      { duration:  15, bgcolor: "#b3a16d", name: "Night" },
      { duration:  5, bgcolor: "linear-gradient( 90deg, #b3a16d, #bfa324 )", name: "Dawn" },
-     { duration:  70, bgcolor: "#bfa324", name: "Great Hall (every 15 minutes after completion)", link: "en/pages/gw2-pof/domaine-d-istan/meta-grand-salle-du-croissant-mordant.html" },
-     { duration:  20, bgcolor: "#6b5a2a", name: "Palawadan", link: "en/pages/gw2-pof/domaine-d-istan/meta-palawadan.html" },
+     { duration:  70, bgcolor: "#bfa324", name: "Great Hall (every 15 minutes after completion)", link: "en/pages/extension/gw2-pof/domaine-d-istan/meta-grand-salle-du-croissant-mordant.html" },
+     { duration:  20, bgcolor: "#6b5a2a", name: "Palawadan", link: "en/pages/extension/gw2-pof/domaine-d-istan/meta-palawadan.html" },
      { duration:  10, bgcolor: "rgba(107,90,42,0.3)", name: "Palawadan", class: "future" },
      { duration:  5, bgcolor: "rgba(179,161,109,0.3)", name: "Night", class: "future" }
    ]
@@ -506,12 +530,12 @@ var pofdv = {
  };
  var pofpj = {
      name: "Jahai Bluffs",
-     link: "en/pages/gw2-pof/promontoire-de-jahai/",
+     link: "en/pages/extension/gw2-pof/promontoire-de-jahai/",
  	type: 's4',
        phases: [
             { duration:  60, bgcolor: "rgb(166,107,190)", name: "" },
-            { duration:  15, bgcolor: "rgb(155,80,186)", name: "Escorts", link: "en/pages/gw2-pof/promontoire-de-jahai/metapof-proie-dangereuse.html#vrad" },
-            { duration:  15, bgcolor: "rgb(142,68,173)", name: "Death-Branded Shatterer", link: "en/pages/gw2-pof/promontoire-de-jahai/metapof-proie-dangereuse.html#destructeur" },
+            { duration:  15, bgcolor: "rgb(155,80,186)", name: "Escorts", link: "en/pages/extension/gw2-pof/promontoire-de-jahai/metapof-proie-dangereuse.html#vrad" },
+            { duration:  15, bgcolor: "rgb(142,68,173)", name: "Death-Branded Shatterer", link: "en/pages/extension/gw2-pof/promontoire-de-jahai/metapof-proie-dangereuse.html#destructeur" },
             { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
             { duration:  15, bgcolor: "rgba(166,107,190,0.3)", name: "", class: "future" }
         ]
@@ -519,13 +543,13 @@ var pofdv = {
 
  var pofpct = {
      name: "Thunderhead Peaks",
-     link: "en/pages/gw2-pof/pics-de-chef-tonnerre/",
+     link: "en/pages/extension/gw2-pof/pics-de-chef-tonnerre/",
  	type: 's4',
        phases: [
             { duration:  45, bgcolor: "rgb(202,202,202)", name: "Mist rift attack" },
- 		        { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "The Oil Floes", link: "en/pages/gw2-pof/pics-de-chef-tonnerre/flaques-d-huiles.html" },
+ 		        { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "The Oil Floes", link: "en/pages/extension/gw2-pof/pics-de-chef-tonnerre/flaques-d-huiles.html" },
             { duration:  45, bgcolor: "rgb(202,202,202)", name: "Mist rift attack" },
-            { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Thunderhead Keep", link: "en/pages/gw2-pof/pics-de-chef-tonnerre/donjon-de-chef-tonnerre.html" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Thunderhead Keep", link: "en/pages/extension/gw2-pof/pics-de-chef-tonnerre/donjon-de-chef-tonnerre.html" },
             { duration:  15, bgcolor: "rgba(202,202,202,0.3)", name: "Mist rift attack", class: "future" }
         ]
  };
@@ -535,11 +559,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 0:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -610,7 +634,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 2:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  120, bgcolor: "rgb(255,216,140)", name: "Prochaines convergences dans 2h30..." },
@@ -684,11 +708,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 4:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -758,11 +782,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 6:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -834,7 +858,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 8:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  120, bgcolor: "rgb(255,216,140)", name: "Next convergences in 2h30..." },
@@ -906,11 +930,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 10:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -983,11 +1007,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 12:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -1058,7 +1082,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 14:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  120, bgcolor: "rgb(255,216,140)", name: "Next convergences in 2h30..." },
@@ -1131,11 +1155,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 16:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -1207,11 +1231,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 18:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -1283,7 +1307,7 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 20:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  120, bgcolor: "rgb(255,216,140)", name: "Next convergences in 2h30..." },
@@ -1355,11 +1379,11 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     case 22:
       window["conv"] = {
         name: "Convergences",
-        link: "en/pages/gw2-soto/convergences/",
+        link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "en/pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -1489,12 +1513,12 @@ var jwjs = {
 
 var sotoaoc = {
   name: "Archipel de l'observatoire céleste",
-  link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/",
+  link: "pages/extension/gw2-soto/archipel-de-l-observatoire-celeste/",
   type: 'soto',
   phases: [
 
     { duration:  60, bgcolor: "rgb(255,216,140)", name: "" },
-    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Déverrouiller la Tour du sorcier", chatlink: "[&BL4NAAA=]", link: "pages/gw2-soto/archipel-de-l-observatoire-celeste/metasoto-deverrouiller-la-tour-du-sorcier.html", chest_key: "skywatch_archipelago_heros_choice_chest", chest_img: "/medias/images/coffrearchipelchoixduheros.png" },
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "Déverrouiller la Tour du sorcier", chatlink: "[&BL4NAAA=]", link: "pages/extension/gw2-soto/archipel-de-l-observatoire-celeste/metasoto-deverrouiller-la-tour-du-sorcier.html", chest_key: "skywatch_archipelago_heros_choice_chest", chest_img: "/medias/images/coffrearchipelchoixduheros.png" },
     { duration:  35, bgcolor: "rgb(255,216,140)", name: "" },
     { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
   ]
@@ -1502,28 +1526,41 @@ var sotoaoc = {
 
 var sototds = {
   name: "Tour du sorcier",
-  link: "pages/gw2-soto/la-tour-du-sorcier/",
+  link: "pages/extension/gw2-soto/la-tour-du-sorcier/",
   type: 'soto',
   phases: [
 
-    { duration:  20, bgcolor: "rgb(255,187,51)", name: "Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
+    { duration:  20, bgcolor: "rgb(255,187,51)", name: "Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/extension/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
     { duration:  40, bgcolor: "rgb(255,216,140)", name: "" },
-    { duration:  40, bgcolor: "rgb(255,187,51)", name: "Cible de dracaille", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
-    { duration:  15, bgcolor: "rgb(255,187,51)", name: "Cible & Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
-    { duration:  5, bgcolor: "rgb(255,187,51)", name: "V", link: "pages/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
+    { duration:  40, bgcolor: "rgb(255,187,51)", name: "Cible de dracaille", chatlink: "[&BB8OAAA=]", link: "pages/extension/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
+    { duration:  15, bgcolor: "rgb(255,187,51)", name: "Cible & Vol de nuit", chatlink: "[&BLUNAAA=]", link: "pages/extension/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
+    { duration:  5, bgcolor: "rgb(255,187,51)", name: "V", link: "pages/extension/gw2-soto/la-tour-du-sorcier/la-tour-du-sorcier-succes-d-exploration.html#aventures" },
     { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "Vol de nuit", class: "future" },
   ]
 };
 
 var sotoa = {
   name: "Amnytas",
-  link: "pages/gw2-soto/amnytas/",
+  link: "pages/extension/gw2-soto/amnytas/",
   type: 'soto',
   phases: [
 
-    { duration:  25, bgcolor: "rgb(255,187,51)", name: "La défense d'Amnytas", chatlink: "[&BDQOAAA=]", link: "pages/gw2-soto/amnytas/metasoto-la-defense-d-amnytas.html", chest_key: "amnytas_heros_choice_chest", chest_img: "/medias/images/coffreamnitaschoixduheros.png" },
+    { duration:  25, bgcolor: "rgb(255,187,51)", name: "La défense d'Amnytas", chatlink: "[&BDQOAAA=]", link: "pages/extension/gw2-soto/amnytas/metasoto-la-defense-d-amnytas.html", chest_key: "amnytas_heros_choice_chest", chest_img: "/medias/images/coffreamnitaschoixduheros.png" },
     { duration:  95, bgcolor: "rgb(255,216,140)", name: "" },
     { duration:  15, bgcolor: "rgba(255,187,51,0.3)", name: "La défense d'Amnytas", class: "future" },
+  ]
+};
+
+var soton = {
+  name: "Nayos intérieur",
+  link: "pages/extension/gw2-soto/nayos-interieur/",
+  type: 'soto',
+  phases: [
+
+    { duration:  25, bgcolor: "rgb(127,100,158)", name: "Chemin vers Heitor (Sans timer, Complétez 20 événements, ∞)", chatlink: "[&BGYOAAA=]", link: "pages/extension/gw2-soto/nayos-interieur/metasoto-chemin-vers-heitor.html", chest_key: "inner_nayos_heros_choice_chest", chest_img: "/medias/images/coffreinnerchoixduheros.png" },
+    { duration:  25, bgcolor: "rgb(90,33,44)", name: "Les crocs qui grincent (Sans timer, Complétez Chemin vers Heitor)", chatlink: "[&BHYOAAA=]", link: "pages/extension/gw2-soto/environs-de-nyedra/metasoto-les-crocs-qui-grincent.html", chest_key: "inner_nayos_heros_choice_chest", chest_img: "/medias/images/coffreinnerchoixduheros.png" },
+    { duration:  70, bgcolor: "rgb(127,34,21)", name: "Dans l'antre de l'araignée (Sans timer, Complétez Les crocs qui grincent)", chatlink: "[&BHYOAAA=]", link: "pages/extension/gw2-soto/nayos-interieur-citadelle-de-zakiros/metasoto-dans-l-antre-de-l-araignee.html", chest_key: "citadel_of_zakiros_heros_choice_chest", chest_img: "/medias/images/coffreinnerchoixduheros.png" },
+    { duration:  15, bgcolor: "rgba(127,100,158,0.3)", name: "", class: "future" },
   ]
 };
 
@@ -1542,58 +1579,69 @@ var vanillas1cm = {
 
 var eodpds = {
   name: "Province de Seitung",
-  link: "pages/gw2-eod/province-de-seitung/",
+  link: "pages/extension/gw2-eod/province-de-seitung/",
   type: 'eod',
   phases: [
 
     { duration:  90, bgcolor: "rgb(236, 185, 219)", name: "" },
-    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Assaut étherlame", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Assaut étherlame", chatlink: "[&BGUNAAA=]", link: "pages/extension/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/extension/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  15, bgcolor: "rgba(236, 185, 219,0.3)", name: "", class: "future" },
   ]
 };
 
 var eodnk = {
   name: "Néo-Kaineng",
-  link: "pages/gw2-eod/neo-kaineng/",
+  link: "pages/extension/gw2-eod/neo-kaineng/",
   type: 'eod',
   phases: [
 
-    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  30, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/extension/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  90, bgcolor: "rgb(196, 185, 122)", name: "" },
-    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" },
+    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/extension/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" },
   ]
 };
 
 var eodtse = {
   name: "Terres sauvages d\'Echovald",
-  link: "pages/gw2-eod/terres-sauvages-d-echovald/",
+  link: "pages/extension/gw2-eod/terres-sauvages-d-echovald/",
   type: 'eod',
   phases: [
 
     { duration:  30, bgcolor: "rgb(116, 154, 118)", name: "" },
-    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  35, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/extension/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  35, bgcolor: "rgb(116, 154, 118)", name: "" },
-    { duration:  20, bgcolor: "rgb(77, 158, 74)", name: "Fort de Trembleforêt", chatlink: "[&BNQMAAA=][&BDkNAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-assaut-du-fort-trembleforet.html" },
+    { duration:  20, bgcolor: "rgb(77, 158, 74)", name: "Fort de Trembleforêt", chatlink: "[&BNQMAAA=][&BDkNAAA=]", link: "pages/extension/gw2-eod/terres-sauvages-d-echovald/metaeod-assaut-du-fort-trembleforet.html" },
     { duration:  15, bgcolor: "rgba(116, 154, 118, 0.3)", name: "", class: "future" },
   ]
 };
 
 var eodtrdr = {
   name: "Trépas du dragon",
-  link: "pages/gw2-eod/trepas-du-dragon/",
+  link: "pages/extension/gw2-eod/trepas-du-dragon/",
   type: 'eod',
   phases: [
 
     { duration:  5, bgcolor: "rgb(0, 149, 170)", name: "Prép." },
-    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/extension/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
     { duration:  32, bgcolor: "rgb(0, 149, 170)", name: "Préparation", chatlink: "[&BKIMAAA=]" },
-    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/extension/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html" },
     { duration:  7, bgcolor: "rgb(0, 149, 170)", name: "Prép." },
-    { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "Bataille de la Mer de Jade", chatlink: "[&BKIMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html", chest_key: "dragons_end_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  60, bgcolor: "rgb(72, 209, 204)", name: "Bataille de la Mer de Jade", chatlink: "[&BKIMAAA=]", link: "pages/extension/gw2-eod/trepas-du-dragon/metaeod-bataille-de-la-mer-de-jade.html", chest_key: "dragons_end_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  5, bgcolor: "rgba(0, 149, 170, 0.3)", name: "Prép.", class: "future" },
-    { duration:  8, bgcolor: "rgb(75, 204, 225, 0.3)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html", class: "future" },
+    { duration:  8, bgcolor: "rgb(75, 204, 225, 0.3)", name: "Abîme de jade", chatlink: "[&BKIMAAA=][&BPUMAAA=]", link: "pages/extension/gw2-eod/trepas-du-dragon/metaeod-abime-de-jade.html", class: "future" },
     { duration:  2, bgcolor: "rgb(0, 149, 170, 0.3)", name: "", class: "future" },
+  ]
+};
+
+var eodfg = {
+  name: "Fosse de Gyala",
+  link: "pages/extension/gw2-eod/fosse-de-gyala/",
+  type: 'eod',
+  phases: [
+
+    { duration:  120, bgcolor: "rgb(42,147,47)", name: "La crise du jade (Sans timer, ∞ Relance continuelle 15 minutes après le précédent méta)", chatlink: "[&BKoNAAA=]", link: "pages/extension/gw2-eod/fosse-de-gyala/fosse-de-gyala-meta-evenement.html", chest_key: "gyala_delve_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  15, bgcolor: "rgba(42,147,47,0.3)", name: "", class: "future" },
   ]
 };
 
@@ -1630,12 +1678,12 @@ var odn2 = {
 
 var odn = {
   name: "Œil du nord - Champion",
-  link: "pages/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
+  link: "pages/extension/gw2-pof/l-epopee-du-givre/visions-du-passe/l-acier-et-le-feu/oeil-du-nord/",
   type: 'givre',
   phases: [
 
     { duration:  60, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
-    { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons", chatlink: "[&BAkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  25, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons", chatlink: "[&BAkMAAA=]", link: "pages/extension/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
     { duration:  35, bgcolor: "linear-gradient(rgba(255,85,23,0.7), rgba(32,166,208,0.7))", name: "" },
     { duration:  15, bgcolor: "linear-gradient(rgba(255,85,23,0.3), rgba(32,166,208,0.3))", name: "", class: "future" },
   ]
@@ -1643,32 +1691,32 @@ var odn = {
 
 var fdb = {
   name: "Frontière de Bjora",
-  link: "pages/gw2-pof/frontiere-de-bjora/",
+  link: "pages/extension/gw2-pof/frontiere-de-bjora/",
   type: 'givre',
   phases: [
 
-    { duration:  20, bgcolor: "rgb(129,247,243)", name: "Tempêtes hivernales", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
+    { duration:  20, bgcolor: "rgb(129,247,243)", name: "Tempêtes hivernales", chatlink: "[&BCAMAAA=][&BCgMAAA=]", link: "pages/extension/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
     { duration:  45, bgcolor: "rgb(169,226,243)", name: "" },
-    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  35, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "pages/extension/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
     { duration:  5, bgcolor: "rgb(169,226,243)", name: "" },
-    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Tempêtes hivernales", chatlink: "[&BCAMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
+    { duration:  15, bgcolor: "rgb(129,247,243)", name: "Tempêtes hivernales", chatlink: "[&BCAMAAA=]", link: "pages/extension/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/murmure-dans-la-nuit/metapof-tempetes-hivernales.html" },
     { duration:  15, bgcolor: "rgba(129,247,243,0.3)", name: "", chatlink: "", link: "", class: "future" },
   ]
 };
 
 var cku = {
   name: "Vallée de Grothmar - Caveau de Khan-Ur",
-  link: "pages/gw2-pof/vallee-de-grothmar/",
+  link: "pages/extension/gw2-pof/vallee-de-grothmar/",
   type: 'givre',
   phases: [
     { duration:  10, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  15, bgcolor: "rgb(142,81,24)", name: "C. de l'effigie en feu (Clé. de Flammes)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#effigie" },
+    { duration:  15, bgcolor: "rgb(142,81,24)", name: "C. de l'effigie en feu (Clé. de Flammes)", chatlink: "[&BBsMAAA=][&BAcMAAA=][&BB0MAAA=]", link: "pages/extension/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#effigie" },
     { duration:  13, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  20, bgcolor: "rgb(59,72,91)", name: "S. de la légende funeste (Clé. des Cendres)", chatlink: "[&BA4MAAA=][&BAUMAAA=][&BAEMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#sanctuaire" },
+    { duration:  20, bgcolor: "rgb(59,72,91)", name: "S. de la légende funeste (Clé. des Cendres)", chatlink: "[&BA4MAAA=][&BAUMAAA=][&BAEMAAA=]", link: "pages/extension/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#sanctuaire" },
     { duration:  7, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  18, bgcolor: "rgb(169,51,21)", name: "Fosse à limons (Clé. Sanglante)", chatlink: "[&BPgLAAA=][&BP0LAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#fosse" },
+    { duration:  18, bgcolor: "rgb(169,51,21)", name: "Fosse à limons (Clé. Sanglante)", chatlink: "[&BPgLAAA=][&BP0LAAA=]", link: "pages/extension/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#fosse" },
     { duration:  17, bgcolor: "rgb(67,46,19)", name: "" },
-    { duration:  15, bgcolor: "rgb(91,62,86)", name: "Concert de Métal légion (Clé. de Fer)", chatlink: "[&BPgLAAA=][&BBkMAAA=]", link: "pages/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#concert" },
+    { duration:  15, bgcolor: "rgb(91,62,86)", name: "Concert de Métal légion (Clé. de Fer)", chatlink: "[&BPgLAAA=][&BBkMAAA=]", link: "pages/extension/gw2-pof/l-epopee-du-givre/vallee-de-grothmar/metapof-caveau-de-khan-ur.html#concert" },
     { duration:  5, bgcolor: "rgb(67,46,19)", name: "" },
     { duration:  10, bgcolor: "rgba(67,46,19,0.3)", name: "", class: "future" },
     { duration:  5, bgcolor: "rgba(142,81,24,0.3)", name: "Effigie", class: "future" }
@@ -1680,15 +1728,15 @@ var pa = {
   link: "pages/guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre",
   phases: [
     { duration:  5, bgcolor: "rgb(61,86,110)", name: "" },
-    { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "pages/gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_key: "crystal_oasis_heros_choice_chest", chest_img: "/medias/images/coffreoasischoixduheros.png" },
+    { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "pages/extension/gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_key: "crystal_oasis_heros_choice_chest", chest_img: "/medias/images/coffreoasischoixduheros.png" },
     { duration:   5, bgcolor: "#ffbdbd", name: "Prep" },
-    { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "pages/gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html", chest_key: "tangled_depths_heros_choice_chest", chest_img: "/medias/images/coffrebprofchoixduheros.png" },
+    { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "pages/extension/gw2-hot/profondeurs-verdoyantes/le-regent-chak.html", chest_key: "tangled_depths_heros_choice_chest", chest_img: "/medias/images/coffrebprofchoixduheros.png" },
     { duration:  10, bgcolor: "rgb(166,107,190)", name: "" },
-    { duration:  10, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "pages/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
-    { duration:  10, bgcolor: "#EAB700", name: "Octoliane", chatlink: "[&BMYHAAA=]", link: "pages/gw2-heart-of-thorns/bassin-aurique/bassin-aurique-guide.html", chest_key: "auric_basin_heros_choice_chest", chest_img: "/medias/images/coffrebassinchoixduheros.png" },
+    { duration:  10, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "pages/extension/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  10, bgcolor: "#EAB700", name: "Octoliane", chatlink: "[&BMYHAAA=]", link: "pages/extension/gw2-hot/bassin-aurique/bassin-aurique-guide.html", chest_key: "auric_basin_heros_choice_chest", chest_img: "/medias/images/coffrebassinchoixduheros.png" },
     { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-    { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "pages/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
-    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "pages/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_key: "elon_riverlands_heros_choice_chest", chest_img: "/medias/images/coffreelonchoixduheros.png" },
+    { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "pages/extension/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "pages/extension/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_key: "elon_riverlands_heros_choice_chest", chest_img: "/medias/images/coffreelonchoixduheros.png" },
     { duration:  5, bgcolor: "rgba(61,86,110,0.3)", name: "", class: "future" },
     { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
   ]
@@ -1698,20 +1746,20 @@ var pa2 = {
   name: "Pierres amalgamées 2",
   link: "en/pages/guides/la-forge-mystique/la-forge-mystique-autres-equipements.html#pierre",
   phases: [
-    { duration:  15, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  15, bgcolor: "rgb(141, 132, 72)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/extension/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", chest_key: "new_kaineng_city_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
     { duration:  15, bgcolor: "#6DAC2F", name: "Canopée de nuit", chest_key: "verdant_brink_heros_choice_chest", chest_img: "/medias/images/coffreoreeechoixduheros.png" },
-    { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
-    { duration:  20, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons (ou Drakkar)", chatlink: "[&BAkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
-    { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
-    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Assaut étherlame", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
-    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
-    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" }
+    { duration:  30, bgcolor: "rgb(103, 210, 97)", name: "Guerre des gangs", chatlink: "[&BMwMAAA=]", link: "pages/extension/gw2-eod/terres-sauvages-d-echovald/metaeod-guerre-des-gangs.html", chest_key: "echovald_wilds_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  20, bgcolor: "linear-gradient(#ff5517, #20a6d0)", name: "Tempête de dragons (ou Drakkar)", chatlink: "[&BAkMAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/champions/tempete-de-dragon.html" },
+    { duration:  10, bgcolor: "rgb(8,138,133)", name: "Drakkar", chatlink: "[&BDkMAAA=]", link: "en/pages/extension/gw2-pof/l-epopee-du-givre/frontiere-de-bjora/une-ombre-dans-la-glace/drakkar.html", wb_key: "drakkar", chest_img: "/medias/images/coffre-1.png" },
+    { duration:  20, bgcolor: "rgb(180, 132, 164)", name: "Assaut étherlame", chatlink: "[&BGUNAAA=]", link: "pages/extension/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html" },
+    { duration:  10, bgcolor: "rgb(180, 132, 164)", name: "Boss", chatlink: "[&BGUNAAA=]", link: "pages/extension/gw2-eod/province-de-seitung/metaeod-assaut-etherlame.html#renyak", chest_key: "seitung_province_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
+    { duration:  15, bgcolor: "rgba(141, 132, 72, 0.3)", name: "Panne totale à Kaineng", chatlink: "[&BCANAAA=][&BJ0MAAA=][&BLoMAAA=]", link: "pages/extension/gw2-eod/neo-kaineng/metaeod-panne-totale-a-kaineng.html", class: "future" }
   ]
 };
 
  var vb = {
    name: "Orée d'émeraude (VB)",
-   link: "pages/gw2-heart-of-thorns/oree-d-emeraude/",
+   link: "pages/extension/gw2-hot/oree-d-emeraude/",
    type: 'hot',
    phases: [
      { duration:  10, bgcolor: "#84C147", name: "" },
@@ -1725,12 +1773,12 @@ var pa2 = {
 
  var ab = {
    name: "Bassin aurique (AB)",
-   link: "pages/gw2-heart-of-thorns/bassin-aurique/",
+   link: "pages/extension/gw2-hot/bassin-aurique/",
    type: 'hot',
    phases: [
      { duration:  45, bgcolor: "#FFE37F", name: "" },
      { duration:  15, bgcolor: "#FFD53D", name: "Défis", chatlink: "[&BMYHAAA=]" },
-     { duration:  20, bgcolor: "#EAB700", name: "Octoliane", chatlink: "[&BMYHAAA=]", link: "pages/gw2-heart-of-thorns/bassin-aurique/bassin-aurique-guide.html", chest_key: "auric_basin_heros_choice_chest", chest_img: "/medias/images/coffrebassinchoixduheros.png" },
+     { duration:  20, bgcolor: "#EAB700", name: "Octoliane", chatlink: "[&BMYHAAA=]", link: "pages/extension/gw2-hot/bassin-aurique/bassin-aurique-guide.html", chest_key: "auric_basin_heros_choice_chest", chest_img: "/medias/images/coffrebassinchoixduheros.png" },
      { duration:  10, bgcolor: "#FFF1C1", name: "Pause" },
      { duration:  30, bgcolor: "#FFE37F", name: "Pilliers" },
  		{ duration:  15, bgcolor: "rgba(255,227,127,0.3)", name: "Pilliers", class: "future" }
@@ -1739,12 +1787,12 @@ var pa2 = {
 
  var td = {
    name: "Profondeurs verd. (TD)",
-   link: "pages/gw2-heart-of-thorns/profondeurs-verdoyantes/",
+   link: "pages/extension/gw2-hot/profondeurs-verdoyantes/",
    type: 'hot',
    phases: [
      { duration:  25, bgcolor: "#FFD7D7", name: "" },
      { duration:   5, bgcolor: "#ffbdbd", name: "Prep" },
-     { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "pages/gw2-heart-of-thorns/profondeurs-verdoyantes/le-regent-chak.html", chest_key: "tangled_depths_heros_choice_chest", chest_img: "/medias/images/coffrebprofchoixduheros.png" },
+     { duration:  20, bgcolor: "#f99", name: "Régents Chaks", chatlink: "[&BPUHAAA=]", link: "pages/extension/gw2-hot/profondeurs-verdoyantes/le-regent-chak.html", chest_key: "tangled_depths_heros_choice_chest", chest_img: "/medias/images/coffrebprofchoixduheros.png" },
      { duration:  70, bgcolor: "#FFD7D7", name: "Aidez les avant-poste" },
  		{ duration:  15, bgcolor: "rgba(255,215,215,0.3)", name: "Aidez les avant-poste", class: "future" }
    ]
@@ -1752,11 +1800,11 @@ var pa2 = {
 
  var ds = {
    name: "Repli du Dragon (DS)",
-   link: "pages/gw2-heart-of-thorns/repli-du-dragon/",
+   link: "pages/extension/gw2-hot/repli-du-dragon/",
    type: 'hot',
    phases: [
      { duration:  90, bgcolor: "linear-gradient(90deg, #bfbbdd, #cfcce6)", name: "" },
-     { duration:  30, bgcolor: "linear-gradient(90deg, #9f99cc, #afaad5)", name: "Début", chatlink: "[&BBAIAAA=]", link: "pages/gw2-heart-of-thorns/repli-du-dragon/meta-la-bouche-de-mordremoth.html", chest_key: "dragons_stand_heros_choice_chest", chest_img: "/medias/images/coffrereplichoixduheros.png" },
+     { duration:  30, bgcolor: "linear-gradient(90deg, #9f99cc, #afaad5)", name: "Début", chatlink: "[&BBAIAAA=]", link: "pages/extension/gw2-hot/repli-du-dragon/meta-la-bouche-de-mordremoth.html", chest_key: "dragons_stand_heros_choice_chest", chest_img: "/medias/images/coffrereplichoixduheros.png" },
  		{ duration:  15, bgcolor: "linear-gradient(90deg, rgba(175,170,213,0.3), rgba(191,187,221,0.3))", name: "", class: "future" }
    ]
  };
@@ -1812,7 +1860,7 @@ var pa2 = {
 
  var ld = {
    name: "Lac Doric",
-   link: "pages/gw2-heart-of-thorns/lac-doric/",
+   link: "pages/extension/gw2-hot/lac-doric/",
    type: 's3',
    phases: [
      { duration:  30, bgcolor: "rgb(240,156, 86)", name: "" },
@@ -1826,11 +1874,11 @@ var pa2 = {
   var pofoc = {
    name: "Oasis de cristal",
    img: "/medias/images/coffreoasischoixduheros.png",
-   link: "pages/gw2-pof/oasis-de-cristal/",
+   link: "pages/extension/gw2-pof/oasis-de-cristal/",
    type: 'pof',
    phases: [
      { duration:  5, bgcolor: "rgb(61,86,110)", name: "" },
-     { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "pages/gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_key: "crystal_oasis_heros_choice_chest", chest_img: "/medias/images/coffreoasischoixduheros.png" },
+     { duration:  20, bgcolor: "rgb(41,128,185)", name: "Casino express", chatlink: "[&BLsKAAA=]", link: "pages/extension/gw2-pof/oasis-de-cristal/metapof-casino-express.html", chest_key: "crystal_oasis_heros_choice_chest", chest_img: "/medias/images/coffreoasischoixduheros.png" },
      { duration:  95, bgcolor: "rgb(61,86,110)", name: "" },
      { duration:  5, bgcolor: "rgba(61,86,110,0.3)", name: "", class: "future" },
      { duration:  10, bgcolor: "rgba(41,128,185,0.3)", name: "Casino", class: "future" }
@@ -1839,11 +1887,11 @@ var pa2 = {
 
  var pofht = {
    name: "Hautes-terres du désert",
-   link: "pages/gw2-pof/hautes-terres-du-desert/",
+   link: "pages/extension/gw2-pof/hautes-terres-du-desert/",
    type: 'pof',
    phases: [
      { duration:  60, bgcolor: "rgb(203,208,211)", name: "" },
-     { duration:  20, bgcolor: "rgb(127,140,141)", name: "Trésor enfoui", link: "pages/gw2-pof/hautes-terres-du-desert/metapof-tresor-enfoui.html" },
+     { duration:  20, bgcolor: "rgb(127,140,141)", name: "Trésor enfoui", link: "pages/extension/gw2-pof/hautes-terres-du-desert/metapof-tresor-enfoui.html" },
      { duration:  40, bgcolor: "rgb(203,208,211)", name: "" },
      { duration:  15, bgcolor: "rgba(203,208,211,0.3)", name: "", class: "future" }
    ]
@@ -1852,13 +1900,13 @@ var pa2 = {
  var pofre = {
   name: "Rives de l'Elon",
   img: "/medias/images/coffreelonchoixduheros.png",
-  link: "pages/gw2-pof/rives-de-l-elon/",
+  link: "pages/extension/gw2-pof/rives-de-l-elon/",
   type: 'pof',
   phases: [
     { duration:  90, bgcolor: "rgb(240,128,128)", name: "" },
-    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Ch. de Ascension", chatlink: "[&BFMKAAA=]", link: "pages/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
+    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Ch. de Ascension", chatlink: "[&BFMKAAA=]", link: "pages/extension/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html" },
     { duration:  10, bgcolor: "rgb(240,128,128)", name: "" },
-    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "pages/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_key: "elon_riverlands_heros_choice_chest", chest_img: "/medias/images/coffreelonchoixduheros.png" },
+    { duration:  10, bgcolor: "rgb(205,92,92)", name: "Sosie fou", chatlink: "[&BFMKAAA=]", link: "pages/extension/gw2-pof/rives-de-l-elon/metapof-le-chemin-vers-l-ascension.html", chest_key: "elon_riverlands_heros_choice_chest", chest_img: "/medias/images/coffreelonchoixduheros.png" },
     { duration:  15, bgcolor: "rgba(240,128,128,0.3)", name: "", class: "future" }
   ]
 };
@@ -1866,15 +1914,15 @@ var pa2 = {
 var pofd = {
  name: "La Désolation",
  img: "/medias/images/coffredesolationchoixduheros.png",
- link: "pages/gw2-pof/la-desolation/",
+ link: "pages/extension/gw2-pof/la-desolation/",
  type: 'pof',
  phases: [
    { duration:  30, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "pages/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "pages/extension/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(120,67,56)", name: "Gueules des tourments", chatlink: "[&BKMKAAA=]", link: "pages/gw2-pof/la-desolation/metapof-les-gueules-du-tourment.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+   { duration:  20, bgcolor: "rgb(120,67,56)", name: "Gueules des tourments", chatlink: "[&BKMKAAA=]", link: "pages/extension/gw2-pof/la-desolation/metapof-les-gueules-du-tourment.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
-   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "pages/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
+   { duration:  20, bgcolor: "rgb(173,41,13)", name: "Le soulèvement des junundus", chatlink: "[&BMEKAAA=]", link: "pages/extension/gw2-pof/la-desolation/metapof-soulevement-des-junundus.html", chest_key: "the_desolation_heros_choice_chest", chest_img: "/medias/images/coffredesolationchoixduheros.png" },
    { duration:  10, bgcolor: "rgb(240,178,122)", name: "" },
    { duration:  15, bgcolor: "rgba(240,178,122,0.3)", name: "", class: "future" }
  ]
@@ -1883,13 +1931,13 @@ var pofd = {
 var pofdv = {
   name: "Domaine de Vabbi",
   img: "/medias/images/coffrevabbichoixduheros.png",
-  link: "pages/gw2-pof/domaine-de-vabbi/",
+  link: "pages/extension/gw2-pof/domaine-de-vabbi/",
   type: 'pof',
   phases: [
-    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "pages/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "pages/extension/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
     { duration:  15, bgcolor: "rgb(166,107,190)", name: "" },
-    { duration:  30, bgcolor: "rgb(142,68,173)", name: "Le courroux des serpents", chatlink: "[&BHQKAAA=]", link: "pages/gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
-    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "pages/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  30, bgcolor: "rgb(142,68,173)", name: "Le courroux des serpents", chatlink: "[&BHQKAAA=]", link: "pages/extension/gw2-pof/domaine-de-vabbi/metapof-le-courroux-des-serpents.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
+    { duration:  15, bgcolor: "rgb(73,34,88)", name: "Forgé par le feu", chatlink: "[&BEoKAAA=]", link: "pages/extension/gw2-pof/domaine-de-vabbi/metapof-forge-par-le-feu.html", chest_key: "domain_of_vabbi_heros_choice_chest", chest_img: "/medias/images/coffrevabbichoixduheros.png" },
     { duration:  45, bgcolor: "rgb(166,107,190)", name: "" },
     { duration:  15, bgcolor: "rgba(73,34,88,0.3)", name: "Forgé par le feu", class: "future" }
   ]
@@ -1897,14 +1945,14 @@ var pofdv = {
 
  var pofdi = {
    name: "Domaine d'Istan",
-   link: "pages/gw2-pof/domaine-d-istan/",
+   link: "pages/extension/gw2-pof/domaine-d-istan/",
    type: 's4',
    phases: [
      { duration:  10, bgcolor: "#6b5a2a", name: "Palawadan" },
      { duration:  15, bgcolor: "#b3a16d", name: "Nuit" },
      { duration:  5, bgcolor: "linear-gradient( 90deg, #b3a16d, #bfa324 )", name: "Aube" },
-     { duration:  70, bgcolor: "#bfa324", name: "Grand-salle (toutes les 15 minutes après complétion)", link: "pages/gw2-pof/domaine-d-istan/meta-grand-salle-du-croissant-mordant.html" },
-     { duration:  20, bgcolor: "#6b5a2a", name: "Palawadan", link: "pages/gw2-pof/domaine-d-istan/meta-palawadan.html" },
+     { duration:  70, bgcolor: "#bfa324", name: "Grand-salle (toutes les 15 minutes après complétion)", link: "pages/extension/gw2-pof/domaine-d-istan/meta-grand-salle-du-croissant-mordant.html" },
+     { duration:  20, bgcolor: "#6b5a2a", name: "Palawadan", link: "pages/extension/gw2-pof/domaine-d-istan/meta-palawadan.html" },
      { duration:  10, bgcolor: "rgba(107,90,42,0.3)", name: "Palawadan", class: "future" },
      { duration:  5, bgcolor: "rgba(179,161,109,0.3)", name: "Nuit", class: "future" }
    ]
@@ -1959,12 +2007,12 @@ var pofdv = {
  };
  var pofpj = {
      name: "Promontoire de Jahai",
-     link: "pages/gw2-pof/promontoire-de-jahai/",
+     link: "pages/extension/gw2-pof/promontoire-de-jahai/",
  	type: 's4',
        phases: [
             { duration:  60, bgcolor: "rgb(166,107,190)", name: "" },
-            { duration:  15, bgcolor: "rgb(155,80,186)", name: "Pré-événement", link: "pages/gw2-pof/promontoire-de-jahai/metapof-proie-dangereuse.html#vrad" },
-            { duration:  15, bgcolor: "rgb(142,68,173)", name: "Destructeur stigmatisé", link: "pages/gw2-pof/promontoire-de-jahai/metapof-proie-dangereuse.html#destructeur" },
+            { duration:  15, bgcolor: "rgb(155,80,186)", name: "Pré-événement", link: "pages/extension/gw2-pof/promontoire-de-jahai/metapof-proie-dangereuse.html#vrad" },
+            { duration:  15, bgcolor: "rgb(142,68,173)", name: "Destructeur stigmatisé", link: "pages/extension/gw2-pof/promontoire-de-jahai/metapof-proie-dangereuse.html#destructeur" },
             { duration:  30, bgcolor: "rgb(166,107,190)", name: "" },
             { duration:  15, bgcolor: "rgba(166,107,190,0.3)", name: "", class: "future" }
         ]
@@ -1972,13 +2020,13 @@ var pofdv = {
 
  var pofpct = {
      name: "Pics de Chef-Tonnerre",
-     link: "pages/gw2-pof/pics-de-chef-tonnerre/",
+     link: "pages/extension/gw2-pof/pics-de-chef-tonnerre/",
  	type: 's4',
        phases: [
             { duration:  45, bgcolor: "rgb(202,202,202)", name: "Faille temporelle" },
- 		        { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Flaques d'huiles", link: "pages/gw2-pof/pics-de-chef-tonnerre/flaques-d-huiles.html" },
+ 		        { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Flaques d'huiles", link: "pages/extension/gw2-pof/pics-de-chef-tonnerre/flaques-d-huiles.html" },
             { duration:  45, bgcolor: "rgb(202,202,202)", name: "Faille temporelle" },
-            { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Donjon de C-T", link: "pages/gw2-pof/pics-de-chef-tonnerre/donjon-de-chef-tonnerre.html" },
+            { duration:  15, bgcolor: "linear-gradient( 90deg, #7A737C, #CACACA )", name: "Donjon de C-T", link: "pages/extension/gw2-pof/pics-de-chef-tonnerre/donjon-de-chef-tonnerre.html" },
             { duration:  15, bgcolor: "rgba(202,202,202,0.3)", name: "Faille temporelle", class: "future" }
         ]
  };
@@ -1989,11 +2037,11 @@ var pofdv = {
 
     window["conv"] = {
       name: "Convergences",
-      link: "pages/gw2-soto/convergences/",
+      link: "pages/extension/gw2-soto/convergences/",
       type: 'soto',
       phases: [
         { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-        { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+        { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
         { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
         { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
       ]
@@ -2064,7 +2112,7 @@ var pofdv = {
     case 2:
       window["conv"] = {
         name: "Convergences",
-        link: "pages/gw2-soto/convergences/",
+        link: "pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  120, bgcolor: "rgb(255,216,140)", name: "Prochaines convergences dans 2h30..." },
@@ -2138,11 +2186,11 @@ var pofdv = {
     case 4:
       window["conv"] = {
         name: "Convergences",
-        link: "pages/gw2-soto/convergences/",
+        link: "pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2212,11 +2260,11 @@ var pofdv = {
     case 6:
       window["conv"] = {
         name: "Convergences",
-        link: "pages/gw2-soto/convergences/",
+        link: "pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2288,7 +2336,7 @@ var pofdv = {
     case 8:
       window["conv"] = {
         name: "Convergences",
-        link: "pages/gw2-soto/convergences/",
+        link: "pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  120, bgcolor: "rgb(255,216,140)", name: "Prochaines convergences dans 2h30..." },
@@ -2360,11 +2408,11 @@ var pofdv = {
     case 10:
       window["conv"] = {
         name: "Convergences",
-        link: "pages/gw2-soto/convergences/",
+        link: "pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2437,11 +2485,11 @@ var pofdv = {
     case 12:
       window["conv"] = {
         name: "Convergences",
-        link: "pages/gw2-soto/convergences/",
+        link: "pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2512,7 +2560,7 @@ var pofdv = {
     case 14:
       window["conv"] = {
         name: "Convergences",
-        link: "pages/gw2-soto/convergences/",
+        link: "pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  120, bgcolor: "rgb(255,216,140)", name: "Prochaines convergences dans 2h30..." },
@@ -2585,11 +2633,11 @@ var pofdv = {
     case 16:
       window["conv"] = {
         name: "Convergences",
-        link: "pages/gw2-soto/convergences/",
+        link: "pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2661,11 +2709,11 @@ var pofdv = {
     case 18:
       window["conv"] = {
         name: "Convergences",
-        link: "pages/gw2-soto/convergences/",
+        link: "pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  90, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  10, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
@@ -2737,7 +2785,7 @@ var pofdv = {
     case 20:
       window["conv"] = {
         name: "Convergences",
-        link: "pages/gw2-soto/convergences/",
+        link: "pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  120, bgcolor: "rgb(255,216,140)", name: "Prochaines convergences dans 2h30..." },
@@ -2809,11 +2857,11 @@ var pofdv = {
     case 22:
       window["conv"] = {
         name: "Convergences",
-        link: "pages/gw2-soto/convergences/",
+        link: "pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
           { duration:  30, bgcolor: "rgb(255,216,140)", name: "" },
-          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
+          { duration:  20, bgcolor: "rgb(255,187,51)", name: "Convergences", chatlink: "[&BB8OAAA=]", link: "pages/extension/gw2-soto/convergences/", chest_key: "convergence_heros_choice_chest", chest_img: "/medias/images/coffreconvergencechoixduheros.png" },
           { duration:  70, bgcolor: "rgb(255,216,140)", name: "" },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
