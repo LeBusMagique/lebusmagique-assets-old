@@ -168,7 +168,7 @@ var hot_urls = [
       '/dracaille.html'
     ],
     eodjw_urls = [
-      '/metaeod-leviathan-juvenile.html'
+      '/extension/gw2-eod/province-de-seitung/metaeod-leviathan-juvenile.html'
     ],
     hotpofeod_urls = [
       '/decennie-des-dragons.html',
