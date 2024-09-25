@@ -239,6 +239,9 @@ li.rss_item > a,
   @include hot-pof-icon('/relique-legendaire.html', $soto);
   @include hot-pof-icon('/gw2-jw/', $jw);
   @include hot-pof-icon('/razziafelis.html', $allext);
+  @include hot-pof-icon('/metaeod-leviathan-juvenile.html', $allext);
+  @include hot-pof-icon('/vous-avez-loupe-un-episode-de-l-extension-end-of-dragons.html', $eod);
+  @include hot-pof-icon('/vous-avez-loupe-un-episode-de-secrets-of-the-obscure.html', $soto);
 }
 .column-content li.media div:not(.media-object) {
   @include hot-pof-icon-content('/extension/', $allext);
@@ -396,4 +399,7 @@ li.rss_item > a,
   @include hot-pof-icon-content('/relique-legendaire.html', $soto);
   @include hot-pof-icon-content('/gw2-jw/', $jw);
   @include hot-pof-icon-content('/razziafelis.html', $allext);
+  @include hot-pof-icon-content('/metaeod-leviathan-juvenile.html', $allext);
+  @include hot-pof-icon-content('/vous-avez-loupe-un-episode-de-l-extension-end-of-dragons.html', $eod);
+  @include hot-pof-icon-content('/vous-avez-loupe-un-episode-de-secrets-of-the-obscure.html', $soto);
 }
