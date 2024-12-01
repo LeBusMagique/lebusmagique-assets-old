@@ -111,8 +111,7 @@ var hot_urls = [
       '/liste-des-points-de-maitrise/epopee-du-givre.html',
       '/liste-des-points-de-maitrise/desert-de-cristal.html',
       '/retour-saison-4/',
-      '/retour-saison-5/',
-      '/galerie-des-montures.html'
+      '/retour-saison-5/'
     ],
     eod_urls = [
       '/gw2-eod/',
@@ -191,6 +190,7 @@ var hot_urls = [
       '/maitrises/',
       '/razziafelis.html',
       '/optimisation-du-deverrouillage-des-maitrises.html',
+      '/galerie-des-montures.html',
       '/comparatif-des-5-montures.html'
   ];
 
@@ -229,6 +229,54 @@ function _init_hotpofbreadcrumb(){
     }
   });
 
+  pofeodsoto_urls.forEach(function(e) {
+    if(hot_pof_url_check.indexOf(e) >= 0) {
+      add_tooltip_to_breadcrumbs(tooltips['pofeodsoto']);
+    }
+  });
+
+  hotpofeod_urls.forEach(function(e) {
+    if(hot_pof_url_check.indexOf(e) >= 0) {
+      add_tooltip_to_breadcrumbs(tooltips['hotpofeod']);
+    }
+  });
+
+  hotpof_urls.forEach(function(e) {
+    if(hot_pof_url_check.indexOf(e) >= 0) {
+      add_tooltip_to_breadcrumbs(tooltips['hotpof']);
+    }
+  });
+
+  pofeod_urls.forEach(function(e) {
+    if(hot_pof_url_check.indexOf(e) >= 0) {
+      add_tooltip_to_breadcrumbs(tooltips['pofeod']);
+    }
+  });
+
+  hoteod_urls.forEach(function(e) {
+    if(hot_pof_url_check.indexOf(e) >= 0) {
+      add_tooltip_to_breadcrumbs(tooltips['hoteod']);
+    }
+  });
+
+  eodsoto_urls.forEach(function(e) {
+    if(hot_pof_url_check.indexOf(e) >= 0) {
+      add_tooltip_to_breadcrumbs(tooltips['eodsoto']);
+    }
+  });
+
+  pofsoto_urls.forEach(function(e) {
+    if(hot_pof_url_check.indexOf(e) >= 0) {
+      add_tooltip_to_breadcrumbs(tooltips['pofsoto']);
+    }
+  });
+
+  eodjw_urls.forEach(function(e) {
+    if(hot_pof_url_check.indexOf(e) >= 0) {
+      add_tooltip_to_breadcrumbs(tooltips['eodjw']);
+    }
+  });
+
   hot_urls.forEach(function(e) {
     if(hot_pof_url_check.indexOf(e) >= 0) {
     	add_tooltip_to_breadcrumbs(tooltips['hot']);
@@ -262,54 +310,6 @@ function _init_hotpofbreadcrumb(){
   jw_urls.forEach(function(e) {
     if(hot_pof_url_check.indexOf(e) >= 0) {
       add_tooltip_to_breadcrumbs(tooltips['jw']);
-    }
-  });
-
-  hotpof_urls.forEach(function(e) {
-    if(hot_pof_url_check.indexOf(e) >= 0) {
-    	add_tooltip_to_breadcrumbs(tooltips['hotpof']);
-    }
-  });
-
-  pofeod_urls.forEach(function(e) {
-    if(hot_pof_url_check.indexOf(e) >= 0) {
-    	add_tooltip_to_breadcrumbs(tooltips['pofeod']);
-    }
-  });
-
-  hoteod_urls.forEach(function(e) {
-    if(hot_pof_url_check.indexOf(e) >= 0) {
-    	add_tooltip_to_breadcrumbs(tooltips['hoteod']);
-    }
-  });
-
-  eodsoto_urls.forEach(function(e) {
-    if(hot_pof_url_check.indexOf(e) >= 0) {
-    	add_tooltip_to_breadcrumbs(tooltips['eodsoto']);
-    }
-  });
-
-  pofsoto_urls.forEach(function(e) {
-    if(hot_pof_url_check.indexOf(e) >= 0) {
-    	add_tooltip_to_breadcrumbs(tooltips['pofsoto']);
-    }
-  });
-
-  eodjw_urls.forEach(function(e) {
-    if(hot_pof_url_check.indexOf(e) >= 0) {
-      add_tooltip_to_breadcrumbs(tooltips['eodjw']);
-    }
-  });
-
-  hotpofeod_urls.forEach(function(e) {
-    if(hot_pof_url_check.indexOf(e) >= 0) {
-    	add_tooltip_to_breadcrumbs(tooltips['hotpofeod']);
-    }
-  });
-
-  pofeodsoto_urls.forEach(function(e) {
-    if(hot_pof_url_check.indexOf(e) >= 0) {
-    	add_tooltip_to_breadcrumbs(tooltips['pofeodsoto']);
     }
   });
 }
