@@ -185,9 +185,11 @@ var hot_urls = [
     sotojw_urls = [
       '/chasse-aux-breches-kryptis.html'
     ],
-    allext_urls = [
+    allext2_urls = [
       '/extension/',
-      '/maitrises/',
+      '/maitrises/'
+    ],
+    allext_urls = [
       '/razziafelis.html',
       '/optimisation-du-deverrouillage-des-maitrises.html',
       '/galerie-des-montures.html',
@@ -310,6 +312,12 @@ function _init_hotpofbreadcrumb(){
   jw_urls.forEach(function(e) {
     if(hot_pof_url_check.indexOf(e) >= 0) {
       add_tooltip_to_breadcrumbs(tooltips['jw']);
+    }
+  });
+
+  allext2_urls.forEach(function(e) {
+    if(hot_pof_url_check.indexOf(e) >= 0) {
+      add_tooltip_to_breadcrumbs(tooltips['allext']);
     }
   });
 }
