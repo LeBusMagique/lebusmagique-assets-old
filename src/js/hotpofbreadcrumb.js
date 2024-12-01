@@ -237,12 +237,6 @@ function _init_hotpofbreadcrumb(){
     }
   });
 
-  hotpofjw_urls.forEach(function(e) {
-    if(hot_pof_url_check.indexOf(e) >= 0) {
-      add_tooltip_to_breadcrumbs(tooltips['hotpofjw']);
-    }
-  });
-
   pofeodsoto_urls.forEach(function(e) {
     if(hot_pof_url_check.indexOf(e) >= 0) {
       add_tooltip_to_breadcrumbs(tooltips['pofeodsoto']);
@@ -324,6 +318,12 @@ function _init_hotpofbreadcrumb(){
   jw_urls.forEach(function(e) {
     if(hot_pof_url_check.indexOf(e) >= 0) {
       add_tooltip_to_breadcrumbs(tooltips['jw']);
+    }
+  });
+
+  hotpofjw_urls.forEach(function(e) {
+    if(hot_pof_url_check.indexOf(e) >= 0) {
+      add_tooltip_to_breadcrumbs(tooltips['hotpofjw']);
     }
   });
 
