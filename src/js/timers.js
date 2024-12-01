@@ -557,6 +557,18 @@ var pofdv = {
 window["changeMetaEventsAccordingToHour"] = function(hour) {
   switch (currentHour) {
     case 0:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  60, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "en/pages/extension/gw2-jw/convergences-mount-balrior/" },
+          { duration:  40, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
@@ -632,12 +644,22 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
     break;
 
     case 2:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  120, bgcolor: "rgb(80,122,170)", name: "Next convergences in 2h..." },
+          { duration:  15, bgcolor: "rgba(39,52,111,0.3)", name: "Convergences", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
         type: 'soto',
         phases: [
-          { duration:  120, bgcolor: "rgb(255,216,140)", name: "Prochaines convergences dans 2h30..." },
+          { duration:  120, bgcolor: "rgb(255,216,140)", name: "Next convergences in 2h30..." },
           { duration:  15, bgcolor: "rgba(255,216,140,0.3)", name: "", class: "future" },
         ]
       };
@@ -706,6 +728,17 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 4:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "en/pages/extension/gw2-jw/convergences-mount-balrior/" },
+          { duration:  100, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
@@ -780,6 +813,18 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 6:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  60, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "en/pages/extension/gw2-jw/convergences-mount-balrior/" },
+          { duration:  40, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
@@ -856,6 +901,16 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 8:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  120, bgcolor: "rgb(80,122,170)", name: "Next convergences in 2h..." },
+          { duration:  15, bgcolor: "rgba(39,52,111,0.3)", name: "Convergences", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
@@ -928,6 +983,17 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 10:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "en/pages/extension/gw2-jw/convergences-mount-balrior/" },
+          { duration:  100, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
@@ -1005,6 +1071,18 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 12:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  60, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "en/pages/extension/gw2-jw/convergences-mount-balrior/" },
+          { duration:  40, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
@@ -1080,6 +1158,16 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 14:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  120, bgcolor: "rgb(80,122,170)", name: "Next convergences in 2h..." },
+          { duration:  15, bgcolor: "rgba(39,52,111,0.3)", name: "Convergences", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
@@ -1153,6 +1241,17 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 16:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "en/pages/extension/gw2-jw/convergences-mount-balrior/" },
+          { duration:  100, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
@@ -1229,6 +1328,18 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 18:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  60, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "en/pages/extension/gw2-jw/convergences-mount-balrior/" },
+          { duration:  40, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
@@ -1305,6 +1416,16 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 20:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  120, bgcolor: "rgb(80,122,170)", name: "Next convergences in 2h..." },
+          { duration:  15, bgcolor: "rgba(39,52,111,0.3)", name: "Convergences", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
@@ -1377,6 +1498,17 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
       break;
 
     case 22:
+      window["convjw"] = {
+        name: "Convergences : Mount Balrior",
+        link: "en/pages/extension/gw2-jw/convergences-mount-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "en/pages/extension/gw2-jw/convergences-mount-balrior/" },
+          { duration:  100, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "en/pages/extension/gw2-soto/convergences/",
@@ -2035,6 +2167,18 @@ var pofdv = {
   switch (currentHour) {
     case 0:
 
+    window["convjw"] = {
+      name: "Convergences : Mont Balrior",
+      link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+      type: 'jw',
+      phases: [
+        { duration:  60, bgcolor: "rgb(80,122,170)", name: "" },
+        { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "pages/extension/gw2-jw/convergences-mont-balrior/" },
+        { duration:  40, bgcolor: "rgb(80,122,170)", name: "" },
+        { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+      ]
+    };
+
     window["conv"] = {
       name: "Convergences",
       link: "pages/extension/gw2-soto/convergences/",
@@ -2110,6 +2254,17 @@ var pofdv = {
     break;
 
     case 2:
+
+      window["convjw"] = {
+        name: "Convergences : Mont Balrior",
+        link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  120, bgcolor: "rgb(80,122,170)", name: "Prochaines convergences dans 2h..." },
+          { duration:  15, bgcolor: "rgba(39,52,111,0.3)", name: "Convergences", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "pages/extension/gw2-soto/convergences/",
@@ -2184,6 +2339,18 @@ var pofdv = {
       break;
 
     case 4:
+
+      window["convjw"] = {
+        name: "Convergences : Mont Balrior",
+        link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "pages/extension/gw2-jw/convergences-mont-balrior/" },
+          { duration:  100, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "pages/extension/gw2-soto/convergences/",
@@ -2258,6 +2425,19 @@ var pofdv = {
       break;
 
     case 6:
+
+      window["convjw"] = {
+        name: "Convergences : Mont Balrior",
+        link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  60, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "pages/extension/gw2-jw/convergences-mont-balrior/" },
+          { duration:  40, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "pages/extension/gw2-soto/convergences/",
@@ -2334,6 +2514,17 @@ var pofdv = {
       break;
 
     case 8:
+
+      window["convjw"] = {
+        name: "Convergences : Mont Balrior",
+        link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  120, bgcolor: "rgb(80,122,170)", name: "Prochaines convergences dans 2h..." },
+          { duration:  15, bgcolor: "rgba(39,52,111,0.3)", name: "Convergences", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "pages/extension/gw2-soto/convergences/",
@@ -2406,6 +2597,18 @@ var pofdv = {
       break;
 
     case 10:
+
+      window["convjw"] = {
+        name: "Convergences : Mont Balrior",
+        link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "pages/extension/gw2-jw/convergences-mont-balrior/" },
+          { duration:  100, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "pages/extension/gw2-soto/convergences/",
@@ -2483,6 +2686,19 @@ var pofdv = {
       break;
 
     case 12:
+
+      window["convjw"] = {
+        name: "Convergences : Mont Balrior",
+        link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  60, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "pages/extension/gw2-jw/convergences-mont-balrior/" },
+          { duration:  40, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "pages/extension/gw2-soto/convergences/",
@@ -2558,6 +2774,17 @@ var pofdv = {
       break;
 
     case 14:
+
+      window["convjw"] = {
+        name: "Convergences : Mont Balrior",
+        link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  120, bgcolor: "rgb(80,122,170)", name: "Prochaines convergences dans 2h..." },
+          { duration:  15, bgcolor: "rgba(39,52,111,0.3)", name: "Convergences", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "pages/extension/gw2-soto/convergences/",
@@ -2631,6 +2858,18 @@ var pofdv = {
       break;
 
     case 16:
+
+      window["convjw"] = {
+        name: "Convergences : Mont Balrior",
+        link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "pages/extension/gw2-jw/convergences-mont-balrior/" },
+          { duration:  100, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "pages/extension/gw2-soto/convergences/",
@@ -2707,6 +2946,19 @@ var pofdv = {
       break;
 
     case 18:
+
+      window["convjw"] = {
+        name: "Convergences : Mont Balrior",
+        link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  60, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "pages/extension/gw2-jw/convergences-mont-balrior/" },
+          { duration:  40, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "pages/extension/gw2-soto/convergences/",
@@ -2783,6 +3035,17 @@ var pofdv = {
       break;
 
     case 20:
+
+      window["convjw"] = {
+        name: "Convergences : Mont Balrior",
+        link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  120, bgcolor: "rgb(80,122,170)", name: "Prochaines convergences dans 2h..." },
+          { duration:  15, bgcolor: "rgba(39,52,111,0.3)", name: "Convergences", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "pages/extension/gw2-soto/convergences/",
@@ -2855,6 +3118,18 @@ var pofdv = {
       break;
 
     case 22:
+
+      window["convjw"] = {
+        name: "Convergences : Mont Balrior",
+        link: "pages/extension/gw2-jw/convergences-mont-balrior/",
+        type: 'jw',
+        phases: [
+          { duration:  20, bgcolor: "rgb(39,52,111)", name: "Convergences", chatlink: "[&BK4OAAA=]", link: "pages/extension/gw2-jw/convergences-mont-balrior/" },
+          { duration:  100, bgcolor: "rgb(80,122,170)", name: "" },
+          { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+        ]
+      };
+
       window["conv"] = {
         name: "Convergences",
         link: "pages/extension/gw2-soto/convergences/",
