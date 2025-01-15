@@ -32,17 +32,17 @@
       endsoto = new Date("2024-06-19 15:59:59");
       /* JW */
       startjw = new Date("2024-06-19 16:00:00"),
-      endjw = new Date("2025-04-01 17:59:59");
+      endjw = new Date("2030-04-01 17:59:59");
 
     if(now >= startpof && now <= endpof) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
+      // document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-pof.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-4.png" id="footer-pof" class="footer-pof" />');
       });
     }
 
     if(now >= startgivre && now <= endgivre) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-givre.min.css" />');
+      // document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-givre.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" class="footer-pof" />');
           $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logobleu.png" alt="androuw" class="brand-logo">');
@@ -50,7 +50,7 @@
     }
 
     if(now >= starteod && now <= endeod) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-eod.min.css" />');
+      // document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-eod.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/eod-footer-v4.4.png" id="footer-pof" class="footer-pof footer-eod" />');
           $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logo.png" alt="logo" class="brand-logo">');
@@ -58,21 +58,21 @@
     }
 
     if(now >= startsoto && now <= endsoto) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-soto.min.css" />');
+      // document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-soto.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/testbannieresoto4.png" id="footer-pof" class="footer-pof footer-eod footer-soto" />');
       });
     }
 
     if(now >= startjw && now <= endjw) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-jw.min.css" />');
+      // document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-jw.min.css" />');
       $( function() {
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/testfooterjw2-8comp2.png" id="footer-pof" class="footer-pof footer-eod footer-soto" />');
       });
     }
 
     if(now >= starth && now <= endh) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-halloween.min.css" />');
+      // document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-halloween.min.css" />');
       $( function() {
           $('img.brand-logo').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/logohalloweenlbmv2.png" alt="androuw" class="brand-logo">');
           $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/footer1halloweenv5.png" id="footer-pof" class="footer-pof" >');
@@ -80,7 +80,7 @@
     }
 
     if(now >= startn && now <= endn) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-hivernel.min.css" />');
+      // document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-hivernel.min.css" />');
       /* Footer PoFnoel */
       $( function() {
         $('#footer-pof').replaceWith('<img src="https://waldolf.fr/Bottom_Graphics_3_noelok2.png" id="footer-pof" class="footer-pof" />');
@@ -98,7 +98,7 @@
     }
 */
     if(now >= startsab && now <= endsab) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-sab.min.css" />');
+      // document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-sab.min.css" />');
       /* Footer SAB */
       $( function() {
           /* $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-givre2-tiny.png" id="footer-pof" />'); */
@@ -106,12 +106,12 @@
       });
     }
     if(now >= starta && now <= enda) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-1avril.min.css" />');
+      // document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-1avril.min.css" />');
       $( function() {
           $('#footer-pof').replaceWith('<img src="https://www.lebusmagique.fr/medias/images/bottom-graphics-4.png" id="footer-pof" class="footer-pof" />');
       });
-      document.write('<style>body img{transform: rotate(180deg);}footer img{transform: rotate(0deg);}</style>');
+      // document.write('<style>body img{transform: rotate(180deg);}footer img{transform: rotate(0deg);}</style>');
     }
     if(now >= startp && now <= endp) {
-      document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-paques.min.css" />');
+      // document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-paques.min.css" />');
     }
