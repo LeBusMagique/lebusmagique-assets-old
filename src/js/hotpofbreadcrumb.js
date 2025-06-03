@@ -139,6 +139,8 @@ var hot_urls = [
       '/armes-legendaires-janthir-wilds.html',
       '/mont-balrior-repaire-de-titan.html',
       '/mont-balrior-repaire-de-titan-succes.html',
+      '/succes/les-collections/collections-basiques/cbjw',
+      '/succes/les-collections/collections-rares/crjw',
       '/maitrises-jw/'
     ],
     hotpof_urls = [

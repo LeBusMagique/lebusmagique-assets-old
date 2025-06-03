@@ -234,6 +234,8 @@ li.rss_item > a,
   @include hot-pof-icon('/armure-legendaire-jce.html', $soto);
   @include hot-pof-icon('/succes/les-collections/collections-basiques/cbsoto', $soto);
   @include hot-pof-icon('/succes/les-collections/collections-rares/crsoto', $soto);
+  @include hot-pof-icon('/succes/les-collections/collections-basiques/cbjw', $jw);
+  @include hot-pof-icon('/succes/les-collections/collections-rares/crjw', $jw);
   @include hot-pof-icon('-astrale.html', $soto);
   @include hot-pof-icon('-astrales.html', $soto);
   @include hot-pof-icon('/relique-legendaire.html', $soto);
@@ -397,6 +399,8 @@ li.rss_item > a,
   @include hot-pof-icon-content('/armure-legendaire-jce.html', $soto);
   @include hot-pof-icon-content('/succes/les-collections/collections-basiques/cbsoto', $soto);
   @include hot-pof-icon-content('/succes/les-collections/collections-rares/crsoto', $soto);
+  @include hot-pof-icon-content('/succes/les-collections/collections-basiques/cbjw', $jw);
+  @include hot-pof-icon-content('/succes/les-collections/collections-rares/crjw', $jw);
   @include hot-pof-icon-content('-astrale.html', $soto);
   @include hot-pof-icon-content('-astrales.html', $soto);
   @include hot-pof-icon-content('/relique-legendaire.html', $soto);
