@@ -336,7 +336,6 @@
 	@include my-awesome-icon('/l-assassin-cramoisi.html', 'suabrouge.png');
 	@include my-awesome-icon('/collections-de-specialisation/', 'specialization-collections.png');
 	@include my-awesome-icon('/les-collections/armes-legendaires/', 'legendary-weapons.png');
-	@include my-awesome-icon('/sacs-a-dos-legendaires/', 'legendary-backpacks.png');
 	@include my-awesome-icon('/armure-legendaire/', 'legendary-armor.png');
 	@include my-awesome-icon('/collections-du-lion-noir/', 'succes-de-collections-du-lion-noir.png');
 	@include my-awesome-icon('/jardinier-assidu.html', 'gardener.png');
@@ -890,6 +889,8 @@
   @include my-awesome-icon('/repentance.html', 'icone-repentance.png');
   @include my-awesome-icon('/landes-de-feu-de-brume/', 'landefeudebrumeiconew.png');
   @include my-awesome-icon('/bava-nisos/', 'icone-landes-de-feu-de-brume.png');
+  @include my-awesome-icon('/dur-labeur-du-moment/', 'icone-durlabeurmoment.png');
+  @include my-awesome-icon('/absolution.html', 'jaw-absolution.png');
 
   // Succès > Missions d'attaques
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
@@ -898,6 +899,7 @@
   @include my-awesome-icon('/succes-des-missions-d-attaque-de-secrets-of-the-obscure.html', 'strikeeodd.png');
 
 	// Fin
+	@include my-awesome-icon('/sacs-a-dos-legendaires/', 'legendary-backpacks.png');
 	@include my-awesome-icon('/autres-succes/', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/puzzle', 'jumping-puzzles.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/recette', 'forge-miyani-recette-icone-legende.png'); // A PLACER EN FIN DE CODE
