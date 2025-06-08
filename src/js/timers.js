@@ -23,6 +23,19 @@ if(isWebPageInEnglish()){
 
 var types = {wb: 'Tyria - World Boss - Season 1', hot: 'Heart of Thorns', s3: 'Season 3', pof: 'Path of Fire', s4: 'Season 4', givre: 'Icebrood Saga', eod: 'End of Dragons', soto: 'Secrets of the Obscure', jw: 'Janthir Wilds'};
 
+var jwbn = {
+  name: "Bava Nisos",
+  link: "pages/extension/gw2-jw/bava-nisos/",
+  type: 'jw',
+  phases: [
+
+    { duration:  80, bgcolor: "rgb(80,122,170)", name: "" },
+    { duration:  25, bgcolor: "rgb(39,52,111)", name: "A Titanic Voyage", chatlink: "[&BGEPAAA=]", link: "pages/extension/gw2-jw/syntri-de-janthir/metajw-un-voyage-titanesque.html" },
+    { duration:  15, bgcolor: "rgb(80,122,170)", name: "" },
+    { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+  ]
+};
+
 var jwjs = {
   name: "Janthir Syntri",
   link: "pages/extension/gw2-jw/syntri-de-janthir/",
@@ -1629,6 +1642,19 @@ window["changeMetaEventsAccordingToHour"] = function(hour) {
  */
 
 var types = {wb: 'Tyrie Centrale - World Boss - Saison 1', hot: 'Heart of Thorns', s3: 'Saison 3', pof: 'Path of Fire', s4: 'Saison 4', givre: 'L\'Épopée du givre', eod: 'End of Dragons', soto: 'Secrets of the Obscure', jw: 'Janthir Wilds'};
+
+var jwbn = {
+  name: "Bava Nisos",
+  link: "pages/extension/gw2-jw/bava-nisos/",
+  type: 'jw',
+  phases: [
+
+    { duration:  80, bgcolor: "rgb(80,122,170)", name: "" },
+    { duration:  25, bgcolor: "rgb(39,52,111)", name: "Un voyage titanesque", chatlink: "[&BGEPAAA=]", link: "pages/extension/gw2-jw/syntri-de-janthir/metajw-un-voyage-titanesque.html" },
+    { duration:  15, bgcolor: "rgb(80,122,170)", name: "" },
+    { duration:  15, bgcolor: "rgba(80,122,170,0.3)", name: "", class: "future" },
+  ]
+};
 
 var jwjs = {
   name: "Syntri de Janthir",
