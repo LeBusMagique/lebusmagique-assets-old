@@ -891,6 +891,9 @@
   @include my-awesome-icon('/bava-nisos/', 'icone-landes-de-feu-de-brume.png');
   @include my-awesome-icon('/dur-labeur-du-moment/', 'icone-durlabeurmoment.png');
   @include my-awesome-icon('/absolution.html', 'jaw-absolution.png');
+	@include my-awesome-icon('/odd-legendaire-l-ascension.html', 'ascension.png');
+  @include my-awesome-icon('/sac-a-dos-legendaire-ad-infinitum.html', 'adinfinitum.png');
+  @include my-awesome-icon('/orrax-conjure.html', 'orraxconjure.png');
 
   // Succès > Missions d'attaques
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
@@ -907,25 +910,27 @@
 	@include my-awesome-icon('/crpof', '1824199.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/crpof-ciel-ouvert-griffon.html', 'mount-griffon.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('/metapof', 'casinoblitz.png'); // A PLACER EN FIN DE CODE
-  @include my-awesome-icon('/metapof-la-bataille-de-la-chute-draconique.html', 'kralkatorrik.png');
-  @include my-awesome-icon('/siterq', 'point-of-interest.png'); // A PLACER EN FIN DE CODE
-  @include my-awesome-icon('points-de-maitrise', 'mastery-insights.png'); // A PLACER EN FIN DE CODE
-  @include my-awesome-icon('-aventures.html', 'adventure.png');
-  @include my-awesome-icon('.html#aventures', 'adventure.png');
-  @include my-awesome-icon('#aventure', 'adventure.png');
-  @include my-awesome-icon('#explo', 'exploration.png');
-  @include my-awesome-icon('#puzzle', 'jumping-puzzles.png');
-  @include my-awesome-icon('#event', 'icone-2.png');
-  @include my-awesome-icon('#meta', 'casinoblitz.png');
-  @include my-awesome-icon('#lunette', 'lunette.png');
-  @include my-awesome-icon('#plonge', 'lunette.png');
-  @include my-awesome-icon('#autre', 'icone-instructeur-elementaliste.png');
-  @include my-awesome-icon('#guide', 'icone-instructeur-elementaliste.png');
-  @include my-awesome-icon('#divers', 'ic.ne-succ.s.png');
-  @include my-awesome-icon('#hebdo', 'ic.ne-succ.s.png');
-  @include my-awesome-icon('#repetable', 'ic.ne-succ.s.png');
-  @include my-awesome-icon('#rec', 'coffre.png');
-  @include my-awesome-icon('#defi', 'defi2.png');
+	@include my-awesome-icon('/metapof-la-bataille-de-la-chute-draconique.html', 'kralkatorrik.png');
+	@include my-awesome-icon('/siterq', 'point-of-interest.png'); // A PLACER EN FIN DE CODE
+	@include my-awesome-icon('points-de-maitrise', 'mastery-insights.png'); // A PLACER EN FIN DE CODE
+	@include my-awesome-icon('-aventures.html', 'adventure.png');
+	@include my-awesome-icon('.html#aventures', 'adventure.png');
+	@include my-awesome-icon('#aventure', 'adventure.png');
+	@include my-awesome-icon('#explo', 'exploration.png');
+	@include my-awesome-icon('#puzzle', 'jumping-puzzles.png');
+	@include my-awesome-icon('#event', 'icone-2.png');
+	@include my-awesome-icon('#meta', 'casinoblitz.png');
+	@include my-awesome-icon('#lunette', 'lunette.png');
+	@include my-awesome-icon('#plonge', 'lunette.png');
+	@include my-awesome-icon('#autre', 'icone-instructeur-elementaliste.png');
+	@include my-awesome-icon('#guide', 'icone-instructeur-elementaliste.png');
+	@include my-awesome-icon('#divers', 'ic.ne-succ.s.png');
+	@include my-awesome-icon('#hebdo', 'ic.ne-succ.s.png');
+	@include my-awesome-icon('#repetable', 'ic.ne-succ.s.png');
+	@include my-awesome-icon('#rec', 'coffre.png');
+	@include my-awesome-icon('#defi', 'defi2.png');
+	@include my-awesome-icon('#maitrise', 'mastery-insights.png');
+	@include my-awesome-icon('#prime', 'bounty-board.png');
 
 
 	// :hover

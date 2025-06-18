@@ -9,7 +9,7 @@ blockquote.event1l {
   font-family:Open Sans;
   font-style:italic;
   color: #ffffff;
-  padding:1.2em 30px 1.2em 75px !important;
+  padding:1.2em 1.2em 1.2em 4.5em !important;
   border-left:8px solid #ff9600 !important;
   line-height:1.6;
   position: relative;
@@ -23,10 +23,10 @@ blockquote.event1l::before{
   font-family:Arial;
   content: url(https://www.lebusmagique.fr/medias/images/icone-2.png);
   color:#ff9600;
-  font-size:8em;
+  /*font-size:8em;*/
   position: absolute;
-  left: 5px;
-  top:-50px;
+  left: 2%;
+  top: 25%;
 }
 
 blockquote.event1l::after{
@@ -222,7 +222,7 @@ blockquote::before{
   font-family:Arial;
   content: "\201C";
   color:#78C0A8;
-  font-size:7em;
+  /*font-size:7em;*/
   position: absolute;
   left: 10px;
   top:-10px;
