@@ -130,7 +130,8 @@ var hot_urls = [
       '/succes/les-collections/collections-rares/crsoto',
       '-astrale.html',
       '-astrales.html',
-      '/armure-legendaire-jce.html',
+      '/une-voie-legendaire-dons-astraux.html',
+      '/armures-legendaires/',
       '/vous-avez-loupe-un-episode-de-secrets-of-the-obscure.html',
       '/relique-legendaire.html'
     ],
