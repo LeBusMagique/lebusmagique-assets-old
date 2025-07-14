@@ -3590,7 +3590,7 @@ function _init_timers_toolbar_hide_bars() {
                     html += '<h2 class="'+type+'">'+
                               '<span class="mw-headline" id="' + metaEvent.name + '">'+
                                 '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>' +
-                              '</span>' + '<a data-ext-tooltip="Sans timer, les événements complétés se suivents les uns après les autres puis le méta se relance" href="#"><img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="28px" height="28px" ></a>' + segmentimg +
+                              '</span>' + '&nbsp;<a data-ext-tooltip="Sans timer, les événements complétés se suivents les uns après les autres puis le méta se relance" href="#"><img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="28px" height="28px" ></a>' + segmentimg +
                             '</h2>';
                   } else {
                     html += '<h2 class="'+type+'">'+
@@ -3738,7 +3738,7 @@ function rewriteTimers() {
                     html += '<h2 class="'+type+'">'+
                               '<span class="mw-headline" id="' + metaEvent.name + '">'+
                                 '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>' +
-                              '</span>' + '<a data-ext-tooltip="Sans timer, les événements complétés se suivents les uns après les autres puis le méta se relance" href="#"><img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="28px" height="28px" ></a>' + segmentimg +
+                              '</span>' + '&nbsp;<a data-ext-tooltip="Sans timer, les événements complétés se suivents les uns après les autres puis le méta se relance" href="#"><img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="28px" height="28px" ></a>' + segmentimg +
                             '</h2>';
                   } else {
                     html += '<h2 class="'+type+'">'+
