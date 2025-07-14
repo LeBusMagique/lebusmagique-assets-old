@@ -1714,6 +1714,7 @@ var soton = {
   name: "Nayos intérieur",
   link: "pages/extension/gw2-soto/nayos-interieur/",
   type: 'soto',
+  mode: 'casinoblitz',
   phases: [
 
     { duration:  25, bgcolor: "rgb(127,100,158)", name: "Chemin vers Heitor (Sans timer, Complétez 20 événements, ∞)", chatlink: "[&BGYOAAA=]", link: "pages/extension/gw2-soto/nayos-interieur/metasoto-chemin-vers-heitor.html", chest_key: "inner_nayos_heros_choice_chest", chest_img: "/medias/images/coffreinnerchoixduheros.png" },
@@ -3586,8 +3587,8 @@ function _init_timers_toolbar_hide_bars() {
                   if (typeof(metaEvent.mode) !== 'undefined') {
                     html += '<h2 class="'+type+'">'+
                               '<span class="mw-headline" id="' + metaEvent.name + '">'+
-                                '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a> <img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="20px" height="20px" >' +
-                              '</span>'+ segmentimg
+                                '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>' +
+                              '</span>' + '<img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="24px" height="24px" >' + segmentimg +
                             '</h2>';
                   } else {
                     html += '<h2 class="'+type+'">'+
