@@ -93,7 +93,7 @@ var soton = {
   name: "Inner Nayos",
   link: "pages/extension/gw2-soto/nayos-interieur/",
   type: 'soto',
-  mode: 'casinoblitz',
+  mode: 'notimer',
   phases: [
 
     { duration:  25, bgcolor: "rgb(127,100,158)", name: "The Road to Heitor (No timer, Complete 20 events, ∞)", chatlink: "[&BGYOAAA=]", link: "pages/extension/gw2-soto/nayos-interieur/metasoto-chemin-vers-heitor.html", chest_key: "inner_nayos_heros_choice_chest", chest_img: "/medias/images/coffreinnerchoixduheros.png" },
@@ -177,6 +177,7 @@ var eodfg = {
   name: "Gyala delve",
   link: "pages/extension/gw2-eod/fosse-de-gyala/",
   type: 'eod',
+  mode: 'notimer',
   phases: [
 
     { duration:  120, bgcolor: "rgb(42,147,47)", name: "The Jade Crisis (No timer,∞)", chatlink: "[&BKoNAAA=]", link: "pages/extension/gw2-eod/fosse-de-gyala/fosse-de-gyala-meta-evenement.html", chest_key: "gyala_delve_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
@@ -1714,7 +1715,7 @@ var soton = {
   name: "Nayos intérieur",
   link: "pages/extension/gw2-soto/nayos-interieur/",
   type: 'soto',
-  mode: 'casinoblitz',
+  mode: 'notimer',
   phases: [
 
     { duration:  25, bgcolor: "rgb(127,100,158)", name: "Chemin vers Heitor (Sans timer, Complétez 20 événements, ∞)", chatlink: "[&BGYOAAA=]", link: "pages/extension/gw2-soto/nayos-interieur/metasoto-chemin-vers-heitor.html", chest_key: "inner_nayos_heros_choice_chest", chest_img: "/medias/images/coffreinnerchoixduheros.png" },
@@ -1798,6 +1799,7 @@ var eodfg = {
   name: "Fosse de Gyala",
   link: "pages/extension/gw2-eod/fosse-de-gyala/",
   type: 'eod',
+  mode: 'notimer',
   phases: [
 
     { duration:  120, bgcolor: "rgb(42,147,47)", name: "La crise du jade (Sans timer, ∞ Relance continuelle 15 minutes après le précédent méta)", chatlink: "[&BKoNAAA=]", link: "pages/extension/gw2-eod/fosse-de-gyala/fosse-de-gyala-meta-evenement.html", chest_key: "gyala_delve_heros_choice_chest", chest_img: "/medias/images/coffreseodchoixduheros.png" },
@@ -3588,7 +3590,7 @@ function _init_timers_toolbar_hide_bars() {
                     html += '<h2 class="'+type+'">'+
                               '<span class="mw-headline" id="' + metaEvent.name + '">'+
                                 '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>' +
-                              '</span>' + '<img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="24px" height="24px" >' + segmentimg +
+                              '</span>' + '<a data-ext-tooltip="Sans timer, les événements complétés se suivents les uns après les autres puis la suite d\'événements se relancent" href="#"><img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="24px" height="24px" ></a>' + segmentimg +
                             '</h2>';
                   } else {
                     html += '<h2 class="'+type+'">'+
