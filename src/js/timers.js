@@ -93,6 +93,7 @@ var soton = {
   name: "Inner Nayos",
   link: "pages/extension/gw2-soto/nayos-interieur/",
   type: 'soto',
+  mode: 'flash',
   phases: [
 
     { duration:  25, bgcolor: "rgb(127,100,158)", name: "The Road to Heitor (No timer, Complete 20 events, ∞)", chatlink: "[&BGYOAAA=]", link: "pages/extension/gw2-soto/nayos-interieur/metasoto-chemin-vers-heitor.html", chest_key: "inner_nayos_heros_choice_chest", chest_img: "/medias/images/coffreinnerchoixduheros.png" },
@@ -3582,11 +3583,19 @@ function _init_timers_toolbar_hide_bars() {
 
               if(typeof($timer.data('notitle')) == 'undefined') {
                 if (typeof(metaEvent.name) !== 'undefined') {
-                  html += '<h2 class="'+type+'">'+
-                            '<span class="mw-headline" id="' + metaEvent.name + '">'+
-                              '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>'+
-                            '</span>'+ segmentimg +
-                          '</h2>';
+                  if (typeof(metaEvent.mode) !== 'undefined') {
+                    html += '<h2 class="'+type+'">'+
+                              '<span class="mw-headline" id="' + metaEvent.name + '">'+
+                                '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>' + '<i class="fa-solid fa-' + metaEvent.mode + '"></i>' +
+                              '</span>'+ segmentimg
+                            '</h2>';
+                  } else {
+                    html += '<h2 class="'+type+'">'+
+                              '<span class="mw-headline" id="' + metaEvent.name + '">'+
+                                '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>'+
+                              '</span>'+ segmentimg +
+                            '</h2>';
+                  }
                 } else {
                   html += '<div class="spacer"></div>';
                 }
