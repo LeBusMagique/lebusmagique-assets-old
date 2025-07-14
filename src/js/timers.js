@@ -3590,8 +3590,8 @@ function _init_timers_toolbar_hide_bars() {
                     html += '<h2 class="'+type+'">'+
                               '<span class="mw-headline" id="' + metaEvent.name + '">'+
                                 '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>' +
-                              '</span>' + '<a data-ext-tooltip="Sans timer, les événements complétés se suivents les uns après les autres puis la suite d\'événements se relancent" href="#"><img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="24px" height="24px" ></a>' + segmentimg +
-                            '</h2>';
+                              '</span>'+ segmentimg +
+                            '</h2>' + '<a data-ext-tooltip="Sans timer, les événements complétés se suivents les uns après les autres puis le méta se relance" href="#"><img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="24px" height="24px" ></a>' ;
                   } else {
                     html += '<h2 class="'+type+'">'+
                               '<span class="mw-headline" id="' + metaEvent.name + '">'+
