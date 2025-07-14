@@ -3626,10 +3626,15 @@ function _init_timers_toolbar_hide_bars() {
                   //var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/pierreamalgamee"><span class="tier check achievement_'+ (metaPhase.ac_key != undefined ? metaPhase.ac_key : '') +'" style="background-image: url(https://www.lebusmagique.fr' + metaPhase.chest_img + '); background-size: 24px 20px;">&nbsp;</span></a>' : '');
                 };
 
-
+                if (typeof(metaEvent.mode) !== 'undefined') {
                 html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
+                        '</span>'+ segmentLink + phaseSegmentimg + phaseSegmentimgWb +
+                        '<span class="event-name">'+ segmentLabel +'</span>';
+                } else {
+                  html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
                         '<span class="event-time utc-auto-convert2"></span>'+ segmentLink + phaseSegmentimg + phaseSegmentimgWb +
                         '<span class="event-name">'+ segmentLabel +'</span>';
+                }
 
                 html += '</div><!-- .event-bar-segment -->';
 
