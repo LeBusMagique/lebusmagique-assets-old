@@ -3590,8 +3590,8 @@ function _init_timers_toolbar_hide_bars() {
                     html += '<h2 class="'+type+'">'+
                               '<span class="mw-headline" id="' + metaEvent.name + '">'+
                                 '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>' +
-                              '</span>'+ segmentimg +
-                            '</h2>' + '<a data-ext-tooltip="Sans timer, les événements complétés se suivents les uns après les autres puis le méta se relance" href="#"><img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="24px" height="24px" ></a>' ;
+                              '</span>' + '<a data-ext-tooltip="Sans timer, les événements complétés se suivents les uns après les autres puis le méta se relance" href="#"><img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="28px" height="28px" ></a>' + segmentimg +
+                            '</h2>';
                   } else {
                     html += '<h2 class="'+type+'">'+
                               '<span class="mw-headline" id="' + metaEvent.name + '">'+
@@ -3734,11 +3734,19 @@ function rewriteTimers() {
 
              if(typeof($timer.data('notitle')) == 'undefined') {
                if (typeof(metaEvent.name) !== 'undefined') {
-                 html += '<h2 class="'+type+'">'+
-                           '<span class="mw-headline" id="' + metaEvent.name + '">'+
-                             '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>'+
-                           '</span>'+ segmentimg +
-                         '</h2>';
+                  if (typeof(metaEvent.mode) !== 'undefined') {
+                    html += '<h2 class="'+type+'">'+
+                              '<span class="mw-headline" id="' + metaEvent.name + '">'+
+                                '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>' +
+                              '</span>' + '<a data-ext-tooltip="Sans timer, les événements complétés se suivents les uns après les autres puis le méta se relance" href="#"><img src="https://www.lebusmagique.fr/medias/images/' + metaEvent.mode + '.png" width="28px" height="28px" ></a>' + segmentimg +
+                            '</h2>';
+                  } else {
+                    html += '<h2 class="'+type+'">'+
+                              '<span class="mw-headline" id="' + metaEvent.name + '">'+
+                                '<a href="https://www.lebusmagique.fr/' + metaEvent.link + '" title="' + metaEvent.name + '">' + metaEvent.name + '</a>'+
+                              '</span>'+ segmentimg +
+                            '</h2>';
+                  }
                } else {
                  html += '<div class="spacer"></div>';
                }
@@ -3769,9 +3777,15 @@ function rewriteTimers() {
                  //var phaseSegmentimgac = (typeof(metaPhase.ac_key) !== 'undefined' ? '<a class="coffreheros-wrapper event" href="https://www.lebusmagique.fr/pierreamalgamee"><span class="check achievement_'+ (metaPhase.ac_key != undefined ? metaPhase.ac_key : '') +'" style="background-image: url(https://www.lebusmagique.fr' + metaPhase.chest_img + '); background-size: 24px 20px;">&nbsp;</span></a>' : '');
                };
 
-               html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
-                       '<span class="event-time utc-auto-convert2"></span>'+ segmentLink + phaseSegmentimg + phaseSegmentimgWb +
-                       '<span class="event-name">'+ segmentLabel +'</span>';
+                if (typeof(metaEvent.mode) !== 'undefined') {
+                html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
+                        '</span>'+ segmentLink + phaseSegmentimg + phaseSegmentimgWb +
+                        '<span class="event-name">'+ segmentLabel +'</span>';
+                } else {
+                html += '<div data-offset="'+ offset +'" class="event-bar-segment '+ segmentClass +'" style="background:' + metaPhase.bgcolor + '; width:'+ (100*metaPhase.duration/135) + '%;" title="' + metaPhase.name + '">' +
+                        '<span class="event-time utc-auto-convert2"></span>'+ segmentLink + phaseSegmentimg + phaseSegmentimgWb +
+                        '<span class="event-name">'+ segmentLabel +'</span>';
+                }
 
                html += '</div><!-- .event-bar-segment -->';
 
