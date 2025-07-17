@@ -4,205 +4,285 @@
 
 var timers_worldboss_data = [
   {
-    id: 'Gol',
-    code: 'inquest_golem_mark_ii',
-    name: 'Golem Marque II',
-    waypoint: '[&amp;BNQCAAA=]',
+    id: "Gol",
+    code: "inquest_golem_mark_ii",
+    name: "Golem Marque II",
+    waypoint: "[&amp;BNQCAAA=]",
     spawns: [
-      '23:00', '02:00', '05:00', '08:00', '11:00', '14:00', '17:00', '20:00'
+      "23:00",
+      "02:00",
+      "05:00",
+      "08:00",
+      "11:00",
+      "14:00",
+      "17:00",
+      "20:00",
     ],
     rewards: {
-      items: '1',
-      dragonite: '15-25',
-      chests: '2'
+      items: "1",
+      dragonite: "15-25",
+      chests: "2",
     },
-    link: '/pages/expeditions/world-boss/golem-marque-ii.html'
+    link: "/pages/expeditions/world-boss/golem-marque-ii.html",
   },
   {
-    id: 'Gui',
-    code: 'great_jungle_wurm',
-    name: 'Guivre de la jungle',
-    waypoint: '[&amp;BEEFAAA=]',
+    id: "Gui",
+    code: "great_jungle_wurm",
+    name: "Guivre de la jungle",
+    waypoint: "[&amp;BEEFAAA=]",
     spawns: [
-      '23:15', '01:15', '03:15', '05:15', '07:15', '09:15', '11:15', '13:15',
-      '15:15', '17:15', '19:15', '21:15'
+      "23:15",
+      "01:15",
+      "03:15",
+      "05:15",
+      "07:15",
+      "09:15",
+      "11:15",
+      "13:15",
+      "15:15",
+      "17:15",
+      "19:15",
+      "21:15",
     ],
     rewards: {
-      items: '1',
-      dragonite: '3-5'
+      items: "1",
+      dragonite: "3-5",
     },
-    link: '/pages/expeditions/world-boss/guivre-de-la-jungle.html'
+    link: "/pages/expeditions/world-boss/guivre-de-la-jungle.html",
   },
   {
-    id: 'Jor',
-    code: 'claw_of_jormag',
-    name: 'Griffe de Jormag',
-    waypoint: '[&amp;BHoCAAA=]',
+    id: "Jor",
+    code: "claw_of_jormag",
+    name: "Griffe de Jormag",
+    waypoint: "[&amp;BHoCAAA=]",
     spawns: [
-      '23:30', '02:30', '05:30', '08:30', '11:30', '14:30', '17:30', '20:30'
+      "23:30",
+      "02:30",
+      "05:30",
+      "08:30",
+      "11:30",
+      "14:30",
+      "17:30",
+      "20:30",
     ],
     rewards: {
-      items: '1',
-      dragonite: '15-25',
-      chests: '2'
+      items: "1",
+      dragonite: "15-25",
+      chests: "2",
     },
-    link: '/pages/expeditions/world-boss/griffe-de-jormag.html'
+    link: "/pages/expeditions/world-boss/griffe-de-jormag.html",
   },
   {
-    id: 'Beh',
-    code: 'shadow_behemoth',
-    name: 'Béhémoth des ombres',
-    waypoint: '[&amp;BPwAAAA=]',
+    id: "Beh",
+    code: "shadow_behemoth",
+    name: "Béhémoth des ombres",
+    waypoint: "[&amp;BPwAAAA=]",
     spawns: [
-      '23:45', '01:45', '03:45', '05:45', '07:45', '09:45', '11:45', '13:45',
-      '15:45', '17:45', '19:45', '21:45'
+      "23:45",
+      "01:45",
+      "03:45",
+      "05:45",
+      "07:45",
+      "09:45",
+      "11:45",
+      "13:45",
+      "15:45",
+      "17:45",
+      "19:45",
+      "21:45",
     ],
     rewards: {
-      items: '1',
-      dragonite: '3-5',
+      items: "1",
+      dragonite: "3-5",
     },
-    link: '/pages/expeditions/world-boss/behemoth-des-ombres.html'
+    link: "/pages/expeditions/world-boss/behemoth-des-ombres.html",
   },
   {
-    id: 'Teq',
-    code: 'tequatl_the_sunless',
-    name: 'Tequatl le Sans-soleil',
-    waypoint: '[&amp;BNABAAA=]',
-    spawns: [ '23:55', '02:55', '06:55', '11:25', '18:55' ],
+    id: "Teq",
+    code: "tequatl_the_sunless",
+    name: "Tequatl le Sans-soleil",
+    waypoint: "[&amp;BNABAAA=]",
+    spawns: ["23:55", "02:55", "06:55", "11:25", "18:55"],
     rewards: {
-      items: '2',
-      dragonite: '20',
-      chests: '2'
+      items: "2",
+      dragonite: "20",
+      chests: "2",
     },
-    link: '/pages/expeditions/world-boss/tequatl-le-sans-soleil.html'
+    link: "/pages/expeditions/world-boss/tequatl-le-sans-soleil.html",
   },
   {
-    id: 'Teq',
-    code: 'tequatl_the_sunless',
-    name: 'Tequatl l\'auto-bronzant',
-    waypoint: '[&amp;BNABAAA=]',
-    spawns: [ '15:55' ],
+    id: "Teq",
+    code: "tequatl_the_sunless",
+    name: "Tequatl l'auto-bronzant",
+    waypoint: "[&amp;BNABAAA=]",
+    spawns: ["15:55"],
     rewards: {
-      items: '2',
-      dragonite: '20',
-      chests: '2'
+      items: "2",
+      dragonite: "20",
+      chests: "2",
     },
-    link: '/pages/expeditions/world-boss/tequatl-le-sans-soleil.html'
+    link: "/pages/expeditions/world-boss/tequatl-le-sans-soleil.html",
   },
   {
-    id: 'Tai',
-    code: 'admiral_taidha_covington',
-    name: 'Taidha Covington',
-    waypoint: '[&amp;BKgBAAA=]',
-    spawns: [ '00:00', '03:00', '06:00', '09:00', '12:00', '15:00', '18:00', '21:00' ],
-    rewards: {
-      items: '1',
-      dragonite: '3-5',
-    },
-    link: '/pages/expeditions/world-boss/taidha-covington.html'
-  },
-  {
-    id: 'Cha',
-    code: 'svanir_shaman_chief',
-    name: 'Chamane de Svanir',
-    waypoint: '[&amp;BH4BAAA=]',
+    id: "Tai",
+    code: "admiral_taidha_covington",
+    name: "Taidha Covington",
+    waypoint: "[&amp;BKgBAAA=]",
     spawns: [
-      '00:15', '02:15', '04:15', '06:15', '08:15', '10:15', '12:15', '14:15',
-      '16:15', '18:15', '20:15', '22:15'
+      "00:00",
+      "03:00",
+      "06:00",
+      "09:00",
+      "12:00",
+      "15:00",
+      "18:00",
+      "21:00",
     ],
     rewards: {
-      items: '1',
-      dragonite: '3-5'
+      items: "1",
+      dragonite: "3-5",
     },
-    link: '/pages/expeditions/world-boss/gouffre-gele.html'
+    link: "/pages/expeditions/world-boss/taidha-covington.html",
   },
   {
-    id: 'Meg',
-    code: 'megadestroyer',
-    name: 'Mégadestructeur',
-    waypoint: '[&amp;BM0CAAA=]',
+    id: "Cha",
+    code: "svanir_shaman_chief",
+    name: "Chamane de Svanir",
+    waypoint: "[&amp;BH4BAAA=]",
     spawns: [
-      '00:30', '03:30', '06:30', '09:30', '12:30', '15:30', '18:30', '21:30'
+      "00:15",
+      "02:15",
+      "04:15",
+      "06:15",
+      "08:15",
+      "10:15",
+      "12:15",
+      "14:15",
+      "16:15",
+      "18:15",
+      "20:15",
+      "22:15",
     ],
     rewards: {
-      items: '1'
+      items: "1",
+      dragonite: "3-5",
     },
-    link: '/pages/expeditions/world-boss/le-megadestructeur.html'
+    link: "/pages/expeditions/world-boss/gouffre-gele.html",
   },
   {
-    id: 'Ele',
-    code: 'fire_elemental',
-    name: 'Élémentaire de feu',
-    waypoint: '[&amp;BEYAAAA=]',
+    id: "Meg",
+    code: "megadestroyer",
+    name: "Mégadestructeur",
+    waypoint: "[&amp;BM0CAAA=]",
     spawns: [
-      '00:45', '02:45', '04:45', '06:45', '08:45', '10:45', '12:45', '14:45',
-      '16:45', '18:45', '20:45', '22:45'
+      "00:30",
+      "03:30",
+      "06:30",
+      "09:30",
+      "12:30",
+      "15:30",
+      "18:30",
+      "21:30",
     ],
     rewards: {
-      items: '1',
-      dragonite: '3-5',
-      chests: '2'
+      items: "1",
     },
-    link: '/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html'
+    link: "/pages/expeditions/world-boss/le-megadestructeur.html",
   },
   {
-    id: 'Gra',
-    code: 'triple_trouble_wurm',
-    name: 'Triple terreur',
-    waypoint: '[&amp;BKoBAAA=]',
+    id: "Ele",
+    code: "fire_elemental",
+    name: "Élémentaire de feu",
+    waypoint: "[&amp;BEYAAAA=]",
     spawns: [
-      '00:55', '03:55', '07:55', '12:25', '16:55', '19:55'
+      "00:45",
+      "02:45",
+      "04:45",
+      "06:45",
+      "08:45",
+      "10:45",
+      "12:45",
+      "14:45",
+      "16:45",
+      "18:45",
+      "20:45",
+      "22:45",
     ],
     rewards: {
-      items: '2',
-      dragonite: '40',
-      chests: '2'
+      items: "1",
+      dragonite: "3-5",
+      chests: "2",
     },
-    link: '/pages/expeditions/world-boss/triple-terreur/'
+    link: "/pages/expeditions/world-boss/elementaire-de-feu-et-ogre-mecanique.html",
   },
   {
-    id: 'Des',
-    code: 'the_shatterer',
-    name: 'Le Destructeur',
-    waypoint: '[&amp;BE4DAAA=]',
-    spawns: [
-      '01:00', '04:00', '07:00', '10:00', '13:00', '16:00', '19:00', '22:00'
-    ],
+    id: "Gra",
+    code: "triple_trouble_wurm",
+    name: "Triple terreur",
+    waypoint: "[&amp;BKoBAAA=]",
+    spawns: ["00:55", "03:55", "07:55", "12:25", "16:55", "19:55"],
     rewards: {
-      items: '1',
-      dragonite: '15-25',
+      items: "2",
+      dragonite: "40",
+      chests: "2",
     },
-    link: '/pages/expeditions/world-boss/le-destructeur.html'
+    link: "/pages/expeditions/world-boss/triple-terreur/",
   },
   {
-    id: 'Ulg',
-    code: 'modniir_ulgoth',
-    name: 'Ulgoth le Modniir',
-    waypoint: '[&amp;BLEAAAA=]',
+    id: "Des",
+    code: "the_shatterer",
+    name: "Le Destructeur",
+    waypoint: "[&amp;BE4DAAA=]",
     spawns: [
-      '01:30', '04:30', '07:30', '10:30', '13:30', '16:30', '19:30', '22:30'
+      "01:00",
+      "04:00",
+      "07:00",
+      "10:00",
+      "13:00",
+      "16:00",
+      "19:00",
+      "22:00",
     ],
     rewards: {
-      items: '1',
-      dragonite: '3-5',
-      chests: '2'
+      items: "1",
+      dragonite: "15-25",
     },
-    link: '/pages/expeditions/world-boss/ulgoth-le-modniir.html'
+    link: "/pages/expeditions/world-boss/le-destructeur.html",
   },
   {
-    id: 'Kar',
-    code: 'karka_queen',
-    name: 'Reine karka',
-    waypoint: '[&amp;BNcGAAA=]',
+    id: "Ulg",
+    code: "modniir_ulgoth",
+    name: "Ulgoth le Modniir",
+    waypoint: "[&amp;BLEAAAA=]",
     spawns: [
-      '01:55', '05:55', '10:25', '14:55', '17:55', '22:55'
+      "01:30",
+      "04:30",
+      "07:30",
+      "10:30",
+      "13:30",
+      "16:30",
+      "19:30",
+      "22:30",
     ],
     rewards: {
-      items: '2',
-      dragonite: '30',
-      chests: '2'
+      items: "1",
+      dragonite: "3-5",
+      chests: "2",
     },
-    link: '/pages/expeditions/world-boss/reine-karka.html'
+    link: "/pages/expeditions/world-boss/ulgoth-le-modniir.html",
+  },
+  {
+    id: "Kar",
+    code: "karka_queen",
+    name: "Reine karka",
+    waypoint: "[&amp;BNcGAAA=]",
+    spawns: ["01:55", "05:55", "10:25", "14:55", "17:55", "22:55"],
+    rewards: {
+      items: "2",
+      dragonite: "30",
+      chests: "2",
+    },
+    link: "/pages/expeditions/world-boss/reine-karka.html",
   },
   // {
   //   id: '',
@@ -218,281 +298,301 @@ var timers_worldboss_data = [
   // },
 ];
 
-
-
-
-
-
-
-
-
-
 /*
     DO NOT EDIT AFTER THIS LINE !!
  */
 
- function twb_highlight_row(idPreviousRow){
-   var date = new Date();
-   var h = date.getUTCHours();
-   var m = date.getUTCMinutes();
+function twb_highlight_row(idPreviousRow) {
+  var date = new Date();
+  var h = date.getUTCHours();
+  var m = date.getUTCMinutes();
 
-   if (m<15) {
-     m = "00";
-   } else if (m<30) {
-     m = "15";
-   } else if (m<45) {
-     m = "30";
-   } else {
-     m = "45"
-   }
+  if (m < 15) {
+    m = "00";
+  } else if (m < 30) {
+    m = "15";
+  } else if (m < 45) {
+    m = "30";
+  } else {
+    m = "45";
+  }
 
-   if(h < 10) {
-     h = '0' + h;
-   }
+  if (h < 10) {
+    h = "0" + h;
+  }
 
-   var id = h + "" + m,
-       $table = $('table#wbTable');
+  var id = h + "" + m,
+    $table = $("table#wbTable");
 
-   if (idPreviousRow == null || idPreviousRow != id) {
+  if (idPreviousRow == null || idPreviousRow != id) {
+    var $tr = $table.find("tr#" + id),
+      rowIndex = $tr.index();
 
-     var $tr = $table.find('tr#'+id),
-         rowIndex = $tr.index();
+    $("table#wbTable tr").removeClass("current").removeClass("next");
 
-     $('table#wbTable tr').removeClass('current').removeClass('next');
+    $tr.addClass("current");
+    $tr.next().addClass("next");
 
-     $tr.addClass('current');
-     $tr.next().addClass('next');
+    for (var i = 0; i < rowIndex; i++) {
+      var nodeToShift = $table.find("tr").get(1);
+      nodeToShift.remove();
+      $table.append(nodeToShift);
+    }
+  }
 
-     for (var i = 0; i<rowIndex; i++) {
-       var nodeToShift = $table.find('tr').get(1);
-       nodeToShift.remove();
-       $table.append(nodeToShift);
-     }
-   }
+  setTimeout('twb_highlight_row("' + id + '");', "1000");
+  return true;
+}
 
-   setTimeout('twb_highlight_row("'+id+'");','1000');
-   return true;
- }
+function twb_init_checkbox() {
+  var key = "LBM_WB_SAVED",
+    now = new Date().toISOString().substr(0, 10),
+    saved = localStorage.getItem(key);
 
+  if (saved) {
+    var choices = saved.split("|");
 
- function twb_init_checkbox(){
+    if (choices.indexOf(now) < 0) {
+      localStorage.removeItem(key);
+    } else {
+      var types = choices;
+      types.splice(0, 1);
 
-   var key = 'LBM_WB_SAVED',
-       now = new Date().toISOString().substr(0, 10),
-       saved = localStorage.getItem(key);
+      $.each(types, function (k, type) {
+        $("table#wbTable a[id^=" + type + "]")
+          .parents("tr")
+          .addClass("done");
+      });
+    }
+  }
+}
 
-   if(saved) {
-     var choices = saved.split('|');
+function twb_save_checkbox(id) {
+  var key = "LBM_WB_SAVED",
+    now = new Date().toISOString().substr(0, 10),
+    saved = localStorage.getItem(key),
+    type = id.substring(0, 8);
 
-     if(choices.indexOf(now) < 0) {
-       localStorage.removeItem(key);
-     } else {
-       var types = choices;
-       types.splice(0, 1);
+  $("table#wbTable a[id^=" + type + "]")
+    .parents("tr")
+    .toggleClass("done");
 
-       $.each(types, function(k, type) {
-         $('table#wbTable a[id^='+type+']').parents('tr').addClass('done');
-       });
-     }
+  var checked = $("table#wbTable a#" + id)
+    .parents("tr")
+    .hasClass("done");
 
-   }
+  if (saved) {
+    var choices = saved.split("|");
 
- }
+    if (checked) {
+      choices.push(type);
+    } else {
+      var found = choices.indexOf(type);
+      if (found >= 0) {
+        choices.splice(found, 1);
+      }
+    }
+  } else {
+    var choices = new Array();
+    choices.push(now);
+    choices.push(type);
+  }
 
- function twb_save_checkbox(id){
-
-   var key = 'LBM_WB_SAVED',
-       now = new Date().toISOString().substr(0, 10),
-       saved = localStorage.getItem(key),
-       type = id.substring(0, 8);
-
-   $('table#wbTable a[id^='+type+']').parents('tr').toggleClass('done');
-
-   var checked = $('table#wbTable a#'+id).parents('tr').hasClass('done');
-
-   if(saved) {
-
-     var choices = saved.split('|');
-
-     if(checked) {
-       choices.push(type);
-     } else {
-       var found = choices.indexOf(type);
-       if(found >= 0) {
-         choices.splice(found, 1);
-       }
-     }
-
-   } else {
-
-     var choices = new Array();
-     choices.push(now);
-     choices.push(type);
-
-   }
-
-   var saved_choices = choices.join('|');
-   localStorage.setItem(key, saved_choices);
-
- }
+  var saved_choices = choices.join("|");
+  localStorage.setItem(key, saved_choices);
+}
 
 function twb_countdown(i) {
+  var object = $("table#wbTable tr td#cd" + i);
 
-  var object = $('table#wbTable tr td#cd' + i);
-
-  var spawn = object.parents('tr').data('spawn');
+  var spawn = object.parents("tr").data("spawn");
   spawn = convert_to_local_time(spawn);
 
- 	if (object.parents('tr').index() !== 0){
- 		var currentDate = new Date(),
-        eventDate = new Date(),
-        hours = spawn.split(':');
+  if (object.parents("tr").index() !== 0) {
+    var currentDate = new Date(),
+      eventDate = new Date(),
+      hours = spawn.split(":");
 
     eventDate.setHours(hours[0], hours[1], 0);
 
     if (eventDate < currentDate) {
- 			eventDate.setTime(eventDate.getTime() + (24*60*60*1000));
- 		}
+      eventDate.setTime(eventDate.getTime() + 24 * 60 * 60 * 1000);
+    }
 
     var hoursCD, minutesCD, secondsCD;
- 		var secondsToEvent = (eventDate.getTime() - currentDate.getTime()) / 1000;
+    var secondsToEvent = (eventDate.getTime() - currentDate.getTime()) / 1000;
 
     hoursCD = parseInt(secondsToEvent / 3600);
- 		secondsToEvent = secondsToEvent % 3600;
- 		minutesCD = parseInt(secondsToEvent / 60);
- 		secondsCD = parseInt(secondsToEvent % 60);
+    secondsToEvent = secondsToEvent % 3600;
+    minutesCD = parseInt(secondsToEvent / 60);
+    secondsCD = parseInt(secondsToEvent % 60);
 
-    object.html( spawn + ' (dans ' + (hoursCD > 0 ? hoursCD + 'h ' : '') + (minutesCD > 0 ? minutesCD + 'min ' : '') + secondsCD + 's)' );
+    object.html(
+      spawn +
+        " (dans " +
+        (hoursCD > 0 ? hoursCD + "h " : "") +
+        (minutesCD > 0 ? minutesCD + "min " : "") +
+        secondsCD +
+        "s)"
+    );
+  } else {
+    object.html(spawn + " (en cours)");
+  }
 
- 	} else {
-    object.html( spawn + ' (en cours)' );
- 	}
-
- 	setTimeout(twb_countdown, 1000, i);
+  setTimeout(twb_countdown, 1000, i);
 }
 
 function convert_to_local_time(time) {
-  function pad (s) {
-    return (s < 10 ? '0' : '') + s;
+  function pad(s) {
+    return (s < 10 ? "0" : "") + s;
   }
 
-  if (typeof(time) == 'undefined') {
+  if (typeof time == "undefined") {
     return;
   }
 
-  var time = time.split(':'),
-      date = new Date();
+  var time = time.split(":"),
+    date = new Date();
 
   date.setUTCHours(time[0], time[1], 0, 0);
 
-  return pad(date.getHours()) + ':' + pad(date.getMinutes());
+  return pad(date.getHours()) + ":" + pad(date.getMinutes());
 }
 
 function _init_timers_worldboss() {
+  var $timersworldboss = $("#main").find("[data-timers-wb]");
 
-  var $timersworldboss = $('#content').find('[data-timers-wb]');
-
-  if($timersworldboss.length > 0) {
-
-    $('#content [data-timers-wb]').each(function() {
-
+  if ($timersworldboss.length > 0) {
+    $("#content [data-timers-wb]").each(function () {
       var timersworldboss = $(this),
-          inner = timersworldboss.html(),
-          data = new Array();
+        inner = timersworldboss.html(),
+        data = new Array();
 
-        timersworldboss.html('Chargement en cours...');
+      timersworldboss.html("Chargement en cours...");
 
-        $.each(timers_worldboss_data, function(k, wb) {
+      $.each(timers_worldboss_data, function (k, wb) {
+        $.each(wb.spawns, function (i, b) {
+          var uid = b.replace(":", "");
 
-          $.each(wb.spawns, function(i, b) {
+          ndata = {
+            id: wb.id + uid,
+            code: wb.code,
+            name: wb.name,
+            waypoint: wb.waypoint,
+            start: uid,
+            spawn: b,
+            rewards: {
+              items: wb.rewards.items,
+              dragonite: wb.rewards.dragonite,
+              chests: wb.rewards.chests,
+            },
+            link: wb.link,
+          };
 
-            var uid = b.replace(":", "");
-
-            ndata = {
-              id: wb.id + uid,
-              code: wb.code,
-              name: wb.name,
-              waypoint: wb.waypoint,
-              start: uid,
-              spawn: b,
-              rewards: {
-                items: wb.rewards.items,
-                dragonite: wb.rewards.dragonite,
-                chests: wb.rewards.chests
-              },
-              link: wb.link
-            };
-
-            data.push(ndata);
-
-          });
-
+          data.push(ndata);
         });
+      });
 
-        dataSort = data.sort(function(a, b) {
-            var x = a.start;
-            var y = b.start;
-            return x < y ? -1 : x > y ? 1 : 0;
-        });
+      dataSort = data.sort(function (a, b) {
+        var x = a.start;
+        var y = b.start;
+        return x < y ? -1 : x > y ? 1 : 0;
+      });
 
-        var table = '<table id="wbTable"><thead><tr><th>&nbsp;</th><th>Point de passage</th><th>Horaire</th><th colspan="3">Récompenses</th><th>Fait</th></tr></thead><tbody>';
+      var table =
+        '<table id="wbTable"><thead><tr><th>&nbsp;</th><th>Point de passage</th><th>Horaire</th><th colspan="3">Récompenses</th><th>Fait</th></tr></thead><tbody>';
 
-        $.each(dataSort, function(k, wb) {
+      $.each(dataSort, function (k, wb) {
+        var i = k + 1,
+          items = wb.rewards.items
+            ? '<td class="tar">' +
+              wb.rewards.items +
+              ' <img src="/medias/images/35px-tarnished-chain-armor.png?fx=r_16_16" width="16" height="16" alt="Item rare" /></td>'
+            : '<td class="tac">&times;</td>',
+          dragonite = wb.rewards.dragonite
+            ? '<td class="tar">' +
+              wb.rewards.dragonite +
+              ' <img src="/medias/images/dragonite-ore.png?fx=r_16_16" width="16" height="16" alt="Minerai de dragonite" /></td>'
+            : '<td class="tac">&times;</td>',
+          chests = wb.rewards.chests
+            ? '<td class="tar">' +
+              wb.rewards.chests +
+              ' <img src="/medias/images/gilded-coffer.png?fx=r_16_16" width="16" height="16" alt="Coffre de champion" /></td>'
+            : '<td class="tac">&times;</td>',
+          name = wb.name,
+          code = wb.code;
 
-          var i = k + 1,
-              items = (wb.rewards.items) ? '<td class="tar">' + wb.rewards.items + ' <img src="/medias/images/35px-tarnished-chain-armor.png?fx=r_16_16" width="16" height="16" alt="Item rare" /></td>' : '<td class="tac">&times;</td>',
-              dragonite = (wb.rewards.dragonite) ? '<td class="tar">' + wb.rewards.dragonite + ' <img src="/medias/images/dragonite-ore.png?fx=r_16_16" width="16" height="16" alt="Minerai de dragonite" /></td>' : '<td class="tac">&times;</td>',
-              chests = (wb.rewards.chests) ? '<td class="tar">' + wb.rewards.chests + ' <img src="/medias/images/gilded-coffer.png?fx=r_16_16" width="16" height="16" alt="Coffre de champion" /></td>' : '<td class="tac">&times;</td>',
-              name = wb.name,
-              code = wb.code
-
-          if(typeof(wb.link) !== 'undefined' && wb.link.length > 0) {
-            name = ['<a href="', wb.link, '" target="_blank">', wb.name, '</a>'].join('');
-          }
-
-          table +=  '<tr id="' + wb.start + '" data-spawn="' + wb.spawn + '" class="row-wb ' + code + '"><th>' + name + '</th>'+
-                    ' <td><copy-button id="copy-button" target-text="' + wb.waypoint + '">' + wb.waypoint + '</copy-button></td>'+
-                    ' <td id="cd' + i + '">' + wb.spawn + '</td>'+
-                    items +
-                    dragonite +
-                    chests +
-                    ' <td><a href="#!" class="done-check checkbox" id="check' + wb.id +'"></a></td>'+
-                    '</tr>';
-        });
-
-        table += '</tbody></table>';
-
-        timersworldboss.html(table);
-
-        twb_highlight_row();
-        twb_init_checkbox();
-
-        $(document).on('click', 'table#wbTable a.checkbox', function(e) {
-          e.preventDefault();
-          var id = $(this).attr('id');
-          twb_save_checkbox(id);
-        });
-
-        for (var i=1; i<=114; i++){
-          twb_countdown(i);
+        if (typeof wb.link !== "undefined" && wb.link.length > 0) {
+          name = [
+            '<a href="',
+            wb.link,
+            '" target="_blank">',
+            wb.name,
+            "</a>",
+          ].join("");
         }
 
+        table +=
+          '<tr id="' +
+          wb.start +
+          '" data-spawn="' +
+          wb.spawn +
+          '" class="row-wb ' +
+          code +
+          '"><th>' +
+          name +
+          "</th>" +
+          ' <td><copy-button id="copy-button" target-text="' +
+          wb.waypoint +
+          '">' +
+          wb.waypoint +
+          "</copy-button></td>" +
+          ' <td id="cd' +
+          i +
+          '">' +
+          wb.spawn +
+          "</td>" +
+          items +
+          dragonite +
+          chests +
+          ' <td><a href="#!" class="done-check checkbox" id="check' +
+          wb.id +
+          '"></a></td>' +
+          "</tr>";
+      });
+
+      table += "</tbody></table>";
+
+      timersworldboss.html(table);
+
+      twb_highlight_row();
+      twb_init_checkbox();
+
+      $(document).on("click", "table#wbTable a.checkbox", function (e) {
+        e.preventDefault();
+        var id = $(this).attr("id");
+        twb_save_checkbox(id);
+      });
+
+      for (var i = 1; i <= 114; i++) {
+        twb_countdown(i);
+      }
     });
   }
-
 }
 
-
-$(document).ready(function() {
+$(document).ready(function () {
   _init_timers_worldboss();
 
   // get worldbosses achievements
   $.ajax({
-    type: 'GET',
-    url:'https://api.guildwars2.com/v2/account/worldbosses?access_token=' + localStorage.getItem("achievements_api_key")
-  }).done(function(result) {
-    $.each(result, function(index, value) {
-      $('.row-wb.'+value).addClass('done');
+    type: "GET",
+    url:
+      "https://api.guildwars2.com/v2/account/worldbosses?access_token=" +
+      localStorage.getItem("achievements_api_key"),
+  }).done(function (result) {
+    $.each(result, function (index, value) {
+      $(".row-wb." + value).addClass("done");
     });
   });
 });
