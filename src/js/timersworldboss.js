@@ -463,7 +463,7 @@ function _init_timers_worldboss() {
   var $timersworldboss = $("#main").find("[data-timers-wb]");
 
   if ($timersworldboss.length > 0) {
-    $("#content [data-timers-wb]").each(function () {
+    $("#main [data-timers-wb]").each(function () {
       var timersworldboss = $(this),
         inner = timersworldboss.html(),
         data = new Array();
