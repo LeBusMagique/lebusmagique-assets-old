@@ -30,9 +30,9 @@ function _init_sommaire() {
     $sommaire_destination
       .find("#som1")
       .css("display", "none")
-      .find(".row .column")
+      .find(".row .col")
       .css("width", "100%")
-      .removeClass("column")
+      .removeClass("col")
       .parent()
       .removeClass("row");
 
