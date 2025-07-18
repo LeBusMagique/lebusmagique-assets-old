@@ -3,9 +3,9 @@
   border-width: 1px;
   border-radius: 7px;
   //font-size: 9px;
-  padding: 2px 5px 3px 5px;
+  padding: 1px 4px 2px 4px;
   vertical-align: middle;
-  line-height: 20px;
+  //line-height: 20px;
   color: #000;
   cursor: pointer;
   border-style: outset;
@@ -21,4 +21,8 @@
   &:active {
     background: #fff;
   }
+}
+
+#copy-button img {
+  vertical-align: text-top;
 }

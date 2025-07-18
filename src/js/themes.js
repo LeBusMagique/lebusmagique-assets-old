@@ -66,9 +66,9 @@
 
     if(now >= startjw && now <= endjw) {
       // document.write('<link id="cssg" rel="stylesheet" type="text/css" href="https://lebusmagique.netlify.app/lebusmagique.theme-jw.min.css" />');
-      $( function() {
-          $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/testfooterjw2-8comp2.png" id="footer-pof" class="footer-pof footer-eod footer-soto" />');
-      });
+      //$( function() {
+      //    $('#footer').prepend('<img src="https://www.lebusmagique.fr/medias/images/testfooterjw2-8comp2.png" id="footer-pof" class="footer-pof footer-eod footer-soto" />');
+      //});
     }
 
     if(now >= starth && now <= endh) {
