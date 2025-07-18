@@ -117,8 +117,8 @@ function _init_raidplanner() {
 
           var events = data.events;
 
-          items.push('<div class="lebusmagique-raidplanner">');
-          items.push('<div class="raidplanner-title">Événements du Bus Magique</div>');
+          items.push('<div class="lebusmagique-raidplanner card-header">');
+          items.push('<div class="raidplanner-title h3">Événements du Bus Magique</div>');
 
           events.forEach(function(event) {
             var icon = event_get_icon(event.dungeon);
@@ -126,7 +126,7 @@ function _init_raidplanner() {
 
             items.push('<div class="raidplanner-event">');
             items.push('<h5><a href="'+link+event.id+'" target="_blank">'+event.start+'</a></h5>');
-            items.push('<div class="event-infos"><div class="event-image"><img src="'+icon+'" /></div><div class="event-details"><p><small>['+event.dungeon+']</small> <strong>'+event.title+'</strong></p><p>Avec <strong>'+event.user+'</strong> | Roster&nbsp;: <strong>'+event.roster+'</strong></p><p><a href="'+link+event.id+'" class="event-button" target="_blank">S\'inscrire</a></p></div></div>');
+            items.push('<div class="event-infos"><div class="event-image"><img src="'+icon+'" /></div><div class="event-details"><p><small>['+event.dungeon+']</small> <strong>'+event.title+'</strong></p><p>Avec <strong>'+event.user+'</strong> | Roster&nbsp;: <strong>'+event.roster+'</strong></p><p><a href="'+link+event.id+'" class="event-button btn btn-secondary btn-sm" target="_blank">S\'inscrire</a></p></div></div>');
             items.push('</div><!-- .raidplanner-event -->');
 
           });

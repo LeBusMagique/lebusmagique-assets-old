@@ -1,13 +1,10 @@
 .lebusmagique-raidplanner {
 
   width: 100%;
-  background: rgba(206,160,87,0.5);
   padding: 10px;
   display: inline-block;
   position: relative;
   border-radius: 4px;
-  color: #fff;
-  border: 1px solid #cea057;
   max-width: 400px;
 
   .raidplanner-title, h5 {
@@ -23,7 +20,6 @@
   }
 
   .raidplanner-title {
-    color: #ffc949;
     font-size: 1.4em;
     line-height: 1;
     margin-top: 3px;
@@ -55,8 +51,6 @@
         }
 
         .event-button {
-          background: rgba(206, 160, 87, 1);
-          color: inherit;
           padding: 7px 14px;
           display: inline-block;
           margin-top: 10px;
@@ -66,7 +60,6 @@
           border-radius: 3px;
           font-size: .8em;
           font-weight: bold;
-
         }
       }
     }
@@ -125,8 +118,6 @@
 
 [data-discord-events] {
   .event-button {
-    background: rgba(206, 160, 87, 1);
-    color: inherit;
     padding: 7px 14px;
     display: inline-block;
     margin-top: 10px;
