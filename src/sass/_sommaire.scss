@@ -7,9 +7,10 @@
   background-repeat: no-repeat !important;
   background-position: center center;
   background-size: cover;
-  z-index: 2!important;
+  z-index: 2 !important;
 }
-.som2 {
+
+#som1 .som2 > .col-content {
   position: relative;
   padding: 10px;
   border: 1px none rgba(0, 0, 0, 1);
@@ -17,8 +18,12 @@
   background-color: rgba(255, 255, 255, 0.8);
   z-index: 1;
 }
-#content #sidebar #som1 {
-  position: fixed;
-  top: 100px;
+
+aside#sidebar #som1 {
   font-size: 90%;
+  width: 100%;
+}
+
+aside#sidebar #som1 .empty-column {
+  display: none !important;
 }

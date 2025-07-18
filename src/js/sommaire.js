@@ -54,9 +54,8 @@ function set_sommaire_position() {
         $(document).scrollTop()
       ) {
         if ($sommaire_new.is(":hidden")) {
-          $sommaire_new
-            .css("display", "block")
-            .css("width", $sommaire_destination.innerWidth());
+          $sommaire_new.css("display", "block");
+          // .css("width", $sommaire_destination.innerWidth());
         }
       } else {
         if ($sommaire_new.is(":visible")) {
