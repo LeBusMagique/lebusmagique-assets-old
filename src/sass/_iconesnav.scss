@@ -11,12 +11,17 @@
 
 //main#main #fluxrsslbm ul.media-rss li a,
 //#sidebar .widget a,
-//#wrapper ol.breadcrumb a,
 //main#main #view-items a,
 //main#main #view-pages a,
+// Fil d'ariane
+#wrapper ol.breadcrumb a,
+// Menu Horizontal
 nav#navbar ul.navbar-nav a,
+// Timer meta
 div.event-bar span.event-name a,
-main#main #card-body a,
+// Liste de page card (nouvelle apparence)
+main#main .card-img-overlay .card-body a,
+// Liste de page dans une catégorie (ancienne apparence)
 main#main .media-list .media-body a
 {
 
