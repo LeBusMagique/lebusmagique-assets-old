@@ -82,6 +82,7 @@ $allext: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAi
 li.rss_item > a,
 .widget .widget-content .nav-list li > a,
 #menu .nav .subnav .nav li > a,
+nav#navbar ul.navbar-nav a,
 #menu .nav .subnav .nav .subnav > a.subnav-toggle {
   /* HoT */
   @include hot-pof-icon('/extension/', $allext);
