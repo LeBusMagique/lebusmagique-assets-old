@@ -9,13 +9,15 @@
   }
 }
 
+//main#main #fluxrsslbm ul.media-rss li a,
+//#sidebar .widget a,
+//#wrapper ol.breadcrumb a,
+//main#main #view-items a,
+//main#main #view-pages a,
 nav#navbar ul.navbar-nav a,
-#content #main #fluxrsslbm ul.media-rss li a,
-#content #sidebar .widget a,
-#wrapper ol.breadcrumb a,
-main#main #view-items a,
-main#main #view-pages a,
-#content #main #view-category .media-body a
+div.event-bar span.event-name a,
+main#main #card-body a,
+main#main .media-list .media-body a
 {
 
 	//@include my-awesome-icon('/', 'icane-13.png');

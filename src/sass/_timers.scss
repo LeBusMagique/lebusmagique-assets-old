@@ -107,7 +107,7 @@ div[data-timer] {
     .event-pointer .server {
         position: absolute;
         right: 2px;
-        background: #B6B6B6;
+        background: #585858;
         color: white;
         font-size: 0.8em;
         font-weight: bold;
@@ -117,14 +117,14 @@ div[data-timer] {
     .event-pointer .local strong {
         position: absolute;
         top: 2.1em;
-        color: #B9B9B9;
+        color: #585858;
         left: 6px;
         width: 10em;
     }
     .event-pointer .server strong {
         position: absolute;
         top: 2.1em;
-        color: #B9B9B9;
+        color: #585858;
         right: 6px;
         width: 10em;
         text-align: right;
@@ -173,7 +173,7 @@ div[data-timer] {
       color: black;
     }
     .event-bar-segment.future {
-        color: #AAA;
+        color: #585858;
     }
     .event-time {
         display: inline-block;
@@ -187,11 +187,11 @@ div[data-timer] {
     }
 
     .event-bar-segment.future .event-name a {
-        color: #AAA;
+        color: #585858;
     }
     h2 {
     text-align: left;
-    line-height: 0.6 !important;
+    //18072025 line-height: 0.6 !important;
     }
     h2 > img {
       vertical-align: middle;
