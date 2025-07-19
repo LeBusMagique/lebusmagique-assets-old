@@ -176,7 +176,7 @@ function init_check_achievements_form() {
         '<p><a href="https://account.arena.net/applications/create" target="_blank">Create an API key</a>  (check "progression") and paste it in the field below to see how well you\'ve progressed with your achievements. Data are updated every 5 minutes.</p>' +
         '<p><strong>Légende :</strong> <i class="fa fa-key"></i> API key required <i class="fa fa-lock"></i> To unlock <i class="fa fa-times" style="color:red;"></i> To do <i class="fa fa-check" style="color:lightgreen;"></i> Completed</p>' +
         '<input type="text" id="achievements_api_key" placeholder="Paste your API key here" class="form-control">' +
-        '<button id="achievements_send" class="btn btn-primary">Apply</button>' +
+        '<button id="achievements_send" class="btn btn-primary">Apply</button> ' +
         '<button id="achievements_reset" class="btn btn-danger mr-2">Reset</button>' +
         "</div>" +
         "</div>"
