@@ -8,7 +8,7 @@ blockquote.event1l {
   margin:10px auto !important;
   font-family:Open Sans;
   font-style:italic;
-  color: #ffffff;
+  color: #555555;
   padding:1.2em 1.2em 1.2em 4.5em !important;
   border-left:8px solid #ff9600 !important;
   line-height:1.6;
@@ -47,13 +47,13 @@ blockquote.event {
   margin:10px auto !important;
   font-family:Open Sans;
   font-style:italic;
-  color: #ffffff;
+  color: #555555;
   padding:1.2em 30px 1.2em 75px !important;
   border-left:8px solid #ff9600 !important;
   line-height:1.6;
   position: relative;
   background:rgba(237, 237, 237, 0.2);
-        box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+    box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
 }
 
 blockquote.event::before{
@@ -315,7 +315,7 @@ hr.rarity_basic { border: 1px solid #3a3a3a; }
 .back_rarity_ascended { background: rgba(245, 33, 118, 0.5); }
 hr.rarity_ascended { border: 1px solid #f52176; }
 /************************************************
-AUTRE
+AUTRE 19072025
 ************************************************/
 /* Empeche le soulignement des liens */
 a:-webkit-any-link {
@@ -377,7 +377,6 @@ table#instabilite tr:nth-child(even) > td {
 table#instabilite tr:nth-child(odd) > td {
   background-color: transparent;
 } */
-table {background-color:rgba(66, 66, 66, 0.49);}
 /************************************************
 Tip
 ************************************************/
