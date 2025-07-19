@@ -8609,14 +8609,14 @@ function _init_timer() {
               " locations - Vendor locations change every day at " +
               reset_UTC_hour +
               "h UTC (autorefresh), vendors' offered recipes change every day at dayli reset.\">" +
-              '<span id="pact-span"><b><a href="https://www.lebusmagique.fr/en/pages/gw2-hearth-of-thorns/maitrises/le-reseau-des-agents-du-pacte.html">Pact Supply Network Agent </a></b></span>' +
+              '<span id="pact-span"><b><a href="https://www.lebusmagique.fr/en/pages/gw2-hearth-of-thorns/maitrises/le-reseau-des-agents-du-pacte.html">Pact Supply Network Agent </a></b></span></br>' +
               '<copy-button id="copy-button" target-text="' +
               karma_s +
               " # " +
               karma_t +
               '">' +
-              '<img  src="https://www.lebusmagique.fr/medias/images/waypointicon.png" valign="bottom" width="15px" height="15px"/>' +
-              "Copy waypoints" +
+              '<img  src="https://www.lebusmagique.fr/medias/images/waypointicon.png" valign="bottom" width="20px" height="20px"/>' +
+              " Copy waypoints" +
               "</copy-button>" +
               "</div><!-- #pact-div -->" +
               '<div class="pact-div clearfix"><input type="button" value="Hide titles" class="title-toggle btn btn-small btntimer"></div><!-- #titres-div -->';
@@ -8637,14 +8637,14 @@ function _init_timer() {
               " - Reset à " +
               reset_UTC_hour +
               "h UTC (autorefresh de la page), l'inventaire change au reset quotidien.\">" +
-              '<span id="pact-span"><b><a href="https://www.lebusmagique.fr/pages/gw2-hearth-of-thorns/maitrises/le-reseau-des-agents-du-pacte.html">Réseau d\'agents du Pacte </a></b></span>' +
+              '<span id="pact-span"><b><a href="https://www.lebusmagique.fr/pages/gw2-hearth-of-thorns/maitrises/le-reseau-des-agents-du-pacte.html">Réseau d\'agents du Pacte </a></b></span></br>' +
               '<copy-button id="copy-button" target-text="' +
               karma_s +
               " # " +
               karma_t +
               '">' +
-              '<img  src="https://www.lebusmagique.fr/medias/images/waypointicon.png" valign="bottom" width="15px" height="15px"/>' +
-              "Copier les points de passage" +
+              '<img src="https://www.lebusmagique.fr/medias/images/waypointicon.png" valign="bottom" width="20px" height="20px"/>' +
+              " Copier les points de passage" +
               "</copy-button>" +
               "</div><!-- #pact-div -->" +
               '<div class="pact-div clearfix"><input type="button" value="Masquer les titres" class="title-toggle btn btn-small btntimer"></div><!-- #titres-div -->';
