@@ -23,12 +23,12 @@ aside#sidebar div#som1 div.col-no-widget a,
 nav#navbar ul.navbar-nav a,
 // Timer meta
 div.event-bar span.event-name a,
+// Liste de page dans une catégorie (ancienne apparence)
+main#main .media-list .media-body a,
 // Liste de categories (nouvelle apparence)
 main#main div.card div.card-img-overlay div.card-img-overlay-category a.btn,
 // Liste de page card (nouvelle apparence)
-main#main div.card div.card-img-overlay .card-body a,
-// Liste de page dans une catégorie (ancienne apparence)
-main#main .media-list .media-body a
+main#main div.card div.card-img-overlay .card-body a
 {
 
 	//@include my-awesome-icon('/', 'icane-13.png');

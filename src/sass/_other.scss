@@ -287,7 +287,8 @@ DB GW2 FR
 .back_rarity_exotic { background: rgba(203, 139, 0, 0.6); }
 hr.rarity_exotic { border: 1px solid #cb8b00; }
 
-.rarity_rare, a.rarity_rare { color: #cab900 !important; }
+//21072025 .rarity_rare, a.rarity_rare { color: #cab900 !important; }
+.rarity_rare, a.rarity_rare { color: #fff200 !important; }
 .back_rarity_rare { background: rgba(202, 185, 0, 0.5); }
 hr.rarity_rare { border: 1px solid #cab900; }
 
@@ -307,7 +308,8 @@ hr.rarity_legendary { border: 1px solid #8f00fe; }
 .back_rarity_junk { background: none; }
 hr.rarity_junk { border: 1px solid #787878; }
 
-.rarity_basic, a.rarity_basic { color: #aaaaaa !important; }
+//21072025 .rarity_basic, a.rarity_basic { color: #aaaaaa !important; }
+.rarity_basic, a.rarity_basic { color: #666666 !important; }
 .back_rarity_basic { background: rgba(100, 100, 100, 0.4); }
 hr.rarity_basic { border: 1px solid #3a3a3a; }
 
