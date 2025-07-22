@@ -8,7 +8,7 @@ blockquote.event1l {
   margin:10px auto !important;
   font-family:Open Sans;
   font-style:italic;
-  color: #555555;
+  color: #d7d7d7;
   padding:1.2em 1.2em 1.2em 4.5em !important;
   border-left:8px solid #ff9600 !important;
   line-height:1.6;
@@ -47,7 +47,7 @@ blockquote.event {
   margin:10px auto !important;
   font-family:Open Sans;
   font-style:italic;
-  color: #555555;
+  color: #d7d7d7;
   padding:1.2em 30px 1.2em 75px !important;
   border-left:8px solid #ff9600 !important;
   line-height:1.6;
@@ -84,7 +84,7 @@ blockquote.anet {
   margin:10px auto !important;
   font-family:Open Sans;
   font-style:italic;
-  color: #555555;
+  color: #d7d7d7;
   padding:1.2em 30px 1.2em 75px !important;
   border-left:8px solid #ee2d23 !important;
   line-height:1.6;
@@ -123,7 +123,7 @@ blockquote.genshin {
   margin:10px auto !important;
   font-family:Open Sans;
   font-style:italic;
-  color: #555555;
+  color: #d7d7d7;
   padding:1.2em 30px 1.2em 75px !important;
   border-left:8px solid #1B76BC !important;
   line-height:1.6;
@@ -162,7 +162,7 @@ blockquote.genshin span{
   margin:10px auto;
   font-family:Open Sans;
   font-style:italic;
-  color: #555555;
+  color: #d7d7d7;
   padding:1.2em 30px 1.2em 75px;
   border-left:8px solid #ee2d23 ;
   line-height:1.6;
@@ -209,7 +209,7 @@ blockquote{
   margin:10px auto !important;
   font-family:Open Sans;
   font-style:italic;
-  color: #555555;
+  color: #d7d7d7;
   padding:1.2em 30px 1.2em 75px !important;
   border-left:8px solid #78C0A8 !important;
   line-height:1.6;
@@ -250,7 +250,7 @@ blockquote h1, blockquote h2, blockquote h3, blockquote h4 {
   margin:50px auto;
   font-family:Open Sans;
   font-style:italic;
-  color: #555555;
+  color: #d7d7d7;
   padding:1.2em 30px 1.2em 75px;
   border-left:8px solid #78C0A8 ;
   line-height:1.6;
@@ -287,8 +287,8 @@ DB GW2 FR
 .back_rarity_exotic { background: rgba(203, 139, 0, 0.6); }
 hr.rarity_exotic { border: 1px solid #cb8b00; }
 
-//21072025 .rarity_rare, a.rarity_rare { color: #cab900 !important; }
-.rarity_rare, a.rarity_rare { color: #fff200 !important; }
+.rarity_rare, a.rarity_rare { color: #cab900 !important; }
+//.rarity_rare, a.rarity_rare { color: #fff200 !important; }
 .back_rarity_rare { background: rgba(202, 185, 0, 0.5); }
 hr.rarity_rare { border: 1px solid #cab900; }
 
@@ -308,8 +308,8 @@ hr.rarity_legendary { border: 1px solid #8f00fe; }
 .back_rarity_junk { background: none; }
 hr.rarity_junk { border: 1px solid #787878; }
 
-//21072025 .rarity_basic, a.rarity_basic { color: #aaaaaa !important; }
-.rarity_basic, a.rarity_basic { color: #666666 !important; }
+.rarity_basic, a.rarity_basic { color: #aaaaaa !important; }
+//21072025 .rarity_basic, a.rarity_basic { color: #666666 !important; }
 .back_rarity_basic { background: rgba(100, 100, 100, 0.4); }
 hr.rarity_basic { border: 1px solid #3a3a3a; }
 
