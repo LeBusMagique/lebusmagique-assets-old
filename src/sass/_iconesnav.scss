@@ -13,10 +13,14 @@
 //#sidebar .widget a,
 //main#main #view-items a,
 //main#main #view-pages a,
-// Contenu
-main#main div.col-no-widget a,
+// Contenu texte
+main#main div.col-no-widget p a,
+// Contenu liste de page
+main#main div.col-no-widget div.media-body a,
 // Sidebar sommaire
 aside#sidebar div#som1 div.col-no-widget a,
+// Sidebar liste de page
+aside#sidebar div[data-id="widget_page_category"] a,
 // Fil d'ariane
 #wrapper ol.breadcrumb a,
 // Menu Horizontal
