@@ -89,7 +89,7 @@ blockquote.anet {
   border-left:8px solid #ee2d23 !important;
   line-height:1.6;
   position: relative;
-  background:#EDEDED url(https://www.lebusmagique.fr/medias/images/arenanetlogo.png) 98% 90% no-repeat;
+  background:rgba(237,237,237,0.2) url(https://www.lebusmagique.fr/medias/images/arenanetlogo.png) 98% 90% no-repeat;
   background-position-y: bottom;
     background-size: 125px;
         box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
@@ -111,7 +111,7 @@ blockquote.anet::after{
 
 blockquote.anet span{
   display:block;
-  color:#333333;
+  color:#ee2d23;
   font-style: normal;
   font-weight: bold;
   margin-top:1em;
@@ -128,7 +128,7 @@ blockquote.genshin {
   border-left:8px solid #1B76BC !important;
   line-height:1.6;
   position: relative;
-  background:#EDEDED url(https://www.lebusmagique.fr/medias/images/logo-genshin-impact.png) 98% 90% no-repeat;
+  background:rgba(237,237,237,0.2) url(https://www.lebusmagique.fr/medias/images/logo-genshin-impact.png) 98% 90% no-repeat;
   background-position-y: bottom;
     background-size: 125px;
         box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
@@ -150,7 +150,7 @@ blockquote.genshin::after{
 
 blockquote.genshin span{
   display:block;
-  color:#333333;
+  color:#1B76BC;
   font-style: normal;
   font-weight: bold;
   margin-top:1em;
@@ -197,7 +197,7 @@ blockquote.genshin span{
 
 .quoter{
   display:block;
-  color:#333333;
+  color:#ee2d23;
   font-style: normal;
   font-weight: bold;
   margin-top:1em;
@@ -214,8 +214,8 @@ blockquote{
   border-left:8px solid #78C0A8 !important;
   line-height:1.6;
   position: relative;
-  background:#EDEDED;
-         box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+  background:rgba(237,237,237,0.2);
+box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
 }
 
 blockquote::before{
@@ -234,7 +234,7 @@ blockquote::after{
 
 blockquote span{
   display:block;
-  color:#333333;
+  color:#78C0A8;;
   font-style: normal;
   font-weight: bold;
   margin-top:1em;
@@ -255,8 +255,8 @@ blockquote h1, blockquote h2, blockquote h3, blockquote h4 {
   border-left:8px solid #78C0A8 ;
   line-height:1.6;
   position: relative;
-  background:#EDEDED;
-         box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+  background:rgba(237,237,237,0.2);
+    box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
 }
 
 .quote::before{
@@ -275,7 +275,7 @@ blockquote h1, blockquote h2, blockquote h3, blockquote h4 {
 
 .quoter{
   display:block;
-  color:#333333;
+  color:#78C0A8;
   font-style: normal;
   font-weight: bold;
   margin-top:1em;
