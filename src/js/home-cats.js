@@ -289,7 +289,7 @@ function _init_home_cats() {
         if (res) {
           var _max = res.length,
             _form =
-              '<p><label for="cats_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression" et "unlocks") et collez-la dans le champ ci-dessous pour connaître les chats qu\'il vous manque.</label><input type="text" id="cats_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level" /><button id="cats_send" class="btn btn-primary">Quels chats me manquent ?</button><button id="cats_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="cats_i_have">0</span>/<span id="cats_max">' +
+              '<p><label for="cats_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression" et "unlocks") et collez-la dans le champ ci-dessous pour connaître les chats qu\'il vous manque.</label><input type="text" id="cats_api_key" placeholder="Copiez votre clé puis validez" class="form-control" /><button id="cats_send" class="btn btn-primary">Quels chats me manquent ?</button><button id="cats_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="cats_i_have">0</span>/<span id="cats_max">' +
               _max +
               "</span> chats.</strong></p>";
 
@@ -340,7 +340,7 @@ function _init_home_cats() {
                       map +
                       "</td><td>" +
                       food +
-                      '</td><td style="width: 110px;">' +
+                      '</td><td>' +
                       wp +
                       "</td><td>" +
                       guide +

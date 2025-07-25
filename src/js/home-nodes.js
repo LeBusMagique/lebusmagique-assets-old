@@ -570,7 +570,7 @@ function _init_home_nodes() {
         if (res) {
           var _max = res.length,
             _prev =
-              '<p><label for="nodes_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression" et "unlocks") et collez-la dans le champ ci-dessous pour connaître les zones de récolte qu\'il vous manque.</label><input type="text" id="nodes_api_key" placeholder="Copiez votre clé puis validez" class="input-block-level" /><button id="nodes_send" class="btn btn-primary">Quelles zones de récolte me manquent ?</button><button id="nodes_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="nodes_i_have">0</span>/<span id="nodes_max">' +
+              '<p><label for="nodes_api_key"><a href="https://account.arena.net/applications/create" target="_blank">Créez une clé</a> (cochez "progression" et "unlocks") et collez-la dans le champ ci-dessous pour connaître les zones de récolte qu\'il vous manque.</label><input type="text" id="nodes_api_key" placeholder="Copiez votre clé puis validez" class="form-control" /><button id="nodes_send" class="btn btn-primary">Quelles zones de récolte me manquent ?</button><button id="nodes_reset" class="btn btn-error pull-right">Réinitialiser</button></p><p><strong>Vous avez <span id="nodes_i_have">0</span>/<span id="nodes_max">' +
               _max +
               "</span> zones de récolte.</strong></p>";
 

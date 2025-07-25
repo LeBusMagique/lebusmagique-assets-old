@@ -8619,7 +8619,7 @@ function _init_timer() {
               " Copy waypoints" +
               "</copy-button>" +
               "</div><!-- #pact-div -->" +
-              '<div class="pact-div clearfix"><input type="button" value="Hide titles" class="title-toggle btn btn-small btntimer"></div><!-- #titres-div -->';
+              '<div class="pact-div clearfix"><input type="button" value="Hide titles" class="title-toggle btn btn-default btn-small btntimer"></div><!-- #titres-div -->';
           } else {
             var karma_s =
                 typeof pact_agents[karma_n] !== "undefined"
@@ -8647,7 +8647,7 @@ function _init_timer() {
               " Copier les points de passage" +
               "</copy-button>" +
               "</div><!-- #pact-div -->" +
-              '<div class="pact-div clearfix"><input type="button" value="Masquer les titres" class="title-toggle btn btn-small btntimer"></div><!-- #titres-div -->';
+              '<div class="pact-div clearfix"><input type="button" value="Masquer les titres" class="title-toggle btn btn-default btn-small btntimer"></div><!-- #titres-div -->';
           }
 
           html += '<ul id="timers-toggle">';
