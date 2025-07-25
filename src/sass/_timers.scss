@@ -20,7 +20,9 @@ div[data-timer] {
     }
 
     #timers-toggle a {
-      display: block;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
       width: 100%;
       text-align: left;
       color: #fff;
@@ -44,7 +46,6 @@ div[data-timer] {
       width: 24px;
       height: 24px;
       display: block;
-      margin-right: 0.5em;
     }
 
     #timers-toggle a.toggled:before {
