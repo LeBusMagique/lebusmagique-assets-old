@@ -14,11 +14,13 @@
 //main#main #view-items a,
 //main#main #view-pages a,
 // Contenu texte
-main#main div.col-no-widget:not(.widget-image) a,
+main#main div.col-no-widget p a,
 // Contenu texte dans tableau
-//main#main div.col-no-widget table a,
+main#main div.col-no-widget table a,
+// Contenu texte dans tableau
+main#main div.col-no-widget li a,
 // Contenu liste de page
-//main#main div.col-no-widget div.media-body a,
+main#main div.col-no-widget div.media-body a,
 // Contenu sommaire
 main#main div.som2 a,
 // Sidebar sommaire
