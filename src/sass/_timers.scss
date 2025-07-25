@@ -1,8 +1,7 @@
 div[data-timer] {
-
-
   .timers-toolbar {
-    background: url('https://www.lebusmagique.fr/medias/images/ban-courte-timer.jpg') no-repeat center center;
+    background: url("https://www.lebusmagique.fr/medias/images/ban-courte-timer.jpg")
+      no-repeat center center;
     background-size: cover;
     position: relative;
     padding: 20px;
@@ -26,7 +25,7 @@ div[data-timer] {
       text-align: left;
       color: #fff;
       font-weight: bold;
-      margin: .25em 0;
+      margin: 0.25em 0;
       cursor: pointer;
       color: #fff;
       text-decoration: none;
@@ -40,15 +39,16 @@ div[data-timer] {
     }
 
     #timers-toggle a:before {
-      content: '\f070';
-      display:inline-block;
-      font-family: FontAwesome;
-      font-weight: normal;
-      margin-right: .5em;
+      background-image: url('data:image/svg+xml;utf8,<svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="white"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-eye-off"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M10.585 10.587a2 2 0 0 0 2.829 2.828" /><path d="M16.681 16.673a8.717 8.717 0 0 1 -4.681 1.327c-3.6 0 -6.6 -2 -9 -6c1.272 -2.12 2.712 -3.678 4.32 -4.674m2.86 -1.146a9.055 9.055 0 0 1 1.82 -.18c3.6 0 6.6 2 9 6c-.666 1.11 -1.379 2.067 -2.138 2.87" /><path d="M3 3l18 18" /></svg>');
+      content: "";
+      width: 24px;
+      height: 24px;
+      display: block;
+      margin-right: 0.5em;
     }
 
     #timers-toggle a.toggled:before {
-      content: '\f06e';
+      background-image: url('data:image/svg+xml;utf8,<svg  xmlns="http://www.w3.org/2000/svg"  width="24"  height="24"  viewBox="0 0 24 24"  fill="none"  stroke="white"  stroke-width="2"  stroke-linecap="round"  stroke-linejoin="round"  class="icon icon-tabler icons-tabler-outline icon-tabler-eye"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" /><path d="M21 12c-2.4 4 -5.4 6 -9 6c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6" /></svg>');
     }
 
     #pact-div {
@@ -60,12 +60,10 @@ div[data-timer] {
     }
   }
 
-
   .timers-wrapper {
     padding-top: 2em;
     position: relative;
     margin-bottom: 20px;
-
 
     .spacer {
       height: 10px;
@@ -73,129 +71,130 @@ div[data-timer] {
     }
 
     .type-hidden {
-      display:none !important;
+      display: none !important;
     }
     .type-hiddens {
-      display:none !important;
+      display: none !important;
     }
 
     span.event-name a {
-        color: Black !important;
+      color: Black !important;
     }
-    span.event-name a:hover, span.event-name a:focus {
-        color: #6f6f6f !important;
+    span.event-name a:hover,
+    span.event-name a:focus {
+      color: #6f6f6f !important;
     }
 
     .event-pointer {
-        position: absolute;
-        height: 102%;
-        border-left: 2px solid red;
-        z-index:400;
-        top: 0;
-        transition: left 1s ease-in-out;
+      position: absolute;
+      height: 102%;
+      border-left: 2px solid red;
+      z-index: 400;
+      top: 0;
+      transition: left 1s ease-in-out;
     }
     .event-pointer .local {
-        position: absolute;
-        left: 0;
-        background: red;
-        color: white;
-        font-size: 0.8em;
-        font-weight: bold;
-        padding: 4px 6px;
-        margin-left: -2px;
+      position: absolute;
+      left: 0;
+      background: red;
+      color: white;
+      font-size: 0.8em;
+      font-weight: bold;
+      padding: 4px 6px;
+      margin-left: -2px;
     }
     .event-pointer .server {
-        position: absolute;
-        right: 2px;
-        background: #585858;
-        color: white;
-        font-size: 0.8em;
-        font-weight: bold;
-        padding: 4px 6px;
-        margin-left: 0px;
+      position: absolute;
+      right: 2px;
+      background: #585858;
+      color: white;
+      font-size: 0.8em;
+      font-weight: bold;
+      padding: 4px 6px;
+      margin-left: 0px;
     }
     .event-pointer .local strong {
-        position: absolute;
-        top: 2.1em;
-        color: #585858;
-        left: 6px;
-        width: 10em;
+      position: absolute;
+      top: 2.1em;
+      color: #585858;
+      left: 6px;
+      width: 10em;
     }
     .event-pointer .server strong {
-        position: absolute;
-        top: 2.1em;
-        color: #585858;
-        right: 6px;
-        width: 10em;
-        text-align: right;
+      position: absolute;
+      top: 2.1em;
+      color: #585858;
+      right: 6px;
+      width: 10em;
+      text-align: right;
     }
     .event-pointer-time {
-        position: absolute;
-        background: red;
-        color: white;
-        font-weight: bold;
-        padding: 2px 6px;
-        margin-left: -2px;
-        white-space: nowrap;
+      position: absolute;
+      background: red;
+      color: white;
+      font-weight: bold;
+      padding: 2px 6px;
+      margin-left: -2px;
+      white-space: nowrap;
     }
     .event-limit {
-        position: absolute;
-        height: 102%;
-        border-left: 2px solid #AAA;
-        margin-left: -1px;
-        top: 0;
-        left: 88.88%;
-        transition: left 1s ease-in-out;
+      position: absolute;
+      height: 102%;
+      border-left: 2px solid #aaa;
+      margin-left: -1px;
+      top: 0;
+      left: 88.88%;
+      transition: left 1s ease-in-out;
     }
     .event-limit-text {
-        position: absolute;
-        background: #AAA;
-        color: white;
-        font-weight: bold;
-        padding: 2px 6px;
-        margin-left: -2px;
-        white-space: nowrap;
+      position: absolute;
+      background: #aaa;
+      color: white;
+      font-weight: bold;
+      padding: 2px 6px;
+      margin-left: -2px;
+      white-space: nowrap;
       font-size: 0.8em;
     }
     .event-bar {
-        display: flex;
-        flex-wrap: nowrap;
-        /* border: 1px solid black; */
-        border-width: 1px 1px 1px 1px;
-        margin-bottom: .5em;
+      display: flex;
+      flex-wrap: nowrap;
+      /* border: 1px solid black; */
+      border-width: 1px 1px 1px 1px;
+      margin-bottom: 0.5em;
     }
     .event-bar-segment {
-        box-sizing: border-box;
-        padding: 0.5em;
-        font-size: 0.8em;
-        position: relative;
-        font-weight: bold;
+      box-sizing: border-box;
+      padding: 0.5em;
+      font-size: 0.8em;
+      position: relative;
+      font-weight: bold;
       color: black;
     }
     .event-bar-segment.future {
-        color: #585858;
+      color: #585858;
     }
     .event-time {
-        display: inline-block;
-        padding: 0px 0 2px 0;
-        margin: 2px;
-        color: rgba(0,0,0,0.6);
-        font-weight: normal;
+      display: inline-block;
+      padding: 0px 0 2px 0;
+      margin: 2px;
+      color: rgba(0, 0, 0, 0.6);
+      font-weight: normal;
     }
     .event-name {
-        display: block;
+      display: block;
     }
 
     .event-bar-segment.future .event-name a {
-        color: #585858;
+      color: #585858;
     }
     h2 {
-    text-align: left;
-    //18072025 line-height: 0.6 !important;
+      text-align: left;
+      //18072025 line-height: 0.6 !important;
     }
     h2 > img {
       vertical-align: middle;
-            width: 24px;
+      width: 24px;
     }
 
     .event-name {
@@ -205,8 +204,8 @@ div[data-timer] {
       display: block; */
     }
     #copy-button {
-        float: right;
-        //19072025 line-height: 10px !important;
+      float: right;
+      //19072025 line-height: 10px !important;
     }
     .coffreheros-wrapper {
       position: relative;
@@ -214,15 +213,17 @@ div[data-timer] {
       float: right;
       margin-right: 12%;
     }
-    .coffreheros-wrapper.event { margin-right: 3% !important; }
+    .coffreheros-wrapper.event {
+      margin-right: 3% !important;
+    }
     .coffreheros-wrapper > .fa-check {
       position: absolute;
-      top:0;
+      top: 0;
       left: -5px;
       right: 0;
-      bottom:0;
+      bottom: 0;
       text-align: center;
-      z-index:100;
+      z-index: 100;
       font-size: 22px;
     }
     .coffreheros.event {
@@ -232,25 +233,27 @@ div[data-timer] {
     .pact-div {
       text-align: center;
       float: right;
-      background: rgba(0,0,0,0.5);
+      background: rgba(0, 0, 0, 0.5);
       padding: 3px;
       border-radius: 4px;
     }
-    .clearfix { clear: both; }
+    .clearfix {
+      clear: both;
+    }
     .event-name copy-button {
       display: block;
     }
 
     .event-name copy-button button {
       cursor: pointer;
-      padding-left: .5em !important;
-      padding-right: .5em !important;
+      padding-left: 0.5em !important;
+      padding-right: 0.5em !important;
     }
   }
 
   @media screen and (max-width: 650px) {
     #pact-div {
-      float:none;
+      float: none;
       margin-bottom: 20px;
     }
 
