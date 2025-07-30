@@ -42,6 +42,9 @@ main#main div.card div.card-img-overlay .card-body a
 {
 
 	//@include my-awesome-icon('/', 'icane-13.png');
+	@include my-awesome-icon('/blog/lbm', 'cropped-logo-192-180x180.png');
+	@include my-awesome-icon('/blog/gw2', 'gw2-1.png');
+	@include my-awesome-icon('/blog/lbm/news-foostival', 'quaggan2.png');
   // Mises à jour passées
 	@include my-awesome-icon('/reconstruction-arche', 'icone-explorateur.png');
 	@include my-awesome-icon('/supporteur-de-tarrktun-legendaire.html', 'marchand-succes.png');
