@@ -160,6 +160,7 @@ nav#navbar ul.navbar-nav a,
   @include hot-pof-icon('/maitrises-givre/', $pof);
   @include hot-pof-icon('/maitrises-eod/', $eod);
   @include hot-pof-icon('/points-de-heros/', $allext);
+  @include hot-pof-icon('/convergences/', $allext);
   @include hot-pof-icon('/hotobus/', $hot);
   @include hot-pof-icon('/pofobus/', $pof);
   @include hot-pof-icon('/hot.html', $hot);
@@ -194,6 +195,7 @@ nav#navbar ul.navbar-nav a,
   @include hot-pof-icon('/raids/salle-des-chaines', $pof);
   @include hot-pof-icon('/raids/gambit-de-forgeconte', $pof);
   @include hot-pof-icon('/raids/la-cle-d-ahdashim', $pof);
+  @include hot-pof-icon('/raids/mont-balrior-raid', $jw);
   @include hot-pof-icon('/equipe-de-raid-prete-a-l-emploi.html', $allext);
   @include hot-pof-icon('/chasses-a-la-prime/', $pof);
   @include hot-pof-icon('/halls-de-guilde/', $allext);
@@ -326,6 +328,7 @@ nav#navbar ul.navbar-nav a,
   @include hot-pof-icon-content('/maitrises-givre/', $pof);
   @include hot-pof-icon-content('/maitrises-eod/', $eod);
   @include hot-pof-icon-content('/points-de-heros/', $allext);
+  @include hot-pof-icon-content('/convergences/', $allext);
   @include hot-pof-icon-content('/hotobus/', $hot);
   @include hot-pof-icon-content('/pofobus/', $pof);
   @include hot-pof-icon-content('/hot.html', $hot);
@@ -360,6 +363,7 @@ nav#navbar ul.navbar-nav a,
   @include hot-pof-icon-content('/raids/salle-des-chaines', $pof);
   @include hot-pof-icon-content('/raids/gambit-de-forgeconte', $pof);
   @include hot-pof-icon-content('/raids/la-cle-d-ahdashim', $pof);
+  @include hot-pof-icon-content('/raids/mont-balrior-raid', $jw);
   @include hot-pof-icon-content('/equipe-de-raid-prete-a-l-emploi.html', $allext);
   @include hot-pof-icon-content('/chasses-a-la-prime/', $pof);
   @include hot-pof-icon-content('/halls-de-guilde/', $allext);

@@ -14,11 +14,11 @@
 //main#main #view-items a,
 //main#main #view-pages a,
 // Contenu texte
-main#main div.col-no-widget p a,
+main#main div.col-no-widget p a:not(:has(img)),
 // Contenu texte dans tableau
-main#main div.col-no-widget table a,
-// Contenu texte dans tableau
-main#main div.col-no-widget li a,
+main#main div.col-no-widget table a:not(:has(img)),
+// Contenu texte dans liste
+main#main div.col-no-widget li a:not(:has(img)),
 // Contenu liste de page
 main#main div.col-no-widget div.media-body a,
 // Contenu sommaire
