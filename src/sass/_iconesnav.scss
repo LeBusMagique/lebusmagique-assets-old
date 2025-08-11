@@ -15,6 +15,14 @@
 //main#main #view-pages a,
 // Contenu texte
 main#main div.col-no-widget p a:not(:has(img)),
+// Contenu h2
+main#main div.col-no-widget h2 a:not(:has(img)),
+// Contenu h3
+main#main div.col-no-widget h3 a:not(:has(img)),
+// Contenu h4
+main#main div.col-no-widget h4 a:not(:has(img)),
+// Contenu h5
+main#main div.col-no-widget h5 a:not(:has(img)),
 // Contenu texte dans tableau
 main#main div.col-no-widget table a:not(:has(img)),
 // Contenu texte dans liste
