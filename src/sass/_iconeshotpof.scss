@@ -244,7 +244,9 @@ nav#navbar ul.navbar-nav a,
   @include hot-pof-icon('/une-voie-legendaire-dons-astraux.html', $soto);
   @include hot-pof-icon('/relique-legendaire.html', $soto);
   @include hot-pof-icon('/gw2-jw/', $jw);
+  @include hot-pof-icon('/jw-actes-1-a-5/', $jw);
   @include hot-pof-icon('/maitrises-jw/', $jw);
+  @include hot-pof-icon('/chasse-aux-breches/', $allext);
   @include hot-pof-icon('/armes-legendaires-janthir-wilds.html', $jw);
   @include hot-pof-icon('/razziafelis.html', $allext);
   @include hot-pof-icon('/metaeod-leviathan-juvenile.html', $allext);
@@ -412,7 +414,9 @@ nav#navbar ul.navbar-nav a,
   @include hot-pof-icon-content('/une-voie-legendaire-dons-astraux.html', $soto);
   @include hot-pof-icon-content('/relique-legendaire.html', $soto);
   @include hot-pof-icon-content('/gw2-jw/', $jw);
+  @include hot-pof-icon-content('/jw-actes-1-a-5/', $jw);
   @include hot-pof-icon-content('/maitrises-jw/', $jw);
+  @include hot-pof-icon-content('/chasse-aux-breches/', $allext);
   @include hot-pof-icon-content('/armes-legendaires-janthir-wilds.html', $jw);
   @include hot-pof-icon-content('/razziafelis.html', $allext);
   @include hot-pof-icon-content('/metaeod-leviathan-juvenile.html', $allext);
