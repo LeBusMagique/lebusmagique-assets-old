@@ -79,13 +79,15 @@ $allext: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAi
 
 }
 
-li.rss_item > a,
-.widget .widget-content .nav-list li > a,
-#menu .nav .subnav .nav li > a,
-nav#navbar ul.navbar-nav a,
-#menu .nav .subnav .nav .subnav > a.subnav-toggle {
+//li.rss_item > a,
+//.widget .widget-content .nav-list li > a,
+//#menu .nav .subnav .nav li > a,
+//nav#navbar ul.navbar-nav a,
+//#menu .nav .subnav .nav .subnav > a.subnav-toggle
+
+// Menu Horizontal
+nav#navbar ul.navbar-nav a {
   /* HoT */
-  @include hot-pof-icon('/extension/', $allext);
   @include hot-pof-icon('/gw2-hot/', $hot);
   @include hot-pof-icon('/hot-actes-1-a-4/', $hot);
   @include hot-pof-icon('/s3/', $hot);
@@ -253,9 +255,41 @@ nav#navbar ul.navbar-nav a,
   @include hot-pof-icon('/vous-avez-loupe-un-episode-de-l-extension-end-of-dragons.html', $eod);
   @include hot-pof-icon('/vous-avez-loupe-un-episode-de-secrets-of-the-obscure.html', $soto);
   @include hot-pof-icon('/chasse-aux-breches-kryptis.html', $allext);
+  @include hot-pof-icon('/gw2-voe/', $allext);
 }
-.column-content li.media div:not(.media-object) {
-  @include hot-pof-icon-content('/extension/', $allext);
+//.column-content li.media div:not(.media-object)
+// Contenu texte
+main#main div.col-no-widget p a:not(:has(img)),
+// Contenu h2
+main#main div.col-no-widget h2 a:not(:has(img)),
+// Contenu h3
+main#main div.col-no-widget h3 a:not(:has(img)),
+// Contenu h4
+main#main div.col-no-widget h4 a:not(:has(img)),
+// Contenu h5
+main#main div.col-no-widget h5 a:not(:has(img)),
+// Contenu texte dans tableau
+main#main div.col-no-widget table a:not(:has(img)),
+// Contenu texte dans liste
+main#main div.col-no-widget li a:not(:has(img)),
+// Contenu liste de page
+main#main div.col-no-widget div.media-body a,
+// Contenu sommaire
+main#main div.som2 a,
+// Sidebar sommaire
+aside#sidebar div#som1 div.col-no-widget a,
+// Sidebar liste de page
+aside#sidebar div[data-id="widget_page_category"] a,
+// Fil d'ariane
+#wrapper ol.breadcrumb a,
+// Timer meta
+div.event-bar span.event-name a,
+// Liste de page dans une catégorie (ancienne apparence)
+main#main .media-list .media-body a,
+// Liste de categories (nouvelle apparence)
+main#main div.card div.card-img-overlay div.card-img-overlay-category a.btn,
+// Liste de page card (nouvelle apparence)
+main#main div.card div.card-img-overlay .card-body a {
   @include hot-pof-icon-content('/gw2-hot/', $hot);
   @include hot-pof-icon-content('/hot-actes-1-a-4/', $hot);
   @include hot-pof-icon-content('/s3/', $hot);
@@ -423,4 +457,5 @@ nav#navbar ul.navbar-nav a,
   @include hot-pof-icon-content('/vous-avez-loupe-un-episode-de-l-extension-end-of-dragons.html', $eod);
   @include hot-pof-icon-content('/vous-avez-loupe-un-episode-de-secrets-of-the-obscure.html', $soto);
   @include hot-pof-icon-content('/chasse-aux-breches-kryptis.html', $allext);
+  @include hot-pof-icon-content('/gw2-voe/', $allext);
 }
