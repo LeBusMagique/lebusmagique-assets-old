@@ -199,7 +199,7 @@ var hot_urls = [
       '/chasse-aux-breches-kryptis.html'
     ],
     allext2_urls = [
-      '/extension/',
+      '/gw2-voe/',
       '/maitrises/'
     ],
     allext_urls = [
