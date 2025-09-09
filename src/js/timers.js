@@ -1657,6 +1657,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+        window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 2:
@@ -1885,6 +1918,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+ window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 4:
@@ -2109,6 +2175,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 6:
@@ -2350,6 +2449,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+                window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 8:
@@ -2564,6 +2696,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 10:
@@ -2791,6 +2956,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+                window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 12:
@@ -3011,6 +3209,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 14:
@@ -3230,6 +3461,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+        window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 16:
@@ -3464,6 +3728,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 18:
@@ -3697,6 +3994,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+        window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 20:
@@ -3911,6 +4241,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 22:
@@ -4144,6 +4507,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+ window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+    
         break;
     }
   };
@@ -5829,6 +6225,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+        window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 2:
@@ -6057,6 +6486,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+        window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 4:
@@ -6281,6 +6743,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 6:
@@ -6522,6 +7017,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 8:
@@ -6736,6 +7264,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 10:
@@ -6963,6 +7524,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+  
         break;
 
       case 12:
@@ -7183,6 +7777,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 14:
@@ -7402,6 +8029,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 16:
@@ -7636,6 +8296,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 18:
@@ -7869,6 +8562,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 20:
@@ -8083,6 +8809,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Congères d'antreneige",
+              chatlink: "[&BL8DAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
 
       case 22:
@@ -8316,6 +9075,39 @@ if (isWebPageInEnglish()) {
             },
           ],
         };
+
+window["ift"] = {
+          name: "Invasion des fractales en Tyrie",
+
+          link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+          type: "wb",
+          phases: [
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Collines de Kessex",
+              chatlink: "[&BBIAAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgba(162, 137, 173, 1)", name: "" },
+            {
+              duration: 30,
+              bgcolor: "linear-gradient(90deg, #7202f1ff, #8840aaff)",
+              name: "Invasion des fractales en Tyrie : Plateau de Diessa",
+              chatlink: "[&BN0AAAA=]",
+              link: "pages/succes/evenements-bonus/indisponible-actuellement/enquete-invasive.html#invasiontyrie",
+            },
+            { duration: 30, bgcolor: "rgb(113,134,135)", name: "" },
+            {
+              duration: 15,
+              bgcolor: "rgba(162, 137, 173, 0.3)",
+              name: "Terres sauvages de brisban",
+              chatlink: "[&BHUAAAA=]",
+              class: "future",
+            },
+          ],
+        };
+
         break;
     }
   };
