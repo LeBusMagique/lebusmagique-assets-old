@@ -979,6 +979,11 @@ main#main div.card div.card-img-overlay .card-body a
 	@include my-awesome-icon('#rec', 'coffre.png');
 	@include my-awesome-icon('#defi', 'defi2.png');
 	@include my-awesome-icon('#maitrise', 'mastery-insights.png');
+	@include my-awesome-icon('#maitrisehot', '20px-mastery-maguuma.png');
+	@include my-awesome-icon('#maitrisepof', 'pofmaitrise.png');
+	@include my-awesome-icon('#maitriseeod', 'eodmaitrise.png');
+	@include my-awesome-icon('#maitrisesoto', 'sotomasterypoint.png');
+	@include my-awesome-icon('#maitrisejw', 'point-de-maitrise-janthir-wilds.png');
 	@include my-awesome-icon('#prime', 'bounty-board.png');
 	@include my-awesome-icon('#meca', 'patchnotetrainer.png');
 
