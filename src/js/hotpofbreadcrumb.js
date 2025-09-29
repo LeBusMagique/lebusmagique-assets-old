@@ -107,6 +107,7 @@ var hot_urls = [
       '/le-tissesort.html',
       '/maitrises-de-l-epopee-du-givre.html',
       '/missions-d-endiguement/',
+      '/l-epopee-du-givre/mission-d-attaque/',
       '/liste-des-points-de-maitrise/epopee-du-givre.html',
       '/liste-des-points-de-maitrise/desert-de-cristal.html',
       '/retour-saison-4/',
@@ -117,6 +118,7 @@ var hot_urls = [
       '/armes-legendaires-end-of-dragons.html',
       '/points-de-maitrise-de-end-of-dragons.html',
       '/maitrises-eod/',
+      '/gw2-eod/mission-d-attaque/',
       '/vous-avez-loupe-un-episode-de-l-extension-end-of-dragons.html',
       '/armes-elevees-de-specialisation-elite-eod.html'
     ],
@@ -132,6 +134,7 @@ var hot_urls = [
       '-astrales.html',
       '/une-voie-legendaire-dons-astraux.html',
       '/armures-legendaires/',
+      '/gw2-soto/missions-d-attaque/',
       '/vous-avez-loupe-un-episode-de-secrets-of-the-obscure.html',
       '/relique-legendaire.html'
     ],
@@ -184,7 +187,8 @@ var hot_urls = [
       '/la-facette-du-feu-et-de-la-desolation-primordius.html'
     ],
     pofeodsoto_urls = [
-      '/mission-d-attaque/',
+      '/expeditions/mission-d-attaque/',
+      '/succes/mission-d-attaque/',
       '/montures/',
       '/raptor.html'
     ],
