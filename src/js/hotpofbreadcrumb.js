@@ -197,7 +197,7 @@ var hot_urls = [
       '/raids/'
     ],
     sotojw_urls = [
-      '/convergences/',
+      '/expeditions/convergences/',
       '/chasse-aux-breches/',
       '/chasse-aux-breches-kryptis.html'
     ],
