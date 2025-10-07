@@ -454,7 +454,7 @@ main#main div.card div.card-img-overlay .card-body a
 	@include my-awesome-icon('/m-o-x-pour-votre-instance.html', '24px-m.o.png');
 
 	// Guide > Farm
-	@include my-awesome-icon('/farm', 'croix-de-pharmacie.png');
+	@include my-awesome-icon('/guides/farm', 'croix-de-pharmacie.png');
   @include my-awesome-icon('/meta-evenements-rentables', 'casinoblitz.png');
 	@include my-awesome-icon('/farm-jcj.html', 'pvplobby.png');
 	@include my-awesome-icon('/farm-des-cle-du-lion-noir.html', '797604blacklionkeypromo230x230-1.png');
@@ -580,7 +580,7 @@ main#main div.card div.card-img-overlay .card-body a
   @include my-awesome-icon('/guides/montures', 'raptordracaille.png');
 
 	// Guides > Garde-Robe
-	@include my-awesome-icon('/garde-robe', 'reserve-de-garde-robe.png');
+	@include my-awesome-icon('/guides/garde-robe', 'reserve-de-garde-robe.png');
   @include my-awesome-icon('/charges-de-transmutation.html', 'charge-de-transmutation.png');
   @include my-awesome-icon('/miniatures', 'tri-pack-de-miniatures-ensemble-3-.png');
 	@include my-awesome-icon('les-mini-pets-ensemble-1.html', 'tri-pack-de-miniatures-ensemble-1-.png');
@@ -1002,7 +1002,7 @@ main#main div.card div.card-img-overlay .card-body a
     @include my-awesome-icon('/soutenir-le-lbm.html', 'soutien.png');
 		@include my-awesome-icon('/timer-wb-et-hot.html', '1388038196hot.png');
 		@include my-awesome-icon('/carte-exploration.html', '1388038196.png');
-		@include my-awesome-icon('/farm', 'croix-de-pharmaciepleine.png');
+		@include my-awesome-icon('/guides/farm', 'croix-de-pharmaciepleine.png');
 	}
 
 }
