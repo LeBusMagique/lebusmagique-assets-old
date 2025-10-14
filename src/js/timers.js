@@ -9308,6 +9308,44 @@ function _init_timers_toolbar() {
 
     localStorage.setItem("timersTypes", arr);
   });
+
+  // Gestion du bouton unique Select/Deselect All
+  function updateToggleAllButtonLabel() {
+    var total = $("#timers-toggle a.toggle").length;
+    var toggled = $("#timers-toggle a.toggle.toggled").length;
+    var allSelected = total > 0 && toggled === total;
+    var isEN = isWebPageInEnglish();
+    var label = allSelected ? (isEN ? "Deselect All" : "Tout désélectionner") : (isEN ? "Select All" : "Tout sélectionner");
+    $(".toggle-all-btn").val(label);
+  }
+
+  $(document).on("click", ".toggle-all-btn", function (e) {
+    e.preventDefault();
+    var total = $("#timers-toggle a.toggle").length;
+    var toggled = $("#timers-toggle a.toggle.toggled").length;
+    var selectAll = !(total > 0 && toggled === total);
+
+    var selectedTypes = [];
+    $("#timers-toggle a.toggle").each(function() {
+      var $toggle = $(this);
+      var type = $toggle.data("type");
+      if (selectAll) {
+        $toggle.addClass("toggled");
+        $(".type-" + type).removeClass("type-hidden");
+        selectedTypes.push(type);
+      } else {
+        $toggle.removeClass("toggled");
+        $(".type-" + type).addClass("type-hidden");
+      }
+    });
+
+    // Stocke un marqueur explicite quand rien n'est sélectionné
+    localStorage.setItem("timersTypes", selectAll ? selectedTypes : "__none__");
+    updateToggleAllButtonLabel();
+  });
+
+  // Met à jour le libellé au rendu initial
+  updateToggleAllButtonLabel();
 }
 
 /**
@@ -9344,19 +9382,32 @@ function refreshAtUTC(hours, minutes, seconds) {
  */
 
 function _init_timers_toolbar_hide_bars() {
-  var timersTypes = localStorage.getItem("timersTypes");
-
-  if (timersTypes) {
-    timersTypes = timersTypes.split(",");
-
-    $(
-      ".timers-wrapper div[class*=type-], .timers-wrapper h2[class*=type-]"
-    ).addClass("type-hidden");
-
-    $.each(timersTypes, function (i, k) {
-      $(".timers-wrapper .type-" + k).removeClass("type-hidden");
-    });
+  var timersTypesRaw = localStorage.getItem("timersTypes");
+  var timersTypes = null;
+  var timersTypesHasSaved = false;
+  if (timersTypesRaw) {
+    if (timersTypesRaw === "__none__") {
+      timersTypes = [];
+      timersTypesHasSaved = true;
+    } else {
+      timersTypes = timersTypesRaw.split(",").filter(Boolean);
+      timersTypesHasSaved = true;
+    }
   }
+
+  // Par défaut (pas d'enregistrement): tout visible
+  if (!timersTypesHasSaved) {
+    $(".timers-wrapper div[class*=type-], .timers-wrapper h2[class*=type-]").removeClass("type-hidden");
+    return;
+  }
+
+  // Si une liste existe, masquer tout puis réafficher selon la sélection
+  $(".timers-wrapper div[class*=type-], .timers-wrapper h2[class*=type-]").addClass("type-hidden");
+  $.each(timersTypes, function (i, k) {
+    if (k) {
+      $(".timers-wrapper .type-" + k).removeClass("type-hidden");
+    }
+  });
 }
 
 function _init_timer() {
@@ -9411,7 +9462,8 @@ function _init_timer() {
               " Copy waypoints" +
               "</copy-button>" +
               "</div><!-- #pact-div -->" +
-              '<div class="pact-div clearfix"><input type="button" value="Hide titles" class="title-toggle btn btn-default btn-small btntimer"></div><!-- #titres-div -->';
+              '<div class="pact-div clearfix"><input type="button" value="Hide titles" class="title-toggle btn btn-default btn-small btntimer"> ' +
+              '<input type="button" value="Select All" class="toggle-all-btn btn btn-default btn-small btntimer" style="margin-left: 6px;"></div><!-- #titres-div -->';
           } else {
             var karma_s =
                 typeof pact_agents[karma_n] !== "undefined"
@@ -9439,20 +9491,30 @@ function _init_timer() {
               " Copier les points de passage" +
               "</copy-button>" +
               "</div><!-- #pact-div -->" +
-              '<div class="pact-div clearfix"><input type="button" value="Masquer les titres" class="title-toggle btn btn-default btn-small btntimer"></div><!-- #titres-div -->';
+              '<div class="pact-div clearfix"><input type="button" value="Masquer les titres" class="title-toggle btn btn-default btn-small btntimer"> ' +
+              '<input type="button" value="Tout sélectionner" class="toggle-all-btn btn btn-default btn-small btntimer" style="margin-left: 6px;"></div><!-- #titres-div -->';
           }
 
           html += '<ul id="timers-toggle">';
 
-          var timersTypes = localStorage.getItem("timersTypes");
-          if (timersTypes) {
-            timersTypes = timersTypes.split(",");
+          var timersTypesRaw = localStorage.getItem("timersTypes");
+          var timersTypes = null;
+          var timersTypesHasSaved = false;
+          if (timersTypesRaw) {
+            if (timersTypesRaw === "__none__") {
+              timersTypes = [];
+              timersTypesHasSaved = true;
+            } else {
+              timersTypes = timersTypesRaw.split(",").filter(Boolean);
+              timersTypesHasSaved = true;
+            }
           }
 
           $.each(types, function (k, v) {
-            if (timersTypes) {
+            if (timersTypesHasSaved) {
               var toggled = timersTypes.indexOf(k) >= 0 ? "toggled" : "";
             } else {
+              // Par défaut: tout sélectionné
               var toggled = "toggled";
             }
 
@@ -9717,6 +9779,14 @@ function _init_timer() {
 
         if (typeof $timer.data("toolbar") !== "undefined") {
           _init_timers_toolbar_hide_bars();
+          // Met à jour le libellé du bouton Select/Deselect All selon l'état courant
+          try {
+            var totalT = $("#timers-toggle a.toggle").length;
+            var toggledT = $("#timers-toggle a.toggle.toggled").length;
+            var allSel = totalT > 0 && toggledT === totalT;
+            var labelT = allSel ? (isWebPageInEnglish() ? "Deselect All" : "Tout désélectionner") : (isWebPageInEnglish() ? "Select All" : "Tout sélectionner");
+            $(".toggle-all-btn").val(labelT);
+          } catch (e) {}
         }
       }
     });
@@ -10060,5 +10130,12 @@ $(document).ready(function () {
     }
 
     thisElem.val(btnText);
+  });
+
+  // Revenir au live en cliquant sur l'heure affichée quand on est en preview
+  $(document).on("click", ".event-pointer-time", function () {
+    if (typeof isInPreviewMode === "function" && isInPreviewMode()) {
+      resetHour();
+    }
   });
 });
