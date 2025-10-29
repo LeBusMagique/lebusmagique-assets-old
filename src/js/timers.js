@@ -9606,7 +9606,7 @@ function _init_timer() {
               '<input type="button" value="Tout sélectionner" class="toggle-all-btn btn btn-default btn-small btntimer" style="margin-left: 6px;"></div><!-- #titres-div -->';
           }
 
-          html += '<ul id="timers-toggle">';
+          html += '<ul style="columns: 2;" id="timers-toggle">';
 
           var timersTypesRaw = localStorage.getItem("timersTypes");
           var timersTypes = null;
