@@ -30,6 +30,52 @@ if (isWebPageInEnglish()) {
     eod: "End of Dragons",
     soto: "Secrets of the Obscure",
     jw: "Janthir Wilds",
+    voe: "Visions of Eternity",
+  };
+
+  var voerae = {
+    name: "Shipwreck Strand",
+    link: "pages/extension/gw2-voe/rive-aux-epaves/",
+    type: "voe",
+    phases: [
+      { duration: 105, bgcolor: "rgba(170, 80, 130, 1)", name: "" },
+      {
+        duration: 15,
+        bgcolor: "rgba(153, 0, 84, 1)",
+        name: "Hammerhart Rumble",
+        chatlink: "[&BJEPAAA=]",
+        link: "pages/extension/gw2-voe/rive-aux-epaves/wb-bagarre-des-cerf-marteau.html",
+      },
+      {
+        duration: 15,
+        bgcolor: "rgba(170, 80, 130,0.3)",
+        name: "",
+        class: "future",
+      },
+    ],
+  };
+
+  var voebe = {
+    name: "Starlit Weald",
+    link: "pages/extension/gw2-voe/bois-etoile/",
+    type: "voe",
+    phases: [
+      { duration: 40, bgcolor: "rgba(170, 80, 130, 1)", name: "" },
+      {
+        duration: 35,
+        bgcolor: "rgba(153, 0, 84, 1)",
+        name: "Secrets of the Weald",
+        chatlink: "[&BJ4PAAA=]",
+        link: "pages/extension/gw2-voe/bois-etoile/metavoe-gardien-de-la-foret.html",
+      },
+      { duration: 45, bgcolor: "rgba(170, 80, 130, 1)", name: "" },
+      {
+        duration: 15,
+        bgcolor: "rgba(170, 80, 130,0.3)",
+        name: "",
+        class: "future",
+      },
+    ],
   };
 
   var jwbn = {
@@ -4595,7 +4641,54 @@ window["ift"] = {
     eod: "End of Dragons",
     soto: "Secrets of the Obscure",
     jw: "Janthir Wilds",
+    voe: "Vision of Eternity",
   };
+
+  var voerae = {
+    name: "Rive aux épaves",
+    link: "pages/extension/gw2-voe/rive-aux-epaves/",
+    type: "voe",
+    phases: [
+      { duration: 105, bgcolor: "rgba(170, 80, 130, 1)", name: "" },
+      {
+        duration: 15,
+        bgcolor: "rgba(153, 0, 84, 1)",
+        name: "Bagarre des Cerf-Marteau !",
+        chatlink: "[&BJEPAAA=]",
+        link: "pages/extension/gw2-voe/rive-aux-epaves/wb-bagarre-des-cerf-marteau.html",
+      },
+      {
+        duration: 15,
+        bgcolor: "rgba(170, 80, 130,0.3)",
+        name: "",
+        class: "future",
+      },
+    ],
+  };
+
+  var voebe = {
+    name: "Bois étoilé",
+    link: "pages/extension/gw2-voe/bois-etoile/",
+    type: "voe",
+    phases: [
+      { duration: 40, bgcolor: "rgba(170, 80, 130, 1)", name: "" },
+      {
+        duration: 35,
+        bgcolor: "rgba(153, 0, 84, 1)",
+        name: "Gardien de la forêt",
+        chatlink: "[&BJ4PAAA=]",
+        link: "pages/extension/gw2-voe/bois-etoile/metavoe-gardien-de-la-foret.html",
+      },
+      { duration: 45, bgcolor: "rgba(170, 80, 130, 1)", name: "" },
+      {
+        duration: 15,
+        bgcolor: "rgba(170, 80, 130,0.3)",
+        name: "",
+        class: "future",
+      },
+    ],
+  };
+
 
   var jwbn = {
     name: "Bava Nisos",
