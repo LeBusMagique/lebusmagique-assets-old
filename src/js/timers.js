@@ -21,7 +21,7 @@ if (isWebPageInEnglish()) {
    */
 
   var types = {
-    wb: "Tyria - World Boss - Season 1",
+    wb: "Tyria - World Boss - S1",
     hot: "Heart of Thorns",
     s3: "Season 3",
     pof: "Path of Fire",
@@ -4641,7 +4641,7 @@ window["ift"] = {
    */
 
   var types = {
-    wb: "Tyrie Centrale - World Boss - Saison 1",
+    wb: "Tyrie - World Boss - S1",
     hot: "Heart of Thorns",
     s3: "Saison 3",
     pof: "Path of Fire",
