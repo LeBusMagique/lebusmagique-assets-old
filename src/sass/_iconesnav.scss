@@ -917,7 +917,6 @@ main#main div.card div.card-img-overlay .card-body a
   @include my-awesome-icon('/histoires-secondaires-de-janthir', 'janthirsidestories.png');
   @include my-awesome-icon('/repetable', 'janthir.png');
   @include my-awesome-icon('/sources-de-connaissance-de-maitrise', 'mastery-insights.png');
-  @include my-awesome-icon('/chasse-aux-breches.html', 'chasse-aux-breches.png');
   @include my-awesome-icon('/lance-legendaire-klobjarne-geirr', 'legendary-weapons.png');
   @include my-awesome-icon('/armes-legendaires-janthir-wilds.html', '40pxklobjarnegeirr.png');
   @include my-awesome-icon('/convergences-mont-balrior', 'mountbalrior.png');
@@ -944,17 +943,18 @@ main#main div.card div.card-img-overlay .card-body a
   @include my-awesome-icon('/vous-avez-loupe-un-episode-de-visions-of-eternity.html', 'voe.png');
   @include my-awesome-icon('/visions-of-eternity-acte-1.html', 'visions-of-eternity-act-1.png');
   @include my-awesome-icon('/visions-of-eternity-acte-2.html', 'visions-of-eternity-act-2.png');
-  @include my-awesome-icon('/castora/', 'castora-achievements-.png');
-  @include my-awesome-icon('/maitrises-voe/', 'point-de-maitrise-visions-of-eternity.png');
-  @include my-awesome-icon('/rive-aux-epaves/', 'riveauepaves.png');
-  @include my-awesome-icon('/bois-etoile/', 'boisoisetoile.png');
-  @include my-awesome-icon('/culture-de-castora/', 'castora-achievements-.png');
+  @include my-awesome-icon('/castora', 'castora-achievements-.png');
+  @include my-awesome-icon('/maitrises-voe', 'point-de-maitrise-visions-of-eternity.png');
+  @include my-awesome-icon('/rive-aux-epaves', 'riveauepaves.png');
+  @include my-awesome-icon('/bois-etoile', 'boisoisetoile.png');
+  @include my-awesome-icon('/culture-de-castora', 'castora-achievements-.png');
 
-  // Succès > Missions d'attaques
+  // Succès > Missions d'attaques + Chasse aux brèches
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
   @include my-awesome-icon('/missions-d-attaque', 'missiondattaque.png');
   @include my-awesome-icon('/succes-des-missions-d-attaques-d-end-of-dragons.html', 'strikeeodd.png');
   @include my-awesome-icon('/succes-des-missions-d-attaque-de-secrets-of-the-obscure.html', 'strikeeodd.png');
+  @include my-awesome-icon('/chasse-aux-breches.html', 'chasse-aux-breches.png');
 
 	// Fin
 	@include my-awesome-icon('/autres-succes', 'ic.ne-succ.s.png'); // A PLACER EN FIN DE CODE
