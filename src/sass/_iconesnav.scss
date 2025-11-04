@@ -968,6 +968,7 @@ main#main div.card div.card-img-overlay .card-body a
 	@include my-awesome-icon('/siterq', 'point-of-interest.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('points-de-maitrise', 'mastery-insights.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('-aventures.html', 'adventure.png');
+	@include my-awesome-icon('/mini-donjon', 'icone-explorateur.png');
 	@include my-awesome-icon('.html#aventures', 'adventure.png');
 	@include my-awesome-icon('#aventure', 'adventure.png');
 	@include my-awesome-icon('#explo', 'exploration.png');
