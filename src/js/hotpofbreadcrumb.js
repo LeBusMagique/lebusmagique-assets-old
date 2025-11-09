@@ -144,13 +144,17 @@ var hot_urls = [
       '/armes-legendaires-janthir-wilds.html',
       '/mont-balrior-repaire-de-titan.html',
       '/mont-balrior-repaire-de-titan-succes.html',
-      '/succes/les-collections/collections-basiques/cbjw',
-      '/succes/les-collections/collections-rares/crjw',
+      '/cbjw',
+      '/crjw',
       '/mont-balrior-raid/',
       '/maitrises-jw/'
     ],
     voe_urls = [
-      '/gw2-voe/'
+      '/gw2-voe/',
+      '/cbvoe',
+  		'/crvoe',
+      '/clvoe',
+      '/selachimorphe.html'
     ],
     hotpof_urls = [
       '/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html',
