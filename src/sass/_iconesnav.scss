@@ -908,7 +908,6 @@ main#main div.card div.card-img-overlay .card-body a
   @include my-awesome-icon('/maitrises-jw-amenagement-de-pavillon.html', 'pavillonicon.png');
   @include my-awesome-icon('/razziafelis.html', 'warclicone.png');
   @include my-awesome-icon('/maitrises-jw-kodan-des-basses-terres.html', '3380748.png');
-  @include my-awesome-icon('/coeurs-de-renommee.html', 'coeuraniveau3.png');
   @include my-awesome-icon('/janthir-wilds-acte-1.html', 'janthirwildsact1.png');
   @include my-awesome-icon('/janthir-wilds-acte-2.html', 'janthirwildsact2.png');
   @include my-awesome-icon('/janthir', 'janthir.png');
@@ -968,6 +967,7 @@ main#main div.card div.card-img-overlay .card-body a
 	@include my-awesome-icon('/metapof-la-bataille-de-la-chute-draconique.html', 'kralkatorrik.png');
 	@include my-awesome-icon('/siterq', 'point-of-interest.png'); // A PLACER EN FIN DE CODE
 	@include my-awesome-icon('points-de-maitrise', 'mastery-insights.png'); // A PLACER EN FIN DE CODE
+	@include my-awesome-icon('/coeurs-de-renommee.html', 'coeuraniveau3.png');
 	@include my-awesome-icon('-aventures.html', 'adventure.png');
 	@include my-awesome-icon('/mini-donjon', 'icone-explorateur.png');
 	@include my-awesome-icon('.html#aventures', 'adventure.png');
@@ -993,6 +993,7 @@ main#main div.card div.card-img-overlay .card-body a
 	@include my-awesome-icon('#maitriseeod', 'eodmaitrise.png');
 	@include my-awesome-icon('#maitrisesoto', 'sotomasterypoint.png');
 	@include my-awesome-icon('#maitrisejw', 'point-de-maitrise-janthir-wilds.png');
+	@include my-awesome-icon('#maitrisevoe', 'point-de-maitrise-visions-of-eternity.png');
 	@include my-awesome-icon('#prime', 'bounty-board.png');
 	@include my-awesome-icon('#meca', 'patchnotetrainer.png');
 
