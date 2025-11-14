@@ -209,7 +209,6 @@ var hot_urls = [
 			'/succes/les-collections/colifichets-legendaires/'
     ],
     allext2_urls = [
-      '/gw2-voe/',
       '/maitrises/'
     ],
     allext_urls = [
@@ -218,6 +217,7 @@ var hot_urls = [
       '/galerie-des-montures.html',
       '/razziafelis-en-monde-contre-monde.html',
       '/equipe-de-raid-prete-a-l-emploi.html',
+      '/conte-d-aventure.html',
       '/comparatif-des-5-montures.html'
   ];
 

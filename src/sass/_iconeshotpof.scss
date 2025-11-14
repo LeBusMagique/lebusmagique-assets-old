@@ -261,6 +261,7 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon('/crvoe', $voe);
   @include hot-pof-icon('/clvoe', $voe);
   @include hot-pof-icon('/selachimorphe.html', $voe);
+  @include hot-pof-icon('/conte-d-aventure.html', $allext);
 }
 .column-content li.media div:not(.media-object) {
   @include hot-pof-icon-content('/gw2-hot/', $hot);
@@ -435,4 +436,5 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon-content('/crvoe', $voe);
   @include hot-pof-icon-content('/clvoe', $voe);
   @include hot-pof-icon-content('/selachimorphe.html', $voe);
+  @include hot-pof-icon-content('/conte-d-aventure.html', $allext);
 }
