@@ -218,6 +218,7 @@ var hot_urls = [
       '/razziafelis-en-monde-contre-monde.html',
       '/equipe-de-raid-prete-a-l-emploi.html',
       '/conte-d-aventure.html',
+      '/pieces-inhabituelles-pieces-anciennes.html',
       '/comparatif-des-5-montures.html'
   ];
 
