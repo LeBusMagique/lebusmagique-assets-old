@@ -950,6 +950,9 @@ main#main div.card div.card-img-overlay .card-body a
   @include my-awesome-icon('/bois-etoile', 'boisoisetoile.png');
   @include my-awesome-icon('/culture-de-castora', 'castora-achievements-.png');
   @include my-awesome-icon('/selachimorphe.html', 'voelegselachimorphe.png');
+  @include my-awesome-icon('/metavoe', 'casinoblitz.png'); // A PLACER EN FIN DE CODE
+  //@include my-awesome-icon('/metavoe-secret-du-bois.html', 'secret-du-bois.png');
+  @include my-awesome-icon('/wb-bagarre-des-cerf-marteau.html', 'casinoblitz.png');
 
   // Succès > Missions d'attaques + Chasse aux brèches
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
