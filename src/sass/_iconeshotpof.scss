@@ -224,7 +224,8 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon('/galerie-des-montures.html', $allext);
   @include hot-pof-icon('/raptor.html', $allext);
   @include hot-pof-icon('/frappesol.html', $allext);
-  @include hot-pof-icon('/dracaille.html', $pof-soto, 1);
+  @include hot-pof-icon('/dracaille.html', $allext);
+  @include hot-pof-icon('/voldecume.html', $allext);
   @include hot-pof-icon('/gw2-eod/', $eod);
   @include hot-pof-icon('/armes-elevees-de-specialisation-elite-eod.html', $eod);
   @include hot-pof-icon('/armes-legendaires-end-of-dragons.html', $eod);
@@ -400,7 +401,8 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon-content('/galerie-des-montures.html', $allext);
   @include hot-pof-icon-content('/raptor.html', $allext);
   @include hot-pof-icon-content('/frappesol.html', $allext);
-  @include hot-pof-icon-content('/dracaille.html', $pof-soto, 1);
+  @include hot-pof-icon-content('/dracaille.html', $allext);
+  @include hot-pof-icon-content('/voldecume.html', $allext);
   @include hot-pof-icon-content('/gw2-eod/', $eod);
   @include hot-pof-icon-content('/armes-elevees-de-specialisation-elite-eod.html', $eod);
   @include hot-pof-icon-content('/armes-legendaires-end-of-dragons.html', $eod);

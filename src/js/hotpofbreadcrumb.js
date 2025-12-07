@@ -193,11 +193,11 @@ var hot_urls = [
     pofeodsoto_urls = [
       '/expeditions/mission-d-attaque/',
       '/succes/mission-d-attaque/',
-      '/montures/',
-      '/raptor.html'
+      '/montures/'
     ],
     hotpofjw_urls = [
       '/succes/les-collections/armes-legendaires/',
+      '/razziafelis.html',
       '/raids/'
     ],
     sotojw_urls = [
@@ -206,13 +206,14 @@ var hot_urls = [
       '/chasse-aux-breches-kryptis.html'
     ],
     hotpofvoe_urls = [
-			'/succes/les-collections/colifichets-legendaires/'
+			'/succes/les-collections/colifichets-legendaires/',
+      '/voldecume.html'
     ],
     allext2_urls = [
       '/maitrises/'
     ],
     allext_urls = [
-      '/razziafelis.html',
+      '/raptor.html',
       '/optimisation-du-deverrouillage-des-maitrises.html',
       '/galerie-des-montures.html',
       '/razziafelis-en-monde-contre-monde.html',
