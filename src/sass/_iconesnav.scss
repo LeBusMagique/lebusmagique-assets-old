@@ -935,7 +935,7 @@ main#main div.card div.card-img-overlay .card-body a
   @include my-awesome-icon('/vous-avez-loupe-un-episode-de-janthir-wilds.html', 'icoextjw.png');
 
   //Septembre 2025
-    @include my-awesome-icon('/invasion-des-fractales.html', 'invasiondesfractales.png');
+  @include my-awesome-icon('/invasion-des-fractales.html', 'invasiondesfractales.png');
   @include my-awesome-icon('/enquete-invasive.html', 'enqueteinvasive.png');
 
     //Visions of Eternity
@@ -1016,16 +1016,16 @@ main#main div.card div.card-img-overlay .card-body a
 
 	// :hover
 	&:hover {
-    // @include my-awesome-icon('/', '157354.png');
+		// @include my-awesome-icon('/', '157354.png');
 		@include my-awesome-icon('/infos', 'cropped-logo-192-180x180.png');
 		@include my-awesome-icon('/les-activites.html', 'ic.ne-coeur-plein.png');
-    @include my-awesome-icon('/comment-nous-rejoindre.html', '041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png');
-    @include my-awesome-icon('/l-equipe-staff-lbm.html', 'commandantrouge.png');
-    @include my-awesome-icon('/le-systeme-des-purges.html', 'coup-de-pied-guerrier-.jpg');
-    @include my-awesome-icon('/le-discord-lbm.html', 'logo-discord.png');
-    @include my-awesome-icon('/participer-au-contenu.html', 'kite-basket-supplies.png');
-    @include my-awesome-icon('/twitch-lbm.html', 'twitch.png');
-    @include my-awesome-icon('/soutenir-le-lbm.html', 'soutien.png');
+		@include my-awesome-icon('/comment-nous-rejoindre.html', '041633-yellow-comment-bubbles-icon-transport-travel-transportation-school-bus2.png');
+		@include my-awesome-icon('/l-equipe-staff-lbm.html', 'commandantrouge.png');
+		@include my-awesome-icon('/le-systeme-des-purges.html', 'coup-de-pied-guerrier-.jpg');
+		@include my-awesome-icon('/le-discord-lbm.html', 'logo-discord.png');
+		@include my-awesome-icon('/participer-au-contenu.html', 'kite-basket-supplies.png');
+		@include my-awesome-icon('/twitch-lbm.html', 'twitch.png');
+		@include my-awesome-icon('/soutenir-le-lbm.html', 'soutien.png');
 		@include my-awesome-icon('/timer-wb-et-hot.html', '1388038196hot.png');
 		@include my-awesome-icon('/carte-exploration.html', '1388038196.png');
 		@include my-awesome-icon('/guides/farm', 'croix-de-pharmaciepleine.png');
