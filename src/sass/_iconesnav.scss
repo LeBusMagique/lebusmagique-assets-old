@@ -910,6 +910,7 @@ main#main div.card div.card-img-overlay .card-body a
   @include my-awesome-icon('/maitrises-jw-amenagement-de-pavillon.html', 'pavillonicon.png');
   @include my-awesome-icon('/razziafelis.html', 'warclicone.png');
   @include my-awesome-icon('/maitrises-jw-kodan-des-basses-terres.html', '3380748.png');
+  @include my-awesome-icon('/maitrises-jw-controle-des-ombres-mursaat.html', 'mursaat-mirror.png');
   @include my-awesome-icon('/janthir-wilds-acte-1.html', 'janthirwildsact1.png');
   @include my-awesome-icon('/janthir-wilds-acte-2.html', 'janthirwildsact2.png');
   @include my-awesome-icon('/janthir', 'janthir.png');
@@ -946,13 +947,18 @@ main#main div.card div.card-img-overlay .card-body a
   @include my-awesome-icon('/visions-of-eternity-acte-2.html', 'visions-of-eternity-act-2.png');
   @include my-awesome-icon('/castora', 'castora-achievements-.png');
   @include my-awesome-icon('/maitrises-voe', 'point-de-maitrise-visions-of-eternity.png');
+  @include my-awesome-icon('/maitrises-voe-survivant-de-castora.html', 'survivantcastora.png');
+  @include my-awesome-icon('/maitrises-voe-adaptation-des-voldecumes.html', 'mount-skimmer.png');
+  @include my-awesome-icon('/maitrises-voe-magie-sauvage-de-castora.html', 'magic-mirror.png');
   @include my-awesome-icon('/rive-aux-epaves', 'riveauepaves.png');
+  @include my-awesome-icon('/chats-storah.html', 'chatsstorah.png');
   @include my-awesome-icon('/bois-etoile', 'boisoisetoile.png');
   @include my-awesome-icon('/culture-de-castora', 'castora-achievements-.png');
   @include my-awesome-icon('/selachimorphe.html', 'voelegselachimorphe.png');
   @include my-awesome-icon('/metavoe', 'casinoblitz.png'); // A PLACER EN FIN DE CODE
   @include my-awesome-icon('/metavoe-secret-du-bois.html', 'gwyllian32x32.png');
   @include my-awesome-icon('/wb-bagarre-des-cerf-marteau.html', '120px-3713050.png');
+  @include my-awesome-icon('/sources-de-connaissance-de-maitrise', 'mastery-insights.png');
 
   // Succès > Missions d'attaques + Chasse aux brèches
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
