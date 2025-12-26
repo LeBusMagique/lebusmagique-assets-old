@@ -82,7 +82,6 @@ var hot_urls = [
   		'/succes/les-collections/collections-basiques/cbpof',
   		'/succes/les-collections/collections-rares/crpof',
       '/apd-',
-      '/apd-',
   		'/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisation-elite-pof.html',
       '/pof-actes-1-a-3/',
       '/s4/',
