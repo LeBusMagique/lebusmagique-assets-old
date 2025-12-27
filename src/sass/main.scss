@@ -1,50 +1,47 @@
-@import "topbottom";
-@import "sommaire";
-@import "copybutton";
-@import "quantcast";
-@import "raidplanner";
-@import "news";
-@import "other";
-@import "lity";
+@use "sass:list";
 
-@import "embedrecipe";
-@import "timers";
+@use "./topbottom";
+@use "./sommaire";
+@use "./copybutton";
+@use "./quantcast";
+@use "./raidplanner";
+@use "./news";
+@use "./other";
+@use "./lity";
 
-@import "itemstats";
+@use "./embedrecipe";
+@use "./timers";
 
-@import "check-achievements";
+@use "./itemstats";
 
-@import "footer";
-@import "theme-v3";
+@use "./check-achievements";
+
+@use "./footer";
+@use "./theme-v3";
 
 /*
       Navigation
  */
 
-@import "iconesnav";
-@import "iconeshotpof";
+@use "./iconesnav";
+@use "./iconeshotpof";
 
-// @import "navigation-folders";
-// @import "navigation-pages";
-// @import "navigation-extensions";
-// @import "navigation";
+// @use "./navigation-folders";
+// @use "./navigation-pages";
+// @use "./navigation-extensions";
+// @use "./navigation";
 
+@use "./sab";
 
+// @use "./flipclock";
+@use "./twitch";
 
+@use "./home-cats";
+@use "./home-nodes";
 
-
-@import "sab";
-
-// @import "flipclock";
-@import "twitch";
-
-@import "home-cats";
-@import "home-nodes";
-
-
-@import "tooltipster.bundle.min";
-@import "tooltipster-follower.min";
-@import "tooltipster-sideTip-borderless.min";
+@use "./tooltipster.bundle.min";
+@use "./tooltipster-follower.min";
+@use "./tooltipster-sideTip-borderless.min";
 
 .tooltipster-borderless-custom {
   /* max-width: 360px; */
@@ -62,7 +59,7 @@
     width: 60px;
     height: 60px;
     border-radius: 4px;
-    margin-right: .5em;
+    margin-right: 0.5em;
   }
 
   .items .item {
@@ -80,7 +77,7 @@
   height: auto;
   border-radius: 3px;
   vertical-align: text-bottom;
-  margin-right: .25em;
+  margin-right: 0.25em;
 }
 
 .db-item {
@@ -89,60 +86,66 @@
     align-items: center;
 
     img {
-      margin-right: .5em;
+      margin-right: 0.5em;
       border-radius: 4px;
       //border: 3px solid #fff;
       //box-shadow: 0 0 5px rgba(0, 0, 0, .75);
     }
   }
 
-  .list:first-of-type, .description {
-    margin-bottom: .5em;
+  .list:first-of-type,
+  .description {
+    margin-bottom: 0.5em;
   }
 
   .description {
-    color: #62A4DA;
+    color: #62a4da;
 
     &.details {
       color: #1a9306;
     }
   }
 
-  .power, .defense, .attribute {
+  .power,
+  .defense,
+  .attribute {
     span {
       color: #1a9306;
     }
 
     span + span {
-      color: #AAA;
+      color: #aaa;
     }
   }
 
   .item[class*="flag-"] {
-    color: #AAA;
+    color: #aaa;
   }
 
-  $rarity-list: "Junk" "Basic" "Fine" "Masterwork" "Rare" "Exotic" "Ascended" "Legendary";
-  $rarity-color: #AAA #fff #62A4DA #1a9306 #fcd00b #ffa405 #fb3e8d #4C139D;
+  $rarity-list: "Junk" "Basic" "Fine" "Masterwork" "Rare" "Exotic" "Ascended"
+    "Legendary";
+  $rarity-color: #aaa #fff #62a4da #1a9306 #fcd00b #ffa405 #fb3e8d #4c139d;
   @each $current in $rarity-list {
-    $i: index($rarity-list, $current);
+    $i: list.index($rarity-list, $current);
     .rarity-#{$current} {
-      color: nth($rarity-color, $i) !important;
+      color: list.nth($rarity-color, $i) !important;
     }
   }
 
   .currency {
-    .copper, .silver, .gold {
+    .copper,
+    .silver,
+    .gold {
       &:after {
-        content: '';
+        content: "";
         width: 0.75em;
-        height: .75em;
+        height: 0.75em;
         display: inline-block;
-        background: #D3824C;
+        background: #d3824c;
         vertical-align: middle;
         border-radius: 50%;
-        margin-right: .5em;
-        margin-left: .25em;
+        margin-right: 0.5em;
+        margin-left: 0.25em;
       }
     }
 
@@ -158,12 +161,7 @@
       background: gold;
     }
   }
-
 }
-
-
-
-
 
 .mt-100 {
   margin-top: 100px !important;

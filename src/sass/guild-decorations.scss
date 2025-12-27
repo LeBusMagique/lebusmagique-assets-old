@@ -1,5 +1,7 @@
-[data-guild-decorations] {
+@use "sass:list";
+@use "./guilds-decorations-icons";
 
+[data-guild-decorations] {
   #decorations {
     display: flex;
     justify-content: space-between;
@@ -8,8 +10,9 @@
       display: block;
     }
 
-    ul, .preview {
-      width: calc(50% - .5em);
+    ul,
+    .preview {
+      width: calc(50% - 0.5em);
 
       @media screen and (max-width: 840px) {
         width: 100%;
@@ -49,7 +52,7 @@
         margin-top: 0;
 
         small {
-          display:block;
+          display: block;
         }
       }
 
@@ -84,13 +87,13 @@
           }
 
           ul {
-           display: none;
-           margin-top: .5em;
-         }
+            display: none;
+            margin-top: 0.5em;
+          }
 
-         li {
-           margin-bottom: .5em;
-         }
+          li {
+            margin-bottom: 0.5em;
+          }
         }
 
         input {
@@ -102,7 +105,6 @@
               display: block;
               // padding-left: calc(1em - 1px);
             }
-
           }
         }
 
@@ -114,17 +116,18 @@
             position: absolute;
             z-index: 1;
             margin: 0 1em 0 -1.75em;
-            content: '\f0fe';
-            cursor:pointer;
+            content: "\f0fe";
+            cursor: pointer;
             font-family: "Font Awesome 5 Pro";
             font-weight: bold;
             vertical-align: text-bottom;
           }
         }
 
-        :checked ~ label:before { content: '\f146'; }
+        :checked ~ label:before {
+          content: "\f146";
+        }
       }
-
     }
 
     > ul {
@@ -150,7 +153,10 @@
         background: #ca953b;
         color: #fff;
 
-        a, a:hover, a:visited, a:focus {
+        a,
+        a:hover,
+        a:visited,
+        a:focus {
           color: #fff !important;
         }
 
@@ -185,13 +191,13 @@
             }
 
             .icon {
-              zoom: .5;
+              zoom: 0.5;
             }
 
             .name {
               line-height: 32px;
-              padding-left: .5em;
-              padding-right: .5em;
+              padding-left: 0.5em;
+              padding-right: 0.5em;
               white-space: nowrap;
               overflow: hidden;
               text-overflow: ellipsis;
@@ -207,16 +213,19 @@
   }
 
   input#search {
-    &::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+    &::placeholder {
+      /* Chrome, Firefox, Opera, Safari 10.1+ */
       color: #888;
       opacity: 1; /* Firefox */
     }
 
-    &:-ms-input-placeholder { /* Internet Explorer 10-11 */
+    &:-ms-input-placeholder {
+      /* Internet Explorer 10-11 */
       color: #888;
     }
 
-    &::-ms-input-placeholder { /* Microsoft Edge */
+    &::-ms-input-placeholder {
+      /* Microsoft Edge */
       color: #888;
     }
 
@@ -247,11 +256,13 @@
         border-left: 1px solid #a5792d;
         height: 35px;
         line-height: 35px;
-        padding: 0 .75em;
-        display:inline-block;
+        padding: 0 0.75em;
+        display: inline-block;
         color: #fff;
 
-        &:focus, &:hover, &:visited {
+        &:focus,
+        &:hover,
+        &:visited {
           color: #fff !important;
         }
 
@@ -263,11 +274,9 @@
       &:first-child a {
         border-left: 0;
       }
-
     }
 
     &.display {
-
       a {
         width: 35px;
         text-align: center;
@@ -297,31 +306,33 @@
     }
   }
 
-  $rarity-list: 'Junk', 'Basic', 'Fine', 'Masterwork', 'Rare', 'Exotic', 'Ascended', 'Legendary', 'Guild-Ingredient';
-  $rarity-colors: #AAA #FFF #62A4DA #1a9306 #fcd00b #ffa405 #fb3e8d #4C139D #FFF;
+  $rarity-list: "Junk", "Basic", "Fine", "Masterwork", "Rare", "Exotic",
+    "Ascended", "Legendary", "Guild-Ingredient";
+  $rarity-colors: #aaa #fff #62a4da #1a9306 #fcd00b #ffa405 #fb3e8d #4c139d #fff;
 
   @each $current-rarity in $rarity-list {
-    $i: index($rarity-list, $current-rarity);
+    $i: list.index($rarity-list, $current-rarity);
     .rarity-#{$current-rarity} {
-      color: nth($rarity-colors, $i);
+      color: list.nth($rarity-colors, $i);
 
-      a, a:hover, a:visited, a:focus, a:link {
+      a,
+      a:hover,
+      a:visited,
+      a:focus,
+      a:link {
         color: inherit !important;
-        border-bottom: 1px dotted nth($rarity-colors, $i);
+        border-bottom: 1px dotted list.nth($rarity-colors, $i);
       }
     }
   }
 
   .rarity-Guild-Ingredient {
-    a, a:hover, a:visited, a:focus, a:link {
+    a,
+    a:hover,
+    a:visited,
+    a:focus,
+    a:link {
       border: 0 !important;
     }
   }
-
-
-
 }
-
-
-
-@import "guilds-decorations-icons";
