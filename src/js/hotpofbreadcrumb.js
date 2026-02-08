@@ -132,7 +132,6 @@ var hot_urls = [
       '-astrale.html',
       '-astrales.html',
       '/une-voie-legendaire-dons-astraux.html',
-      '/armures-legendaires/',
       '/gw2-soto/missions-d-attaque/',
       '/vous-avez-loupe-un-episode-de-secrets-of-the-obscure.html',
       '/relique-legendaire.html'
@@ -153,6 +152,8 @@ var hot_urls = [
       '/cbvoe',
   		'/crvoe',
       '/clvoe',
+      '/rayonnement-du-dieu-soleil.html',
+      '/ete-infini.html',
       '/selachimorphe.html'
     ],
     hotpof_urls = [
@@ -209,6 +210,8 @@ var hot_urls = [
       '/voldecume.html'
     ],
     allext2_urls = [
+      '/colifichets-legendaires/',
+      '/armures-legendaires/',
       '/maitrises/'
     ],
     allext_urls = [

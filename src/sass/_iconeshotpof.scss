@@ -154,6 +154,8 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon('/colifichets-legendaires/', $allext, 1);
   @include hot-pof-icon('/aurora', $hot);
   @include hot-pof-icon('/coalescence', $pof);
+  @include hot-pof-icon('/rayonnement-du-dieu-soleil.html', $voe);
+  @include hot-pof-icon('/ete-infini.html', $voe);
   @include hot-pof-icon('/armure-legendaire.html', $hot);
   @include hot-pof-icon('/precurseurs-saison-3.html', $hot-pof, 1);
   @include hot-pof-icon('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
@@ -238,7 +240,7 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon('/soto-actes-1-a-3/', $soto);
   @include hot-pof-icon('/maitrises-soto/', $soto);
   @include hot-pof-icon('/points-de-maitrise-de-secrets-of-the-obscure.html', $soto);
-  @include hot-pof-icon('/armures-legendaires/', $soto);
+  @include hot-pof-icon('/armures-legendaires/', $allext);
   @include hot-pof-icon('/succes/les-collections/collections-basiques/cbsoto', $soto);
   @include hot-pof-icon('/succes/les-collections/collections-rares/crsoto', $soto);
   @include hot-pof-icon('/succes/les-collections/collections-basiques/cbjw', $jw);
@@ -331,6 +333,8 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon-content('/colifichets-legendaires/', $allext, 1);
   @include hot-pof-icon-content('/aurora', $hot);
   @include hot-pof-icon-content('/coalescence', $pof);
+  @include hot-pof-icon-content('/rayonnement-du-dieu-soleil.html', $voe);
+  @include hot-pof-icon-content('/ete-infini.html', $voe);
   @include hot-pof-icon-content('/armure-legendaire.html', $hot);
   @include hot-pof-icon-content('/precurseurs-saison-3.html', $hot-pof, 1);
   @include hot-pof-icon-content('/armes-legendaires-d-heart-of-thorns-et-du-monde-vivant-gen2.html', $hot-pof, 1);
