@@ -144,7 +144,7 @@ var hot_urls = [
       '/mont-balrior-repaire-de-titan-succes.html',
       '/cbjw',
       '/crjw',
-      '/mont-balrior-raid/',
+      '/mont-balrior/',
       '/maitrises-jw/'
     ],
     voe_urls = [
@@ -197,8 +197,7 @@ var hot_urls = [
     ],
     hotpofjw_urls = [
       '/succes/les-collections/armes-legendaires/',
-      '/razziafelis.html',
-      '/raids/'
+      '/razziafelis.html'
     ],
     sotojw_urls = [
       '/expeditions/convergences/',
@@ -212,6 +211,7 @@ var hot_urls = [
     allext2_urls = [
       '/colifichets-legendaires/',
       '/armures-legendaires/',
+      '/raids/',
       '/maitrises/'
     ],
     allext_urls = [

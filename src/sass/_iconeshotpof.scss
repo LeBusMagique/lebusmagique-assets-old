@@ -86,7 +86,7 @@ $allext: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAi
 //nav#navbar ul.navbar-nav a,
 //#menu .nav .subnav .nav .subnav > a.subnav-toggle
 //Card
-div#card-deck a.stretched-link,
+//div#card-deck a.stretched-link,
 // Menu Horizontal
 nav#navbar ul.navbar-nav a {
   /* HoT */
@@ -201,7 +201,7 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon('/raids/salle-des-chaines', $pof);
   @include hot-pof-icon('/raids/gambit-de-forgeconte', $pof);
   @include hot-pof-icon('/raids/la-cle-d-ahdashim', $pof);
-  @include hot-pof-icon('/raids/mont-balrior-raid', $jw);
+  @include hot-pof-icon('/raids/mont-balrior', $jw);
   @include hot-pof-icon('/equipe-de-raid-prete-a-l-emploi.html', $allext);
   @include hot-pof-icon('/chasses-a-la-prime/', $pof);
   @include hot-pof-icon('/halls-de-guilde/', $allext);
@@ -380,7 +380,7 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon-content('/raids/salle-des-chaines', $pof);
   @include hot-pof-icon-content('/raids/gambit-de-forgeconte', $pof);
   @include hot-pof-icon-content('/raids/la-cle-d-ahdashim', $pof);
-  @include hot-pof-icon-content('/raids/mont-balrior-raid', $jw);
+  @include hot-pof-icon-content('/raids/mont-balrior', $jw);
   @include hot-pof-icon-content('/equipe-de-raid-prete-a-l-emploi.html', $allext);
   @include hot-pof-icon-content('/chasses-a-la-prime/', $pof);
   @include hot-pof-icon-content('/halls-de-guilde/', $allext);
