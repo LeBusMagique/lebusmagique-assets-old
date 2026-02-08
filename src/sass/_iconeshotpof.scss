@@ -85,7 +85,8 @@ $allext: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAi
 //#menu .nav .subnav .nav li > a,
 //nav#navbar ul.navbar-nav a,
 //#menu .nav .subnav .nav .subnav > a.subnav-toggle
-
+//Card
+div#card-deck a.stretched-link,
 // Menu Horizontal
 nav#navbar ul.navbar-nav a {
   /* HoT */
@@ -125,7 +126,7 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon('/succes/les-collections/collections-rares/collection-rare-kohires-de-luminante.html', $hot);
   @include hot-pof-icon('/succes/les-collections/collections-rares/collection-rare-armes-automatisees.html', $hot);
   @include hot-pof-icon('/succes/les-collections/collections-rares/collectionneur-de-relique.html', $hot);
-  @include hot-pof-icon('/succes/les-collections/armes-legendaires/', $allext, 1);
+  @include hot-pof-icon('/succes/les-collections/armes-legendaires/', $allext);
   @include hot-pof-icon('/succes/les-collections/armes-legendaires/astralaria-i-la-machine.html', $hot);
   @include hot-pof-icon('/succes/les-collections/armes-legendaires/astralaria-ii.html', $hot);
   @include hot-pof-icon('/succes/les-collections/armes-legendaires/astralaria-iii-le-mechanisme.html', $hot);
@@ -147,11 +148,11 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon('/succes/les-collections/armes-legendaires/chuka-et-champawat-iv-promenade-isolee.html', $hot);
   @include hot-pof-icon('/succes/les-collections/armes-legendaires/chuka-et-champawat-iv-livre-infantile.html', $hot);
   @include hot-pof-icon('/succes/les-collections/armes-legendaires/chuka-et-champawat-iv-guide-d-entrainement-du-tigre.html', $hot);
-  @include hot-pof-icon('/collections-de-specialisation/', $allext, 1);
+  @include hot-pof-icon('/collections-de-specialisation/', $allext);
   @include hot-pof-icon('/succes/les-collections/collections-de-specialisation/armure-veillebrumes.html', $hot);
   @include hot-pof-icon('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisations-elites.html', $hot);
   @include hot-pof-icon('/armure-d-emissaire', $hot);
-  @include hot-pof-icon('/colifichets-legendaires/', $allext, 1);
+  @include hot-pof-icon('/colifichets-legendaires/', $allext);
   @include hot-pof-icon('/aurora', $hot);
   @include hot-pof-icon('/coalescence', $pof);
   @include hot-pof-icon('/rayonnement-du-dieu-soleil.html', $voe);
@@ -304,7 +305,7 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon-content('/succes/les-collections/collections-rares/collection-rare-kohires-de-luminante.html', $hot);
   @include hot-pof-icon-content('/succes/les-collections/collections-rares/collection-rare-armes-automatisees.html', $hot);
   @include hot-pof-icon-content('/succes/les-collections/collections-rares/collectionneur-de-relique.html', $hot);
-  @include hot-pof-icon-content('/succes/les-collections/armes-legendaires/', $allext, 1);
+  @include hot-pof-icon-content('/succes/les-collections/armes-legendaires/', $allext);
   @include hot-pof-icon-content('/succes/les-collections/armes-legendaires/astralaria-i-la-machine.html', $hot);
   @include hot-pof-icon-content('/succes/les-collections/armes-legendaires/astralaria-ii.html', $hot);
   @include hot-pof-icon-content('/succes/les-collections/armes-legendaires/astralaria-iii-le-mechanisme.html', $hot);
@@ -326,11 +327,11 @@ nav#navbar ul.navbar-nav a {
   @include hot-pof-icon-content('/succes/les-collections/armes-legendaires/chuka-et-champawat-iv-promenade-isolee.html', $hot);
   @include hot-pof-icon-content('/succes/les-collections/armes-legendaires/chuka-et-champawat-iv-livre-infantile.html', $hot);
   @include hot-pof-icon-content('/succes/les-collections/armes-legendaires/chuka-et-champawat-iv-guide-d-entrainement-du-tigre.html', $hot);
-  @include hot-pof-icon-content('/collections-de-specialisation/', $allext, 1);
+  @include hot-pof-icon-content('/collections-de-specialisation/', $allext);
   @include hot-pof-icon-content('/succes/les-collections/collections-de-specialisation/armure-veillebrumes.html', $hot);
   @include hot-pof-icon-content('/succes/les-collections/collections-de-specialisation/armes-elevees-de-specialisations-elites.html', $hot);
   @include hot-pof-icon-content('/armure-d-emissaire', $hot);
-  @include hot-pof-icon-content('/colifichets-legendaires/', $allext, 1);
+  @include hot-pof-icon-content('/colifichets-legendaires/', $allext);
   @include hot-pof-icon-content('/aurora', $hot);
   @include hot-pof-icon-content('/coalescence', $pof);
   @include hot-pof-icon-content('/rayonnement-du-dieu-soleil.html', $voe);
