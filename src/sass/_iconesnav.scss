@@ -964,6 +964,7 @@ main#main div.card div.card-img-overlay .card-body a
   // Succès > Missions d'attaques + Chasse aux brèches
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
   @include my-awesome-icon('/missions-d-attaque', 'missiondattaque.png');
+  @include my-awesome-icon('/combats-de-raids', 'missiondattaque.png');
   @include my-awesome-icon('/succes-des-missions-d-attaques-d-end-of-dragons.html', 'strikeeodd.png');
   @include my-awesome-icon('/succes-des-missions-d-attaque-de-secrets-of-the-obscure.html', 'strikeeodd.png');
   @include my-awesome-icon('/chasse-aux-breches.html', 'chasse-aux-breches.png');
@@ -1014,6 +1015,11 @@ main#main div.card div.card-img-overlay .card-body a
 	@include my-awesome-icon('#phase3', 'phase3.png');
 	@include my-awesome-icon('#phase4', 'phase4.png');
 	@include my-awesome-icon('#phase5', 'phase5.png');
+	@include my-awesome-icon('#p1', 'phase1.png');
+	@include my-awesome-icon('#p2', 'phase2.png');
+	@include my-awesome-icon('#p3', 'phase3.png');
+	@include my-awesome-icon('#p4', 'phase4.png');
+	@include my-awesome-icon('#p5', 'phase5.png');
 
 	// :hover
 	&:hover {
