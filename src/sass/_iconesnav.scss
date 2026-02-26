@@ -960,6 +960,7 @@ main#main div.card div.card-img-overlay .card-body a
   @include my-awesome-icon('/wb-bagarre-des-cerf-marteau.html', '120px-3713050.png');
   @include my-awesome-icon('/sources-de-connaissance-de-maitrise', 'mastery-insights.png');
   @include my-awesome-icon('/ete-infini.html', 'eteeeinfini.png');
+  @include my-awesome-icon('/miroirs-magique-et-coffres-obscurs.html', 'magicmirrorcoffreobscurcis32px.png');
 
   // Succès > Missions d'attaques + Chasse aux brèches
   @include my-awesome-icon('/mission-d-attaque', 'missiondattaque.png');
@@ -1000,6 +1001,9 @@ main#main div.card div.card-img-overlay .card-body a
 	@include my-awesome-icon('#repetable', 'ic.ne-succ.s.png');
 	@include my-awesome-icon('#rec', 'coffre.png');
 	@include my-awesome-icon('#defi', 'defi2.png');
+	@include my-awesome-icon('#cm', 'defi2.png');
+	@include my-awesome-icon('#renta', 'piecedor.png');
+	@include my-awesome-icon('#carte', '528724.png');
 	@include my-awesome-icon('#maitrise', 'mastery-insights.png');
 	@include my-awesome-icon('#maitrisehot', '20px-mastery-maguuma.png');
 	@include my-awesome-icon('#maitrisepof', 'pofmaitrise.png');
